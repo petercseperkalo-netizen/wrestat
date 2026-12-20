@@ -48,7 +48,9 @@ jobs:
           gh release download db-latest -p wrestling.sqlite.gz -D /tmp/prev && gunzip /tmp/prev/wrestling.sqlite.gz || echo "nincs előző adatbázis (első futás)"
 
       - name: Új eredmények letöltése
+        id: fetch
         if: env.FETCH == 'true'
+        continue-on-error: true   # ha az UWW nem elérhető, a meglévő adatokkal épül és települ; az értesítő jelzi
         run: scripts/fetch_new.sh /tmp/wrestat-fetch
 
       - name: Adatbázis és weboldal építése
@@ -97,5 +99,6 @@ jobs:
           NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
           NOTIFY_URL: ${{ vars.NOTIFY_URL }}
           STATUS: ${{ job.status }}
+          FETCH_OUTCOME: ${{ steps.fetch.outcome }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: python3 -I scripts/notify.py
