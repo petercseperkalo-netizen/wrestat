@@ -1,0 +1,101 @@
+name: Heti frissítés és telepítés
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"   # hétfő 03:00 UTC (04:00 magyar idő)
+  workflow_dispatch:
+    inputs:
+      fetch:
+        description: "Új eredmények letöltése az UWW-ről (nem: csak újraépítés és telepítés)"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ["site/**", "worker/**", "wrangler.template.jsonc"]
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+      FETCH: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.fetch) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Eszközök
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          pip install -q pypdf
+          npm install --no-save --silent wrangler@4
+
+      - name: Előző heti adatbázis (az összehasonlításhoz)
+        run: |
+          mkdir -p /tmp/prev
+          gh release download db-latest -p wrestling.sqlite.gz -D /tmp/prev && gunzip /tmp/prev/wrestling.sqlite.gz || echo "nincs előző adatbázis (első futás)"
+
+      - name: Új eredmények letöltése
+        if: env.FETCH == 'true'
+        run: scripts/fetch_new.sh /tmp/wrestat-fetch
+
+      - name: Adatbázis és weboldal építése
+        env:
+          TURNSTILE_SITEKEY: ${{ vars.TURNSTILE_SITEKEY }}
+          CF_ANALYTICS_TOKEN: ${{ vars.CF_ANALYTICS_TOKEN }}
+        run: scripts/build.sh /tmp/wrestat-work
+
+      - name: Változásjelentés
+        run: |
+          D=$(date -u +%Y-%m-%d); mkdir -p reports
+          if [ -s /tmp/prev/wrestling.sqlite ]; then
+            python3 -I pipeline/scripts/diff_db.py /tmp/prev/wrestling.sqlite /tmp/wrestat-work/new.sqlite reports/$D.md
+          else
+            printf '# Heti frissítés – %s\n\nElső futás, nincs előző adatbázis az összehasonlításhoz.\n' "$D" > reports/$D.md
+          fi
+          cp reports/$D.md /tmp/report.md
+          grep -h "FOTÓ LEVÉVE\|TÚL NAGY" /tmp/wrestat-work/build.log >> /tmp/report.md || true
+          cat /tmp/report.md
+
+      - name: Nyers adatok és jelentés mentése a repóba
+        run: |
+          git config user.name "wrestat-bot"; git config user.email "actions@users.noreply.github.com"
+          git add pipeline/raw pipeline/state reports
+          git diff --cached --quiet || { git commit -q -m "Heti frissítés $(date -u +%Y-%m-%d)"; git push -q; }
+
+      - name: Adatbázis mentése (release asset)
+        run: |
+          gzip -c /tmp/wrestat-work/new.sqlite > /tmp/wrestling.sqlite.gz
+          gh release view db-latest >/dev/null 2>&1 || gh release create db-latest -t "Legutóbbi adatbázis" -n "A heti futás tölti fel." --latest=false
+          gh release upload db-latest /tmp/wrestling.sqlite.gz --clobber
+
+      - name: Telepítés a Cloudflare-re
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
+          TURNSTILE_SECRET: ${{ secrets.TURNSTILE_SECRET }}
+          CUSTOM_DOMAIN: ${{ vars.CUSTOM_DOMAIN }}
+        run: scripts/deploy.sh
+
+      - name: Email-értesítő
+        if: always()
+        env:
+          NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
+          NOTIFY_URL: ${{ vars.NOTIFY_URL }}
+          STATUS: ${{ job.status }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python3 -I scripts/notify.py

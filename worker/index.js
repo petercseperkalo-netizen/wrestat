@@ -1,0 +1,59 @@
+// Wrestat Cloudflare Worker: a statikus oldalt az ASSETS szolgálja ki; a Worker csak az /api/* kéréseket kapja.
+//  POST /api/contact  – kapcsolati űrlap: csapdamező, minimális kitöltési idő, Turnstile, IP-alapú korlát, majd email a készítőnek.
+//  POST /api/notify   – a heti GitHub Actions futás értesítője (Bearer NOTIFY_TOKEN), email a készítőnek.
+// A címzett cím csak a send_email binding beállításában szerepel (a deploy a GitHub secretből írja be), az oldalon soha.
+
+const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
+const clip = (s, n) => String(s ?? "").replace(/\r/g, "").slice(0, n);
+const FROM = { email: "noreply@wrestat.com", name: "Wrestat" };
+
+async function contact(req, env) {
+  let b;
+  try { b = await req.json(); } catch { return json({ ok: false, error: "invalid" }, 400); }
+  const ip = req.headers.get("cf-connecting-ip") || "";
+  if (b.website || !(Number(b.elapsed) >= 3000)) return json({ ok: false, error: "spam" }, 400);
+  const email = clip(b.email, 200).trim(), message = clip(b.message, 5000).trim();
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || message.length < 10) return json({ ok: false, error: "invalid" }, 400);
+  if (env.CONTACT_LIMIT) {
+    const { success } = await env.CONTACT_LIMIT.limit({ key: "c:" + ip });
+    if (!success) return json({ ok: false, error: "rate" }, 429);
+  }
+  const fd = new FormData();
+  fd.append("secret", env.TURNSTILE_SECRET || "");
+  fd.append("response", clip(b.token, 4096));
+  if (ip) fd.append("remoteip", ip);
+  const tv = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body: fd }).then(r => r.json()).catch(() => ({}));
+  if (!tv.success) return json({ ok: false, error: "spam" }, 400);
+  const name = clip(b.name, 200).trim(), subject = clip(b.subject, 120).trim();
+  const text = `Új üzenet a wrestat.com kapcsolati űrlapjáról\n\nNév: ${name}\nE-mail: ${email}\nTéma: ${subject}\nNyelv: ${clip(b.lang, 5)}\nOrszág (Cloudflare): ${req.cf?.country || "?"}\n\n${message}\n`;
+  try {
+    await env.MAIL.send({ to: env.MAIL_TO, from: FROM, replyTo: email, subject: `[Wrestat] ${subject || "Üzenet"} – ${name || email}`, text });
+  } catch (e) {
+    console.log("mail error", e && e.code, e && e.message);
+    return json({ ok: false, error: "server" }, 502);
+  }
+  return json({ ok: true });
+}
+
+async function notify(req, env) {
+  const auth = req.headers.get("authorization") || "";
+  if (!env.NOTIFY_TOKEN || auth !== "Bearer " + env.NOTIFY_TOKEN) return json({ ok: false }, 401);
+  let b;
+  try { b = await req.json(); } catch { return json({ ok: false }, 400); }
+  try {
+    await env.MAIL.send({ to: env.MAIL_TO, from: FROM, subject: clip(b.subject, 200), text: clip(b.text, 100000) });
+  } catch (e) {
+    return json({ ok: false, error: String(e && (e.code || e.message)) }, 502);
+  }
+  return json({ ok: true });
+}
+
+export default {
+  async fetch(req, env) {
+    const { pathname } = new URL(req.url);
+    if (req.method === "POST" && pathname === "/api/contact") return contact(req, env);
+    if (req.method === "POST" && pathname === "/api/notify") return notify(req, env);
+    if (pathname.startsWith("/api/")) return json({ ok: false }, 404);
+    return env.ASSETS.fetch(req);
+  },
+};

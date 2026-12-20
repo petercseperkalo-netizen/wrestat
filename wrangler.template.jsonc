@@ -1,0 +1,26 @@
+// A deploy (scripts/deploy.sh) ebből írja a wrangler.jsonc-t: a __MAIL_TO__ helyére a MAIL_TO GitHub secret kerül.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wrestat",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "wrestat.com", "custom_domain": true },
+    { "pattern": "www.wrestat.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
+    "not_found_handling": "single-page-application"
+  },
+  "send_email": [
+    { "name": "MAIL", "allowed_destination_addresses": ["__MAIL_TO__"] }
+  ],
+  "ratelimits": [
+    { "name": "CONTACT_LIMIT", "namespace_id": "1001", "simple": { "limit": 3, "period": 60 } }
+  ],
+  "vars": { "MAIL_TO": "__MAIL_TO__" },
+  "observability": { "enabled": true }
+}

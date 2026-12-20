@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="hu" data-dir="mat">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birkózó adatbázis – design irányok</title>
+<meta name="claude:search" content="Clickable prototype of an international wrestling results database in three switchable visual directions: a dark arena with tilting holographic athlete cards, a light sports almanac, and a playful wrestling-mat style. Visitors browse rankings with toggleable cards, athlete pages with career timelines, a cross-age careers tab, bout statistics, sources and a guide, and every medal or number drills down into stacked panels with a breadcrumb back to the previous view. Hungarian and English interface.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&family=DM+Serif+Display&family=IBM+Plex+Sans:wght@400;600&family=Rubik:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--g:#e3b535;--s:#b9c2cc;--b:#c57b45;--radius:14px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:140px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip;transition:background .3s}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+h1,h2,h3{font-family:var(--disp);line-height:1.05;margin:0;font-weight:var(--dispw)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+
+/* ---------- direction tokens ---------- */
+[data-dir=arena]{color-scheme:dark;--bg:#0c0e13;--bg2:#141822;--card:#171c28;--ink:#f1f3f7;--mute:#a3abba;--line:#2a3142;--acc:#ff3b4e;--acc2:#4c86ff;--hl:#ff3b4e;--disp:Anton,Impact,sans-serif;--dispw:400;--body:Inter,system-ui,sans-serif;--chip:#1e2433}
+[data-dir=almanac]{color-scheme:light;--bg:#ffffff;--bg2:#f2f3f7;--card:#ffffff;--ink:#111318;--mute:#565c68;--line:#dcdfe6;--acc:#2340ff;--acc2:#2340ff;--hl:#ffe14d;--disp:"DM Serif Display",Georgia,serif;--dispw:400;--body:"IBM Plex Sans",system-ui,sans-serif;--chip:#eef0f5}
+[data-dir=mat]{color-scheme:light;--bg:#eef4fa;--bg2:#dbe8f4;--card:#ffffff;--ink:#0a1f3d;--mute:#44566f;--line:#c3d4e6;--acc:#1f6fd1;--acc2:#0e9aa7;--hl:#7cc4ff;--disp:Rubik,system-ui,sans-serif;--dispw:900;--body:Rubik,system-ui,sans-serif;--chip:#ffffff;--radius:22px}
+
+/* ---------- prototype bar ---------- */
+.proto{background:#000;color:#fff;font:600 13px/1.3 Inter,system-ui,sans-serif}
+.proto .wrap{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding-top:6px;padding-bottom:6px}
+.proto .seg{display:flex;flex-wrap:wrap;gap:4px}
+.proto button{background:#222;border:0;border-radius:999px;color:#fff;padding:6px 12px;min-height:36px}
+.proto button[aria-pressed=true]{background:#fff;color:#000}
+
+/* ---------- header ---------- */
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding-top:10px;padding-bottom:6px}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none;font-family:var(--disp);font-weight:var(--dispw);font-size:26px;letter-spacing:.01em}
+.fulllist{list-style:none;margin:0;padding:0}.fulllist li{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:8px 4px;border-bottom:1px solid var(--line)}.fulllist .rk{font-weight:800;text-align:center}
+.alltime ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}.alltime li{display:grid;grid-template-columns:minmax(0,1.4fr) 1fr 1fr;gap:10px;align-items:center;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}@media(max-width:640px){.alltime li{grid-template-columns:1fr 1fr}.alltime li>span:first-child{grid-column:1/-1}}
+.brand svg{width:34px;height:34px}
+.brand small{font:500 12px var(--body);color:var(--mute);letter-spacing:0}
+.search{flex:1 1 220px;position:relative;max-width:420px}
+.search input{width:100%;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg2);padding:8px 16px;font-size:16px}
+.sugg{position:absolute;left:0;right:0;top:48px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 40px #0004;overflow:hidden;display:none;z-index:30}
+.sugg.on{display:block}
+.sugg button{display:flex;width:100%;justify-content:space-between;gap:8px;background:none;border:0;padding:10px 14px;text-align:left;min-height:44px}
+.sugg button:hover,.sugg button:focus{background:var(--bg2)}
+.lang{display:flex;gap:4px;margin-left:auto}
+.lang button{border:1.5px solid var(--line);background:none;border-radius:999px;min-width:48px;min-height:40px;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav.main{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;padding:4px 0 6px}
+nav.main .nmain{display:flex;gap:6px;padding:5px;border-radius:999px;background:var(--bg2);box-shadow:inset 0 1px 2px #0a1f3d18}
+nav.main .nmain a{display:flex;align-items:center;gap:8px;text-decoration:none;padding:8px 16px;min-height:44px;border-radius:999px;font-weight:700;color:var(--mute);transition:background .2s,color .2s,box-shadow .2s}
+nav.main .nmain a:hover{color:var(--ink);background:color-mix(in srgb,var(--card) 70%,transparent)}
+nav.main .nmain a.on{color:#fff;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 6px 16px -6px color-mix(in srgb,var(--acc) 70%,transparent)}
+nav.main .nsub{display:flex;gap:4px}
+#tabbar{display:none}
+nav.main .nsub a{display:flex;align-items:center;gap:6px;text-decoration:none;padding:8px 10px;min-height:44px;font-size:14px;font-weight:600;color:var(--mute);border-radius:10px}
+nav.main .nsub a:hover,nav.main .nsub a.on{color:var(--ink);background:var(--bg2)}
+@media(max-width:760px){
+ nav.main .nmain{display:none}
+ #tabbar{display:flex;position:fixed;left:8px;right:8px;bottom:8px;z-index:35;gap:4px;padding:5px;border-radius:22px;justify-content:space-between;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(12px);box-shadow:0 10px 30px -8px #0a1f3d66,0 0 0 1px var(--line)}
+ #tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;font-size:11px;font-weight:700;border-radius:16px;min-width:0;min-height:52px;text-decoration:none;color:var(--mute)}
+ #tabbar a.on{color:#fff;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+ #tabbar a span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+ nav.main .nsub{width:100%;justify-content:flex-start}
+ body{padding-bottom:84px}
+}
+.crumbs{display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding:6px 0 8px;font-size:14px}
+.crumbs button{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:4px 12px;min-height:32px;max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.crumbs button[aria-current]{background:var(--acc);border-color:var(--acc);color:#fff}
+.crumbs .sep{color:var(--mute)}
+.crumbs .back{font-weight:700}
+.cr{display:contents}
+@media(max-width:600px){.cr.old,.cr.old+.sep{display:none}.crumbs button{max-width:160px}}
+
+/* ---------- generic ---------- */
+main{padding-bottom:60px}
+section.band{padding:28px 0}
+.h2{font-size:clamp(28px,4vw,44px);margin-bottom:6px}
+.lead{max-width:70ch;color:var(--mute);margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chips>span{font-size:14px;color:var(--mute);font-weight:600;margin-right:4px}
+.chip{border:1.5px solid var(--line);background:var(--chip);border-radius:999px;padding:7px 14px;min-height:44px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.on[aria-pressed=true]{background:var(--acc2);border-color:var(--acc2);color:#fff}
+.lnk{background:none;border:0;padding:0;text-align:left;color:inherit;font-weight:600;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--acc) 60%,transparent);text-underline-offset:3px;text-decoration-thickness:2px;cursor:pointer}
+.lnk:hover{color:var(--acc)}
+.nat{display:inline-block;font:700 11px/1 Inter,sans-serif;letter-spacing:.04em;border:1px solid var(--line);border-radius:4px;padding:3px 5px;color:var(--mute);vertical-align:2px;margin-left:4px}
+.medals{display:inline-flex;gap:4px}
+.md{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:30px;padding:0 7px;border-radius:999px;font:800 13px/1 Inter,sans-serif;border:0;color:#1b1406}
+.md.g{background:var(--g)}.md.s{background:var(--s)}.md.b{background:var(--b)}
+.md.z{opacity:.35}
+button.md:hover{transform:translateY(-2px);box-shadow:0 4px 10px #0004}
+.weights{font-size:12.5px;line-height:1.4;border:1px dashed var(--acc);border-radius:10px;padding:6px 10px;margin:8px 0 0;color:var(--ink);background:color-mix(in srgb,var(--acc) 7%,transparent)}
+.weights b{color:var(--acc)}
+.note{font-size:13px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;padding:16px 0}
+
+/* ---------- ranking card (3D) ---------- */
+.rc{perspective:1200px}
+.rc .in{position:relative;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.8,.2,1);min-height:100%}
+.rc.flip .in{transform:rotateY(180deg)}
+.face{background:var(--card);border-radius:var(--radius);padding:16px 16px 12px;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1px solid var(--line);position:relative;overflow:hidden;height:100%}
+.face.back{position:absolute;inset:0;transform:rotateY(180deg);overflow:auto}
+.rc h3{font-size:24px;display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.rc h3 .ic{display:flex;gap:2px;flex:none}
+.rc h3 .ic button{background:none;border:0;color:var(--mute);min-width:40px;min-height:40px;border-radius:999px;font:600 18px Inter}
+.rc h3 .ic button:hover{background:var(--bg2);color:var(--ink)}
+.rc ol{list-style:none;margin:10px 0 0;padding:0}
+.rc li{display:grid;grid-template-columns:2.1em minmax(0,1fr) auto;gap:8px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+.rc .rk{font-family:var(--disp);font-size:22px;color:var(--mute);text-align:center}
+.rc li:nth-child(1) .rk{color:var(--g)}.rc li:nth-child(2) .rk{color:var(--s)}.rc li:nth-child(3) .rk{color:var(--b)}
+.rc .val{font:800 15px Inter,sans-serif;text-align:right;white-space:nowrap}
+.rc .sub{display:block;font-size:12.5px;color:var(--mute);font-weight:400}
+.rc .tag{display:inline-block;font:700 11px Inter;background:var(--acc);color:#fff;border-radius:999px;padding:3px 8px;margin-top:4px}
+.gloss{position:absolute;inset:0;pointer-events:none;border-radius:inherit;opacity:0;transition:opacity .3s}
+
+/* arena: holographic tilt */
+[data-dir=arena] .tilt{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s ease-out}
+[data-dir=arena] .face{background:linear-gradient(160deg,#1c2232,#121622 60%);box-shadow:0 20px 50px #0008, inset 0 1px 0 #ffffff14}
+[data-dir=arena] .tilt:hover .gloss,[data-dir=arena] .hcard:hover .gloss{opacity:1}
+[data-dir=arena] .gloss{background:radial-gradient(circle at var(--mx,50%) var(--my,50%),#ffffff30,transparent 45%),linear-gradient(115deg,transparent 30%,#ff3b4e22 45%,#4c86ff26 55%,transparent 70%);mix-blend-mode:screen}
+[data-dir=arena] .rc h3{text-transform:uppercase;letter-spacing:.02em}
+/* almanac: paper lift */
+[data-dir=almanac] .face{border:1px solid #111318;box-shadow:6px 6px 0 #111318;border-radius:4px}
+[data-dir=almanac] .rc:hover .in:not(.x){transform:translate(-3px,-3px)}
+[data-dir=almanac] .rc.flip .in{transform:rotateY(180deg)}
+[data-dir=almanac] .rc h3{font-size:27px}
+[data-dir=almanac] .rc li:nth-child(1){background:linear-gradient(transparent 55%,var(--hl) 55%)}
+[data-dir=almanac] .md{border:1.5px solid #111318}
+/* mat: bouncy, rounded */
+[data-dir=mat] .face{border:1px solid transparent;border-radius:20px;background:linear-gradient(180deg,#ffffff,#f3f7fc) padding-box,linear-gradient(140deg,#ffffff,#b9d4ef 35%,#7fb6e6 55%,#e8f2fc) border-box;box-shadow:inset 0 1px 0 #fff,0 1px 2px #0a1f3d14,0 14px 28px -14px #0a1f3d40,0 40px 70px -30px #0a1f3d55}
+[data-dir=mat] .tilt{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+[data-dir=mat] .rc.flip .in{transform:rotateY(180deg)}
+[data-dir=mat] .gloss{background:radial-gradient(circle at var(--mx,50%) var(--my,0%),#ffffffcc,transparent 40%),linear-gradient(115deg,transparent 35%,#7cc4ff1f 48%,#ffffff40 52%,transparent 65%);mix-blend-mode:soft-light}
+[data-dir=mat] .tilt:hover .gloss,[data-dir=mat] .hcard:hover .gloss{opacity:1}
+[data-dir=mat] .rc h3{font-size:22px;font-weight:900}
+[data-dir=mat] .face::before{content:"";position:absolute;right:-70px;top:-70px;width:170px;height:170px;border-radius:50%;border:1px solid #1f6fd133;box-shadow:0 0 0 18px #1f6fd10d,0 0 0 36px #1f6fd108;pointer-events:none}
+[data-dir=mat] .chip{border-color:#b9cfe6;background:#ffffffcc;box-shadow:0 2px 6px #0a1f3d12}
+[data-dir=mat] .chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+[data-dir=mat] .chip.on[aria-pressed=true]{background:linear-gradient(135deg,var(--acc),var(--acc2));border-color:transparent;color:#fff}
+[data-dir=mat] .rk{font-weight:900}
+[data-dir=mat] body::before{content:"";position:fixed;inset:0;z-index:-1;background:url(img/wallpaper.jpg) center/cover no-repeat;opacity:.18;filter:sepia(.35) saturate(.8)}
+[data-dir=mat] main{position:relative}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding-top:34px;padding-bottom:34px;min-height:440px}
+.hero h1{font-size:clamp(40px,6.4vw,84px)}
+.hero p{font-size:18px;max-width:46ch;color:var(--mute)}
+.hero .art{position:relative;min-height:340px}
+.hero .art>svg{position:absolute;inset:0;width:100%;height:100%}
+.only{display:none}
+[data-dir=arena] .only.arena,[data-dir=almanac] .only.almanac,[data-dir=mat] .only.mat{display:block}
+.hero .art>.only.arena,.hero .art>.only.almanac{position:absolute;inset:0}
+[data-dir=arena] .hero{background:radial-gradient(ellipse at 70% 0%,#2a1f3a 0%,transparent 60%),#0c0e13}
+[data-dir=arena] .hero h1{text-transform:uppercase}
+[data-dir=arena] .hero h1 em{font-style:normal;color:var(--acc)}
+[data-dir=almanac] .hero h1 em{font-style:italic;background:linear-gradient(transparent 60%,var(--hl) 60%)}
+[data-dir=mat] .hero{background:linear-gradient(100deg,#0a1f3df2 0%,#0d2b52e6 45%,#123a6bb3 100%),url(img/hero-blur.jpg) center/cover;color:#fff;border-bottom:0}
+[data-dir=mat] .hero .art{min-height:0;align-self:center;perspective:1400px}
+.heroimg{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:16/9;border:1.5px solid transparent;background:conic-gradient(from 210deg,#e6f3ff,#7cc4ff,#1f6fd1,#0e9aa7,#d9f3ff,#7cc4ff,#e6f3ff) border-box;box-shadow:0 30px 70px -20px #000a,0 0 0 1px #ffffff22}
+.heroimg img{display:block;width:100%;height:100%;object-fit:cover;border-radius:22px;filter:saturate(.9) contrast(1.04)}
+.heroimg::after{content:"";position:absolute;inset:0;border-radius:22px;background:linear-gradient(180deg,transparent 55%,#0a1f3d99),linear-gradient(120deg,#1f6fd122,transparent 50%);pointer-events:none}
+[data-dir=mat] .hero p{color:#fff}
+[data-dir=mat] .hero h1{font-size:clamp(36px,5.2vw,68px)}
+[data-dir=mat] .hero h1 em{font-style:normal;color:#7cc4ff}
+[data-dir=mat] .hero .cap{position:absolute;right:8px;bottom:6px;font-size:12px;color:#cfe3f7;background:#0a1f3dcc;border-radius:999px;padding:3px 10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:20px}
+.stat{border-left:3px solid var(--acc);padding:2px 0 2px 12px}
+.stat b{display:block;font-family:var(--disp);font-weight:var(--dispw);font-size:34px;line-height:1}
+.stat span{font-size:13px;color:var(--mute)}
+[data-dir=mat] .stat{border-color:#fff}[data-dir=mat] .stat b{font-size:28px}[data-dir=mat] .stat span{color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:999px;padding:10px 20px;min-height:48px;font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink)}
+[data-dir=arena] .btn{background:var(--acc);border-color:var(--acc);color:#fff}
+[data-dir=arena] .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+[data-dir=mat] .hero .btn{background:#7cc4ff;border-color:#7cc4ff;color:#0a1f3d}
+[data-dir=mat] .hero .btn.ghost{background:#fff;color:var(--ink);border-color:#fff}
+
+/* ---------- hero trading cards ---------- */
+.legends{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:22px;padding:16px 0}
+.hcard{perspective:1000px;background:none;border:0;padding:0;text-align:left;width:100%}
+.hcard .body{position:relative;border-radius:var(--radius);padding:18px;min-height:340px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transform-style:preserve-3d;border:1px solid var(--line);background:var(--card)}
+.hcard .sil{position:absolute;right:-4%;bottom:0;width:74%;height:auto;pointer-events:none;opacity:.55}
+.hcard .portrait{width:80%;right:-8%;opacity:.92;mix-blend-mode:normal;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 28%);mask-image:linear-gradient(90deg,transparent 0%,#000 28%)}
+[data-dir=mat] .hcard .sil.portrait{filter:drop-shadow(0 10px 24px #0008) saturate(.92);opacity:.95}
+.hcard .nm,.hcard .srow,.hcard .medals{text-shadow:0 2px 8px #000c}
+.sil .f{fill:#cfe6ff}.sil .s{fill:#3b86d6}.sil .h{fill:#8fc0f0}.sil .g{fill:#6aa6e4;stroke:#0a1f3d;stroke-width:2}.sil .l{fill:none;stroke:#0a1f3d;stroke-width:3;stroke-linecap:round}
+.hcard .sil.portrait.photo{width:62%;right:0;bottom:0;top:auto;opacity:1;aspect-ratio:4/5;object-fit:cover;border-radius:0 0 var(--radius) 0;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 30%),linear-gradient(0deg,transparent 0%,#000 22%);mask-image:linear-gradient(90deg,transparent 0%,#000 30%),linear-gradient(0deg,transparent 0%,#000 22%);-webkit-mask-composite:source-in;mask-composite:intersect;filter:saturate(.9) contrast(1.02)}
+[data-dir=mat] .hcard .sil.portrait.photo{filter:saturate(.9);opacity:1}
+.hcard .sil.portrait.photo.cut{width:80%;right:-12%;z-index:1;-webkit-mask-image:none;mask-image:none;object-fit:contain;filter:drop-shadow(0 10px 24px rgba(0,0,0,.35))}
+[data-dir=mat] .hcard .sil{opacity:.5;filter:drop-shadow(0 0 10px #7cc4ff55)}
+
+[data-dir=almanac] .hcard .sil .f{fill:#d9d4c7}[data-dir=almanac] .hcard .sil .s{fill:var(--acc)}
+.hcard .body>div{position:relative}
+.hcard .mono{font-family:var(--disp);font-weight:var(--dispw);font-size:76px;line-height:.85;opacity:.95}
+.hcard .body>.top{max-width:56%;order:-1}
+.hcard .body>div:not(.gloss){z-index:3}
+.hcard .stys{display:flex;gap:10px;margin-top:12px;align-items:flex-end}
+.hcard .sty{display:flex;flex-direction:column;align-items:flex-start}
+.hcard .sty img{width:104px;height:auto;filter:drop-shadow(0 0 1px #fffa) drop-shadow(0 4px 10px #0009)}
+.hcard .stys:has(.sty+.sty) img{width:84px}
+.hcard .mono.ab{font-size:38px;margin-top:4px}
+.hcard .meta.cn{margin:4px 0 2px;font-weight:600}
+.hcard .nm{font-family:var(--disp);font-weight:var(--dispw);font-size:28px;line-height:1.05}
+.hcard .meta{font-size:13px;color:var(--mute)}
+.hcard .pts{font:800 13px Inter;display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+[data-dir=arena] .hcard .body{background:linear-gradient(150deg,var(--c1,#3a1020),#10131c 70%);box-shadow:0 30px 60px #000a,inset 0 0 0 1px #ffffff18;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s}
+[data-dir=arena] .hcard .mono{color:transparent;-webkit-text-stroke:2px #ffffffcc}
+[data-dir=almanac] .hcard .body{border:1px solid #111;box-shadow:8px 8px 0 #111;border-radius:4px}
+[data-dir=almanac] .hcard .mono{color:var(--acc)}
+[data-dir=almanac] .hcard:hover .body{transform:translate(-3px,-3px);box-shadow:11px 11px 0 #111}
+[data-dir=mat] .hcard .body{color:#eaf4ff;border:1.5px solid transparent;border-radius:22px;background:radial-gradient(120% 80% at 80% 0%,var(--glow,#1f6fd1) 0%,transparent 55%) padding-box,linear-gradient(160deg,#143a66 0%,#0a1f3d 55%,#081830 100%) padding-box,conic-gradient(from 210deg,#e6f3ff,#7cc4ff,#1f6fd1,#0e9aa7,#d9f3ff,#7cc4ff,#e6f3ff) border-box;
+ box-shadow:0 2px 4px #0a1f3d30,0 24px 40px -18px #0a1f3d90,0 60px 90px -40px #1f6fd180;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+[data-dir=mat] .hcard:hover .body{box-shadow:0 2px 4px #0a1f3d30,0 34px 60px -20px #0a1f3daa,0 70px 120px -40px #1f6fd1aa}
+[data-dir=mat] .hcard .body::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:repeating-linear-gradient(115deg,#ffffff00 0 14px,#ffffff08 14px 15px),radial-gradient(circle at 50% 110%,#7cc4ff22,transparent 60%)}
+[data-dir=mat] .hcard .body>div{transform:translateZ(36px)}
+[data-dir=mat] .hcard .mono{background:linear-gradient(180deg,#ffffff 0%,#cfe6ff 40%,#7cc4ff 70%,#3b86d6 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 14px #0008)}
+[data-dir=mat] .hcard .meta{color:#a9c9ea;letter-spacing:.06em}
+[data-dir=mat] .hcard .nm{text-shadow:0 2px 12px #0008}
+[data-dir=mat] .hcard .pts{color:#cfe3f7}
+[data-dir=mat] .hcard .gloss{background:radial-gradient(circle at var(--mx,30%) var(--my,10%),#ffffff55,transparent 38%),linear-gradient(115deg,transparent 30%,#9fe0ff26 45%,#c9b8ff22 52%,#7cf0e026 58%,transparent 72%);mix-blend-mode:screen;opacity:.6}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.tile{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;min-height:130px}
+.tile h3{font-size:24px;margin-bottom:6px}
+.tile p{margin:0;color:var(--mute);font-size:14px}
+[data-dir=mat] .tile{border:1px solid #c9dbee;box-shadow:0 14px 30px -18px #0a1f3d55;transition:transform .25s,box-shadow .25s}[data-dir=mat] .tile:hover{transform:translateY(-4px);box-shadow:0 24px 40px -18px #0a1f3d77}
+[data-dir=almanac] .tile{border-color:#111;border-radius:4px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px}
+.strip>*{flex:none;scroll-snap-align:start}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;width:220px;text-align:left}
+[data-dir=mat] .mini{border:1px solid #c9dbee;box-shadow:0 10px 24px -14px #0a1f3d55}
+
+/* ---------- legends stacks ---------- */
+.lhead{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
+.natbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.flagchip{display:inline-flex;align-items:center;gap:10px;padding-left:8px}
+.flagchip[aria-pressed=true]{background:linear-gradient(135deg,#0a1f3d,#123a6b);border-color:#0a1f3d;color:#fff;box-shadow:0 8px 18px -8px #0a1f3d99}
+.flag{width:34px;height:24px;border-radius:5px;background:linear-gradient(#ce2939 0 33.3%,#fff 33.3% 66.6%,#477050 66.6%);box-shadow:0 0 0 1px #0002,0 2px 6px #0003}
+.natsel{min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);padding:6px 14px;font-weight:600;font-size:16px}
+.sr{position:absolute;left:-9999px}
+.lcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px;padding:18px 0}
+.lcol{display:flex;flex-direction:column;gap:14px;min-width:0}
+.sban{position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;border-radius:20px;padding:12px 16px;min-height:104px;color:#fff;background:linear-gradient(135deg,#0a1f3d,#1f6fd1);box-shadow:0 18px 36px -20px #0a1f3daa}
+.sban.sb-FS{background:linear-gradient(135deg,#06323a,#0e9aa7)}.sban.sb-WW{background:linear-gradient(135deg,#1d1747,#5b5bd6)}
+.sban img{width:104px;height:104px;object-fit:contain;border-radius:50%;flex:none;filter:drop-shadow(0 6px 10px #0006)}
+.sban h3{font-size:28px;line-height:1}
+.sban .sbk{position:absolute;right:-6px;bottom:-26px;font:900 110px/1 var(--disp);color:transparent;-webkit-text-stroke:1.5px #ffffff30;pointer-events:none}
+.stack{position:relative;height:440px;perspective:1200px}
+.stack .sc{position:absolute;left:0;right:0;top:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),filter .35s;transform-origin:50% 100%}
+.stack .sc .body{min-height:360px}
+.stack .s1{z-index:3}
+.stack .s2{z-index:2;transform:translateY(40px) scale(.95);filter:brightness(.88)}
+.stack .s3{z-index:1;transform:translateY(80px) scale(.9);filter:brightness(.76)}
+.stack .s2:hover,.stack .s3:hover,.stack .s2:focus-visible,.stack .s3:focus-visible{z-index:5;transform:translateY(-6px) scale(1);filter:none}
+.srow{display:flex;align-items:center;gap:8px;font:700 14px var(--body)}.srow b{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rkc{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font:900 14px Inter;color:#1b1406;background:var(--g);flex:none}
+.rkc.r2{background:var(--s)}.rkc.r3{background:var(--b)}
+a.full{align-self:flex-start;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);box-shadow:0 8px 18px -12px #0a1f3d66;min-height:44px}
+a.full:hover{background:var(--acc);color:#fff;border-color:var(--acc)}
+/* ---------- events ---------- */
+.evtools{display:grid;gap:10px}
+.yrctl .yin{display:inline-flex;align-items:center;gap:6px}.yrctl input{width:96px;min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);padding:6px 12px;font-size:16px;text-align:center}
+.evq{min-height:44px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);padding:8px 16px;font-size:16px;width:min(100%,420px)}
+.evgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px;padding:16px 0;perspective:1200px}
+.evc{position:relative;text-align:left;border:1px solid var(--line);border-radius:18px;padding:16px;background:var(--card);min-height:170px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.evc .yr2{font:900 42px/1 var(--disp);color:var(--acc)}
+.evc .en{font-weight:800;font-size:17px;line-height:1.2}
+.evc .loc{font-size:14px;color:var(--mute)}
+.evc .tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.evc .tg span{font:700 11.5px Inter;border-radius:999px;padding:3px 9px;background:var(--bg2)}
+.evc.l1{background:linear-gradient(160deg,#143a66,#0a1f3d);color:#eaf4ff;border-color:#2b5a8f}.evc.l1 .loc{color:#a9c9ea}.evc.l1 .yr2{color:#e3b535}.evc.l1 .tg span{background:#ffffff1a}
+[data-dir=mat] .evc{border-color:transparent;background:linear-gradient(180deg,#fff,#f3f7fc) padding-box,linear-gradient(140deg,#fff,#b9d4ef 40%,#e8f2fc) border-box;box-shadow:0 14px 28px -16px #0a1f3d55}
+[data-dir=mat] .evc.l1{background:linear-gradient(160deg,#143a66,#0a1f3d) padding-box,conic-gradient(from 210deg,#e6f3ff,#7cc4ff,#1f6fd1,#e3b535,#7cc4ff,#e6f3ff) border-box}
+.wrow{display:grid;grid-template-columns:96px minmax(0,1fr) 22px;gap:10px;align-items:center;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:10px 2px;text-align:left;min-height:48px}
+.wrow:hover{background:var(--bg2)}
+.ptotal{display:flex;justify-content:space-between;align-items:baseline;padding:10px 14px;margin:8px 0 12px;border-radius:14px;background:color-mix(in srgb,var(--acc) 10%,transparent);font-weight:600}.ptotal b{font-size:28px}
+.pval{font-weight:800;font-size:18px;min-width:52px;text-align:right}
+.chip.off{opacity:.38;cursor:not-allowed;text-decoration:line-through}
+.natp{margin:10px 0 18px}.natph{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:2px solid var(--line);font-size:18px}
+.wrow.sel{background:color-mix(in srgb,var(--acc) 12%,transparent);box-shadow:inset 3px 0 0 var(--acc)}
+.shh{font-size:22px;margin:16px 0 6px}
+.wrow .wk{font:900 18px var(--disp)}
+.wrow .pd{display:grid;gap:2px;font-size:14px}
+/* ---------- athlete ---------- */
+.ahero{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:26px;padding:26px 0;align-items:start}
+.ahero .hcard .body{min-height:420px}
+.cats{display:grid;gap:10px}
+.cat{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.cat b{font-size:15px}
+.cat .note{display:block}
+[data-dir=mat] .cat{border:1px solid #c9dbee;box-shadow:0 8px 20px -14px #0a1f3d55}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-top:10px;overflow-x:auto}
+.tabs button{flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px;min-height:44px;font-weight:700;color:var(--mute)}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--acc)}
+.arc{width:100%;height:250px;display:block}
+.arc text{font:12px Inter,sans-serif;fill:var(--mute)}
+.arc .dot{cursor:pointer}
+.yr{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.yr>b{font-family:var(--disp);font-weight:var(--dispw);font-size:26px;line-height:1}
+.res{display:flex;flex-wrap:wrap;gap:8px}
+.res button{display:flex;gap:8px;align-items:center;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 5px;min-height:40px;text-align:left}
+.res button:hover{border-color:var(--acc)}
+.res .pl{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font:800 13px Inter;background:var(--bg2)}
+.res .pl.p1{background:var(--g);color:#1b1406}.res .pl.p2{background:var(--s);color:#1b1406}.res .pl.p3{background:var(--b);color:#1b1406}
+.kat{font:700 10.5px Inter;border-radius:4px;padding:2px 5px;color:#fff}
+.k-up{background:#1f9d8f}.k-sw{background:#d6283c}.k-so{background:#7a5cff}.k-vet{background:#6b7280}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mute);margin:8px 0}
+
+/* ---------- tables / lists ---------- */
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:13px;color:var(--mute);font-weight:600}
+.scroll{overflow-x:auto}
+.won{color:#18a058;font-weight:800}.lost{color:#d6283c;font-weight:800}
+[data-dir=mat] .won{color:#0d7a3e}
+
+/* ---------- cross-age ---------- */
+.xrow{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.track{position:relative;height:34px;background:var(--bg2);border-radius:999px}
+.track .seg{position:absolute;top:13px;height:8px;border-radius:999px}
+.track .pin{position:absolute;top:5px;width:24px;height:24px;margin-left:-12px;border-radius:50%;border:3px solid var(--card);display:flex;align-items:center;justify-content:center;font:800 10px Inter;color:#fff}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-left:244px;margin-right:0}
+.pills{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.pill{border:0;border-radius:999px;padding:6px 10px;font:700 12.5px Inter;color:#fff;min-height:34px}
+
+/* ---------- coverage ---------- */
+.bars{display:grid;gap:8px;max-width:720px}
+.bar{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr) 90px;gap:10px;align-items:center;font-size:14px}
+.bar .t{height:16px;background:var(--bg2);border-radius:999px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--acc2);border-radius:999px}
+
+/* ---------- sheets (drill-down layers) ---------- */
+.veil{position:fixed;inset:0;background:#0007;z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
+.veil.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;top:0;right:0;bottom:0;width:min(640px,100%);background:var(--bg);z-index:41;box-shadow:-20px 0 60px #0006;display:flex;flex-direction:column;animation:sin .3s cubic-bezier(.2,.8,.2,1)}
+.sheet.under{filter:brightness(.8)}
+@keyframes sin{from{transform:translateX(60px);opacity:.3}}
+.sheet .sh{display:flex;gap:8px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line)}
+.sheet .sh h2{font-size:24px;flex:1}
+.sheet .sh button{background:var(--chip);border:1px solid var(--line);border-radius:999px;min-width:44px;min-height:44px;font-weight:700}
+.sheet .sb{overflow:auto;padding:14px 16px 40px}
+.sheet .ctx{font-size:13px;color:var(--mute);padding:0 14px 8px}
+[data-dir=mat] .sheet{border-left:1px solid #c9dbee}
+.podium{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:end;gap:8px;margin:10px 0 16px}
+.podium>div{text-align:center}
+.podium .blk{border-radius:10px 10px 0 0;color:#1b1406;font:900 28px var(--disp);display:flex;align-items:flex-start;justify-content:center;padding-top:8px}
+.podium .p1 .blk{height:120px;background:var(--g)}.podium .p2 .blk{height:90px;background:var(--s)}.podium .p3 .blk{height:66px;background:var(--b)}
+.podium .who{font-size:14px;margin-bottom:6px;min-height:42px}
+.round{margin:14px 0 4px;font:700 13px Inter;color:var(--mute)}
+.bout{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--line);font-size:14px}
+.bout .sc{font:800 14px Inter;white-space:nowrap;text-align:center}
+.bout .r{text-align:right}
+.rowbtn{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:9px 2px;text-align:left;min-height:48px}
+.rowbtn:hover{background:var(--bg2)}
+
+/* ---------- contact ---------- */
+.cform{display:grid;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+[data-dir=mat] .cform{border:1px solid #c9dbee;box-shadow:0 24px 50px -24px #0a1f3d66}
+.cform label{font-weight:600;font-size:14px;margin-top:8px}
+.cform input,.cform select,.cform textarea{font-size:16px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);min-height:44px}
+.cform .ck{display:flex;gap:10px;align-items:flex-start;font-weight:400}.cform .ck input{min-height:0;width:20px;height:20px;margin-top:3px}
+.cform .btn{margin-top:12px;justify-self:start}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+/* ---------- prose ---------- */
+.prose{max-width:760px}
+.prose h3{font-size:26px;margin:24px 0 8px}
+.prose p,.prose li{max-width:70ch}
+.ptab td,.ptab th{text-align:center}.ptab td:first-child,.ptab th:first-child{text-align:left}
+.src{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.src>div{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.badge{display:inline-block;font:700 12px Inter;border-radius:999px;padding:3px 10px}
+.ok{background:#18a05822;color:#18a058}.part{background:#e3b53533;color:#9a7300}.plan{background:var(--bg2);color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color:var(--mute)}
+.loading{padding:80px 16px;text-align:center;font-size:18px}
+
+@media(max-width:860px){
+ .hero .wrap{grid-template-columns:1fr;min-height:0}
+ .hero .art{min-height:240px;order:-1}
+ .ahero{grid-template-columns:1fr}
+ .ahero .hcard{max-width:340px}
+ .xrow{grid-template-columns:1fr}
+ .axis{margin-left:0}
+ .pills{justify-content:flex-start}
+ .bar{grid-template-columns:minmax(0,1fr) 70px}.bar .t{grid-column:1/-1;order:3}
+}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}[data-dir=arena] .tilt,[data-dir=arena] .hcard .body,[data-dir=mat] .tilt,[data-dir=mat] .hcard .body{transform:none}}
+</style>
+</head>
+<body>
+<div class="proto"><div class="wrap">
+ <span id="pLbl">Design irány:</span>
+ <div class="seg" id="dirs">
+  <button data-d="arena" aria-pressed="false">A · Aréna</button>
+  <button data-d="almanac" aria-pressed="false">B · Almanach</button>
+  <button data-d="mat" aria-pressed="true">C · Szőnyeg (hideg)</button>
+ </div>
+
+ <span id="pNote" style="opacity:.75;font-weight:400">Kattintható minta valós UWW-adatból, 1896–2026</span>
+</div></div>
+<header class="top"><div class="wrap">
+ <div class="hd">
+  <a class="brand" href="#home" aria-label="Kezdőlap">
+   <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="var(--acc)" stroke-width="4"/><circle cx="20" cy="20" r="10" fill="none" stroke="var(--acc2)" stroke-width="3"/><circle cx="20" cy="20" r="3.5" fill="var(--ink)"/></svg>
+   <span>Wrestat<br><small id="wn">wrestat.com</small></span>
+  </a>
+  <div class="search">
+   <label for="q" class="mute small" style="position:absolute;left:-9999px">Keresés</label>
+   <input id="q" type="search" autocomplete="off" placeholder="Versenyző keresése…">
+   <div class="sugg" id="sugg"></div>
+  </div>
+  <div class="lang" role="group" aria-label="Nyelv / Language">
+   <button data-l="hu" aria-pressed="true">HU</button><button data-l="en" aria-pressed="false">EN</button>
+  </div>
+ </div>
+ <nav class="main" id="nav"></nav>
+ <div class="crumbs" id="crumbs"></div>
+</div></header>
+<main id="view"><div class="loading" id="ld">Adatok betöltése…</div></main>
+<nav id="tabbar" aria-label="Fő menü"></nav>
+<div class="veil" id="veil"></div>
+<div id="sheets"></div>
+<footer><div class="wrap" id="foot"></div></footer>
+
+<script src="rankings.js"></script>
+<script>
+{
+/* =============== i18n =============== */
+const TX={
+hu:{p:"Design irány:",pn:"Kattintható minta valós UWW-adatból, 1896–2026",wn:"wrestat.com",q:"Versenyző keresése…",
+nav:{home:"Kezdőlap",rankings:"Rangsorok",events:"Versenyek",cross:"Korosztályok",bouts:"Mérkőzések",sources:"Források",guide:"Útmutató",contact:"Kapcsolat"},
+nat:{all:"Minden ország",hun:"Magyarország",other:"Más ország…",lbl:"Ország:",clear:"Szűrés törlése",none:"Ebben a fogásnemben nincs felnőtt világversenyes érem.",note:"Országra szűrve csak az összesített pontrangsor érhető el a mintában; a végleges oldalon minden kártya szűrhető lesz."},fullRk:"Teljes rangsor",yr:{lbl:"Időszak:",all:"Teljes",hint:"Évtizedre kattintva bővítheted az időszakot (a közbülső évtizedek is bekerülnek), a kijelölt széle újabb kattintással kivehető. Középről nem vehető ki évtized, mert az időszak nem lehet lyukas. Pontos éveket a mezőkben adhatsz meg.",inner:"Középső évtized: csak a tartomány széléről lehet kivenni",from:"Ettől",to:"Eddig"},boutNote:"",boutLoad:"Mérkőzésadatok betöltése a szűréshez…",podTitle:"Dobogósok",fullList:"Teljes eredménylista",loading:"Eredmények betöltése…",onlyMedals:"Ehhez a versenyzőhöz a mintában csak az érmes helyezések vannak betöltve.",legendsP2:"Fogásnemenként az örök rangsor első három helyezettje. Vidd az egeret a hátsó kártyákra, hogy előre kerüljenek.",ev:{t:"Versenyek",lead:"Olimpiák, világ- és kontinensbajnokságok, kontinentális játékok. Szűrj, és kattints egy versenyre a súlycsoportok eredményeiért.",lvlLbl:"Szint:",catLbl:"Korosztály:",decLbl:"Évtized:",q:"Verseny vagy város keresése…",more:"További versenyek",found:"verseny",weights:"súlycsoport",full:"Teljes verseny",withBouts:"mérkőzésadattal",all:"Mind"},
+ct:{t:"Kapcsolat",lead:"Hibát találtál, vagy hiányzik egy eredmény? Írj, minden üzenetet elolvasok.",data:"A rangsorok és statisztikák a nyilvánosan elérhető, feldolgozott verseny- és mérkőzésadatokból készülnek, ezért nem teljes körűek. Ha bárki megbízható adattal rendelkezik, amely kiegészíti az oldal bármely hiányosságát, örömmel feldolgozom: vedd fel velem a kapcsolatot az űrlapon.",name:"Neved",email:"E-mail-címed",subj:"Téma",subjs:["Általános kérdés","Adathiba vagy hiányzó eredmény","Adatot tudok küldeni","Fotó eltávolítása","Együttműködés"],phRemove:"Ha szerepelsz valamelyik fotón, és nem szeretnéd, hogy az oldalon látható legyen, jelezd az űrlapon, és természetesen leveszem.",msg:"Üzenet",consent:"Hozzájárulok, hogy az adataimat csak a válaszadáshoz használja fel az oldal készítője.",send:"Üzenet küldése",ok:"Köszönjük! (Ez minta: az üzenet nem ment el.)",spam:"Az üzenet nem ment át a spamszűrőn.",short:"Írj legalább 10 karaktert.",bad:"Adj meg érvényes e-mail-címet.",how:"Rejtett csapdamező, minimális kitöltési idő, Cloudflare Turnstile ellenőrzés és ismétlődő küldések korlátozása a végleges oldalon."},
+back:"Vissza",close:"Bezárás",flip:"Mit mér?",fullList:"Teljes lista ↗",shot:"Kép mentése / megosztása",shotDone:"A kép elkészült",shotSrc:"Forrás: UWW, Wikipédia",shotSlogan:"Az újkori birkózás statisztikái – 1896 óta",flipBack:"Vissza a listához",hide:"Kártya elrejtése",
+heroA:"Minden <em>fogás</em> a történelemben",heroB:"Harminchat év <em>birkózás</em>, egy helyen",heroAlt:"Ókori birkózómérkőzés kőarénában, tomboló tömeg előtt",heroC:"Az újkori birkózás statisztikái&nbsp;– <em>1896&nbsp;óta</em>",capt:"Ideiglenes rajz: ide kerül a végleges ókori aréna-illusztráció",
+heroP:"Olimpiák, világ- és kontinensbajnokságok, utánpótlás és veterán eredmények a kezdetektől máig. Keress versenyzőt, kattints bármelyik éremre, és nézd meg, honnan jött.",
+st:{placements:"helyezés",athletes:"versenyző",events:"verseny",bouts:"mérkőzés",years:"év"},
+explore:"Rangsorok böngészése",crossBtn:"Utánpótlásból a csúcsra",
+legends:"Legendák kártyái",legendsP:"Fogásnemenként az örök rangsor első helyezettje. Kattints a kártyára a teljes pályáért.",
+hun:"Magyar csillagok",hunP:"Felnőtt világversenyek pontrangsora alapján.",
+tiles:"Fedezd fel",
+tl:{rankings:["Rangsorok","Ki- és bekapcsolható kártyák, négy külön lista."],cross:["Korosztályokon át","Akik az utánpótlásban és a felnőttek között is nyertek."],bouts:["Mérkőzések","Veretlenségi sorozatok, Elo, győzelmi arány."],guide:["Útmutató","Hogyan használd, és hogyan számolunk."]},
+style:{FS:"Szabadfogás",GR:"Kötöttfogás",WW:"Női",ALL:"Mind"},
+list:{senior_world:"Felnőtt világverseny",senior_other:"Felnőtt egyéb",youth:"Utánpótlás",veteran:"Veterán"},
+listNote:{senior_world:"Olimpia, világbajnokság, kontinensbajnokság.",senior_other:"Kontinentális játékok, Ranking Series, világkupa és egyéb tornák, saját alacsonyabb pontskálán. Soha nem keveredik a világversenyekkel.",youth:"U23, U20, U17 és U15 együtt, korosztály-szorzóval. Csak világ- és kontinensbajnokság, ifjúsági olimpia.",veteran:"Veterán korosztály: világ- és kontinensbajnokság. Nem keveredik a felnőtt versenyekkel."},
+cats:{sw:"Felnőtt világverseny",so:"Felnőtt egyéb",up:"Utánpótlás",vet:"Veterán"},
+catS:{sw:"Felnőtt",so:"Felnőtt egyéb",up:"UP",vet:"Veterán"},
+cards:{points:"Összesített pont",medalTable:"Éremtábla",nations:"Országok",unbeatenStreak:"Veretlenségi sorozat",winRatio:"Győzelmi arány",elo:"Erő-rangsor (Elo)",worldTitles:"Világbajnoki címek",titleStreak:"Címsorozat",careerSpan:"Hosszú pálya",olympicLegends:"Olimpiai legendák",currentForm:"Aktuális forma",versatility:"Sokoldalúság",finalsKing:"Döntők királya",mostWins:"Legtöbb győzelem"},
+cardInfo:{points:"Érmek pontértéke a lista pontrendszere szerint, összeadva.",medalTable:"Arany, ezüst, bronz darabszám, aranyak szerint rendezve. Nincs súlyozás.",nations:"Az ország versenyzőinek pontjai összeadva (a csökkenő kontinensérem-szabály itt nem él).",unbeatenStreak:"Egymást követő győzelmek a rögzített mérkőzések alapján. A sorozat megszakad annál a versenynél, ahol a versenyző indult, de nincs mérkőzésadata (nem tudjuk, nyert-e).",winRatio:"Megnyert mérkőzések aránya (W–L). Minimum: felnőtt 20, utánpótlás 15, veterán 10 mérkőzés.",elo:"Sakkból ismert erőszám: legyőzött ellenfél erőssége is számít. Kezdő érték 1500, K = 32.",worldTitles:"Világbajnoki aranyérmek száma.",titleStreak:"Egymás utáni aranyak az elindult olimpiákon és világbajnokságokon.",careerSpan:"Első és utolsó érem között eltelt évek.",olympicLegends:"Csak olimpiai érmek pontja.",currentForm:"Az utolsó 4 év (egy olimpiai ciklus) pontja.",versatility:"Hány súlycsoportban és fogásnemben szerzett érmet.",finalsKing:"Megnyert döntők aránya, legalább 5 döntőtől.",mostWins:"Megnyert mérkőzések száma."},
+weighted:"Súlyozás",noWeight:"Súlyozás nélkül: darabszám",
+cardsLbl:"Kártyák:",styleLbl:"Fogásnem:",listLbl:"Lista:",moreCards:"További kártyák",
+rkTitle:"Rangsorok",rkLead:"Szűrj fogásnemre és listára, kapcsold ki-be a kártyákat. Minden név, érem és szám kattintható, a részletek egy rétegben nyílnak meg, így a rangsor ott marad alattad.",
+never:"A négy lista soha nem keveredik: utánpótlás, egyéb vagy veterán eredménnyel senki nem kerülhet felnőtt világbajnok elé.",
+crossTitle:"Korosztályokon át",crossLead:"Akik több korosztályban is érmet nyertek világ- vagy kontinensbajnokságon. A pontok korosztályonként külön állnak, soha nem adódnak össze.",
+crossType:{up:"Utánpótlás → felnőtt",vet:"Felnőtt / UP → veterán"},firstMedal:"első érem",gap:"év az első UP-éremtől az első felnőttig",
+boutsTitle:"Mérkőzések",boutsLead:"Mérkőzésszintű adat 2017-től érhető el az UWW eredménylistáiból. A sorozatok és arányok csak ezekre épülnek.",
+cov:"Mérkőzésadat-lefedettség (2017–2026)",covEv:"verseny mérkőzésadattal",lvl:{1:"Olimpia",2:"Világbajnokság",3:"Kontinensbajnokság",4:"Kontinentális / multisport játékok",5:"Világkupa, Ranking Series, kvalifikáció",6:"Egyéb nemzetközi"},
+ov:"Áttekintés",results:"Eredmények",matches:"Mérkőzések",arc:"Pályaív",arcP:"Minden pont egy helyezés; a nagy pont olimpia vagy világbajnokság. Kattints rá a verseny részleteiért.",
+career:"Pálya",best:"Legjobb eredmény",medalsBy:"Érmek listánként",clickMedal:"Kattints az éremre a versenyek bontásáért",
+noBouts:"Ehhez a versenyzőhöz nincs rögzített mérkőzés (mérkőzésadat 2017-től).",
+w:"Gy",l:"V",vs:"ellenfél",round:{qualif:"Selejtező",r64:"1/32",r32:"1/16",r16:"Nyolcaddöntő",qf:"Negyeddöntő",sf:"Elődöntő",repechage:"Vigaszág",bronze:"Bronzmérkőzés",final:"Döntő"},
+divTitle:"Súlycsoport eredménye",place:"hely",noProfile:"A mintában nincs teljes profil",bAll:"Mérkőzések",
+medalSheet:"Érmek bontása",allMedals:"Összes",events:"verseny",
+nationSheet:"Ország",ptsSheet:"Pontok bontása",unavail:"Ebben a kombinációban nem elérhető",unavailWhy:"Ezekhez a választott fogásnemben, listában és szűrésben nincs legalább 3 versenyző, aki eléri a kártya feltételét (pl. olimpia nincs a veterán listában, a győzelmi arányhoz minimális mérkőzésszám kell), ezért a kártya ki van kapcsolva. Országra szűrve az Országok kártya értelmetlen.",ptsP:"Minden eredmény, ami ebben a rangsorban pontot ér, a súlyozással együtt. Az összeg megegyezik a kártyán látható pontszámmal.",ptsTotal:"Összesen",ptsBase:"alappont",ptsStr:"kontinens-erősség",ptsField:"mezőnyméret",ptsDecay:"a legjobb 4 kontinensérem után fél érték",nationP:"Az ország érmei a kártya szűrése szerint, versenyzőnként. Minden érem és eredménysor kattintható.",ctxLbl:"Szűrés",
+streakSheet:"Sorozat mérkőzései",boutSheet:"Mérkőzések",
+srcTitle:"Források",srcLead:"Hivatalos forrás az UWW. Minden adat mellett jelöljük, megerősített-e, és honnan jött. Régi adatot csak UWW-forrás írhat felül.",
+guideTitle:"Útmutató",
+foot:"Minta az adatbázis exportjából: UWW whatsmat helyezések 1896–2026 és UWW eredménylisták mérkőzései, kiválasztott versenyzőkkel. A névírás normalizálása folyamatban.",
+sample:"minta",h:"Pont",yrs:"év",bo:"mérk.",custom:"Egyedi pontozás"},
+en:{p:"Design direction:",pn:"Clickable sample from real UWW data, 1896–2026",wn:"wrestat.com",q:"Search athletes…",
+nav:{home:"Home",rankings:"Rankings",events:"Events",cross:"Age groups",bouts:"Bouts",sources:"Sources",guide:"Guide",contact:"Contact"},
+nat:{all:"All nations",hun:"Hungary",other:"Other nation…",lbl:"Nation:",clear:"Clear filter",none:"No senior world-level medal in this style.",note:"Filtered by nation, only the overall points ranking is available in the sample; on the final site every card will be filterable."},fullRk:"Full ranking",yr:{lbl:"Period:",all:"All",hint:"Click a decade to extend the period (decades in between are included); click a selected edge decade again to remove it. Middle decades cannot be removed, as the period cannot have gaps. Enter exact years in the fields.",inner:"Middle decade: only edge decades can be removed",from:"From",to:"To"},boutNote:"",boutLoad:"Loading bout data for this filter…",podTitle:"Podiums",fullList:"Full results",loading:"Loading results…",onlyMedals:"For this athlete only medal placements are loaded in the sample.",legendsP2:"The all-time top three in each style. Hover the cards at the back to bring them forward.",ev:{t:"Events",lead:"Olympics, World and continental championships, continental games. Filter, then click an event for its weight-class results.",lvlLbl:"Level:",catLbl:"Age group:",decLbl:"Decade:",q:"Search event or city…",more:"More events",found:"events",weights:"weight classes",full:"Whole event",withBouts:"with bouts",all:"All"},
+ct:{t:"Contact",lead:"Found an error, or is a result missing? Write, I read every message.",data:"Rankings and statistics are built from publicly available, processed competition and bout data, so they are not complete. If you have reliable data that fills any gap on the site, I will gladly process it: get in touch through the form.",name:"Your name",email:"Your email",subj:"Topic",subjs:["General question","Data error or missing result","I can send data","Photo removal","Cooperation"],phRemove:"If you appear in one of the photos and would prefer it not to be shown on this site, let me know using the form and I will of course remove it.",msg:"Message",consent:"I agree that the site's creator uses my details only to reply.",send:"Send message",ok:"Thank you! (This is a sample: the message was not sent.)",spam:"The message did not pass the spam filter.",short:"Write at least 10 characters.",bad:"Enter a valid email address.",how:"Hidden honeypot field, minimum fill-in time, Cloudflare Turnstile check and rate limiting on the final site."},
+back:"Back",close:"Close",flip:"What is this?",fullList:"Full list ↗",shot:"Save / share as image",shotDone:"Image ready",shotSrc:"Source: UWW, Wikipedia",shotSlogan:"Modern wrestling statistics – since 1896",flipBack:"Back to list",hide:"Hide card",
+heroA:"Every <em>hold</em> in history",heroB:"Thirty-six years of <em>wrestling</em>, in one place",heroAlt:"Ancient wrestling bout in a stone arena before a roaring crowd",heroC:"Modern wrestling statistics&nbsp;– <em>since&nbsp;1896</em>",capt:"Placeholder drawing: the final ancient-arena illustration goes here",
+heroP:"Olympics, World and continental championships, youth and veterans from the beginnings to today. Find an athlete, click any medal and see where it came from.",
+st:{placements:"placements",athletes:"athletes",events:"events",bouts:"bouts",years:"years"},
+explore:"Browse rankings",crossBtn:"From youth to the top",
+legends:"Legend cards",legendsP:"The all-time number one in each style. Click a card for the full career.",
+hun:"Hungarian stars",hunP:"By senior world-level points.",
+tiles:"Explore",
+tl:{rankings:["Rankings","Toggleable cards, four separate lists."],cross:["Across age groups","Winners as youth and as seniors."],bouts:["Bouts","Unbeaten streaks, Elo, win ratio."],guide:["Guide","How to use it and how we score."]},
+style:{FS:"Freestyle",GR:"Greco-Roman",WW:"Women",ALL:"All"},
+list:{senior_world:"Senior world-level",senior_other:"Senior other",youth:"Youth",veteran:"Veterans"},
+listNote:{senior_world:"Olympic Games, World and continental championships.",senior_other:"Continental games, Ranking Series, World Cup and other tournaments, on a lower scale of their own. Never mixed with world-level events.",youth:"U23, U20, U17 and U15 together, with age multipliers. World and continental championships and Youth Olympics only.",veteran:"Veteran age group: World and continental championships. Never mixed with senior competitions."},
+cats:{sw:"Senior world-level",so:"Senior other",up:"Youth",vet:"Veterans"},
+catS:{sw:"Senior",so:"Senior other",up:"Youth",vet:"Veteran"},
+cards:{points:"Overall points",medalTable:"Medal table",nations:"Nations",unbeatenStreak:"Unbeaten streak",winRatio:"Win ratio",elo:"Power ranking (Elo)",worldTitles:"World titles",titleStreak:"Title streak",careerSpan:"Longevity",olympicLegends:"Olympic legends",currentForm:"Current form",versatility:"Versatility",finalsKing:"Kings of the final",mostWins:"Most wins"},
+cardInfo:{points:"Medal points under this list's scoring, summed.",medalTable:"Gold, silver, bronze counts, sorted by golds. No weighting.",nations:"Points of the nation's athletes summed (no diminishing continental medals here).",unbeatenStreak:"Consecutive wins in recorded bouts. The streak breaks at any event the athlete entered without recorded bouts (we cannot tell if they won).",winRatio:"Share of bouts won (W–L). Minimum: senior 20, youth 15, veteran 10 bouts.",elo:"Chess-style strength: the strength of the beaten opponent counts. Start 1500, K = 32.",worldTitles:"Number of World Championship golds.",titleStreak:"Consecutive golds at the Olympics and Worlds entered.",careerSpan:"Years between first and last medal.",olympicLegends:"Olympic medal points only.",currentForm:"Points from the last 4 years (one Olympic cycle).",versatility:"Number of weight classes and styles with a medal.",finalsKing:"Share of finals won, from 5 finals.",mostWins:"Number of bouts won."},
+weighted:"Weighting",noWeight:"No weighting: plain counts",
+cardsLbl:"Cards:",styleLbl:"Style:",listLbl:"List:",moreCards:"More cards",
+rkTitle:"Rankings",rkLead:"Filter by style and list, switch cards on and off. Every name, medal and number is clickable; details open in a layer so the ranking stays underneath.",
+never:"The four lists never mix: nobody can pass a senior world champion with youth, other or veteran results.",
+crossTitle:"Across age groups",crossLead:"Athletes with World or continental medals in more than one age group. Points stay separate per age group and are never added together.",
+crossType:{up:"Youth → senior",vet:"Senior / youth → veteran"},firstMedal:"first medal",gap:"years from first youth medal to first senior medal",
+boutsTitle:"Bouts",boutsLead:"Bout-level data is available from 2017 from UWW result sheets. Streaks and ratios rest on these only.",
+cov:"Bout data coverage (2017–2026)",covEv:"events with bouts",lvl:{1:"Olympic Games",2:"World Championships",3:"Continental Championships",4:"Continental / multi-sport games",5:"World Cup, Ranking Series, qualifiers",6:"Other international"},
+ov:"Overview",results:"Results",matches:"Bouts",arc:"Career arc",arcP:"Each dot is a placement; big dots are Olympics or Worlds. Click for the event.",
+career:"Career",best:"Best result",medalsBy:"Medals per list",clickMedal:"Click a medal for the event breakdown",
+noBouts:"No recorded bouts for this athlete (bout data from 2017).",
+w:"W",l:"L",vs:"opponent",round:{qualif:"Qualification",r64:"Round of 64",r32:"Round of 32",r16:"Round of 16",qf:"Quarter-final",sf:"Semi-final",repechage:"Repechage",bronze:"Bronze bout",final:"Final"},
+divTitle:"Weight class result",place:"place",noProfile:"No full profile in the sample",bAll:"Bouts",
+medalSheet:"Medal breakdown",allMedals:"All",events:"events",
+nationSheet:"Nation",ptsSheet:"Points breakdown",unavail:"Not available in this combination",unavailWhy:"In the chosen style, list and filters fewer than 3 athletes meet this card's condition (e.g. no Olympics in the veteran list, win ratio needs a minimum number of bouts), so the card is switched off. Filtered to one nation, the Nations card is meaningless.",ptsP:"Every result that scores in this ranking, with its weighting. The sum equals the points shown on the card.",ptsTotal:"Total",ptsBase:"base points",ptsStr:"continent strength",ptsField:"field size",ptsDecay:"half value after the best 4 continental medals",nationP:"The nation's medals under the card's filters, per athlete. Every medal and result row is clickable.",ctxLbl:"Filters",
+streakSheet:"Bouts of the streak",boutSheet:"Bouts",
+srcTitle:"Sources",srcLead:"UWW is the official source. Every record shows whether it is confirmed and where it came from. Old data can only be overwritten from UWW.",
+guideTitle:"Guide",
+foot:"Sample from the database export: UWW whatsmat placements 1896–2026 and UWW result-sheet bouts, selected athletes. Name normalisation in progress.",
+sample:"sample",h:"Pts",yrs:"yrs",bo:"bouts",custom:"Custom scoring"}};
+let L="hu";const T=()=>TX[L];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const nf=n=>Number(n).toLocaleString(L==="hu"?"hu-HU":"en-GB");
+const $=s=>document.querySelector(s);
+
+/* =============== data =============== */
+let PHOTOS=[],PHM=new Map(),D,A,PB=new Map(),BB=new Map(),BD=new Map(),NATS=[],PROFS=new Set(),FEM=new Set();
+const WEIGHT_TEXT={
+ hu:{sw:"<b>Olimpia</b> 10/6/4 · <b>VB</b> 7/4/2,5 · <b>Kontinensbajnokság</b> 3/2/1 × kontinens-erősség (KF: Európa 1,0, Ázsia 0,7, Amerika 0,5, Afrika/Óceánia 0,3), az 5. kontinenséremtől fél érték",
+     so:"<b>Kont. játékok</b> 3/2/1 × erősség · <b>Ranking Series</b> 2/1,5/1 · <b>egyéb</b> 1/0,5/0,25",
+     up:"<b>Ifjúsági olimpia</b> 10/6/4 · <b>VB</b> 7/4/2,5 · <b>Kontinensbajnokság</b> 3/2/1 × erősség · <b>korosztály-szorzó</b> U23 ×1 · U20 és korhatár nélküli Junior/Espoir ×0,8 · U18, U17 és korhatár nélküli Cadet ×0,6 · U16, U15 ×0,4",
+     vet:"<b>VB</b> 7/4/2,5 · <b>Kontinensbajnokság</b> 3/2/1 × erősség",
+     elo:"<b>Elo</b>: kezdő 1500, K = 32, ellenfél erőssége szerint; minimum mérkőzés: felnőtt 20, utánpótlás 15, veterán 10; évszűrésnél csak a szűrt időszak mérkőzéseiből számolva",nat:"Versenyzők pontjai összeadva, csökkenő kontinensérem nélkül",form:"Utolsó 4 év, a lista pontrendszerével",wr:"Győzelmi arány = győzelem / eldöntött mérkőzés, e szerint rendezve. Minimum eldöntött mérkőzés: felnőtt 20, utánpótlás 15, veterán 10. Csak a rögzített mérkőzésadatból számol (kb. 2016-tól teljes).",ol:"Csak olimpia: 10/6/4 (UP: ifjúsági olimpia)"},
+ en:{sw:"<b>Olympics</b> 10/6/4 · <b>Worlds</b> 7/4/2.5 · <b>Continental</b> 3/2/1 × continent strength (GR: Europe 1.0, Asia 0.7, Americas 0.5, Africa/Oceania 0.3), half value from the 5th continental medal",
+     so:"<b>Cont. games</b> 3/2/1 × strength · <b>Ranking Series</b> 2/1.5/1 · <b>other</b> 1/0.5/0.25",
+     up:"<b>Youth Olympics</b> 10/6/4 · <b>Worlds</b> 7/4/2.5 · <b>Continental</b> 3/2/1 × strength · <b>age multiplier</b> U23 ×1 · U20 and Junior/Espoir without age limit ×0.8 · U18, U17 and Cadet without age limit ×0.6 · U16, U15 ×0.4",
+     vet:"<b>Worlds</b> 7/4/2.5 · <b>Continental</b> 3/2/1 × strength",
+     elo:"<b>Elo</b>: start 1500, K = 32, by opponent strength; minimum bouts: senior 20, youth 15, veterans 10; with a year filter, only bouts in the filtered period count",nat:"Athletes' points summed, no diminishing continental medals",form:"Last 4 years, with the list's scoring",wr:"Win ratio = wins / decided bouts, sorted by it. Minimum decided bouts: senior 20, youth 15, veterans 10. Uses recorded bout data only (complete from about 2016).",ol:"Olympics only: 10/6/4 (youth: Youth Olympics)"}};
+const LK={senior_world:"sw",senior_other:"so",youth:"up",veteran:"vet"};
+const AGEL={u23:"U23",u20:"U20",u18:"U18",u17:"U17",u16:"U16",u15:"U15",junior:"Junior",espoir:"Espoir",cadet:"Cadet"};const OLDAGE=["junior","espoir","cadet"];
+function splitW(w){const [a,c]=String(w).split("~");const kg=a.replace(/^Vet\s*[A-G]\s*/i,"").trim();return {kg,c}}
+function kgOf(w){return parseFloat(splitW(w).kg.replace(/[^\d.]/g,""))||999}
+function fmtW(w,short){const {kg,c}=splitW(w);const k=/^[+\-]?\d/.test(kg)?kg+" kg":kg;if(!c)return k;const v=(L==="hu"?"Veterán ":"Veteran ")+c;return short?k+" · "+c:k+" · "+v+(D.va&&D.va[c]?" ("+D.va[c]+")":"")}
+function ageLbl(e){const a=e[3];if(e[8]&&/[()]/.test(e[8]))return e[8];if(AGEL[a])return AGEL[a];return T().catS[catOf(e)]}
+function catOf(e){const a=e[3],l=e[4];if(a==="senior")return l<=3?"sw":"so";if(a==="veteran")return "vet";return "up"}
+function nameOf(p){return p>=0?(A[p]?A[p].n:"?"):D.nm[-p-1]}
+function nice(n){if(!n)return "";if(n.includes(",")){const [f,g]=n.split(/,\s*/);return (g?g+" ":"")+f}return n.replace(/\b([A-Z])([A-Z]+)\b/g,(m,a,b)=>a+b.toLowerCase())}
+function initials(n){const s=nice(n).split(/\s+/);return (s[0][0]+(s[s.length-1][0]||"")).toUpperCase()}
+function plink(p,extra){const n=esc(nice(nameOf(p)));return p>=0&&A[p]?`<button class="lnk" data-go="athlete" data-id="${p}">${n}</button>${extra||""}`:`<span title="${esc(T().noProfile)}">${n}</span>${extra||""}`}
+const natTag=c=>c?`<span class="nat">${esc(c)}</span>`:"";
+function evLabel(eid){const e=D.ev[eid];return e?`${e[1].slice(0,4)} ${e[0]}`:"?"}
+function evName(e){return e[0]}
+
+/* =============== navigation with context stack =============== */
+let H=[],idx=-1,rendered=null;
+const VIEWS=["home","rankings","events","cross","bouts","sources","guide","contact"];const NAV_MAIN=["home","rankings","events","cross","bouts"],NAV_SUB=["sources","guide","contact"];
+function fromHash(){const h=location.hash.slice(1);let m=h.match(/^athlete-(\d+)$/);if(m&&A[m[1]])return{k:"v",v:"athlete",id:+m[1],tab:"ov"};
+ if(VIEWS.includes(h))return defaults({k:"v",v:h});return defaults({k:"v",v:"home"})}
+function defaults(e){if(e.v==="rankings"){e.style=e.style||"GR";e.list=e.list||"senior_world";e.cards=e.cards||["points","medalTable","nations","unbeatenStreak","winRatio","elo"]}
+ if(e.v==="bouts"){e.style=e.style||"FS";e.list=e.list||"senior_world";e.cards=e.cards||["unbeatenStreak","winRatio","elo","finalsKing","mostWins"]}
+ if(e.v==="cross"){e.style=e.style||"ALL";e.type=e.type||"up"}
+ if(e.v==="events"){e.style=e.style||"ALL";e.cat=e.cat||"sw";e.lvl=e.lvl||"ALL";e.q=e.q||"";e.n=e.n||48}
+ if(e.v==="rankings"||e.v==="events"){if(e.y0===undefined)e.y0=null;if(e.y1===undefined)e.y1=null;if(e.nat===undefined)e.nat=""}return e}
+function hashOf(i){for(let j=i;j>=0;j--)if(H[j].k==="v"){const e=H[j];return e.v==="athlete"?"athlete-"+e.id:e.v}return "home"}
+function push(e){if(H[idx]&&baseIdx(idx)===idx)H[idx].scroll=scrollY;else if(H[baseIdx(idx)])H[baseIdx(idx)].scroll=scrollY;
+ H=H.slice(0,idx+1);H.push(e.k==="v"?defaults(e):e);idx++;try{history.pushState({idx},"","#"+hashOf(idx))}catch(_){}render()}
+function baseIdx(i){for(let j=i;j>=0;j--)if(H[j]&&H[j].k==="v")return j;return 0}
+addEventListener("popstate",ev=>{const i=ev.state&&ev.state.idx;const b=H[baseIdx(idx)];if(b)b.scroll=scrollY;
+ if(i!=null&&H[i]){idx=i}else{H=[fromHash()];idx=0}render()});
+let NAVT=null;function goTo(i){if(i===idx||!H[i])return;const want=i;let done=false;const on=()=>{done=true;removeEventListener("popstate",on)};addEventListener("popstate",on);
+ try{history.go(i-idx)}catch(_){}
+ clearTimeout(NAVT);NAVT=setTimeout(()=>{removeEventListener("popstate",on);if(!done&&idx!==want){const b=H[baseIdx(idx)];if(b)b.scroll=scrollY;idx=want;try{history.replaceState({idx},"","#"+hashOf(idx))}catch(_){}render()}},250)}
+function crumbLabel(e){const t=T();if(e.k==="v"){if(e.v==="athlete")return nice(A[e.id].n);let s=t.nav[e.v];if(e.v==="rankings"||e.v==="bouts")s+=" · "+t.style[e.style]+" · "+t.list[e.list]+(e.nat?" · "+e.nat:"");if(e.y0!=null)s+=` · ${e.y0}–${e.y1}`;return s}return e.title||"…"}
+function render(){const b=baseIdx(idx),base=H[b];
+ const key=JSON.stringify(base)+L;
+ if(rendered!==b+"|"+key){rendered=b+"|"+key;renderView(base);requestAnimationFrame(()=>scrollTo(0,base.scroll||0))}
+ renderSheets(H.slice(b+1,idx+1));
+ document.querySelectorAll("#nav a,#tabbar a").forEach(a=>{a.classList.toggle("on",a.dataset.v===base.v);if(a.dataset.v===base.v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+ const cr=$("#crumbs");const items=H.slice(0,idx+1);
+ cr.innerHTML=(idx>0?`<button class="back" data-crumb="${idx-1}">← ${esc(T().back)}</button><span class="sep">|</span>`:"")+
+  items.map((e,i)=>`<span class="cr ${i<idx-1?"old":""}"><button data-crumb="${i}" ${i===idx?'aria-current="page"':""} title="${esc(crumbLabel(e))}">${esc(crumbLabel(e))}</button></span>`).slice(-6).join('<span class="sep">›</span>');
+}
+function rerender(){rendered=null;render()}
+function upd(fn){const b=H[baseIdx(idx)];fn(b);b.scroll=scrollY;rendered=null;render()}
+
+/* =============== sheets =============== */
+function renderSheets(list){const host=$("#sheets");$("#veil").classList.toggle("on",list.length>0);document.body.style.overflow=list.length?"hidden":"";
+ host.innerHTML=list.map((s,i)=>`<div class="sheet ${i<list.length-1?"under":""}" role="dialog" aria-modal="true" aria-label="${esc(s.title)}" style="width:min(${640-(list.length-1-i)*0},100%);right:${(list.length-1-i)*18}px">
+ <div class="sh"><button data-crumb="${idx-1}" aria-label="${esc(T().back)}">←</button><h2>${esc(s.title)}</h2><button data-close aria-label="${esc(T().close)}">✕</button></div>
+ <div class="ctx">${esc(s.ctx||"")}</div><div class="sb">${SHEETS[s.t](s)}</div></div>`).join("");
+ const top=host.lastElementChild;if(top)top.querySelector(".sh button").focus({preventScroll:true});}
+function openSheet(s){push({k:"s",...s})}
+function closeAll(){goTo(baseIdx(idx))}
+const RO=["qualif","r64","r32","r16","qf","sf","repechage","bronze","final"];function rord(x){x=x||"";let m=/^round (\d+)/.exec(x);if(m)return -50+ +m[1];m=/^repechage (\d+)/.exec(x);if(m)return 6+m[1]/10;const i=RO.indexOf(x);return i<0?-60:i};
+const SHEETS={
+ full(s){const t=T(),en=fullEntries(s.card,s.style,s.list,s);if(!en)return `<p class="note">${esc(t.loading)}</p>`;
+  return `<p class="note">${esc(t.cardInfo[s.card]||"")}</p>${weightLine(s.card,LK[s.list],s.style)}<p class="mute small">${en.length} ${L==="hu"?"rangsorolt tétel":"ranked entries"}</p><ol class="fulllist rcl">${cardLis(s.card,en,s.style,s.list)}</ol>`},
+ division(s){return SHEETS.event(s)},
+ event(s){const t=T(),v=D.ev[s.eid],y=v[1].slice(0,4);
+  if(!RES[y]){loadYear(y);return `<p class="note">${esc(t.loading)}</p>`}
+  const ws=Object.keys(RES[y]).filter(k=>k.split("|")[0]===String(s.eid)).map(k=>k.slice(k.indexOf("|")+1)).sort((a,b)=>(splitW(a).c||"").localeCompare(splitW(b).c||"")||kgOf(a)-kgOf(b));
+  const sel=ws.includes(s.w)?s.w:ws[0];
+  let h=`<p class="mute small">${esc([v[6],v[7]].filter(Boolean).join(", "))} · ${esc(v[1])} · ${esc(t.lvl[v[4]])} · ${esc(t.style[v[2]])} · ${esc(ageLbl(v))}</p><h3 class="shh">${esc(t.podTitle)}</h3>`;
+  h+=ws.map(w=>{const rr=RES[y][s.eid+"|"+w].r;const g=n=>rr.filter(x=>x[0]===n).map(x=>`${nice(typeof x[1]==="number"?nameOf(x[1]):x[1])} (${x[2]||""})`).join(", ");
+   return `<button class="wrow ${w===sel?"sel":""}" data-sel="${esc(w)}" aria-pressed="${w===sel}"><span class="wk">${esc(fmtW(w,1))}</span><span class="pd"><span><span class="md g" style="min-width:20px;height:20px;padding:0 5px;font-size:11px">1</span> ${esc(g(1))}</span><span class="mute small">2. ${esc(g(2))} · 3. ${esc(g(3))}</span></span><span aria-hidden="true">${w===sel?"●":"›"}</span></button>`}).join("");
+  if(!sel)return h;const d=RES[y][s.eid+"|"+sel];
+  if(s.w&&!s._sc){s._sc=1;setTimeout(()=>{const fr=document.querySelector(".sheet:last-child #fullres");if(fr)fr.scrollIntoView({behavior:"auto",block:"start"})},60)}
+  h+=`<h3 class="shh" id="fullres">${esc(t.fullList)} · ${esc(fmtW(sel))}</h3>`;
+  h+=d.r.map(x=>`<div class="rowbtn" style="cursor:default"><span>${x[0]!=null&&x[0]<=3?`<span class="md ${"gsb"[x[0]-1]}">${x[0]}</span>`:`<b>${x[0]??"–"}.</b>`}</span><span>${pname(x[1])} ${natTag(x[2])}</span><span></span></div>`).join("");
+  const bs=d.b.slice().sort((a,b)=>rord(a[0])-rord(b[0]));
+  if(bs.length){h+=`<h3 class="shh">${esc(t.bAll)} (${bs.length})</h3>`;let cur="";for(const b of bs){if(b[0]!==cur){cur=b[0];h+=`<div class="round">${esc(rlbl(cur))}</div>`}h+=rboutRow(b)}}
+  else h+=`<p class="note">${esc(L==="hu"?"Ehhez a súlycsoporthoz nincs rögzített mérkőzésadat.":"No recorded bouts for this weight class.")}</p>`;
+  return h},
+ medals(s){const t=T();let rows=medRows(s,PB.get(s.pid)||[]);
+  const cnt=[1,2,3].map(m=>rows.filter(r=>r[3]===m).length);const f=s.m||0;
+  let h=`<p>${plink(s.pid)} ${natTag(A[s.pid].c.join(" "))}</p><div class="chips" style="margin:8px 0 12px">
+   <button class="chip" aria-pressed="${!f}" data-sm="0">${esc(t.allMedals)} ${rows.length}</button>
+   ${["g","s","b"].map((c,i)=>`<button class="md ${c}" style="height:44px;min-width:56px;${f===i+1?"outline:3px solid var(--ink)":""}" data-sm="${i+1}">${cnt[i]}</button>`).join("")}</div>`;
+  if(f)rows=rows.filter(r=>r[3]===f);
+  rows.sort((a,b)=>D.ev[b[1]][1].localeCompare(D.ev[a[1]][1]));
+  h+=rows.map(resRow).join("")||`<p class="note">–</p>`;
+  return h},
+ bouts(s){const t=T();const all=athB(s.pid);if(!all)return `<p class="note">${esc(t.loading)}</p>`;let bs=all.filter(b=>{const e=D.ev[b[0]];if(!e)return false;if(s.style&&e[2]!==s.style)return false;if(s.cat&&catOf(e)!==s.cat)return false;if(s.from&&e[1]<s.from)return false;if(s.to&&e[1]>s.to)return false;if(s.finals&&b[2]!=="final")return false;return true});
+  bs.sort((a,b)=>D.ev[a[0]][1].localeCompare(D.ev[b[0]][1])||rord(a[2])-rord(b[2]));
+  const w=bs.filter(b=>(b[7]==="a"||b[7]==="b")&&(b[3]===s.pid)===(b[7]==="a")).length,dec=bs.filter(b=>b[7]==="a"||b[7]==="b").length,unk=bs.length-dec;
+  let h=`<p>${plink(s.pid)} · <span class="won">${w} ${t.w}</span> – <span class="lost">${dec-w} ${t.l}</span>${unk?` · <span class="mute">${unk} ${L==="hu"?"ismeretlen kimenetelű":"unknown result"}</span>`:""}</p>`;let cur=null;
+  for(const b of bs){if(b[0]!==cur){cur=b[0];h+=`<div class="round"><button class="lnk" data-div="${b[0]}|${esc(b[1])}">${esc(evLabel(b[0]))} · ${esc(fmtW(b[1]))}</button></div>`}h+=boutRow(b,s.pid)}
+  return h||`<p class="note">${esc(t.noBouts)}</p>`},
+ pts(s){const t=T(),W=WrestlingRankings,I=W.I18N[L]||W.I18N.hu,KLs=KL[s.cat];
+  const rows=engineRows().filter(r=>r.person_id===s.pid&&r.style===s.style&&inY(s,r.year)&&(!s.nat||r.nation===s.nat)&&listOf(r.event_id)===KLs);
+  const sc=W.scoreRows(rows,null,{breakdown:true})[0];if(!sc)return `<p class="note">–</p>`;
+  const f=x=>(Math.round(x*100)/100).toLocaleString(L==="hu"?"hu-HU":"en-GB");
+  const its=sc.items.slice().sort((a,b)=>b.points-a.points||String(b.row.date).localeCompare(String(a.row.date)));
+  let h=`<p class="note">${esc(t.ptsP)}</p><div class="ptotal"><span>${esc(t.ptsTotal)}</span><b>${f(sc.points)}</b></div>`;
+  h+=its.map(it=>{const r=it.row,e=D.ev[r.event_id],ms=[];
+   if(it.strength!==1)ms.push(`× ${f(it.strength)} <span class="mute">(${esc(t.ptsStr)})</span>`);
+   if(it.youth!==1)ms.push(`× ${f(it.youth)} <span class="mute">(${esc(ageLbl(e))})</span>`);
+   if(it.field!==1)ms.push(`× ${f(it.field)} <span class="mute">(${esc(t.ptsField)})</span>`);
+   if(it.decay!==1)ms.push(`× ${Math.round(it.decay*100)}% <span class="mute">(${esc(t.ptsDecay)})</span>`);
+   return `<button class="rowbtn" data-div="${r.event_id}|${esc(r.weight_label)}"><span class="md ${"gsb"[r.rank-1]}">${r.rank}</span><span><b>${esc(String(r.year))} ${esc(evName(e))}</b><span class="sub mute small" style="display:block">${esc(I.tier[it.tier]||it.tier)} · ${esc(fmtW(r.weight_label))} · <span class="kat k-${catOf(e)}">${esc(ageLbl(e))}</span></span><span class="sub small" style="display:block">${f(it.base)} ${esc(t.ptsBase)} ${ms.join(" ")}</span></span><span class="pval">${f(it.points)}</span></button>`}).join("");
+  return h},
+ nation(s){const t=T(),q={...s,nat:s.n,eng:1};const by=new Map();let all=[];
+  for(const [p,rs] of PB){const m=medRows(q,rs);if(m.length){by.set(p,m);all=all.concat(m)}}
+  const cnt=[1,2,3].map(k=>all.filter(r=>r[3]===k).length),f=s.m||0;
+  let h=`<p class="note">${esc(t.nationP)}</p><div class="chips" style="margin:8px 0 12px"><button class="chip" aria-pressed="${!f}" data-sm="0">${esc(t.allMedals)} ${all.length}</button>
+   ${["g","s","b"].map((c,i)=>`<button class="md ${c}" style="height:44px;min-width:56px;${f===i+1?"outline:3px solid var(--ink)":""}" data-sm="${i+1}">${cnt[i]}</button>`).join("")}</div>`;
+  const ps=[...by.entries()].map(([p,rs])=>[p,rs,[1,2,3].map(k=>rs.filter(r=>r[3]===k).length)]).filter(x=>!f||x[2][f-1]).sort((a,b)=>b[2][0]-a[2][0]||b[2][1]-a[2][1]||b[2][2]-a[2][2]);
+  for(const [p,rs,m] of ps){const rr=(f?rs.filter(r=>r[3]===f):rs).sort((a,b)=>D.ev[a[1]][1].localeCompare(D.ev[b[1]][1]));
+   h+=`<div class="natp"><div class="natph">${plink(p)}<span class="medals">${m.map((n,i)=>`<button class="md ${"gsb"[i]} ${n?"":"z"}" data-med="${p}" data-cat="${s.cat||""}" data-style="${s.style||""}" data-m="${i+1}" data-nat="${esc(s.n)}" ${s.lvl?`data-lvl="${s.lvl}"`:""} ${s.y0!=null?`data-y0="${s.y0}" data-y1="${s.y1}"`:""}>${n}</button>`).join("")}</span></div>${rr.map(resRow).join("")}</div>`}
+  return h+(ps.length?"":`<p class="note">–</p>`)}
+};
+function rctx(){const b=H[baseIdx(idx)];return b&&b.v==="rankings"?{y0:b.y0??null,y1:b.y1??null,nat:b.nat||""}:{y0:null,y1:null,nat:""}}
+function ctxTxt(s){const t=T();return [s.cat?t.cats[s.cat]:"",s.style?t.style[s.style]:"",s.lvl?t.lvl[s.lvl]:"",s.y0!=null?s.y0+"–"+s.y1:"",s.nat&&s.t!=="nation"?s.nat:""].filter(Boolean).join(" · ")}
+const LISTC=new Map(),KL={sw:"senior_world",so:"senior_other",up:"youth",vet:"veteran"};
+function listOf(id){if(!LISTC.has(id)){const e=D.ev[id];const c=WrestlingRankings.categorize({age_group:e[3],level:e[4],style:e[2],event_name:e[0],style_group:"olympic"});LISTC.set(id,c?c.list:null)}return LISTC.get(id)}
+function medRows(s,keep){return keep.filter(r=>{const e=D.ev[r[1]];return e&&r[3]>=1&&r[3]<=3&&inY(s,+e[1].slice(0,4))&&(!s.cat||(s.eng?listOf(r[1])===KL[s.cat]:catOf(e)===s.cat))&&(!s.style||e[2]===s.style)&&(!s.lvl||e[4]===s.lvl)&&(!s.nat||r[4]===s.nat)})}
+function resRow(r){const t=T(),e=D.ev[r[1]];return `<button class="rowbtn" data-div="${r[1]}|${esc(r[2])}"><span class="md ${"gsb"[r[3]-1]}">${r[3]}</span><span><b>${esc(e[1].slice(0,4))} ${esc(evName(e))}</b><span class="sub mute small" style="display:block">${esc(t.style[e[2]])} · ${esc(fmtW(r[2]))} · <span class="kat k-${catOf(e)}">${esc(ageLbl(e))}</span></span></span><span aria-hidden="true">›</span></button>`}
+function pname(x){return typeof x==="number"?plink(x):`<span>${esc(nice(x||"?"))}</span>`}
+function rlbl(x){const t=T();if(!x)return "";if(t.round[x])return t.round[x];let g=/^([a-z]) \| (.+)$/i.exec(x);if(g)return (L==="hu"?g[1].toUpperCase()+" csoport, ":"Pool "+g[1].toUpperCase()+", ")+rlbl(g[2]);let m=/^round (\d+)$/i.exec(x);if(m)return L==="hu"?m[1]+". forduló":"Round "+m[1];m=/^repechage (\d+)$/.exec(x);if(m)return (L==="hu"?"Vigaszág ":"Repechage ")+m[1]+(L==="hu"?". kör":"");m=/^1\/(\d+) finals?$/i.exec(x);if(m)return L==="hu"?"1/"+m[1]+" döntő":"1/"+m[1]+" final";return x}
+const WTL={hu:{VFA:"tus",VPO:"pontozás",VSU:"technikai fölény",VPA:"passzivitás",VIN:"sérülés",VFO:"feladás / nem állt ki",VDQ:"kizárás","2DSQ":"mindkettő kizárva",VCA:"3 figyelmeztetés",VIF:"sérülés",VSU1:"technikai fölény",VPO1:"pontozás",VFO1:"feladás"},en:{VFA:"fall",VPO:"decision",VSU:"tech. superiority",VPA:"passivity",VIN:"injury",VFO:"forfeit",VDQ:"disqualification","2DSQ":"both disqualified",VCA:"3 cautions",VIF:"injury",VSU1:"tech. superiority",VPO1:"decision",VFO1:"forfeit"}};
+function wtl(ty){if(!ty)return "";const [c,...r]=String(ty).split(" ");const w=WTL[L][c];return w?[w,...r].join(" "):ty}
+function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(", ");if(ps.length===1){const m=/^(\d+)-(\d+)$/.exec(ps[0]);if(m){ap=m[1];bp=m[2];per=null}}}const sc=ap!=null?`${ap} : ${bp}`:per?`<span style="font-size:15px">${esc(per.replace(/-/g,":"))}</span>`:"";const cpt=cp?({H:L==="hu"?"hibapont ":"bad pts ",O:L==="hu"?"osztályzati pont ":"class. pts ",J:L==="hu"?"bírók ":"judges "}[cp[0]]||"")+cp.slice(2):"";
+ return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
+function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
+const RES={},RESL={};
+const VER="20261221-0025";
+const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
+function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
+ const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];
+ const bouts=[];for(const x of J.b){const y=+x[1].slice(0,4);if(!inY(e,y))continue;const E=ev(x[0]);
+  bouts.push({event_id:x[0],event_name:E[0],date:x[1],year:y,style:SN,style_group:"olympic",age_group:E[2],level:E[3],stage:x[2],round:x[3],round_no:x[4],match_no:x[5],bout_id:x[6],a_person:x[7],b_person:x[8],a_name:x[9]||(A[x[7]]?A[x[7]].n:""),b_name:x[10]||(A[x[8]]?A[x[8]].n:""),a_nation:x[11]||null,b_nation:x[12]||null,winner:x[13]||null,a_pts:x[14],b_pts:x[15],win_type:x[16]||null,duration_s:x[17],weight_label:x[18]})}
+ const pls=[];for(const g of J.g){const E=ev(g[1]);const y=+String(E[1]).slice(0,4);if(!inY(e,y))continue;pls.push({person_id:g[0],event_id:g[1],event_name:E[0],date:E[1],year:y,style:SN,style_group:"olympic",age_group:E[2],level:E[3],rank:g[2],weight_label:g[3]})}
+ const part=WrestlingRankings.boutCards(bouts,["unbeatenStreak","winRatio","elo","finalsKing","mostWins"],{placements:pls}).find(p=>p.list===e.list);const out={};
+ if(part)for(const c in part.cards)out[c]=part.cards[c].map(x=>{const o={r:x.rank,v:x.value};if(x.person_id!=null&&A[x.person_id])o.p=x.person_id;else o.n=x.name||"?";o.c=(x.nations||[]).filter(Boolean);
+  if(x.from)o.f=x.from;if(x.to)o.t=x.to;if(x.bouts)o.bo=x.bouts;if(c==="winRatio"){o.w=x.wins;o.l=x.losses;o.ra=x.ratio}if(x.finals){o.fi=x.finals;o.w=x.won??x.wins}if(x.peak)o.pk=x.peak;if(x.n!=null&&c!=="elo")o.nb=x.n;return o});
+ BCACHE.set(k,out);return out}
+let BFULL=null,BFL=0;function loadBFull(){if(BFL)return;BFL=1;fetch("res/boutfull.json?v="+VER).then(r=>r.json()).then(j=>{BFULL=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BFL=0})}
+function loadYear(y){if(RESL[y])return;RESL[y]=1;fetch("res/"+y+".json?v="+VER).then(r=>r.json()).then(j=>{RES[y]=j;BB.clear();renderSheets(H.slice(baseIdx(idx)+1,idx+1));const b=H[baseIdx(idx)];if(b&&b.v==="athlete"&&!Object.keys(RESL).some(k=>RESL[k]===1&&!RES[k])){const sy=scrollY;rerender();scrollTo(0,sy)}}).catch(()=>{RESL[y]=0})}
+function athB(pid){if(BB.has(pid))return BB.get(pid);const ys=(D.by[pid]||[]);const miss=ys.filter(y=>!RES[y]);if(miss.length){miss.forEach(loadYear);return null}
+ const out=[];for(const y of ys)for(const k in RES[y]){const i=k.indexOf("|"),eid=+k.slice(0,i),w=k.slice(i+1);for(const b of RES[y][k].b)if(b[1]===pid||b[3]===pid)out.push([eid,w,b[0],b[1],b[2],b[3],b[4],b[5],b[6],b[7],b[8],b[9],b[10]])}
+ BB.set(pid,out);return out}
+function boutRow(b,me){const t=T(),aw=b[7]==="a",bw=b[7]==="b";const sideA=`${pname(b[3])} ${natTag(b[4])}`,sideB=`${natTag(b[6])} ${pname(b[5])}`;
+ return `<div class="bout"><span class="${aw?"won":""}" style="font-weight:${aw?700:400}">${aw?"✓ ":""}${sideA}</span>${scMid(b[8],b[9],b[10],b[11],b[12])}<span class="r ${bw?"won":""}" style="font-weight:${bw?700:400}">${sideB}${bw?" ✓":""}</span></div>`}
+
+/* =============== cards =============== */
+const CARD_DEF={
+ points:{w:"list",val:e=>nf(e.v),medals:1},medalTable:{w:0,val:e=>"",medals:1},nations:{w:"nat",val:e=>nf(e.v),medals:1,nation:1},
+ unbeatenStreak:{w:0,val:e=>e.v,streak:1},winRatio:{w:"wr",val:e=>Math.round((e.ra??e.v)*100)+"%",bouts:1},elo:{w:"elo",val:e=>nf(Math.round(e.v)),bouts:1},
+ worldTitles:{w:0,val:e=>e.v,years:1,lvl:2},titleStreak:{w:0,val:e=>e.v+"×",range:1},careerSpan:{w:0,val:e=>e.v+" "+T().yrs,range:1},
+ olympicLegends:{w:"ol",val:e=>nf(e.v),medals:1,lvl:1},currentForm:{w:"form",val:e=>nf(e.v),medals:1},versatility:{w:0,val:e=>e.v},
+ finalsKing:{w:0,val:e=>Math.round(e.v*100)+"%",bouts:1,finals:1},mostWins:{w:0,val:e=>e.v,bouts:1}};
+const ALLCARDS=["points","medalTable","nations","unbeatenStreak","winRatio","elo","worldTitles","titleStreak","careerSpan","olympicLegends","currentForm","versatility","finalsKing","mostWins"];
+const STR={GR:[1,.7,.5,.3,.3],FS:[1,.9,.8,.3,.3],WW:[1,1,.8,.3,.3]};
+function strTxt(st){const v=STR[st]||STR.GR,f=x=>L==="hu"?String(x).replace(".",","):String(x);return L==="hu"?`${TX.hu.style[st]}: Európa ${f(v[0])}, Ázsia ${f(v[1])}, Amerika ${f(v[2])}, Afrika/Óceánia ${f(v[3])}`:`${TX.en.style[st]}: Europe ${v[0]}, Asia ${v[1]}, Americas ${v[2]}, Africa/Oceania ${v[3]}`}
+function wt(key,st){return WEIGHT_TEXT[L][key].replace(/\((KF|GR):[^)]*\)/,"("+strTxt(st||"GR")+")")}
+function weightLine(id,cat,st){const d=CARD_DEF[id],W={...WEIGHT_TEXT[L],sw:wt("sw",st)},t=T();if(!d.w)return `<div class="weights" style="border-style:dotted;background:none"><span class="mute">${esc(t.noWeight)}</span></div>`;
+ const txt=d.w==="list"?W[cat]:d.w==="nat"?W.nat+" · "+W[cat]:d.w==="form"?W.form+" · "+W[cat]:W[d.w];return `<div class="weights"><b>${esc(t.weighted)}:</b> ${txt}</div>`}
+function card(id,entries,style,list){const t=T(),cat=LK[list];const li=cardLis(id,(entries||[]).slice(0,10),style,list);const more=(entries&&(entries.__n||entries.length)>=10)||(entries&&entries.length>=10);
+ return cardShell(id,li,style,list,cat,more)}
+function cardLis(id,entries,style,list){const t=T(),d=CARD_DEF[id],cat=LK[list];
+ return (entries||[]).map(e=>{let sub="",val=d.val(e),valH=esc(val);
+  if(d.medals&&e.m){const ms=e.m.map((n,i)=>d.nation?`<button class="md ${"gsb"[i]} ${n?"":"z"}" data-nation="${esc(e.n)}" data-cat="${cat}" data-style="${style}" data-m="${i+1}">${n}</button>`:`<button class="md ${"gsb"[i]} ${n?"":"z"}" data-med="${e.p}" data-cat="${cat}" data-style="${style}" data-m="${i+1}" ${d.lvl?`data-lvl="${d.lvl}"`:""} aria-label="${["arany","ezüst","bronz"][i]} ${n}">${n}</button>`).join("");sub=`<span class="medals" style="margin-top:4px">${ms}</span>`}
+  if(d.years&&e.y)sub=`<span class="sub">${e.y.join(", ")}</span>`;
+  if(d.range&&e.f)sub=`<span class="sub">${e.f}–${e.t}</span>`;
+  if(d.streak){valH=`<button class="lnk" data-bouts="${e.p}" data-style="${style}" data-cat="${cat}" data-from="${e.f}" data-to="${e.t}" data-title="${esc(t.streakSheet)}">${val}</button>`;sub=`<span class="sub">${esc(e.f)} – ${esc(e.t)}</span>`}
+  else if(d.bouts){valH=`<button class="lnk" data-bouts="${e.p}" data-style="${style}" data-cat="${cat}" ${d.finals?"data-finals=1":""} data-title="${esc(t.boutSheet)}">${val}</button>`;if(e.bo)sub=`<span class="sub">${e.bo} ${t.bo}</span>`;if(id==="winRatio"&&e.w!=null)sub=`<span class="sub">${e.w}–${e.l}</span>`;if(e.fi)sub=`<span class="sub">${e.w}/${e.fi}</span>`}
+  else if(d.years||d.lvl===2){valH=`<button class="lnk" data-med="${e.p}" data-cat="${cat}" data-style="${style}" data-m="1" data-lvl="2">${val}</button>`}
+  else if(id==="titleStreak"&&e.f){valH=`<button class="lnk" data-med="${e.p}" data-cat="${cat}" data-style="${style}" data-m="1" data-lvl="2" data-y0="${e.f}" data-y1="${e.t}">${val}</button>`}
+  else if(d.nation&&e.n){valH=`<button class="lnk" data-nation="${esc(e.n)}" data-cat="${cat}" data-style="${style}">${val}</button>`}
+  else if(id==="points"&&e.p!=null){valH=`<button class="lnk" data-pts="${e.p}" data-cat="${cat}" data-style="${style}">${val}</button>`}
+  else if(e.p!=null&&id!=="medalTable"){valH=`<button class="lnk" data-med="${e.p}" data-cat="${cat}" data-style="${style}" data-m="0" ${d.lvl===1?`data-lvl="1"`:""} ${d.range&&e.f?`data-y0="${e.f}" data-y1="${e.t}"`:""}>${val}</button>`}
+  const who=e.p!=null?plink(e.p,A[e.p]?natTag(A[e.p].c[0]):""):!d.nation?`<span>${esc(nice(e.n||"?"))} ${e.c&&e.c[0]?natTag(e.c[0]):""}</span>`:`<button class="lnk" data-nation="${esc(e.n)}" data-cat="${cat}" data-style="${style}">${esc(e.n)}</button>`;
+  return `<li><span class="rk">${e.r}</span><span>${who}${sub}</span><span class="val">${valH}</span></li>`}).join("")}
+function cardShell(id,li,style,list,cat,more){const t=T();
+ return `<article class="rc" data-card="${id}"><div class="in tilt"><div class="face front"><div class="gloss"></div>
+  <h3><span>${esc(t.cards[id])}</span><span class="ic"><button data-shot aria-label="${esc(t.shot)}" title="${esc(t.shot)}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="vertical-align:-2px"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button data-flip aria-label="${esc(t.flip)}" title="${esc(t.flip)}">?</button><button data-hide="${id}" aria-label="${esc(t.hide)}" title="${esc(t.hide)}">✕</button></span></h3>
+  ${weightLine(id,cat,style)}
+  <ol>${li||`<li><span></span><span class="note">–</span><span></span></li>`}</ol>${more?`<button class="chip fullbtn" data-full="${id}" data-fst="${style}" data-fl="${list}" style="margin:8px auto 2px;display:block">${esc(t.fullList)}</button>`:""}</div>
+  <div class="face back"><h3><span>${esc(t.cards[id])}</span><span class="ic"><button data-flip aria-label="${esc(t.flipBack)}">↺</button></span></h3><p>${esc(t.cardInfo[id])}</p>${weightLine(id,cat,style)}<p class="note">${esc(t.listNote[list])}</p></div></div></article>`}
+
+
+/* =============== share image =============== */
+function alertNote(msg){const n=document.createElement("div");n.setAttribute("role","status");n.textContent=msg;n.style.cssText="position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#0a1f3d;color:#fff;padding:10px 16px;border-radius:12px;z-index:99;max-width:90vw";document.body.appendChild(n);setTimeout(()=>n.remove(),5000)}
+function shotCard(rc){if(!rc)return;const t=T(),cs=getComputedStyle(document.documentElement),V=k=>cs.getPropertyValue(k).trim();
+ const W=1080,H=1350,c=document.createElement("canvas");c.width=W;c.height=H;const g=c.getContext("2d");
+ const body=getComputedStyle(document.body).fontFamily,disp=V("--disp")||body,acc=V("--acc")||"#1f6fd1",acc2=V("--acc2")||"#0e9aa7";
+ const bg=g.createLinearGradient(0,0,W,H);bg.addColorStop(0,"#0a1f3d");bg.addColorStop(1,"#0b3a5c");g.fillStyle=bg;g.fillRect(0,0,W,H);
+ g.globalAlpha=.08;g.strokeStyle="#7cc4ff";g.lineWidth=3;for(let r=120;r<900;r+=90){g.beginPath();g.arc(W-60,H-40,r,0,7);g.stroke()}g.globalAlpha=1;
+ const txt=(s,x,y,f,col,al)=>{g.font=f;g.fillStyle=col;g.textAlign=al||"left";g.fillText(s,x,y)};
+ const fit=(s,f,max)=>{g.font=f;if(g.measureText(s).width<=max)return s;while(s.length>1&&g.measureText(s+"…").width>max)s=s.slice(0,-1);return s+"…"};
+ const wrap=(s,x,y,f,col,max,lh,maxL)=>{g.font=f;g.fillStyle=col;g.textAlign="left";const w=s.split(" ");let line="",n=0;for(const x2 of w){const tt=line?line+" "+x2:x2;if(g.measureText(tt).width>max&&line){g.fillText(line,x,y);y+=lh;line=x2;if(++n>=maxL-1){line=fit(w.slice(w.indexOf(x2)).join(" "),f,max);break}}else line=tt}if(line){g.fillText(line,x,y);y+=lh}return y};
+ // header
+ g.strokeStyle=acc;g.lineWidth=7;g.beginPath();g.arc(92,96,30,0,7);g.stroke();g.strokeStyle=acc2;g.lineWidth=5;g.beginPath();g.arc(92,96,16,0,7);g.stroke();g.fillStyle="#fff";g.beginPath();g.arc(92,96,6,0,7);g.fill();
+ txt("Wrestat",140,110,`700 40px ${disp}`,"#fff");txt(t.shotSlogan,W-60,108,`500 24px ${body}`,"#9fc3e6","right");
+ const title=rc.querySelector("h3 span").textContent.trim();txt(fit(title,`800 74px ${disp}`,W-120),60,240,`800 74px ${disp}`,"#fff");
+ const sec=rc.closest("section")||document,hu=L==="hu",ctx=[];
+ for(const row of sec.querySelectorAll(".chips")){if(row.querySelector("[data-card-t]")||row.classList.contains("yrctl"))continue;const lb=row.querySelector(":scope > span"),on=row.querySelector("[aria-pressed=true]");if(lb&&on)ctx.push([lb.textContent.replace(/:$/,"").trim(),on.textContent.trim()])}
+ const yf=sec.querySelector("#yf"),yt=sec.querySelector("#yt");if(yf){const has=yf.value||yt.value;ctx.push([hu?"Időszak":"Period",has?(yf.value||yf.placeholder)+"–"+(yt.value||yt.placeholder):(hu?"teljes, ":"all, ")+yf.placeholder+"–"+yt.placeholder])}
+ const nb=sec.querySelector(".natbar");if(nb){const on=nb.querySelector("[aria-pressed=true]"),se=nb.querySelector("select");const v=on?on.textContent.trim():(se&&se.value?(se.options[se.selectedIndex]||{}).text:"");if(v)ctx.push([hu?"Ország":"Nation",v.trim()])}
+ const lines=(str,f,max)=>{g.font=f;const out=[];let line="";for(const w of str.split(/\s+/)){const tt=line?line+" "+w:w;if(g.measureText(tt).width>max&&line){out.push(line);line=w}else line=tt}if(line)out.push(line);return out};
+ // filter block
+ let y=292;g.fillStyle="rgba(124,196,255,.12)";const fl=lines(ctx.map(([k,v])=>k+": "+v).join("   ·   "),`600 27px ${body}`,W-160);const fh=34+fl.length*38;
+ g.beginPath();g.roundRect?g.roundRect(48,y-12,W-96,fh,18):g.rect(48,y-12,W-96,fh);g.fill();txt((hu?"SZŰRÉS":"FILTERS"),72,y+16,`800 18px ${body}`,"#7cc4ff");
+ fl.forEach((l,i)=>txt(l,72,y+52+i*38,`600 27px ${body}`,"#fff"));y+=fh+14;
+ // bottom: scoring logic + what it measures + scope
+ const wl=rc.querySelector(".front .weights"),bk=rc.querySelector(".back > p"),ln=rc.querySelector(".back > p.note");
+ const parts=[wl?wl.textContent.replace(/\s+/g," ").trim():"",bk?bk.textContent.trim():"",ln?ln.textContent.trim():""].filter(Boolean);
+ const bf=`400 21px ${body}`,bl=[];parts.forEach((pt,i)=>{const L2=lines(pt,i===0?`600 21px ${body}`:bf,W-144);L2.forEach(x=>bl.push([x,i===0]))});
+ const bottomTop=H-92-(48+bl.length*29);
+ g.fillStyle="rgba(0,0,0,.22)";g.beginPath();g.roundRect?g.roundRect(48,bottomTop,W-96,40+bl.length*29,18):g.rect(48,bottomTop,W-96,40+bl.length*29);g.fill();
+ txt(hu?"PONTOZÁS ÉS SZABÁLYOK":"SCORING AND RULES",72,bottomTop+30,`800 18px ${body}`,"#7cc4ff");
+ bl.forEach(([l,b0],i)=>txt(l,72,bottomTop+60+i*29,b0?`600 21px ${body}`:bf,b0?"#e6f0fb":"#a9bdd6"));
+ const rows=[...rc.querySelectorAll(".front ol > li")].slice(0,10),rh=Math.min(82,(bottomTop-16-y)/Math.max(rows.length,1));
+ const MC={g:"#e3b535",s:"#b9c2cc",b:"#c57b45"};
+ const k=Math.max(.62,Math.min(1,rh/82)),F=n=>Math.round(n*k);
+ rows.forEach((li,i)=>{const sp=li.children;if(sp.length<3)return;const top=y+i*rh,mid=top+rh/2;
+  if(i%2===0){g.fillStyle="rgba(255,255,255,.05)";g.fillRect(48,top+2,W-96,rh-4)}
+  const rk=sp[0].textContent.trim();if(rk){g.fillStyle=i<3?["#e3b535","#b9c2cc","#c57b45"][i]:"rgba(255,255,255,.15)";g.beginPath();g.arc(98,mid,F(24),0,7);g.fill();txt(rk,98,mid+F(9),`800 ${F(26)}px ${body}`,i<3?"#0a1f3d":"#fff","center")}
+  const nm=sp[1].querySelector("a,button,span");const nat=sp[1].querySelector(".nat");let name=(nm?nm.textContent:sp[1].textContent).trim();const nt=nat?nat.textContent.trim():"";if(nt&&name.endsWith(nt))name=name.slice(0,-nt.length).trim();
+  const sub=sp[1].querySelector(".sub");const meds=[...sp[1].querySelectorAll(".medals .md")];const two=sub||meds.length;
+  const ny=two?mid-F(4):mid+F(11),nf=`700 ${F(32)}px ${body}`;const nmF=fit(name,nf,560);txt(nmF,148,ny,nf,"#fff");
+  if(nt){g.font=nf;txt(nt,160+g.measureText(nmF).width,ny,`600 ${F(22)}px ${body}`,"#7cc4ff")}
+  const sy=mid+F(26);
+  if(meds.length){let mx=148;meds.forEach((m,j)=>{g.fillStyle=MC["gsb"[j]];g.beginPath();g.arc(mx+F(11),sy-F(8),F(10),0,7);g.fill();txt(m.textContent.trim(),mx+F(28),sy,`600 ${F(22)}px ${body}`,"#cfe0f2");mx+=F(78)})}
+  else if(sub)txt(fit(sub.textContent.trim(),`400 ${F(22)}px ${body}`,600),148,sy,`400 ${F(22)}px ${body}`,"#a9bdd6");
+  txt(fit(sp[2].textContent.trim(),`800 ${F(38)}px ${disp}`,260),W-72,mid+F(13),`800 ${F(38)}px ${disp}`,"#fff","right")});
+ if(!rows.length||rows[0].children.length<3)txt("–",60,y+60,`600 34px ${body}`,"#fff");
+ txt(t.shotSrc+" · "+new Date().toISOString().slice(0,10),60,H-40,`500 22px ${body}`,"#9fc3e6");txt("wrestat.com",W-60,H-40,`700 22px ${body}`,"#9fc3e6","right");
+ c.toBlob(async b=>{if(!b)return;const fn=("wrestat-"+title).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/-+$/,"")+".png";const f=new File([b],fn,{type:"image/png"});
+  const dl=window.claude&&window.claude.use?await window.claude.use("downloads").catch(()=>null):null;
+  if(dl){try{await dl.save({filename:fn,data:b})}catch(e){if(e&&e.code==="host_unavailable")alertNote(L==="hu"?"Ebben az alkalmazásban nem menthető fájl; nyisd meg böngészőben.":"This app cannot save files; open it in a browser.")}return}
+  try{if(navigator.canShare&&navigator.canShare({files:[f]})&&matchMedia("(pointer:coarse)").matches){await navigator.share({files:[f],title});return}}catch(e){if(e&&e.name==="AbortError")return}
+  const u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=fn;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)},"image/png")}
+
+
+async function saveImg(c,title){c.toBlob(async b=>{if(!b)return;const fn=("wrestat-"+title).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/-+$/,"")+".png";const f=new File([b],fn,{type:"image/png"});
+  const dl=window.claude&&window.claude.use?await window.claude.use("downloads").catch(()=>null):null;
+  if(dl){try{await dl.save({filename:fn,data:b})}catch(e){if(e&&e.code==="host_unavailable")alertNote(L==="hu"?"Ebben az alkalmazásban nem menthető fájl; nyisd meg böngészőben.":"This app cannot save files; open it in a browser.")}return}
+  try{if(navigator.canShare&&navigator.canShare({files:[f]})&&matchMedia("(pointer:coarse)").matches){await navigator.share({files:[f],title});return}}catch(e){if(e&&e.name==="AbortError")return}
+  const u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=fn;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)},"image/png")}
+async function shotAthlete(pid){const t=T(),hu=L==="hu",a=A[pid];if(!a)return;const root=document.querySelector(".ahero");if(!root)return;
+ const W=1080,H=1350,c=document.createElement("canvas");c.width=W;c.height=H;const g=c.getContext("2d");const cs=getComputedStyle(document.documentElement);
+ const body=getComputedStyle(document.body).fontFamily,disp=cs.getPropertyValue("--disp").trim()||body,acc=cs.getPropertyValue("--acc").trim()||"#1f6fd1",acc2=cs.getPropertyValue("--acc2").trim()||"#0e9aa7";
+ const bg=g.createLinearGradient(0,0,W,H);bg.addColorStop(0,"#0a1f3d");bg.addColorStop(1,"#0b3a5c");g.fillStyle=bg;g.fillRect(0,0,W,H);
+ g.globalAlpha=.08;g.strokeStyle="#7cc4ff";g.lineWidth=3;for(let r=120;r<900;r+=90){g.beginPath();g.arc(W-60,H-40,r,0,7);g.stroke()}g.globalAlpha=1;
+ const txt=(s,x,y,f,col,al)=>{g.font=f;g.fillStyle=col;g.textAlign=al||"left";g.fillText(s,x,y)};
+ const fit=(s,f,max)=>{g.font=f;if(g.measureText(s).width<=max)return s;while(s.length>1&&g.measureText(s+"…").width>max)s=s.slice(0,-1);return s+"…"};
+ const lines=(str,f,max)=>{g.font=f;const out=[];let line="";for(const w of String(str).split(/\s+/)){const tt=line?line+" "+w:w;if(g.measureText(tt).width>max&&line){out.push(line);line=w}else line=tt}if(line)out.push(line);return out};
+ g.strokeStyle=acc;g.lineWidth=7;g.beginPath();g.arc(92,96,30,0,7);g.stroke();g.strokeStyle=acc2;g.lineWidth=5;g.beginPath();g.arc(92,96,16,0,7);g.stroke();g.fillStyle="#fff";g.beginPath();g.arc(92,96,6,0,7);g.fill();
+ txt("Wrestat",140,110,`700 40px ${disp}`,"#fff");txt(t.shotSlogan,W-60,108,`500 24px ${body}`,"#9fc3e6","right");
+ // portrait
+ const im=new Image();const phs=phSrc(pid);im.src=phs||("img/face-"+(FEM.has(+pid)?"f":"m")+".png");await new Promise(r=>{im.onload=r;im.onerror=r});
+ g.save();g.beginPath();g.arc(190,330,130,0,7);g.fillStyle="rgba(124,196,255,.15)";g.fill();g.clip();if(im.naturalWidth){if(phs)g.drawImage(im,60,200-32,260,325);else g.drawImage(im,60,200,260,260)}g.restore();if(phs){const ph=PHM.get(+pid);txt(fit((hu?"Fotó: ":"Photo: ")+ph.author+", "+ph.license,`400 16px ${body}`,300),190,486,`400 16px ${body}`,"#9fc3e6","center")}
+ const nm=nice(a.n);let ny=300;for(const l of lines(nm,`800 62px ${disp}`,660).slice(0,2)){txt(l,360,ny,`800 62px ${disp}`,"#fff");ny+=66}
+ const p1=root.querySelector("h1 + p");txt(fit(p1?p1.textContent.trim():a.c.join(" · "),`600 28px ${body}`,660),360,ny+4,`600 28px ${body}`,"#7cc4ff");
+ const sty=root.querySelector(".pts span");if(sty)txt(fit(sty.textContent.trim(),`500 24px ${body}`,660),360,ny+44,`500 24px ${body}`,"#a9bdd6");
+ let y=500;const bestP=[...root.querySelectorAll("p")].find(p=>p.querySelector("b")&&p.textContent.includes(t.best));
+ if(bestP){g.fillStyle="rgba(124,196,255,.12)";const bl=lines((bestP.querySelector("button")||bestP).textContent.replace(t.best+":","").trim(),`600 28px ${body}`,W-160).slice(0,2);g.beginPath();g.roundRect?g.roundRect(48,y,W-96,46+bl.length*36,18):g.rect(48,y,W-96,46+bl.length*36);g.fill();
+  txt(t.best.toUpperCase(),72,y+30,`800 18px ${body}`,"#7cc4ff");bl.forEach((l,i)=>txt(l,72,y+66+i*36,`600 28px ${body}`,"#fff"));y+=46+bl.length*36+24}
+ // all-time
+ const at=[...root.querySelectorAll(".alltime li")];if(at.length){txt((hu?"ALL-TIME HELYEZÉS":"ALL-TIME RANK"),60,y+20,`800 18px ${body}`,"#7cc4ff");y+=34;
+  at.slice(0,5).forEach(li=>{const sp=li.children;g.fillStyle="rgba(255,255,255,.05)";g.fillRect(48,y,W-96,62);
+   txt(fit(sp[0].textContent.trim(),`700 24px ${body}`,380),68,y+40,`700 24px ${body}`,"#fff");
+   txt(fit(sp[1].textContent.trim(),`600 21px ${body}`,330),460,y+40,`600 21px ${body}`,"#cfe0f2");txt(fit(sp[2].textContent.trim(),`600 21px ${body}`,200),W-68,y+40,`600 21px ${body}`,"#cfe0f2","right");y+=70});y+=14}
+ // medals per list
+ const MC=["#e3b535","#b9c2cc","#c57b45"];const cats=[...root.querySelectorAll(".cats .cat")];if(cats.length){txt((hu?"ÉRMEK LISTÁNKÉNT":"MEDALS PER LIST"),60,y+20,`800 18px ${body}`,"#7cc4ff");y+=34;
+  cats.slice(0,4).forEach(cat=>{const name=(cat.querySelector("b")||cat).textContent.trim();const ms=[...cat.querySelectorAll(".md")].map(x=>x.textContent.trim());g.fillStyle="rgba(255,255,255,.05)";g.fillRect(48,y,W-96,58);
+   txt(fit(name,`700 26px ${body}`,520),68,y+38,`700 26px ${body}`,"#fff");let mx=W-330;ms.forEach((m,j)=>{g.fillStyle=MC[j];g.beginPath();g.arc(mx+14,y+29,14,0,7);g.fill();txt(m,mx+36,y+39,`700 28px ${body}`,"#fff");mx+=96});y+=66})}
+ // rules
+ const rb=hu?"All-time helyezés: összesített pont, teljes időszak, szűréstől függetlenül, fogásnemenként és listánként külön; top 100-ig számolva. Érmek listánként, súlyozás nélkül, nem összeadva.":"All-time rank: total points, all years, independent of filters, per style and list; counted to the top 100. Medals per list, unweighted, never added together.";
+ const rl=lines(rb,`400 21px ${body}`,W-144);const rt=H-92-(40+rl.length*29);if(rt>y){g.fillStyle="rgba(0,0,0,.22)";g.beginPath();g.roundRect?g.roundRect(48,rt,W-96,40+rl.length*29,18):g.rect(48,rt,W-96,40+rl.length*29);g.fill();
+  txt(hu?"SZABÁLYOK":"RULES",72,rt+30,`800 18px ${body}`,"#7cc4ff");rl.forEach((l,i)=>txt(l,72,rt+60+i*29,`400 21px ${body}`,"#a9bdd6"))}
+ txt(t.shotSrc+" · "+new Date().toISOString().slice(0,10),60,H-40,`500 22px ${body}`,"#9fc3e6");txt("wrestat.com",W-60,H-40,`700 22px ${body}`,"#9fc3e6","right");
+ saveImg(c,nm)}
+
+
+function fullEntries(c,style,list,ctx){const e={style,list,y0:ctx.y0,y1:ctx.y1,nat:ctx.nat||""};const BCs=["unbeatenStreak","winRatio","elo","finalsKing","mostWins"];
+ if(BCs.includes(c)){let src;if(e.y0!=null){const LB=liveBout(e);if(!LB){loadBB(style);return null}src=LB[c]||[]}else{if(!BFULL){loadBFull();return null}src=((BFULL[style+":"+list]||{})[c])||[]}
+  if(!e.nat)return src;let rk=0,pv=null,i=0;return src.filter(x=>(x.c&&x.c.length?x.c:(A[x.p]?A[x.p].c:[])).includes(e.nat)).map(x=>{i++;if(x.v!==pv){rk=i;pv=x.v}return {...x,r:rk}})}
+ const rows=engineRows().filter(r=>r.style===style&&inY(e,r.year)&&(!e.nat||r.nation===e.nat));
+ const part=WrestlingRankings.competitionCards(rows,null,[c]).find(p=>p.list===list);if(!part||!part.cards[c])return [];
+ return part.cards[c].map(x=>{const o={r:x.rank,v:x.value};if(c==="nations")o.n=x.nation;else o.p=x.person_id;if(x.golds!=null)o.m=[x.golds,x.silvers,x.bronzes];else if(x.g!=null)o.m=[x.g,x.s,x.b];if(x.years)o.y=x.years;if(x.from)o.f=x.from;if(x.to)o.t=x.to;return o})}
+
+/* =============== views =============== */
+const V={};
+function chips(lbl,opts,cur,attr){return `<div class="chips"><span>${esc(lbl)}</span>${opts.map(([v,txt,off])=>off?`<button class="chip off" disabled aria-disabled="true">${esc(txt)}</button>`:`<button class="chip" aria-pressed="${v===cur}" data-${attr}="${v}">${esc(txt)}</button>`).join("")}</div>`}
+const heroArt=()=>`
+<div class="only arena" style="position:absolute;inset:0"><svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+ <defs><linearGradient id="sp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <radialGradient id="mt" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3b4e"/><stop offset=".62" stop-color="#b81428"/><stop offset=".64" stop-color="#ff9f1c"/><stop offset=".78" stop-color="#e07a00"/><stop offset=".8" stop-color="#1b3fa8"/><stop offset="1" stop-color="#0d1f5c"/></radialGradient></defs>
+ <g fill="#ffffff10">${Array.from({length:120},(_,i)=>`<circle cx="${(i*53)%600}" cy="${20+((i*37)%110)}" r="${2+(i%3)}"/>`).join("")}</g>
+ <polygon points="160,0 210,0 330,330 90,330" fill="url(#sp)"/><polygon points="420,0 470,0 520,330 280,330" fill="url(#sp)"/>
+ <ellipse cx="300" cy="330" rx="270" ry="70" fill="url(#mt)"/><ellipse cx="300" cy="330" rx="40" ry="10" fill="none" stroke="#fff" stroke-width="3"/>
+ <g transform="translate(300 300)" fill="#05060a"><path d="M-70 30 q10-70 50-80 q18-4 22 12 l-8 40 q-6 18-22 28z"/><circle cx="-28" cy="-62" r="15"/><path d="M70 30 q-10-70-50-80 q-18-4-22 12 l8 40 q6 18 22 28z"/><circle cx="28" cy="-62" r="15"/><path d="M-22-40 q22-14 44 0 l-6 10 q-16-8-32 0z"/></g>
+</svg></div>
+<div class="only almanac" style="position:absolute;inset:0"><svg viewBox="0 0 600 420" aria-hidden="true">${almanacChart()}</svg></div>
+<div class="only mat heroimg tilt"><img src="img/hero.jpg" alt="${esc(T().heroAlt)}" width="1344" height="756"><div class="gloss"></div></div>`;
+function almanacChart(){const ys=Object.keys(D.stats.evYear).map(Number).sort((a,b)=>a-b),mx=Math.max(...Object.values(D.stats.evYear));const w=540/(ys[ys.length-1]-ys[0]+1);
+ return `<text x="30" y="70" font-family="DM Serif Display" font-size="64" fill="#111318">${ys[0]}–${ys[ys.length-1]}</text>
+ <text x="30" y="100" font-family="IBM Plex Sans" font-size="15" fill="#565c68">${L==="hu"?"Nemzetközi versenyek évente":"International events per year"}</text>
+ ${ys.map(y=>{const v=D.stats.evYear[y],h=v/mx*240;return `<rect x="${30+(y-ys[0])*w}" y="${380-h}" width="${w-3}" height="${h}" fill="${y===2020?"#ffe14d":"#2340ff"}"/>`}).join("")}
+ <line x1="30" y1="381" x2="570" y2="381" stroke="#111318" stroke-width="2"/>
+ <text x="${30+(2020-ys[0])*w}" y="${380-D.stats.evYear[2020]/mx*240-10}" font-family="IBM Plex Sans" font-size="13" fill="#111318" text-anchor="middle">2020</text>
+ <text x="${30+(2025-ys[0])*w}" y="${380-D.stats.evYear[2025]/mx*240-10}" font-family="IBM Plex Sans" font-weight="600" font-size="13" fill="#111318" text-anchor="end">${D.stats.evYear[2025]}</text>`}
+const PALC=["#5a1020","#102a5a","#3a2a08","#0f3d34"],PALM=["#d6e8fb","#d3f1ef","#e3e1fa","#e6eef6"];
+const GLOW=["#1f6fd1","#0e9aa7","#5b5bd6","#2d7fb8"];
+// three head-silhouette sets, viewBox 0 0 200 240, each {m,f}; filled shapes use class "f", lines class "l"
+const HEAD='M100 30C122 30 137 46 138 70C139 86 136 99 131 109C125 121 113 130 100 130C87 130 75 121 69 109C64 99 61 86 62 70C63 46 78 30 100 30Z';
+const EARL='M63 76C55 73 52 82 54 90C56 98 61 101 66 100Z',EARR='M137 76C145 73 148 82 146 90C144 98 139 101 134 100Z';
+const BODY_M='M80 116L78 146C64 153 44 158 31 164C16 171 9 186 7 206L5 240H195L193 206C191 186 184 171 169 164C156 158 136 153 122 146L120 116Z';
+const BODY_F='M86 118L85 146C74 152 58 157 46 162C32 168 24 182 22 204L20 240H180L178 204C176 182 168 168 154 162C142 157 126 152 115 146L114 118Z';
+const SING_M='M66 162C74 196 126 196 134 162L150 240H50Z',SING_F='M70 160C78 192 122 192 130 160L146 240H54Z';
+const HAIR_F='M100 22C126 22 144 42 144 70C144 84 141 96 138 104L136 78C130 58 116 48 100 48C84 48 70 58 64 78L62 104C59 96 56 84 56 70C56 42 74 22 100 22Z';
+const PONY='M134 52C154 54 164 74 160 96C157 112 150 124 146 132C150 116 150 100 144 86C141 78 138 72 134 68Z';
+const HAIR_M='M100 27C122 27 137 40 139 64C135 56 128 50 118 47C108 51 92 51 82 47C72 50 65 56 61 64C63 40 78 27 100 27Z';
+// profile (facing right)
+const PROF='M68 240C71 214 73 196 71 182C62 172 55 160 53 148C46 132 44 110 48 92C55 58 80 36 110 36C138 36 154 58 154 84C154 92 152 96 153 100L150 104C154 110 160 117 165 124C162 128 157 129 154 130C156 133 157 135 157 137C155 139 153 140 152 141C155 143 156 146 154 149C151 151 151 153 153 156C155 160 155 164 150 167C144 171 136 172 128 172C126 186 126 200 130 212C140 222 152 230 164 240Z';
+const PROF_F='M74 240C77 216 78 198 76 184C67 174 60 162 58 150C51 134 49 112 53 96C60 62 84 42 112 42C138 42 153 62 153 86C153 93 151 97 152 101L149 105C153 111 158 117 162 123C159 127 155 128 152 129C154 132 155 134 155 136C153 138 151 139 150 140C153 142 154 145 152 148C149 150 149 152 151 155C153 159 153 163 148 166C142 169 135 170 128 170C126 186 127 200 131 212C140 222 150 230 160 240Z';
+const PHAIR_F='M110 36C82 36 54 58 50 96C48 112 50 128 56 142C44 150 32 168 30 190C40 176 52 168 62 166C56 152 54 136 56 120C58 82 80 54 112 52C130 52 144 60 150 74C148 52 132 36 110 36Z';
+const PEAR='M100 98C92 98 88 106 88 114C88 124 94 132 102 132C108 132 110 126 108 120C112 116 112 104 106 100Z';
+// headgear (front, ear guards)
+const GEARL='M64 66C50 64 42 76 42 90C42 104 50 114 64 112Z',GEARR='M136 66C150 64 158 76 158 90C158 104 150 114 136 112Z';
+const STRAPS='M64 70C72 42 128 42 136 70M64 108C76 134 124 134 136 108';
+const SILS={
+ A:{m:`<path class="f" d="${BODY_M}"/><path class="s" d="${SING_M}"/><path class="f" d="${EARL}"/><path class="f" d="${EARR}"/><path class="f" d="${HEAD}"/><path class="h" d="${HAIR_M}"/>`,
+    f:`<path class="f" d="${PONY}"/><path class="f" d="${BODY_F}"/><path class="s" d="${SING_F}"/><path class="f" d="${HEAD}" transform="translate(100 80) scale(.94) translate(-100 -80)"/><path class="h" d="${HAIR_F}"/>`},
+ B:{m:`<path class="f" d="${PROF}"/><path class="l" d="${PEAR}"/>`,
+    f:`<path class="f" d="${PROF_F}"/><path class="h" d="${PHAIR_F}"/><path class="l" d="${PEAR}" transform="translate(4 4)"/>`},
+ C:{m:`<path class="f" d="${BODY_M}"/><path class="s" d="${SING_M}"/><path class="f" d="${HEAD}"/><path class="l" d="${STRAPS}"/><path class="g" d="${GEARL}"/><path class="g" d="${GEARR}"/>`,
+    f:`<path class="f" d="${PONY}"/><path class="f" d="${BODY_F}"/><path class="s" d="${SING_F}"/><path class="f" d="${HEAD}" transform="translate(100 80) scale(.94) translate(-100 -80)"/><path class="h" d="${HAIR_F}"/><path class="l" d="${STRAPS}"/><path class="g" d="${GEARL}"/><path class="g" d="${GEARR}"/>`}};
+
+let SILK='A';try{SILK=localStorage.getItem('wdb-sil')||'A'}catch(_){}
+const phSrc=p=>{const ph=PHM.get(+p);return ph?"img/ph/"+ph.key+"."+(ph.ext||"jpg"):null};
+const silh=p=>{const ph=PHM.get(+p);return ph?`<img class="sil portrait photo${ph.cut?" cut":""}" src="img/ph/${ph.key}.${ph.ext||"jpg"}" alt="${esc(ph.name)}" title="${esc((L==="hu"?"Fotó: ":"Photo: ")+ph.author+", "+ph.license)}">`:`<img class="sil portrait" src="img/face-${FEM.has(+p)?"f":"m"}.png" alt="" aria-hidden="true">`};
+function setSil(k){SILK=k;document.querySelectorAll("#sils button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.sk===k));try{localStorage.setItem("wdb-sil",k)}catch(_){}rerender()}
+/* fogásnem-ábrák a névkártyán: azok a fogásnemek, amelyekben felnőtt világversenyen (OG, VB, kontinensbajnokság) indult */
+function worldStyles(p){const rs=PB.get(+p)||[];let st=[...new Set(rs.filter(r=>{const e=D.ev[r[1]];return e&&catOf(e)==="sw"}).map(r=>D.ev[r[1]][2]))];
+ if(!st.length){const rk=(D.rk||{})[p]||[];st=[...new Set(rk.filter(x=>x[1]==="senior_world").map(x=>x[0]))];if(!st.length)st=[...new Set(rs.map(r=>D.ev[r[1]]&&D.ev[r[1]][2]).filter(Boolean))];if(!st.length)st=[...new Set(rk.map(x=>x[0]))]}
+ return ["GR","FS","WW"].filter(x=>st.includes(x))}
+const styIcons=p=>{const st=worldStyles(p),t=T();return `<div class="stys">${st.map(x=>`<div class="sty" title="${esc(t.style[x])}"><img src="img/style-${x}-fig.webp?v=${VER}" alt="${esc(t.style[x])}"><div class="mono ab">${x}</div></div>`).join("")}</div>`};
+function hcard(p,i,sub){const a=A[p],n=nice(a.n);const pts=sub||"";return `<button class="hcard" data-go="athlete" data-id="${p}" style="--c1:${PALC[i%4]};--c2:${PALM[i%4]};--glow:${GLOW[i%4]}"><div class="body"><div class="gloss"></div>${silh(p)}
+ <div class="top"><div class="nm">${esc(n)}</div><div class="meta cn">${esc(a.c.join(" · "))}</div>${styIcons(p)}</div>
+ <div>${pts}</div></div></button>`}
+function stackCard(x,j,i){const t=T(),a=A[x.p];if(!a)return "";const fam=nice(a.n).split(" ").slice(-1)[0];
+ return `<button class="hcard sc s${j+1}" data-go="athlete" data-id="${x.p}" style="--glow:${GLOW[(i+j)%4]}"><div class="body"><div class="gloss"></div>${silh(x.p)}
+ <div class="top"><div class="nm">${esc(nice(a.n))}</div><div class="meta cn">${esc(a.c.join(" · "))}</div>${styIcons(x.p)}</div>
+ <div><div class="medals" style="margin:8px 0 10px">${x.m.map((n,k)=>`<span class="md ${"gsb"[k]}">${n}</span>`).join("")}</div>
+ <div class="srow"><span class="rkc r${j+1}">${j+1}</span><b>${esc(fam)}</b><span>${nf(x.v)} ${t.h}</span></div></div></div></button>`}
+const FIG='<path d="M262 226c24-8 40 2 36 26l-8 30c-4 14-22 22-38 16-10-4-12-14-10-26 2-20 6-40 20-46z"/><circle cx="290" cy="214" r="13"/><path d="M292 236c14-2 26-10 34-22M266 240c10 14 24 20 40 22" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M252 296l-20 36-16 42M266 300l26 32-6 44" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';
+function pict(st){const pair=(l,r)=>`<g transform="${l}">${FIG}</g><g transform="${r}">${FIG}</g>`;
+ if(st==="FS")return `<g fill="currentColor" stroke="currentColor">${pair("translate(-40 70) rotate(38 270 280)","translate(600 0) scale(-1 1)")}</g>`;
+ if(st==="WW")return `<g fill="currentColor" stroke="currentColor">${pair("translate(0 0)","translate(600 0) scale(-1 1)")}<path d="M282 204q-18-4-24 14M318 204q18-4 24 14" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
+ return `<g fill="currentColor" stroke="currentColor">${pair("translate(0 0)","translate(600 0) scale(-1 1)")}</g>`}
+function styleBanner(st){const t=T();return `<div class="sban sb-${st}"><img src="img/style-${st}.webp?v=${VER}" alt="" width="100" height="100" style="border-radius:50%"><div><span class="sbk">${st}</span><h3>${esc(t.style[st])}</h3></div></div>`}
+V.home=e=>{const t=T(),s=D.stats;const ttl=$("html").dataset.dir==="almanac"?t.heroB:$("html").dataset.dir==="mat"?t.heroC:t.heroA;
+ const nat=e.nat||"";const legs=["GR","FS","WW"].map((st,i)=>{let top;
+  if(nat){top=((D.natTop[nat]||{})[st]||[]).slice(0,3).map((x,j)=>({p:x[0],v:x[1],m:[x[2],x[3],x[4]],r:j+1}))}else top=D.lists[st+":senior_world"].points.slice(0,3);
+  const cards=top.map((x,j)=>stackCard(x,j,i)).reverse().join("");
+  return `<div class="lcol">${styleBanner(st)}<div class="stack" data-n="${top.length}">${cards||`<p class="note" style="padding:20px">${esc(t.nat.none)}</p>`}</div>
+  <a class="full" href="#rankings" data-rk="${st}" data-nat="${esc(nat)}">${esc(t.fullRk)} → ${esc(t.style[st])}${nat?" · "+esc(nat):""}</a></div>`}).join("");
+ const others=NATS.filter(n=>n!=="HUN");
+ const natBar=`<div class="natbar"><button class="chip" aria-pressed="${!nat}" data-hnat="">${esc(t.nat.all)}</button>
+  <button class="chip flagchip" aria-pressed="${nat==="HUN"}" data-hnat="HUN"><span class="flag" aria-hidden="true"></span>${esc(t.nat.hun)}</button>
+  <label class="sr" for="natsel">${esc(t.nat.other)}</label><select id="natsel" class="natsel"><option value="">${esc(t.nat.other)}</option>${others.map(n=>`<option ${n===nat?"selected":""}>${esc(n)}</option>`).join("")}</select></div>`;
+ return `<section class="hero"><div class="wrap"><div><h1>${ttl}</h1><p>${esc(t.heroP)}</p>
+ <div class="cta"><a class="btn" href="#rankings">${esc(t.explore)}</a><a class="btn ghost" href="#cross">${esc(t.crossBtn)}</a></div>
+ <div class="stats">${[[s.placements,"placements"],[s.athletes,"athletes"],[s.events,"events"],[s.bouts,"bouts"]].map(([v,k])=>`<div class="stat"><b>${nf(v)}</b><span>${esc(t.st[k])}</span></div>`).join("")}</div></div>
+ <div class="art">${heroArt()}</div></div></section>
+ <section class="band"><div class="wrap"><div class="lhead"><div><h2 class="h2">${esc(t.legends)}</h2><p class="lead">${esc(t.legendsP2)}</p></div>${natBar}</div>
+ <div class="lcols">${legs}</div>
+ <div class="weights" style="max-width:860px"><b>${esc(t.weighted)}:</b> ${WEIGHT_TEXT[L].sw}</div></div></section>`};
+const COMPC=["points","medalTable","nations","worldTitles","titleStreak","careerSpan","olympicLegends","currentForm","versatility"];
+let ROWS=null;const LCACHE=new Map();
+function engineRows(){if(ROWS)return ROWS;const YO=["u23","u20","u17","u15"];ROWS=[];
+ for(const [p,rs] of PB)for(const r of rs){if(!(r[3]>=1&&r[3]<=3))continue;const e=D.ev[r[1]];if(!e)continue;ROWS.push({person_id:p,name:A[p]?A[p].n:"",nation:r[4],event_id:r[1],event_name:e[0],year:+e[1].slice(0,4),date:e[1],style:e[2],age_group:e[3],level:e[4],continent:e[5],weight_label:r[2],rank:r[3],confirmed:1,vet_cat:null})}
+ return ROWS}
+function liveCards(e){const k=[e.style,e.list,e.y0,e.y1,e.nat].join("|");if(LCACHE.has(k))return LCACHE.get(k);
+ const rows=engineRows().filter(r=>r.style===e.style&&inY(e,r.year)&&(!e.nat||r.nation===e.nat));
+ const part=(WrestlingRankings.competitionCards(rows,null,COMPC,{limit:10})).find(p=>p.list===e.list);const out={};
+ if(part)for(const c in part.cards)out[c]=part.cards[c].map(x=>{const o={r:x.rank,v:x.value};if(c==="nations")o.n=x.nation;else o.p=x.person_id;
+  if(x.golds!=null)o.m=[x.golds,x.silvers,x.bronzes];else if(x.g!=null)o.m=[x.g,x.s,x.b];if(x.years)o.y=x.years;if(x.from)o.f=x.from;if(x.to)o.t=x.to;return o});
+ LCACHE.set(k,out);return out}
+function cardsView(e,title,lead,pool){const t=T(),key=e.style+":"+e.list;const pre=D.lists[key]||{};let lists={...pre};
+ const live=e.v==="rankings";if(live)Object.assign(lists,liveCards(e));
+ const filt=live&&(e.y0!=null||e.nat);
+ let natPend=false;const yrB=live&&e.y0!=null;let LB=null;if(yrB){LB=liveBout(e);if(!LB){natPend=true;loadBB(e.style)}}
+ if(yrB&&LB&&!e.nat){for(const c of ["unbeatenStreak","winRatio","elo","finalsKing","mostWins"]){const a=LB[c]||[];lists[c]=Object.assign(a.slice(0,10),{__n:a.length})}}
+ if(filt&&e.nat){if(!yrB&&!BFULL){natPend=true;loadBFull()}const F=yrB?(LB||{}):((BFULL||{})[key]||{});
+  for(const c of ["unbeatenStreak","winRatio","elo","finalsKing","mostWins"]){const src=F[c]||[];let rk=0,pv=null,i=0;
+   lists[c]=src.filter(x=>(x.c&&x.c.length?x.c:(A[x.p]?A[x.p].c:[])).includes(e.nat)).map(x=>{i++;if(x.v!==pv){rk=i;pv=x.v}return {...x,r:rk}});
+   lists[c].__n=lists[c].length;lists[c]=Object.assign(lists[c].slice(0,10),{__n:lists[c].length})}}
+ const hasData=k=>{const L=D.lists[k]||{};return Object.values(L).some(a=>a&&a.length>=(D.minCard||3))};const avail=Object.keys(D.lists).filter(k=>k.startsWith(e.style+":")&&hasData(k)).map(k=>k.split(":")[1]);
+ const BCs=["unbeatenStreak","winRatio","elo","finalsKing","mostWins"],AVK=(D.av||{})[key]||{};
+ const cnt=c=>BCs.includes(c)?((e.nat&&filt)||yrB?((lists[c]||{}).__n||0):(AVK[c]||0)):(lists[c]||[]).length;
+ const ok=c=>c==="nations"&&e.nat&&filt?false:BCs.includes(c)&&natPend?true:BCs.includes(c)&&e.nat&&filt?cnt(c)>=1:cnt(c)>=(D.minCard||3),un=pool.filter(c=>!ok(c));
+ let on=e.cards.filter(c=>pool.includes(c)&&ok(c));if(!on.length)on=pool.filter(ok).slice(0,6);
+ return `<section class="band"><div class="wrap"><h1 class="h2">${esc(title)}</h1><p class="lead">${esc(lead)}</p>
+ <div style="display:grid;gap:10px">${chips(t.styleLbl,["FS","GR","WW"].map(s=>[s,t.style[s]]),e.style,"style")}
+ ${chips(t.listLbl,["senior_world","senior_other","youth","veteran"].map(l=>[l,t.list[l],!avail.includes(l)]),e.list,"list")}
+ ${live?yrCtl(e)+natCtl(e):""}
+ <div class="chips"><span>${esc(t.cardsLbl)}</span>${pool.map(c=>ok(c)?`<button class="chip on" aria-pressed="${on.includes(c)}" data-card-t="${c}">${esc(t.cards[c])}</button>`:`<button class="chip off" disabled aria-disabled="true">${esc(t.cards[c])}</button>`).join("")}</div>
+ ${un.length?`<p class="note" style="margin:0"><b>${esc(t.unavail)}:</b> ${un.map(c=>esc(t.cards[c])).join(", ")}. ${esc(t.unavailWhy)}</p>`:""}</div>
+ <p class="note" style="margin-top:12px"><b>${esc(t.list[e.list])}:</b> ${esc(t.listNote[e.list])} ${e.list==="senior_world"||e.list==="senior_other"?"":esc(t.never)}</p>
+ ${natPend?`<p class="note">${esc(t.boutLoad)}</p>`:""}
+ <div class="grid">${on.map(c=>card(c,lists[c],e.style,e.list)).join("")}</div></div></section>`}
+function yrCtl(e){const t=T(),Y=D.stats.years,decs=[];for(let d=Math.floor(Y[0]/10)*10;d<=Y[1];d+=10)decs.push(d);
+ const on=d=>e.y0!=null&&d<=e.y1&&d+9>=e.y0,inner=d=>on(d)&&d>Math.floor(e.y0/10)*10&&d+9<e.y1;
+ return `<div class="chips yrctl"><span>${esc(t.yr.lbl)}</span><button class="chip" aria-pressed="${e.y0==null}" data-yall>${esc(t.yr.all)}</button>${decs.map(d=>`<button class="chip" aria-pressed="${on(d)}" data-yd="${d}" ${inner(d)?`title="${esc(t.yr.inner)}" aria-disabled="true" style="cursor:default"`:""}>${d}–</button>`).join("")}
+ <span class="yin"><label class="sr" for="yf">${esc(t.yr.from)}</label><input id="yf" type="number" inputmode="numeric" min="${Y[0]}" max="${Y[1]}" placeholder="${Y[0]}" value="${e.y0??""}"><span>–</span><label class="sr" for="yt">${esc(t.yr.to)}</label><input id="yt" type="number" inputmode="numeric" min="${Y[0]}" max="${Y[1]}" placeholder="${Y[1]}" value="${e.y1??""}"></span></div><p class="note" style="margin:0">${esc(t.yr.hint)}</p>`}
+function natCtl(e){const t=T(),nat=e.nat||"",others=NATS.filter(n=>n!=="HUN");return `<div class="natbar"><span class="mute small" style="font-weight:600">${esc(t.nat.lbl)}</span><button class="chip" aria-pressed="${!nat}" data-hnat="">${esc(t.nat.all)}</button>
+  <button class="chip flagchip" aria-pressed="${nat==="HUN"}" data-hnat="HUN"><span class="flag" aria-hidden="true"></span>${esc(t.nat.hun)}</button>
+  <label class="sr" for="natsel">${esc(t.nat.other)}</label><select id="natsel" class="natsel"><option value="">${esc(t.nat.other)}</option>${others.map(n=>`<option ${n===nat?"selected":""}>${esc(n)}</option>`).join("")}</select></div>`}
+const inY=(e,y)=>e.y0==null||(y>=e.y0&&y<=e.y1);
+function evMatch(e,id){const v=D.ev[id];if(!v)return false;if(e.style!=="ALL"&&v[2]!==e.style)return false;if(e.cat!=="ALL"&&(e.cat==="old"?!OLDAGE.includes(v[3]):AGEL[e.cat]?v[3]!==e.cat:catOf(v)!==e.cat))return false;if(e.lvl!=="ALL"&&String(v[4])!==e.lvl)return false;
+ if(!inY(e,+v[1].slice(0,4)))return false;if(e.q){const q=norm(e.q);if(!norm(v[0]+" "+(v[6]||"")+" "+(v[7]||"")+" "+v[1].slice(0,4)).includes(q))return false}return true}
+function evCard(id){const t=T(),v=D.ev[id],nw=(D.evi[id]||[0])[0],hb=(D.evi[id]||[0,0])[1];
+ return `<button class="evc tilt l${v[4]}" data-evt="${id}"><div class="gloss"></div><span class="yr2">${esc(v[1].slice(0,4))}</span><span class="en">${esc(v[0])}</span><span class="loc">${esc([v[6],v[7]].filter(Boolean).join(", "))}</span>
+ <span class="tg"><span>${esc(t.style[v[2]])}</span><span>${esc(ageLbl(v))}</span><span>${nw} ${esc(t.ev.weights)}</span>${hb?`<span>${esc(t.ev.withBouts)}</span>`:""}</span></button>`}
+function evList(e){return D.evList.filter(id=>evMatch(e,id)).sort((a,b)=>D.ev[b][1].localeCompare(D.ev[a][1]))}
+function evGridHTML(e){const t=T(),ids=evList(e);return `<p class="note">${nf(ids.length)} ${esc(t.ev.found)}</p><div class="evgrid">${ids.slice(0,e.n).map(evCard).join("")}</div>${ids.length>e.n?`<button class="btn ghost" data-evmore>${esc(t.ev.more)} (${nf(ids.length-e.n)})</button>`:""}`}
+V.events=e=>{const t=T(),c=t.ev;
+ return `<section class="band"><div class="wrap"><h1 class="h2">${esc(c.t)}</h1><p class="lead">${esc(c.lead)}</p><div class="evtools">
+ ${chips(t.styleLbl,["ALL","GR","FS","WW"].map(s=>[s,t.style[s]]),e.style,"evstyle")}
+ ${chips(c.catLbl,[["ALL",c.all],["sw",t.catS.sw],["so",t.catS.so],["up",t.catS.up+" ("+(L==="hu"?"mind":"all")+")"],["u23","U23"],["u20","U20"],["u18","U18"],["u17","U17"],["u16","U16"],["u15","U15"],["old",L==="hu"?"Junior/Espoir/Cadet, korhatár nélkül":"Junior/Espoir/Cadet, no age limit"],["vet",t.catS.vet]],e.cat,"evcat")}
+ ${chips(c.lvlLbl,[["ALL",c.all],["1",t.lvl[1]],["2",t.lvl[2]],["3",t.lvl[3]],["4",t.lvl[4]]],e.lvl,"evlvl")}
+ ${yrCtl(e)}
+ <label class="sr" for="evq">${esc(c.q)}</label><input id="evq" class="evq" type="search" placeholder="${esc(c.q)}" value="${esc(e.q)}"></div>
+ <div id="evgrid">${evGridHTML(e)}</div></div></section>`};
+V.rankings=e=>cardsView(e,T().rkTitle,T().rkLead+" "+T().never,ALLCARDS);
+V.bouts=e=>{const t=T(),c=D.stats.cov;
+ const bars=Object.entries(c.byLevel).map(([l,v])=>`<div class="bar"><span>${esc(t.lvl[l])}</span><span class="t"><i style="width:${v.withBouts/v.events*100}%"></i></span><b>${v.withBouts}/${v.events}</b></div>`).join("");
+ return `<section class="band" style="background:var(--bg2)"><div class="wrap"><h1 class="h2">${esc(t.boutsTitle)}</h1><p class="lead">${esc(t.boutsLead)}</p>
+ <h3 style="font-size:22px;margin:10px 0">${esc(t.cov)}: ${Math.round(c.eventShare*100)}% · ${c.eventsWithBouts}/${c.events} ${esc(t.covEv)}</h3><div class="bars">${bars}</div></div></section>`+cardsView(e,"","",["unbeatenStreak","winRatio","elo","finalsKing","mostWins"])};
+V.cross=e=>{const t=T();let xs=D.cross.filter(x=>e.type==="up"?(x.cats.includes("up")&&x.cats.includes("senior")):x.cats.includes("vet"));if(e.style!=="ALL")xs=xs.filter(x=>x.st.includes(e.style));
+ const y0=1990,y1=2026,pc=y=>(y-y0)/(y1-y0)*100;
+ const rows=xs.map(x=>{const a=A[x.p];const pins=[["up",x.fu,"#1f9d8f","U"],["sw",x.fs,"#d6283c","F"],["vet",x.fv,"#6b7280","V"]].filter(p=>p[1]);
+  const seg=pins.length>1?`<span class="seg" style="left:${pc(pins[0][1])}%;width:${pc(pins[pins.length-1][1])-pc(pins[0][1])}%;background:linear-gradient(90deg,${pins.map(p=>p[2]).join(",")})"></span>`:"";
+  const pill=(c,v,col)=>v?`<button class="pill" style="background:${col}" data-med="${x.p}" data-cat="${c}" data-style="${e.style==="ALL"?"":e.style}">${esc(t.catS[c])} ${nf(v)} ${t.h}</button>`:"";
+  return `<div class="xrow"><div>${plink(x.p,natTag(a.c[0]))}<span class="note" style="display:block">${x.fu&&x.fs&&x.fs>x.fu?`${x.fs-x.fu} ${esc(t.gap)}`:""}</span></div>
+  <div class="track" role="img" aria-label="${pins.map(p=>t.catS[p[0]]+" "+p[1]).join(", ")}">${seg}${pins.map(p=>`<span class="pin" style="left:${pc(p[1])}%;background:${p[2]}" title="${esc(t.catS[p[0]])} ${esc(t.firstMedal)}: ${p[1]}">${p[3]}</span>`).join("")}</div>
+  <div class="pills">${pill("up",x.up,"#1f9d8f")}${pill("sw",x.sp,"#d6283c")}${pill("vet",x.vp,"#6b7280")}</div></div>`}).join("");
+ return `<section class="band"><div class="wrap"><h1 class="h2">${esc(t.crossTitle)}</h1><p class="lead">${esc(t.crossLead)}</p>
+ <div style="display:grid;gap:10px">${chips(t.styleLbl,["ALL","FS","GR","WW"].map(s=>[s,t.style[s]]),e.style,"xstyle")}${chips("",[["up",t.crossType.up],["vet",t.crossType.vet]],e.type,"xtype")}</div>
+ <div class="weights" style="max-width:900px"><b>${esc(t.weighted)}:</b> ${esc(t.catS.up)}: ${WEIGHT_TEXT[L].up}<br>${esc(t.catS.sw)}: ${WEIGHT_TEXT[L].sw}<br>${esc(t.catS.vet)}: ${WEIGHT_TEXT[L].vet}</div>
+ <div class="legend"><span><span class="kat k-up">U</span> ${esc(t.catS.up)} ${esc(t.firstMedal)}</span><span><span class="kat k-sw">F</span> ${esc(t.catS.sw)} ${esc(t.firstMedal)}</span><span><span class="kat k-vet">V</span> ${esc(t.catS.vet)} ${esc(t.firstMedal)}</span></div>
+ <div class="axis"><span>1990</span><span>2000</span><span>2010</span><span>2020</span><span>2026</span></div>${rows}</div></section>`};
+const RMERGED=new Set();function athR(pid){if(RMERGED.has(pid))return true;const ys=(D.ry||{})[pid]||[];const miss=ys.filter(y=>!RES[y]);if(miss.length){miss.forEach(loadYear);return false}
+ if(!PB.has(pid))PB.set(pid,[]);const L=PB.get(pid),have=new Set(L.map(r=>r[1]+"|"+r[2]));
+ for(const y of ys)for(const k in RES[y]){const i=k.indexOf("|"),eid=+k.slice(0,i),w=k.slice(i+1);if(have.has(eid+"|"+w))continue;for(const r of RES[y][k].r)if(r[1]===pid){L.push([pid,eid,w,r[0],r[2]]);have.add(eid+"|"+w);break}}
+ RMERGED.add(pid);return true}
+function allTime(pid,rs){const t=T(),hu=L==="hu",RK=(D.rk||{})[pid]||[],seen=new Map();
+ for(const r of rs){if(!(r[3]>=1&&r[3]<=3))continue;const ev=D.ev[r[1]];if(!ev)continue;const li=KL[catOf(ev)];if(!li)continue;const k=ev[2]+"|"+li;if(!seen.has(k))seen.set(k,[ev[2],li])}
+ const nat0=(A[pid]&&A[pid].c[0])||"";const rows=[...seen.values()].sort((a,b)=>["senior_world","senior_other","youth","veteran"].indexOf(a[1])-["senior_world","senior_other","youth","veteran"].indexOf(b[1]));
+ if(!rows.length)return "";const out=hu?"top 100-on kívül":"outside top 100";
+ const li=rows.map(([st,l])=>{const x=RK.find(q=>q[0]===st&&q[1]===l)||[st,l,0,0,nat0];const n=x[4]||nat0;
+  const cell=(v,nat)=>v?`<button class="lnk" data-atr="${st}|${l}|${nat||""}" style="font-weight:800">#${v}</button>`:`<span class="mute">${out}</span>`;
+  return `<li><span><b>${esc(t.style[st])}</b> · ${esc(t.list[l])}</span><span>${hu?"Nemzetközi":"International"}: ${cell(x[2],"")}</span><span>${esc(n)}: ${cell(x[3],n)}</span></li>`}).join("");
+ return `<div class="alltime"><h3 style="font-size:22px;margin:14px 0 6px">${hu?"All-time helyezés":"All-time rank"}</h3><ul>${li}</ul><p class="note" style="margin:4px 0 0">${hu?"Összesített pont szerint, a teljes időszakra, szűréstől függetlenül; fogásnemenként és listánként külön (a korosztályok nem keverednek). Top 100-ig számolva.":"By total points, all years, independent of filters; separately per style and list (age groups never mix). Counted to the top 100."}</p></div>`}
+function bestResult(pid,rs){const W=WrestlingRankings;
+ for(const c of ["sw","so","up","vet"]){const g={};
+  for(const r of rs){if(!(r[3]>=1&&r[3]<=3))continue;const e=D.ev[r[1]];if(!e||catOf(e)!==c||listOf(r[1])!==KL[c])continue;(g[e[2]]=g[e[2]]||[]).push({person_id:pid,name:A[pid]?A[pid].n:"",nation:r[4],event_id:r[1],event_name:e[0],year:+e[1].slice(0,4),date:e[1],style:e[2],age_group:e[3],level:e[4],continent:e[5],weight_label:r[2],rank:r[3],confirmed:1,vet_cat:null,_r:r})}
+  let top=null;
+  for(const st in g){const sc=W.scoreRows(g[st],null,{breakdown:true})[0];if(!sc)continue;
+   for(const it of sc.items){if(!top||it.points>top.points+1e-9||(Math.abs(it.points-top.points)<1e-9&&String(it.row.date)<String(top.row.date)))top=it}}
+  if(top)return top.row._r}
+ return rs.slice().sort((x,y)=>D.ev[x[1]][4]-D.ev[y[1]][4]||x[3]-y[3]||D.ev[x[1]][1].localeCompare(D.ev[y[1]][1]))[0]}
+V.athlete=e=>{if(!athR(e.id)&&!(PB.get(e.id)||[]).length)return `<section class="band"><div class="wrap"><h1 class="h2">${esc(nice(A[e.id]?A[e.id].n:"?"))}</h1><p class="note">${esc(T().loading)}</p></div></section>`;
+ const t=T(),a=A[e.id],rs=(PB.get(e.id)||[]).slice().sort((x,y)=>D.ev[x[1]][1].localeCompare(D.ev[y[1]][1]));
+ const yrs=rs.map(r=>+D.ev[r[1]][1].slice(0,4));const styles=[...new Set(rs.map(r=>D.ev[r[1]][2]))];
+ const best=bestResult(e.id,rs);
+ const cats=["sw","so","up","vet"].map(c=>{const m=[1,2,3].map(k=>rs.filter(r=>r[3]===k&&catOf(D.ev[r[1]])===c).length);if(!m[0]+m[1]+m[2]&&!(m[0]||m[1]||m[2]))return "";
+  return `<div class="cat"><span><b>${esc(t.cats[c])}</b><span class="note">${esc(t.clickMedal)}</span></span><span class="medals">${m.map((n,i)=>`<button class="md ${"gsb"[i]} ${n?"":"z"}" data-med="${e.id}" data-cat="${c}" data-m="${i+1}" aria-label="${n}">${n}</button>`).join("")}</span></div>`}).join("");
+ const ab=athB(e.id),bc=ab?ab.length:"…";
+ let body="";
+ if(e.tab==="ov")body=`<h3 style="font-size:24px;margin:18px 0 4px">${esc(t.arc)}</h3><p class="note">${esc(t.arcP)}</p>
+  <div class="legend">${["up","sw","so","vet"].map(c=>`<span><span class="kat k-${c}">${esc(t.catS[c])}</span></span>`).join("")}<span><span class="md g" style="min-width:14px;height:14px;padding:0"></span> 1.</span><span><span class="md s" style="min-width:14px;height:14px;padding:0"></span> 2.</span><span><span class="md b" style="min-width:14px;height:14px;padding:0"></span> 3.</span></div>
+  <svg class="arc" id="arc" role="img" aria-label="${esc(t.arc)}"></svg>`;
+ if(e.tab==="res"){const by={};rs.forEach(r=>{const y=D.ev[r[1]][1].slice(0,4);(by[y]=by[y]||[]).push(r)});
+  body=Object.keys(by).sort().reverse().map(y=>`<div class="yr"><b>${y}</b><div class="res">${by[y].map(r=>{const ev=D.ev[r[1]];return `<button data-div="${r[1]}|${esc(r[2])}"><span class="pl ${r[3]<=3?"p"+r[3]:""}">${r[3]}</span><span><b>${esc(evName(ev))}</b> <span class="kat k-${catOf(ev)}">${esc(ageLbl(ev))}</span><span class="sub mute small" style="display:block">${esc(t.style[ev[2]])} · ${esc(fmtW(r[2]))}</span></span></button>`}).join("")}</div></div>`).join("")}
+ if(e.tab==="bo")body=SHEETS.bouts({pid:e.id});
+ return `<section class="wrap"><div class="ahero">${hcard(e.id,e.id%4,`<div class="pts"><span>${esc(styles.map(s=>t.style[s]).join(" · "))}</span><span>${Math.min(...yrs)}–${Math.max(...yrs)}</span></div>`)}
+ <div><h1 class="h2" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">${esc(nice(a.n))}<button class="chip" style="font:600 14px var(--body);min-height:36px" data-ashot="${e.id}" title="${esc(t.shot)}" aria-label="${esc(t.shot)}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="vertical-align:-2px"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> ${L==="hu"?"Kép":"Image"}</button></h1><p class="mute">${esc(a.c.join(" · "))} · ${esc(t.career)}: ${Math.min(...yrs)}–${Math.max(...yrs)}</p>
+ ${best?`<p><b>${esc(t.best)}:</b> <button class="lnk" data-div="${best[1]}|${esc(best[2])}">${best[3]}. ${esc(t.place)} · ${esc(evLabel(best[1]))} · ${esc(fmtW(best[2]))}</button> <span class="note">${L==="hu"?"(a legmagasabb pontértékű eredmény, felnőtt világverseny elsőbbséggel; holtversenyben a korábbi)":"(highest-scoring result, senior world events first; ties go to the earlier one)"}</span></p>`:""}
+ ${allTime(e.id,rs)}
+ <h3 style="font-size:22px;margin:14px 0 8px">${esc(t.medalsBy)}</h3><div class="cats">${cats}</div>
+ <div class="weights"><b>${esc(t.noWeight)}</b> · ${L==="hu"?"az érmek listánként külön, nem összeadva":"medals per list, never added together"}</div></div></div>
+ <div class="tabs" role="tablist">${[["ov",t.ov],["res",t.results+" ("+rs.length+")"],["bo",t.matches+" ("+bc+")"]].map(([k,l])=>`<button role="tab" aria-selected="${e.tab===k}" data-tab="${k}">${esc(l)}</button>`).join("")}</div>
+ <div style="padding:6px 0 30px">${body}</div></section>`};
+V.sources=e=>{const t=T(),hu=L==="hu",tab=e&&e.tab==="ph"?"ph":"src";
+ const tabs=`<div class="wrap"><div class="tabs" role="tablist" style="margin-bottom:6px">${[["src",hu?"Adatforrások":"Data sources"],["ph",hu?"Fotóforrások":"Photo credits"]].map(([k,l])=>`<button role="tab" aria-selected="${tab===k}" data-tab="${k}">${esc(l)}</button>`).join("")}</div></div>`;
+ if(tab==="ph")return `<section class="band">${tabs}${photoCredits()}</section>`;
+ const S=[
+ ["UWW whatsmat","https://whatsmat.uww.org","ok",hu?"Hivatalos, megerősített":"Official, confirmed",hu?"Helyezések 1896–2026: olimpia, VB, kontinensbajnokság, utánpótlás, veterán, tornák.":"Placements 1896–2026: Olympics, Worlds, continentals, youth, veterans, tournaments."],
+ ["UWW eredménylisták és versenykönyvek (PDF)","https://uww.org","ok",hu?"Hivatalos, megerősített":"Official, confirmed",hu?"Mérkőzések kb. 2014-től: forduló, pontszám, győzelem módja.":"Bouts from about 2014: round, score, type of victory."],
+ ["Olympedia","https://www.olympedia.org","plan",hu?"Tervezett, még nem használt":"Planned, not used yet",hu?"Régi olimpiák, születési évek, névváltozatok.":"Older Olympics, birth years, name variants."],
+ ["Wikipedia","https://en.wikipedia.org","plan",hu?"Kiegészítő, nem megerősített":"Supplementary, unconfirmed",hu?"Hiányzó éremlisták és régi olimpiai mérkőzések (1912–1996), mindig jelölve.":"Missing medal lists and early Olympic bouts (1912–1996), always flagged."]];
+ return `<section class="band">${tabs}<div class="wrap"><h1 class="h2">${esc(t.srcTitle)}</h1><p class="lead">${esc(t.srcLead)}</p>
+ <div class="src">${S.map(s=>`<div><h3 style="font-size:24px">${esc(s[0])}</h3><p><span class="badge ${s[2]}">${esc(s[3])}</span></p><p class="small">${esc(s[4])}</p><a href="${s[1]}" class="small">${esc(s[1])}</a></div>`).join("")}</div>
+ <h3 style="font-size:24px;margin:26px 0 8px">${hu?"Frissítés":"Updates"}</h3><p class="lead">${hu?"Hetente automatikusan: új eredmények bekerülnek, meglévő adatot csak UWW-forrás írhat felül, minden változás naplózva.":"Weekly and automatic: new results are added, existing data can only be overwritten from UWW, every change is logged."}</p>
+ <h3 style="font-size:24px;margin:18px 0 8px">${esc(t.cov)}</h3><p class="lead">${D.stats.cov.eventsWithBouts}/${D.stats.cov.events} ${esc(t.covEv)}.</p></div></section>`};
+function photoCredits(){const c=T().ct,hu=L==="hu";return `<div class="wrap prose"><h1 class="h2">${hu?"Fotóforrások":"Photo credits"}</h1>
+ <p class="lead">${hu?`A versenyzői adatlapokon látható ${PHOTOS.length} fotó forrása és felhasználási feltételei. Akiről nincs megfelelő minőségű fotó, annál rajzolt ábra szerepel.`:`Sources and terms of use of the ${PHOTOS.length} photos shown on athlete pages. Where no photo of sufficient quality exists, a drawing is shown.`}</p>
+ <div class="weights" style="margin-bottom:16px">${esc(c.phRemove)} <a href="#contact">${hu?"Kapcsolat →":"Contact →"}</a></div>
+ <table class="ptab phcred"><thead><tr><th>${hu?"Versenyző":"Athlete"}</th><th>${hu?"Fotós":"Photographer"}</th><th>${hu?"Licenc":"Licence"}</th><th>${hu?"Forrás":"Source"}</th></tr></thead><tbody>
+ ${[...PHOTOS].sort((a,b)=>nice(a.name).localeCompare(nice(b.name),L)).map(ph=>{const id=[...PHM].find(([k,v])=>v===ph);const nm=id?`<a href="#athlete-${id[0]}" data-go="athlete" data-id="${id[0]}">${esc(nice(ph.name))}</a>`:esc(nice(ph.name));
+  const lic=ph.free&&ph.licUrl?`<a href="${esc(ph.licUrl)}" target="_blank" rel="noopener">${esc(ph.license)}</a>`:esc(ph.free?ph.license:(hu?"Jogvédett":"All rights reserved"));
+  return `<tr><td>${nm} <span class="mute">${esc(ph.nat)}</span>${ph.note?`<br><span class="mute">${esc(ph.note)}${ph.year?", "+esc(ph.year):""}</span>`:""}</td><td>${esc(ph.author)}</td><td>${lic}${ph.free?`<br><span class="mute">${hu?"kivágva":"cropped"}</span>`:""}</td><td>${ph.src?`<a href="${esc(ph.src)}" target="_blank" rel="noopener">${esc(ph.srcName||ph.src)}</a>`:esc(ph.srcName||"")}</td></tr>`}).join("")}
+ </tbody></table></div></section>`}
+V.contact=e=>{const c=T().ct,hu=L==="hu";
+ return `<section class="band"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;align-items:start">
+ <div><h1 class="h2">${esc(c.t)}</h1><p class="lead">${esc(c.lead)}</p><div class="weights" style="margin-bottom:12px"><b>${L==="hu"?"Adatok":"Data"}:</b> ${esc(c.data)}</div><div class="weights"><b>${L==="hu"?"Spamszűrés":"Spam filter"}:</b> ${esc(c.how)}</div>
+ <div class="weights" style="margin-top:12px"><b>${L==="hu"?"Fotók":"Photos"}:</b> ${esc(c.phRemove)}</div>
+ <div class="weights" style="margin-top:12px"><b>${L==="hu"?"Az oldal készítője":"Created by"}:</b> ${L==="hu"?"Cseperkáló Péter":"Péter Cseperkáló"}<br><span class="mute">${L==="hu"?"Nem kereskedelmi, rajongói statisztikai oldal. Kapcsolat csak az űrlapon keresztül.":"A non-commercial fan statistics site. Contact via the form only."}</span></div></div>
+ <form id="cf" class="cform" novalidate>
+  <label for="cf-name">${esc(c.name)}</label><input id="cf-name" name="name" autocomplete="name" required>
+  <label for="cf-email">${esc(c.email)}</label><input id="cf-email" name="email" type="email" autocomplete="email" required>
+  <label for="cf-subj">${esc(c.subj)}</label><select id="cf-subj" name="subj">${c.subjs.map((x,i)=>`<option value="${i}">${esc(x)}</option>`).join("")}</select>
+  <label for="cf-msg">${esc(c.msg)}</label><textarea id="cf-msg" name="msg" rows="6" required></textarea>
+  <div class="hp" aria-hidden="true"><label for="cf-web">Website</label><input id="cf-web" name="website" tabindex="-1" autocomplete="off"></div>
+  <label class="ck"><input id="cf-ok" type="checkbox" required> <span>${esc(c.consent)}</span></label>
+  <div id="cf-ts"></div><button class="btn" type="submit">${esc(c.send)}</button><p id="cf-st" role="status" class="note"></p>
+ </form></div></section>`};
+V.guide=()=>{const t=T(),hu=L==="hu";
+ return `<section class="band"><div class="wrap prose"><h1 class="h2">${esc(t.guideTitle)}</h1>
+ <h3>${hu?"Navigálás és visszalépés":"Navigating and going back"}</h3>
+ <ul><li>${hu?"Minden név, érem és szám kattintható. A részletek jobbról egy rétegben nyílnak, az eredeti nézet alatta marad.":"Every name, medal and number is clickable. Details open in a layer from the right; the original view stays underneath."}</li>
+ <li>${hu?"A fejléc alatti útvonalon (morzsamenü) bármelyik korábbi lépésre visszaugorhatsz; a szűrők és a görgetési hely megmarad.":"The trail under the header lets you jump back to any earlier step; filters and scroll position are kept."}</li>
+ <li>${hu?"A böngésző Vissza gombja és az Esc is egy réteget lép vissza.":"The browser Back button and Esc also go back one layer."}</li></ul>
+ <h3>${hu?"Négy külön rangsor":"Four separate rankings"}</h3><p>${esc(t.never)}</p>
+ <table class="ptab"><thead><tr><th>${hu?"Verseny":"Event"}</th><th>1.</th><th>2.</th><th>3.</th></tr></thead><tbody>
+ <tr><td>${hu?"Olimpia":"Olympic Games"}</td><td>10</td><td>6</td><td>4</td></tr><tr><td>${hu?"Világbajnokság":"World Championships"}</td><td>7</td><td>4</td><td>2,5</td></tr>
+ <tr><td>${hu?"Kontinensbajnokság × erősség":"Continental × strength"}</td><td>3</td><td>2</td><td>1</td></tr>
+ <tr><td>${hu?"Kontinentális játékok × erősség (egyéb lista)":"Continental games × strength (other list)"}</td><td>3</td><td>2</td><td>1</td></tr>
+ <tr><td>Ranking Series (${hu?"egyéb lista":"other list"})</td><td>2</td><td>1,5</td><td>1</td></tr></tbody></table>
+ <div class="weights"><b>${esc(t.weighted)}:</b> ${hu?"Ahol szorzó vagy szubjektív súly van (kontinens-erősség, csökkenő érték az 5. kontinenséremtől, Elo K-tényező), a kártya elején mindig kiírjuk. A darabszámon alapuló kártyákon ezt is jelöljük.":"Wherever a multiplier or subjective weight applies (continent strength, half value from the 5th continental medal, Elo K-factor), the card shows it up front. Count-based cards say so too."}</div>
+ <h3>${hu?"Egyedi pontozás":"Custom scoring"}</h3><p>${hu?"A haladó panelen saját súlyokat adhatsz meg. Az így készült rangsor mindenhol, linkben és exportban is, jól láthatóan „Egyedi pontozás” jelölést kap.":"In the advanced panel you can set your own weights. Such a ranking carries a clear “Custom scoring” label everywhere, in links and exports too."} <span class="tag" style="background:var(--acc);color:#fff;border-radius:999px;padding:3px 10px;font:700 12px Inter">${esc(t.custom)}</span></p>
+ </div></section>`};
+function renderView(e){const t=T();$("#view").innerHTML=V[e.v](e);if(e.v==="contact"&&$("#cf"))formInit();document.title=(e.v==="athlete"?nice(A[e.id].n):t.nav[e.v])+" · Wrestat";if(e.v==="athlete"&&e.tab==="ov")drawArc(e.id)}
+
+/* =============== contact form =============== */
+function formInit(){const f=$("#cf"),c=T().ct,t0=Date.now(),st=$("#cf-st");
+ f.addEventListener("submit",ev=>{ev.preventDefault();const em=$("#cf-email").value.trim(),m=$("#cf-msg").value.trim();
+  if($("#cf-web").value||Date.now()-t0<3000){st.textContent=c.spam;return}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){st.textContent=c.bad;$("#cf-email").focus();return}
+  if(m.length<10){st.textContent=c.short;$("#cf-msg").focus();return}
+  if(!$("#cf-ok").checked){$("#cf-ok").focus();return}
+  const W=window.WRESTAT||{};if(!W.live){st.textContent=c.ok;f.reset();return}
+  /* élő oldal (wrestat.com): Turnstile + /api/contact (Cloudflare Worker), a címzett csak a szerveren ismert */
+  const hu=L==="hu",tok=window.turnstile&&W.tsId!=null?turnstile.getResponse(W.tsId):"";
+  if(!tok){st.textContent=hu?"Várj a robotszűrő ellenőrzésére, majd küldd újra.":"Please wait for the bot check, then send again.";return}
+  const btn=f.querySelector("button[type=submit]");btn.disabled=true;st.textContent=hu?"Küldés…":"Sending…";
+  fetch("/api/contact",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({name:$("#cf-name").value.trim(),email:em,subject:$("#cf-subj").selectedOptions[0].textContent,message:m,website:$("#cf-web").value,elapsed:Date.now()-t0,token:tok,lang:L})})
+   .then(r=>r.json().catch(()=>({ok:false})))
+   .then(j=>{if(j.ok){st.textContent=c.ok.replace(/\s*\(.*\)\s*$/,"");f.reset()}else st.textContent=j.error==="spam"?c.spam:j.error==="rate"?(hu?"Túl sok üzenet rövid idő alatt, próbáld később.":"Too many messages, please try later."):(hu?"Az üzenet nem ment el, próbáld újra később.":"The message could not be sent, please try again later.")})
+   .catch(()=>{st.textContent=hu?"Az üzenet nem ment el, próbáld újra később.":"The message could not be sent, please try again later."})
+   .finally(()=>{btn.disabled=false;try{turnstile.reset(W.tsId)}catch(_){}})})
+ const W=window.WRESTAT||{};if(W.live&&W.turnstile){const go=()=>{W.tsId=turnstile.render("#cf-ts",{sitekey:W.turnstile,language:L==="hu"?"hu":"en"})};
+  if(window.turnstile)go();else if(!document.getElementById("ts-js")){const sc=document.createElement("script");sc.id="ts-js";sc.src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";sc.async=true;sc.onload=go;document.head.appendChild(sc)}else document.getElementById("ts-js").addEventListener("load",go)}}
+/* =============== career arc (SVG) =============== */
+let arcRO;
+function drawArc(pid){const svg=$("#arc");if(!svg)return;const t=T();const draw=()=>{const W=svg.clientWidth||700,Hh=250,lanes=["up","sw","so","vet"],pad=96;
+ const rs=PB.get(pid)||[];const ys=rs.map(r=>+D.ev[r[1]][1].slice(0,4));const y0=Math.min(...ys)-1,y1=Math.max(...ys)+1;const x=y=>pad+(y-y0)/(y1-y0)*(W-pad-14);const ly=c=>30+lanes.indexOf(c)*50;
+ let s=lanes.map(c=>`<line x1="${pad}" x2="${W-10}" y1="${ly(c)}" y2="${ly(c)}" stroke="var(--line)"/><text x="0" y="${ly(c)+4}">${esc(t.catS[c])}</text>`).join("");
+ const step=Math.max(1,Math.ceil((y1-y0)/(W/70)));for(let y=y0+1;y<y1;y+=step)s+=`<text x="${x(y)}" y="${Hh-6}" text-anchor="middle">${y}</text>`;
+ const col={1:"var(--g)",2:"var(--s)",3:"var(--b)"};const jit={};
+ for(const r of rs){const e=D.ev[r[1]],c=catOf(e),y=+e[1].slice(0,4);const k=c+y;jit[k]=(jit[k]||0)+1;const big=e[4]<=2;const rr=r[3]<=3?(big?10:6):3.5;
+  s+=`<circle class="dot" tabindex="0" data-div="${r[1]}|${esc(r[2])}" cx="${x(y)+((jit[k]-1)%3-1)*7}" cy="${ly(c)+(Math.floor((jit[k]-1)/3))*7-(jit[k]>3?7:0)}" r="${rr}" fill="${col[r[3]]||"var(--mute)"}" stroke="var(--bg)" stroke-width="1.5"><title>${esc(evLabel(r[1]))} · ${r[3]}.</title></circle>`}
+ svg.setAttribute("viewBox",`0 0 ${W} ${Hh}`);svg.innerHTML=s};
+ if(arcRO)arcRO.disconnect();arcRO=new ResizeObserver(draw);arcRO.observe(svg)}
+
+/* =============== events =============== */
+document.addEventListener("click",ev=>{const el=ev.target.closest("button,a,circle");if(!el)return;const d=el.dataset,t=T(),b=H[baseIdx(idx)];
+ if(d.crumb!=null){goTo(+d.crumb);return}
+ if(el.hasAttribute("data-close")){closeAll();return}
+ if(d.go==="athlete"){push({k:"v",v:"athlete",id:+d.id,tab:"ov"});$("#sugg").classList.remove("on");$("#q").value="";return}
+ if(d.rk){ev.preventDefault();push({k:"v",v:"rankings",style:d.rk,list:"senior_world",nat:d.nat||""});return}
+ if(el.tagName==="A"&&el.getAttribute("href")?.startsWith("#")){ev.preventDefault();const v=el.getAttribute("href").slice(1);push({k:"v",v:VIEWS.includes(v)?v:"home"});return}
+ if(d.div){const i=d.div.indexOf("|"),eid=d.div.slice(0,i),w=d.div.slice(i+1);const e=D.ev[eid];openSheet({t:"event",eid,w,title:`${e[1].slice(0,4)} ${e[0]}`,ctx:""});return}
+ if(d.sel!=null){H[idx].w=d.sel;renderSheets(H.slice(baseIdx(idx)+1,idx+1));const fr=document.querySelector(".sheet:last-child #fullres");if(fr)fr.scrollIntoView({behavior:rm.matches?"auto":"smooth"});return}
+ if(el.hasAttribute("data-yall")){upd(x=>{x.y0=x.y1=null;x.n=48});return}
+ if(d.yd){const dd=+d.yd,Y=D.stats.years;upd(x=>{const y0=x.y0??Y[0],y1=x.y1??Y[1];
+  if(x.y0==null){x.y0=dd;x.y1=dd+9}
+  else if(dd<=y1&&dd+9>=y0){const first=dd<=y0,last=dd+9>=y1;if(first&&last){x.y0=x.y1=null}else if(first){x.y0=dd+10}else if(last){x.y1=dd-1}else return}
+  else{x.y0=Math.min(y0,dd);x.y1=Math.max(y1,dd+9)}
+  if(x.y0!=null){x.y0=Math.max(x.y0,Y[0]);x.y1=Math.min(x.y1,Y[1]);if(x.y0>x.y1)x.y0=x.y1=null}x.n=48});return}
+ if(d.med){const p=+d.med,c=rctx();if(d.y0){c.y0=+d.y0;c.y1=+d.y1}if(d.nat!=null&&!el.classList.contains("chip"))c.nat=d.nat;const o={t:"medals",pid:p,...c,eng:b.v==="rankings"||!!el.closest(".natp")?1:0,cat:d.cat||"",style:d.style||"",m:d.m?+d.m:0,lvl:d.lvl?+d.lvl:0,title:`${nice(A[p].n)} · ${t.medalSheet}`};o.ctx=ctxTxt(o);openSheet(o);return}
+ if(d.sm!=null){H[idx].m=+d.sm;renderSheets(H.slice(baseIdx(idx)+1,idx+1));return}
+ if(d.bouts){const p=+d.bouts,rc=rctx();let fr=d.from,to=d.to;if(!fr&&rc.y0!=null){fr=rc.y0+"-01-01";to=(rc.y1??9999)+"-12-31"}openSheet({t:"bouts",pid:p,style:d.style,cat:d.cat,from:fr,to:to,finals:!!d.finals,title:`${nice(A[p].n)} · ${d.title}`,ctx:[t.cats[d.cat],t.style[d.style],fr?fr.slice(0,d.from?10:4)+" – "+to.slice(0,d.from?10:4):""].filter(Boolean).join(" · ")});return}
+ if(d.pts){const p=+d.pts,o={t:"pts",pid:p,...rctx(),cat:d.cat||"",style:d.style||"",title:`${nice(A[p].n)} · ${t.ptsSheet}`};o.ctx=ctxTxt(o);openSheet(o);return}
+ if(d.nation){const o={t:"nation",n:d.nation,...rctx(),cat:d.cat||"",style:d.style||"",m:d.m?+d.m:0,title:`${t.nationSheet}: ${d.nation}`};o.ctx=ctxTxt(o);openSheet(o);return}
+ if(d.atr){const [st,l,n]=d.atr.split("|");push({k:"v",v:"rankings",style:st,list:l,nat:n||undefined,y0:null,y1:null});return}
+ if(d.full){const c=rctx();openSheet({t:"full",card:d.full,style:d.fst,list:d.fl,y0:c.y0,y1:c.y1,nat:c.nat,title:`${T().cards[d.full]} · ${T().fullList.replace(" ↗","")}`,ctx:[T().style[d.fst],T().list[d.fl],c.y0!=null?c.y0+"–"+(c.y1??""):"",c.nat||""].filter(Boolean).join(" · ")});return}
+ if(d.ashot){shotAthlete(+d.ashot);return}
+ if(el.hasAttribute("data-shot")){shotCard(el.closest(".rc"));return}
+ if(el.hasAttribute("data-flip")){el.closest(".rc").classList.toggle("flip");return}
+ if(d.hide){upd(x=>x.cards=x.cards.filter(c=>c!==d.hide));return}
+ if(d.cardT){upd(x=>x.cards=x.cards.includes(d.cardT)?x.cards.filter(c=>c!==d.cardT):[...x.cards,d.cardT]);return}
+ if(d.style&&el.classList.contains("chip")){upd(x=>{x.style=d.style;const av=Object.keys(D.lists).filter(k=>k.startsWith(d.style+":")&&Object.values(D.lists[k]).some(a=>a&&a.length>=(D.minCard||3))).map(k=>k.split(":")[1]);if(!av.includes(x.list))x.list="senior_world"});return}
+ if(d.list){upd(x=>x.list=d.list);return}
+ if(d.evt){const v=D.ev[d.evt];openSheet({t:"event",eid:d.evt,w:null,title:`${v[1].slice(0,4)} ${v[0]}`,ctx:""});return}
+ if(d.evstyle){upd(x=>{x.style=d.evstyle;x.n=48});return}
+ if(d.evcat){upd(x=>{x.cat=d.evcat;x.n=48});return}
+ if(d.evlvl){upd(x=>{x.lvl=d.evlvl;x.n=48});return}
+ if(el.hasAttribute("data-evmore")){const y=scrollY;b.n+=48;$("#evgrid").innerHTML=evGridHTML(b);scrollTo(0,y);return}
+ if(d.hnat!=null){upd(x=>x.nat=d.hnat);return}
+ if(d.rk){ev.preventDefault();push({k:"v",v:"rankings",style:d.rk,list:"senior_world",nat:d.nat||""});return}
+ if(el.hasAttribute("data-clrnat")){upd(x=>x.nat="");return}
+ if(d.xstyle){upd(x=>x.style=d.xstyle);return}
+ if(d.xtype){upd(x=>x.type=d.xtype);return}
+ if(d.tab){upd(x=>x.tab=d.tab);return}
+ if(d.d){setDir(d.d);return}
+ if(d.sk){setSil(d.sk);return}
+ if(d.l){L=d.l;document.documentElement.lang=L;document.querySelectorAll(".lang button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.l===L));chrome();rerender();return}
+});
+document.addEventListener("keydown",ev=>{if(ev.key==="Escape"&&idx>baseIdx(idx))goTo(idx-1);if(ev.key==="Enter"&&ev.target.matches("circle.dot"))ev.target.dispatchEvent(new MouseEvent("click",{bubbles:true}))});
+$("#veil").addEventListener("click",()=>goTo(baseIdx(idx)));
+// 3D tilt + gloss (arena)
+const rm=matchMedia("(prefers-reduced-motion: reduce)");
+document.addEventListener("pointermove",ev=>{if(rm.matches||document.documentElement.dataset.dir==="almanac")return;const c=ev.target.closest(".tilt,.hcard");if(!c)return;const tg=c.classList.contains("hcard")?c.querySelector(".body"):c;const r=tg.getBoundingClientRect();const px=(ev.clientX-r.left)/r.width,py=(ev.clientY-r.top)/r.height;
+ const k=c.classList.contains("hcard")?14:6;tg.style.setProperty("--ry",((px-.5)*k)+"deg");tg.style.setProperty("--rx",((.5-py)*k)+"deg");const g=tg.querySelector(".gloss");if(g){g.style.setProperty("--mx",px*100+"%");g.style.setProperty("--my",py*100+"%")}});
+document.addEventListener("pointerout",ev=>{const c=ev.target.closest(".tilt,.hcard");if(!c||c.contains(ev.relatedTarget))return;const tg=c.classList.contains("hcard")?c.querySelector(".body"):c;tg.style.setProperty("--rx","0deg");tg.style.setProperty("--ry","0deg")});
+// search
+const qi=$("#q"),sg=$("#sugg");let SI=[];
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/oe/g,"o").replace(/ue/g,"u");
+qi.addEventListener("input",()=>{const q=norm(qi.value.trim());if(q.length<2){sg.classList.remove("on");return}
+ const hits=SI.filter(x=>x[1].includes(q)).slice(0,8);sg.innerHTML=hits.map(([p])=>`<button data-go="athlete" data-id="${p}"><span>${esc(nice(A[p].n))}</span><span class="nat">${esc(A[p].c[0])}</span></button>`).join("")||`<button disabled>–</button>`;sg.classList.add("on")});
+document.addEventListener("input",ev=>{if(ev.target.id==="evq"){const b=H[baseIdx(idx)];b.q=ev.target.value;b.n=48;clearTimeout(window._evt);window._evt=setTimeout(()=>{$("#evgrid").innerHTML=evGridHTML(b)},180)}});
+document.addEventListener("change",ev=>{const id=ev.target.id;if(id==="natsel")upd(x=>x.nat=ev.target.value);if(id==="yf"||id==="yt")setTimeout(()=>{const f=document.activeElement&&document.activeElement.id;if(f==="yf"||f==="yt")return;applyYr()},0)});
+function applyYr(){const F=$("#yf"),Tt=$("#yt");if(!F||!Tt)return;const Y=D.stats.years;let a=+F.value||null,b=+Tt.value||null;const base=H[baseIdx(idx)];let n0=null,n1=null;if(a!=null||b!=null){a=Math.max(Y[0],a??Y[0]);b=Math.min(Y[1],b??Y[1]);if(a>b)[a,b]=[b,a];n0=a;n1=b}if(n0===base.y0&&n1===base.y1)return;upd(x=>{x.y0=n0;x.y1=n1;x.n=48})}
+document.addEventListener("focusout",ev=>{const id=ev.target.id;if(id!=="yf"&&id!=="yt")return;const r=ev.relatedTarget&&ev.relatedTarget.id;if(r==="yf"||r==="yt")return;setTimeout(applyYr,0)});
+document.addEventListener("keydown",ev=>{if(ev.key==="Enter"&&(ev.target.id==="yf"||ev.target.id==="yt"))applyYr()});
+qi.addEventListener("blur",()=>setTimeout(()=>sg.classList.remove("on"),200));
+function setDir(d){document.documentElement.dataset.dir=d;document.querySelectorAll("#dirs button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.d===d));try{localStorage.setItem("wdb-dir2",d)}catch(_){}rerender()}
+const ICON={home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',rankings:'<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9 17h6"/>',events:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3v3H8z"/>',cross:'<path d="M3 20h5v-5h5v-5h5V5M15 5h3"/><circle cx="20" cy="5" r="1.5"/>',bouts:'<circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/>',sources:'<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/>',guide:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.5M12 17h.01"/>',contact:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'};
+const ico=(k,sz)=>`<svg viewBox="0 0 24 24" width="${sz||22}" height="${sz||22}" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
+function chrome(){const t=T();$("#pLbl").textContent=t.p;$("#pNote").textContent=t.pn;$("#wn").textContent=t.wn;qi.placeholder=t.q;
+ $("#nav").innerHTML=`<div class="nmain">${NAV_MAIN.map(v=>`<a href="#${v}" data-v="${v}">${ico(v)}<span>${esc(t.nav[v])}</span></a>`).join("")}</div><div class="nsub">${NAV_SUB.map(v=>`<a href="#${v}" data-v="${v}">${ico(v,18)}<span>${esc(t.nav[v])}</span></a>`).join("")}</div>`;
+ $("#tabbar").innerHTML=NAV_MAIN.map(v=>`<a href="#${v}" data-v="${v}">${ico(v)}<span>${esc(t.nav[v])}</span></a>`).join("");$("#foot").textContent=t.foot}
+
+/* =============== boot =============== */
+(async()=>{try{const r=await fetch("data.json?v="+VER);const rd=r.body.getReader();let got=0,chunks=[];for(;;){const {done,value}=await rd.read();if(done)break;chunks.push(value);got+=value.length;$("#ld").textContent=`Adatok betöltése… ${(got/1e6).toFixed(1)} MB`}
+ D=JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()));}catch(err){$("#ld").textContent="Az adatok nem töltődtek be.";return}
+ A=D.ath;for(const k in A)A[k].c=A[k].c.filter(Boolean);for(const r of D.pl){if(!PB.has(r[0]))PB.set(r[0],[]);PB.get(r[0]).push(r)}
+ for(const r of D.mr){if(!PB.has(r[0]))PB.set(r[0],[]);PB.get(r[0]).push(r)}
+ try{PHOTOS=await (await fetch("img/ph/photos.json?v="+VER)).json()}catch(_){PHOTOS=[]}
+ for(const ph of PHOTOS){let id=A[ph.id]&&A[ph.id].n===ph.name?ph.id:null;if(id==null)for(const k in A)if(A[k].n===ph.name&&A[k].c.includes(ph.nat)){id=+k;break}if(id!=null)PHM.set(+id,ph)}
+ NATS=Object.keys(D.natTop).sort();PROFS=new Set(D.prof);for(const [p,rs] of PB)if(rs.some(r=>D.ev[r[1]]&&D.ev[r[1]][2]==="WW"))FEM.add(+p);
+ SI=Object.keys(A).map(p=>[+p,norm(nice(A[p].n)+" "+A[p].n)]);
+ try{const sd=localStorage.getItem("wdb-dir2");if(sd)setDir(sd)}catch(_){}
+ document.querySelectorAll("#sils button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.sk===SILK));
+ chrome();H=[fromHash()];idx=0;history.replaceState({idx:0},"","#"+hashOf(0));render();
+ addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h!==hashOf(idx)){const e=fromHash();push(e)}});
+})();
+}
+</script>
+</body>
+</html>

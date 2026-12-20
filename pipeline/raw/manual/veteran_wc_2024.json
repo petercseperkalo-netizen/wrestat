@@ -1,0 +1,2081 @@
+{
+"event": {
+"name": "Veteran World Championship",
+"date": "2024-10-08",
+"city": "Porec",
+"country": "CRO"
+},
+"source": "UWW final book (transcribed): https://cdn.uww.org/2024-10/final-book-veteran_world_porec_croatia_2024.pdf",
+"medals": [
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 62,
+"rank": 1,
+"nation": "USA",
+"name": "Tyler lee GRAFF"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 62,
+"rank": 2,
+"nation": "MGL",
+"name": "Davaakhuyag TUMUR"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 62,
+"rank": 3,
+"nation": "USA",
+"name": "Jonathan Ray SCHIEWE"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 62,
+"rank": 3,
+"nation": "AZE",
+"name": "Jalal SULEYMANOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 70,
+"rank": 1,
+"nation": "MDA",
+"name": "Dmitrii MALENCOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 70,
+"rank": 2,
+"nation": "USA",
+"name": "Matthew Justin COLLUM"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 70,
+"rank": 3,
+"nation": "AZE",
+"name": "Elchin HASANOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 70,
+"rank": 3,
+"nation": "KAZ",
+"name": "Timur SHANBAYEV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 78,
+"rank": 1,
+"nation": "AIN",
+"name": "Bulat Guro Darmaevitch DASHINIMAEV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 78,
+"rank": 2,
+"nation": "UKR",
+"name": "Ivan DOROCHENKO"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 78,
+"rank": 3,
+"nation": "LTU",
+"name": "Andrius REISCH"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 78,
+"rank": 3,
+"nation": "USA",
+"name": "Ted Timothy BRISTOL"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 88,
+"rank": 1,
+"nation": "AIN",
+"name": "Alan Taimurazovitch ZASSEEV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 88,
+"rank": 2,
+"nation": "LTU",
+"name": "Edgaras VOITECHOVSKIS"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 88,
+"rank": 3,
+"nation": "JPN",
+"name": "Yoshiaki NARABU"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 88,
+"rank": 3,
+"nation": "GEO",
+"name": "Temur GELITASHVILI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 100,
+"rank": 1,
+"nation": "KAZ",
+"name": "Rustam EKAZHEV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 100,
+"rank": 2,
+"nation": "EGY",
+"name": "Mostafa Mahmoud Ibrahim FRHAT"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 100,
+"rank": 3,
+"nation": "USA",
+"name": "Deandre Alexander NUNN"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 100,
+"rank": 3,
+"nation": "AIN",
+"name": "Vladimir ZHOLOBOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 130,
+"rank": 1,
+"nation": "USA",
+"name": "Garret Dale JOHNSON"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 130,
+"rank": 2,
+"nation": "KAZ",
+"name": "Gani IZBAGAMBETOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 130,
+"rank": 3,
+"nation": "IRI",
+"name": "Maysam Manoochehr LASHKARI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "A",
+"weight": 130,
+"rank": 3,
+"nation": "USA",
+"name": "Mingo Marcus GRANT JR"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 62,
+"rank": 1,
+"nation": "USA",
+"name": "Benjamin Jay VOM BAUR"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 62,
+"rank": 2,
+"nation": "USA",
+"name": "Benjamin Joseph KJAR"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 62,
+"rank": 3,
+"nation": "AIN",
+"name": "Tumen VASILEV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 62,
+"rank": 3,
+"nation": "MDA",
+"name": "Leon PENTELEI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 70,
+"rank": 1,
+"nation": "JPN",
+"name": "Masanori SAKAMOTO"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 70,
+"rank": 2,
+"nation": "EGY",
+"name": "Hassan Ibrahim Madany IBRAHIM"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 70,
+"rank": 3,
+"nation": "AIN",
+"name": "Chingis UKHINOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 70,
+"rank": 3,
+"nation": "USA",
+"name": "Grant Shoyei HUTAFF NAKAMURA"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 78,
+"rank": 1,
+"nation": "RSA",
+"name": "Richard Brian ADDINALL"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 78,
+"rank": 2,
+"nation": "MDA",
+"name": "Alexandru BURCA"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 78,
+"rank": 3,
+"nation": "IRI",
+"name": "Seyedabdolreza Hossein RAZAVI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 78,
+"rank": 3,
+"nation": "ROU",
+"name": "Csaba FAZAKAS"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 88,
+"rank": 1,
+"nation": "USA",
+"name": "Gerald Dwayne HARRIS II"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 88,
+"rank": 2,
+"nation": "USA",
+"name": "Joseph Clay FORSMAN"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 88,
+"rank": 3,
+"nation": "HUN",
+"name": "Gabor HATOS"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 88,
+"rank": 3,
+"nation": "TUR",
+"name": "Rustem KALE"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 100,
+"rank": 1,
+"nation": "IRI",
+"name": "Shahab Tayeb MOEINIFAR"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 100,
+"rank": 2,
+"nation": "MGL",
+"name": "Ulamsaikhan DAVAA"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 100,
+"rank": 3,
+"nation": "EGY",
+"name": "Ahmed Said Mohamadi AHMED"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 130,
+"rank": 1,
+"nation": "EGY",
+"name": "Saleh Moustafa Mohamed OMARA"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 130,
+"rank": 2,
+"nation": "AIN",
+"name": "Alexander SALAMOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 130,
+"rank": 3,
+"nation": "USA",
+"name": "Michael Stuart HARBISON"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "B",
+"weight": 130,
+"rank": 3,
+"nation": "ROU",
+"name": "Cosmin Horatiu PODAR PETHO"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 62,
+"rank": 1,
+"nation": "BUL",
+"name": "Aleksandar Haralanov YORDANOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 62,
+"rank": 2,
+"nation": "AIN",
+"name": "Martun ARUTIUNIAN"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 62,
+"rank": 3,
+"nation": "JPN",
+"name": "Seiji YOSHIDA"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 62,
+"rank": 3,
+"nation": "SWE",
+"name": "Amir YEKPOURFARD"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 70,
+"rank": 1,
+"nation": "GER",
+"name": "Seyed Hashem SHAZADEH SAFAWI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 70,
+"rank": 2,
+"nation": "KAZ",
+"name": "Kanat SHONIRAKOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 70,
+"rank": 3,
+"nation": "ISR",
+"name": "Pavel SINIAVSKI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 70,
+"rank": 3,
+"nation": "AIN",
+"name": "Mukhtar ASKHABALIEV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 78,
+"rank": 1,
+"nation": "USA",
+"name": "Rudolph John JAMES"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 78,
+"rank": 2,
+"nation": "USA",
+"name": "Shad Munro OLVERA"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 78,
+"rank": 3,
+"nation": "FRA",
+"name": "Anis GHARBI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 78,
+"rank": 3,
+"nation": "IRI",
+"name": "Goodarz Ali RADMEHR"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 88,
+"rank": 1,
+"nation": "KAZ",
+"name": "Yessentay KHAPAR"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 88,
+"rank": 2,
+"nation": "ROU",
+"name": "Ion Ciprian DASCALESCU"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 88,
+"rank": 3,
+"nation": "SWE",
+"name": "Bengt Magnus STRANDNER"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 88,
+"rank": 3,
+"nation": "KAZ",
+"name": "Galizhan KATAYEV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 100,
+"rank": 1,
+"nation": "IRI",
+"name": "Ebrahim Mahdi TAVAKKOLI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 100,
+"rank": 2,
+"nation": "NED",
+"name": "Alireza FARAZMAND"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 100,
+"rank": 3,
+"nation": "POL",
+"name": "Jaroslaw Stanislaw CZERCZAK"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 100,
+"rank": 3,
+"nation": "FIN",
+"name": "Ali DARAKHSHANIFARA"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 100,
+"rank": 3,
+"nation": "POL",
+"name": "Krzysztof Mieczyslaw CZERCZAK"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 130,
+"rank": 1,
+"nation": "MGL",
+"name": "Altankhuyag ALTANGEREL"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 130,
+"rank": 2,
+"nation": "GRE",
+"name": "Apostolos STAMOS"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "C",
+"weight": 130,
+"rank": 3,
+"nation": "AZE",
+"name": "Jalal ABDULOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 62,
+"rank": 1,
+"nation": "KAZ",
+"name": "Samat AITKULOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 62,
+"rank": 2,
+"nation": "AIN",
+"name": "Semen SORKOMOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 62,
+"rank": 3,
+"nation": "JPN",
+"name": "Nobuyuki KATO"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 70,
+"rank": 1,
+"nation": "MGL",
+"name": "Baatar NYAMJAV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 70,
+"rank": 2,
+"nation": "IRI",
+"name": "Masoud Ali ABBASALIPOUR"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 70,
+"rank": 3,
+"nation": "GER",
+"name": "Stefan BITTMANN"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 70,
+"rank": 3,
+"nation": "ITA",
+"name": "Antonino CALANDRA"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 78,
+"rank": 1,
+"nation": "IRI",
+"name": "Hassan Ali Akbar JAFARIYAN"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 78,
+"rank": 2,
+"nation": "AIN",
+"name": "Sergei SHANIAVSKII"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 78,
+"rank": 3,
+"nation": "USA",
+"name": "Jon Walter BANKO"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 78,
+"rank": 3,
+"nation": "USA",
+"name": "Thomas Edwin DONAHUE"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 88,
+"rank": 1,
+"nation": "USA",
+"name": "Patrick Michael FLYNN"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 88,
+"rank": 2,
+"nation": "GER",
+"name": "Eduard HANZELMANN"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 88,
+"rank": 3,
+"nation": "FRA",
+"name": "Ibrahim ZENGIN"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 88,
+"rank": 3,
+"nation": "KAZ",
+"name": "Daulet OTARBAYEV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 100,
+"rank": 1,
+"nation": "AIN",
+"name": "Aleksandr RUMIN"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 100,
+"rank": 2,
+"nation": "KGZ",
+"name": "Chynarbek IZABEKOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 100,
+"rank": 3,
+"nation": "USA",
+"name": "Alvin Leroy RIGGS"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 100,
+"rank": 3,
+"nation": "LAT",
+"name": "Igors SAMUSONOKSS"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 130,
+"rank": 1,
+"nation": "GEO",
+"name": "Eldar KURTANIDZE"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 130,
+"rank": 2,
+"nation": "JOR",
+"name": "Saleh Mohammad AL ZRIQAT"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 130,
+"rank": 3,
+"nation": "MGL",
+"name": "Bayanmunkh SHURA"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "D",
+"weight": 130,
+"rank": 3,
+"nation": "IRI",
+"name": "Majid Morad NAGHDALIPOUR"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 62,
+"rank": 1,
+"nation": "BUL",
+"name": "Remzi Redzheb OSMAN"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 62,
+"rank": 2,
+"nation": "UKR",
+"name": "Arkadii ILIMETOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 62,
+"rank": 3,
+"nation": "JPN",
+"name": "Yoshiyuki MAYUZUMI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 62,
+"rank": 3,
+"nation": "AIN",
+"name": "Aleksandr GARMAEV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 70,
+"rank": 1,
+"nation": "USA",
+"name": "Stephen Bradford HORTON"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 70,
+"rank": 2,
+"nation": "IRI",
+"name": "Hamidreza Mahmoud RABIEI KENARI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 70,
+"rank": 3,
+"nation": "LAT",
+"name": "Jevgenijs BOIKO"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 70,
+"rank": 3,
+"nation": "MDA",
+"name": "Gheorghe BISTRITCHI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 78,
+"rank": 1,
+"nation": "IRI",
+"name": "Mohammadkazem Hassan NARIMANI KENARI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 78,
+"rank": 2,
+"nation": "ITA",
+"name": "Jonathan MOLFINO"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 78,
+"rank": 3,
+"nation": "KAZ",
+"name": "Pakherdin TOKHTIYEV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 78,
+"rank": 3,
+"nation": "GER",
+"name": "Dirk STASTNY"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 88,
+"rank": 1,
+"nation": "USA",
+"name": "Kevin Robert PINE"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 88,
+"rank": 2,
+"nation": "ARM",
+"name": "Azat SHEROYAN"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 88,
+"rank": 3,
+"nation": "GER",
+"name": "Aleksandr Ernstovic GABRIEL"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 88,
+"rank": 3,
+"nation": "AIN",
+"name": "Evgeny LISITSA"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 100,
+"rank": 1,
+"nation": "RSA",
+"name": "Matthys Johannes DE BEER"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 100,
+"rank": 2,
+"nation": "IRI",
+"name": "Farzad Hossein HELALI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 100,
+"rank": 3,
+"nation": "IRI",
+"name": "Habiballah Roohollah KHAJEVAND SARIVI"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 130,
+"rank": 1,
+"nation": "USA",
+"name": "James Eric MITTLESTEAD"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 130,
+"rank": 2,
+"nation": "AIN",
+"name": "Abdurashid BAGAVDINOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 130,
+"rank": 3,
+"nation": "BUL",
+"name": "Marcho Dinev MARKOV"
+},
+{
+"year": 2024,
+"style": "Freestyle",
+"vet_cat": "E",
+"weight": 130,
+"rank": 3,
+"nation": "MGL",
+"name": "Ankhbayar TSENDEE"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 62,
+"rank": 1,
+"nation": "NOR",
+"name": "Thomas Andresen ROENNINGEN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 62,
+"rank": 2,
+"nation": "FRA",
+"name": "Michael VAN DE WALLE"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 62,
+"rank": 3,
+"nation": "BRA",
+"name": "Marat GARIPOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 70,
+"rank": 1,
+"nation": "ARM",
+"name": "Vahram KHACHATRYAN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 70,
+"rank": 2,
+"nation": "AIN",
+"name": "Ruslan ASSAKALOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 70,
+"rank": 3,
+"nation": "KAZ",
+"name": "Zholdybay TOKBAYEV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 78,
+"rank": 1,
+"nation": "ARM",
+"name": "Sasun GHAMBARYAN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 78,
+"rank": 2,
+"nation": "AIN",
+"name": "Petr MOTOVILOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 78,
+"rank": 3,
+"nation": "AIN",
+"name": "Vitali MURASHKA"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 78,
+"rank": 3,
+"nation": "NOR",
+"name": "Timann Foerland SCHAMBORN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 88,
+"rank": 1,
+"nation": "BUL",
+"name": "Plamen Lyubomirov PALEV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 88,
+"rank": 2,
+"nation": "TUR",
+"name": "Ugur ARI"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 88,
+"rank": 3,
+"nation": "SWE",
+"name": "Nils Marcus EUREN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 88,
+"rank": 3,
+"nation": "CZE",
+"name": "Ludek KONVICNY"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 100,
+"rank": 1,
+"nation": "AIN",
+"name": "Nikolai TRISHIN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 100,
+"rank": 2,
+"nation": "SWE",
+"name": "Walid SAID"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 100,
+"rank": 3,
+"nation": "AZE",
+"name": "Elgiz MAMMADOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 100,
+"rank": 3,
+"nation": "TUR",
+"name": "Oktay KAHRAMAN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 130,
+"rank": 1,
+"nation": "IRI",
+"name": "Maysam Manoochehr LASHKARI"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 130,
+"rank": 2,
+"nation": "IRI",
+"name": "Mahdi Ahmad NOORI"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 130,
+"rank": 3,
+"nation": "USA",
+"name": "Garret Dale JOHNSON"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "A",
+"weight": 130,
+"rank": 3,
+"nation": "TUR",
+"name": "Serhat SARICICEK"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 62,
+"rank": 1,
+"nation": "USA",
+"name": "Benjamin Jay VOM BAUR"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 62,
+"rank": 2,
+"nation": "SWE",
+"name": "Jarkko Ilari WESTER"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 62,
+"rank": 3,
+"nation": "USA",
+"name": "Benjamin Joseph KJAR"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 70,
+"rank": 1,
+"nation": "AIN",
+"name": "Gevorg TONOIAN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 70,
+"rank": 2,
+"nation": "SRB",
+"name": "Milan MARIC"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 70,
+"rank": 3,
+"nation": "EGY",
+"name": "Hassan Ibrahim Madany IBRAHIM"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 70,
+"rank": 3,
+"nation": "EST",
+"name": "Argo MITT"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 78,
+"rank": 1,
+"nation": "MDA",
+"name": "Dumitru POPOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 78,
+"rank": 2,
+"nation": "SWE",
+"name": "Aake Tobias KANTOLA"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 78,
+"rank": 3,
+"nation": "CRO",
+"name": "Robert RIBARIC"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 78,
+"rank": 3,
+"nation": "NOR",
+"name": "Ali RAHIMI"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 88,
+"rank": 1,
+"nation": "USA",
+"name": "Joseph Clay FORSMAN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 88,
+"rank": 2,
+"nation": "NOR",
+"name": "Mats Ravnanger ROLFSEN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 88,
+"rank": 3,
+"nation": "EGY",
+"name": "Karam Mohamed Gaber EBRAHIM"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 88,
+"rank": 3,
+"nation": "HUN",
+"name": "Attila BENKO"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 100,
+"rank": 1,
+"nation": "AIN",
+"name": "Vladimir GALKIN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 100,
+"rank": 2,
+"nation": "EGY",
+"name": "Ahmed Said Mohamadi AHMED"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 100,
+"rank": 3,
+"nation": "EGY",
+"name": "Hosam Farouk Mohamed Mohamed MADY"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 100,
+"rank": 3,
+"nation": "IRI",
+"name": "Shahab Tayeb MOEINIFAR"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 130,
+"rank": 1,
+"nation": "EGY",
+"name": "Saleh Moustafa Mohamed OMARA"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 130,
+"rank": 2,
+"nation": "CRO",
+"name": "Josip MATKOVIC"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 130,
+"rank": 3,
+"nation": "GEO",
+"name": "Davit TKESHELASHVILI"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "B",
+"weight": 130,
+"rank": 3,
+"nation": "IRI",
+"name": "Gholamreza Ali POURSALLAKH"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 62,
+"rank": 1,
+"nation": "KAZ",
+"name": "Zhanbolat ABITOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 62,
+"rank": 2,
+"nation": "GER",
+"name": "Christopher Johannes LANG"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 62,
+"rank": 3,
+"nation": "NOR",
+"name": "Robin CHRISTENSEN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 70,
+"rank": 1,
+"nation": "KGZ",
+"name": "Valentin MALIUTIN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 70,
+"rank": 2,
+"nation": "GER",
+"name": "Mario Heinz ANZENBERGER"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 70,
+"rank": 3,
+"nation": "HUN",
+"name": "Csaba SIPOS"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 78,
+"rank": 1,
+"nation": "SWE",
+"name": "Jimmy Fredrik SAMUELSSON"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 78,
+"rank": 2,
+"nation": "USA",
+"name": "Rudolph John JAMES"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 78,
+"rank": 3,
+"nation": "AIN",
+"name": "Andrei BORISOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 78,
+"rank": 3,
+"nation": "KAZ",
+"name": "Makhmud ORMAN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 88,
+"rank": 1,
+"nation": "KAZ",
+"name": "Yessentay KHAPAR"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 88,
+"rank": 2,
+"nation": "BUL",
+"name": "Yuliyan Dimitrov GEORGIEV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 88,
+"rank": 3,
+"nation": "TUR",
+"name": "Huseyin MEMI"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 88,
+"rank": 3,
+"nation": "GRE",
+"name": "Vasileios BATALAS"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 100,
+"rank": 1,
+"nation": "HUN",
+"name": "Peter CSEPERKALO"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 100,
+"rank": 2,
+"nation": "HUN",
+"name": "Zoltan GANGL"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 100,
+"rank": 3,
+"nation": "TUR",
+"name": "Mustafa LAGAP"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 130,
+"rank": 1,
+"nation": "MGL",
+"name": "Altankhuyag ALTANGEREL"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 130,
+"rank": 2,
+"nation": "POL",
+"name": "Rafal Wieslaw KOSZOWSKI"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "C",
+"weight": 130,
+"rank": 3,
+"nation": "MGL",
+"name": "Tsanlig Ulaanbaatar MUNKHBAYAR"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 62,
+"rank": 1,
+"nation": "KAZ",
+"name": "Nurzhan NURBEKOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 62,
+"rank": 2,
+"nation": "KAZ",
+"name": "Shalkar ZHANBOSSYN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 62,
+"rank": 3,
+"nation": "AIN",
+"name": "Ovik NAVASARDIAN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 62,
+"rank": 3,
+"nation": "NOR",
+"name": "Baard FORNEBO"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 70,
+"rank": 1,
+"nation": "BIH",
+"name": "Dragan MARKOVIC"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 70,
+"rank": 2,
+"nation": "KAZ",
+"name": "Nariman KAIRMANOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 70,
+"rank": 3,
+"nation": "TUR",
+"name": "Cebrail KARAKAS"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 70,
+"rank": 3,
+"nation": "GER",
+"name": "Ismet CETIN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 78,
+"rank": 1,
+"nation": "HUN",
+"name": "Ferenc PUKSA"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 78,
+"rank": 2,
+"nation": "SWE",
+"name": "Johan HEDBERG"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 78,
+"rank": 3,
+"nation": "TUR",
+"name": "Ercan AYYILDIZ"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 78,
+"rank": 3,
+"nation": "AIN",
+"name": "Sergei SHANIAVSKII"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 88,
+"rank": 1,
+"nation": "CZE",
+"name": "Tomas TOBOLA"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 88,
+"rank": 2,
+"nation": "FRA",
+"name": "Ibrahim ZENGIN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 88,
+"rank": 3,
+"nation": "POL",
+"name": "Jerzy SEKURA"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 88,
+"rank": 3,
+"nation": "HUN",
+"name": "Laszlo Zoltan ANGYAL"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 100,
+"rank": 1,
+"nation": "CZE",
+"name": "Marek SVEC"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 100,
+"rank": 2,
+"nation": "HUN",
+"name": "Laszlo KERTESZ"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 100,
+"rank": 3,
+"nation": "NOR",
+"name": "Tom Rune Angel LJOSAAK"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 100,
+"rank": 3,
+"nation": "USA",
+"name": "Todd Jeffrey MOSS"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 130,
+"rank": 1,
+"nation": "IRI",
+"name": "Bahaaldin Mohammad KARIMZADEH"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 130,
+"rank": 2,
+"nation": "CRO",
+"name": "Ivan MATEKOVIC"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 130,
+"rank": 3,
+"nation": "POL",
+"name": "Radoslaw HORA"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "D",
+"weight": 130,
+"rank": 3,
+"nation": "AIN",
+"name": "Aleksei NIKOLAEV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 62,
+"rank": 1,
+"nation": "FIN",
+"name": "Terho Petteri KETTUNEN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 62,
+"rank": 2,
+"nation": "KAZ",
+"name": "Zholaman DAURENBEKOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 62,
+"rank": 3,
+"nation": "GER",
+"name": "Winfried Thomas HOEFLICH"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 62,
+"rank": 3,
+"nation": "POL",
+"name": "Jacek Marian KUSMIEREK"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 70,
+"rank": 1,
+"nation": "ITA",
+"name": "Domenico PICCININI"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 70,
+"rank": 2,
+"nation": "USA",
+"name": "Stephen Bradford HORTON"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 70,
+"rank": 3,
+"nation": "SWE",
+"name": "Lars Krister JAKOBSSON"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 70,
+"rank": 3,
+"nation": "TUR",
+"name": "Ibrahim POLGA"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 78,
+"rank": 1,
+"nation": "ITA",
+"name": "Jonathan MOLFINO"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 78,
+"rank": 2,
+"nation": "TUR",
+"name": "Osman ONDER"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 78,
+"rank": 3,
+"nation": "KAZ",
+"name": "Kadyrzhan ZHANPEISOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 78,
+"rank": 3,
+"nation": "TUR",
+"name": "Fahri KUT"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 88,
+"rank": 1,
+"nation": "AIN",
+"name": "Igor DOKUCHAEV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 88,
+"rank": 2,
+"nation": "NOR",
+"name": "Martin Inge DALSBOTTEN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 88,
+"rank": 3,
+"nation": "USA",
+"name": "Kevin Robert PINE"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 88,
+"rank": 3,
+"nation": "BUL",
+"name": "Daniel Velikov KAPSAZOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 100,
+"rank": 1,
+"nation": "SRB",
+"name": "Zeljko JOVISIC"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 100,
+"rank": 2,
+"nation": "FRA",
+"name": "Mohammed EL HADDAD"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 100,
+"rank": 3,
+"nation": "HUN",
+"name": "Tamas FABIAN"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 100,
+"rank": 3,
+"nation": "TUR",
+"name": "Zeki BAYRAKTAR"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 130,
+"rank": 1,
+"nation": "AIN",
+"name": "Abdurashid BAGAVDINOV"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 130,
+"rank": 2,
+"nation": "IRI",
+"name": "Asghar Mostafa MARANI"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 130,
+"rank": 3,
+"nation": "HUN",
+"name": "Istvan Bela DEZSERECZKY"
+},
+{
+"year": 2024,
+"style": "Greco-Roman",
+"vet_cat": "E",
+"weight": 130,
+"rank": 3,
+"nation": "CRO",
+"name": "Nikola MATIC"
+}
+]
+}
