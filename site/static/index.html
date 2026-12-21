@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Birkózó adatbázis – design irányok</title>
+<title>Wrestat</title>
 <meta name="claude:search" content="Clickable prototype of an international wrestling results database in three switchable visual directions: a dark arena with tilting holographic athlete cards, a light sports almanac, and a playful wrestling-mat style. Visitors browse rankings with toggleable cards, athlete pages with career timelines, a cross-age careers tab, bout statistics, sources and a guide, and every medal or number drills down into stacked panels with a breadcrumb back to the previous view. Hungarian and English interface.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&family=DM+Serif+Display&family=IBM+Plex+Sans:wght@400;600&family=Rubik:wght@400;600;800;900&display=swap" rel="stylesheet">
@@ -405,12 +405,12 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color
 </div></div>
 <header class="top"><div class="wrap">
  <div class="hd">
-  <a class="brand" href="#home" aria-label="Kezdőlap">
+  <a class="brand" href="#home" aria-label="Kezdőlap" id="brandA">
    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="var(--acc)" stroke-width="4"/><circle cx="20" cy="20" r="10" fill="none" stroke="var(--acc2)" stroke-width="3"/><circle cx="20" cy="20" r="3.5" fill="var(--ink)"/></svg>
    <span>Wrestat<br><small id="wn">wrestat.com</small></span>
   </a>
   <div class="search">
-   <label for="q" class="mute small" style="position:absolute;left:-9999px">Keresés</label>
+   <label for="q" id="qLbl" class="mute small" style="position:absolute;left:-9999px">Keresés</label>
    <input id="q" type="search" autocomplete="off" placeholder="Versenyző keresése…">
    <div class="sugg" id="sugg"></div>
   </div>
@@ -435,7 +435,7 @@ const TX={
 hu:{p:"Design irány:",pn:"Kattintható minta valós UWW-adatból, 1896–2026",wn:"wrestat.com",q:"Versenyző keresése…",
 nav:{home:"Kezdőlap",rankings:"Rangsorok",events:"Versenyek",cross:"Korosztályok",bouts:"Mérkőzések",sources:"Források",guide:"Útmutató",contact:"Kapcsolat"},
 nat:{all:"Minden ország",hun:"Magyarország",other:"Más ország…",lbl:"Ország:",clear:"Szűrés törlése",none:"Ebben a fogásnemben nincs felnőtt világversenyes érem.",note:"Országra szűrve csak az összesített pontrangsor érhető el a mintában; a végleges oldalon minden kártya szűrhető lesz."},fullRk:"Teljes rangsor",yr:{lbl:"Időszak:",all:"Teljes",hint:"Évtizedre kattintva bővítheted az időszakot (a közbülső évtizedek is bekerülnek), a kijelölt széle újabb kattintással kivehető. Középről nem vehető ki évtized, mert az időszak nem lehet lyukas. Pontos éveket a mezőkben adhatsz meg.",inner:"Középső évtized: csak a tartomány széléről lehet kivenni",from:"Ettől",to:"Eddig"},boutNote:"",boutLoad:"Mérkőzésadatok betöltése a szűréshez…",podTitle:"Dobogósok",fullList:"Teljes eredménylista",loading:"Eredmények betöltése…",onlyMedals:"Ehhez a versenyzőhöz a mintában csak az érmes helyezések vannak betöltve.",legendsP2:"Fogásnemenként az örök rangsor első három helyezettje. Vidd az egeret a hátsó kártyákra, hogy előre kerüljenek.",ev:{t:"Versenyek",lead:"Olimpiák, világ- és kontinensbajnokságok, kontinentális játékok. Szűrj, és kattints egy versenyre a súlycsoportok eredményeiért.",lvlLbl:"Szint:",catLbl:"Korosztály:",decLbl:"Évtized:",q:"Verseny vagy város keresése…",more:"További versenyek",found:"verseny",weights:"súlycsoport",full:"Teljes verseny",withBouts:"mérkőzésadattal",all:"Mind"},
-ct:{t:"Kapcsolat",lead:"Hibát találtál, vagy hiányzik egy eredmény? Írj, minden üzenetet elolvasok.",data:"A rangsorok és statisztikák a nyilvánosan elérhető, feldolgozott verseny- és mérkőzésadatokból készülnek, ezért nem teljes körűek. Ha bárki megbízható adattal rendelkezik, amely kiegészíti az oldal bármely hiányosságát, örömmel feldolgozom: vedd fel velem a kapcsolatot az űrlapon.",name:"Neved",email:"E-mail-címed",subj:"Téma",subjs:["Általános kérdés","Adathiba vagy hiányzó eredmény","Adatot tudok küldeni","Fotó eltávolítása","Együttműködés"],phRemove:"Ha szerepelsz valamelyik fotón, és nem szeretnéd, hogy az oldalon látható legyen, jelezd az űrlapon, és természetesen leveszem.",msg:"Üzenet",consent:"Hozzájárulok, hogy az adataimat csak a válaszadáshoz használja fel az oldal készítője.",send:"Üzenet küldése",ok:"Köszönjük! (Ez minta: az üzenet nem ment el.)",spam:"Az üzenet nem ment át a spamszűrőn.",short:"Írj legalább 10 karaktert.",bad:"Adj meg érvényes e-mail-címet.",how:"Rejtett csapdamező, minimális kitöltési idő, Cloudflare Turnstile ellenőrzés és ismétlődő küldések korlátozása a végleges oldalon."},
+ct:{t:"Kapcsolat",lead:"Hibát találtál, vagy hiányzik egy eredmény? Írj, minden üzenetet elolvasok.",data:"A rangsorok és statisztikák a nyilvánosan elérhető, feldolgozott verseny- és mérkőzésadatokból készülnek, ezért nem teljes körűek. Ha bárki megbízható adattal rendelkezik, amely kiegészíti az oldal bármely hiányosságát, örömmel feldolgozom: vedd fel velem a kapcsolatot az űrlapon.",name:"Neved",email:"E-mail-címed",subj:"Téma",subjs:["Általános kérdés","Adathiba vagy hiányzó eredmény","Adatot tudok küldeni","Fotó eltávolítása","Együttműködés"],phRemove:"Ha szerepelsz valamelyik fotón, és nem szeretnéd, hogy az oldalon látható legyen, jelezd az űrlapon, és természetesen leveszem.",msg:"Üzenet",consent:"Hozzájárulok, hogy az adataimat csak a válaszadáshoz használja fel az oldal készítője.",send:"Üzenet küldése",ok:"Köszönjük! (Ez minta: az üzenet nem ment el.)",spam:"Az üzenet nem ment át a spamszűrőn.",short:"Írj legalább 10 karaktert.",bad:"Adj meg érvényes e-mail-címet.",how:"Rejtett csapdamező, minimális kitöltési idő, Cloudflare Turnstile ellenőrzés és az ismétlődő küldések korlátozása."},
 back:"Vissza",close:"Bezárás",flip:"Mit mér?",fullList:"Teljes lista ↗",shot:"Kép mentése / megosztása",shotDone:"A kép elkészült",shotSrc:"Forrás: UWW, Wikipédia",shotSlogan:"Az újkori birkózás statisztikái – 1896 óta",flipBack:"Vissza a listához",hide:"Kártya elrejtése",
 heroA:"Minden <em>fogás</em> a történelemben",heroB:"Harminchat év <em>birkózás</em>, egy helyen",heroAlt:"Ókori birkózómérkőzés kőarénában, tomboló tömeg előtt",heroC:"Az újkori birkózás statisztikái&nbsp;– <em>1896&nbsp;óta</em>",capt:"Ideiglenes rajz: ide kerül a végleges ókori aréna-illusztráció",
 heroP:"Olimpiák, világ- és kontinensbajnokságok, utánpótlás és veterán eredmények a kezdetektől máig. Keress versenyzőt, kattints bármelyik éremre, és nézd meg, honnan jött.",
@@ -470,12 +470,12 @@ nationSheet:"Ország",ptsSheet:"Pontok bontása",unavail:"Ebben a kombinációba
 streakSheet:"Sorozat mérkőzései",boutSheet:"Mérkőzések",
 srcTitle:"Források",srcLead:"Hivatalos forrás az UWW. Minden adat mellett jelöljük, megerősített-e, és honnan jött. Régi adatot csak UWW-forrás írhat felül.",
 guideTitle:"Útmutató",
-foot:"Minta az adatbázis exportjából: UWW whatsmat helyezések 1896–2026 és UWW eredménylisták mérkőzései, kiválasztott versenyzőkkel. A névírás normalizálása folyamatban.",
+foot:"Wrestat · az újkori birkózás statisztikái, 1896 óta. Forrás: UWW whatsmat helyezések és UWW eredménylisták, versenykönyvek; részletek a Források oldalon.",
 sample:"minta",h:"Pont",yrs:"év",bo:"mérk.",custom:"Egyedi pontozás"},
 en:{p:"Design direction:",pn:"Clickable sample from real UWW data, 1896–2026",wn:"wrestat.com",q:"Search athletes…",
 nav:{home:"Home",rankings:"Rankings",events:"Events",cross:"Age groups",bouts:"Bouts",sources:"Sources",guide:"Guide",contact:"Contact"},
 nat:{all:"All nations",hun:"Hungary",other:"Other nation…",lbl:"Nation:",clear:"Clear filter",none:"No senior world-level medal in this style.",note:"Filtered by nation, only the overall points ranking is available in the sample; on the final site every card will be filterable."},fullRk:"Full ranking",yr:{lbl:"Period:",all:"All",hint:"Click a decade to extend the period (decades in between are included); click a selected edge decade again to remove it. Middle decades cannot be removed, as the period cannot have gaps. Enter exact years in the fields.",inner:"Middle decade: only edge decades can be removed",from:"From",to:"To"},boutNote:"",boutLoad:"Loading bout data for this filter…",podTitle:"Podiums",fullList:"Full results",loading:"Loading results…",onlyMedals:"For this athlete only medal placements are loaded in the sample.",legendsP2:"The all-time top three in each style. Hover the cards at the back to bring them forward.",ev:{t:"Events",lead:"Olympics, World and continental championships, continental games. Filter, then click an event for its weight-class results.",lvlLbl:"Level:",catLbl:"Age group:",decLbl:"Decade:",q:"Search event or city…",more:"More events",found:"events",weights:"weight classes",full:"Whole event",withBouts:"with bouts",all:"All"},
-ct:{t:"Contact",lead:"Found an error, or is a result missing? Write, I read every message.",data:"Rankings and statistics are built from publicly available, processed competition and bout data, so they are not complete. If you have reliable data that fills any gap on the site, I will gladly process it: get in touch through the form.",name:"Your name",email:"Your email",subj:"Topic",subjs:["General question","Data error or missing result","I can send data","Photo removal","Cooperation"],phRemove:"If you appear in one of the photos and would prefer it not to be shown on this site, let me know using the form and I will of course remove it.",msg:"Message",consent:"I agree that the site's creator uses my details only to reply.",send:"Send message",ok:"Thank you! (This is a sample: the message was not sent.)",spam:"The message did not pass the spam filter.",short:"Write at least 10 characters.",bad:"Enter a valid email address.",how:"Hidden honeypot field, minimum fill-in time, Cloudflare Turnstile check and rate limiting on the final site."},
+ct:{t:"Contact",lead:"Found an error, or is a result missing? Write, I read every message.",data:"Rankings and statistics are built from publicly available, processed competition and bout data, so they are not complete. If you have reliable data that fills any gap on the site, I will gladly process it: get in touch through the form.",name:"Your name",email:"Your email",subj:"Topic",subjs:["General question","Data error or missing result","I can send data","Photo removal","Cooperation"],phRemove:"If you appear in one of the photos and would prefer it not to be shown on this site, let me know using the form and I will of course remove it.",msg:"Message",consent:"I agree that the site's creator uses my details only to reply.",send:"Send message",ok:"Thank you! (This is a sample: the message was not sent.)",spam:"The message did not pass the spam filter.",short:"Write at least 10 characters.",bad:"Enter a valid email address.",how:"Hidden honeypot field, minimum fill-in time, Cloudflare Turnstile check and rate limiting of repeated sends."},
 back:"Back",close:"Close",flip:"What is this?",fullList:"Full list ↗",shot:"Save / share as image",shotDone:"Image ready",shotSrc:"Source: UWW, Wikipedia",shotSlogan:"Modern wrestling statistics – since 1896",flipBack:"Back to list",hide:"Hide card",
 heroA:"Every <em>hold</em> in history",heroB:"Thirty-six years of <em>wrestling</em>, in one place",heroAlt:"Ancient wrestling bout in a stone arena before a roaring crowd",heroC:"Modern wrestling statistics&nbsp;– <em>since&nbsp;1896</em>",capt:"Placeholder drawing: the final ancient-arena illustration goes here",
 heroP:"Olympics, World and continental championships, youth and veterans from the beginnings to today. Find an athlete, click any medal and see where it came from.",
@@ -510,9 +510,9 @@ nationSheet:"Nation",ptsSheet:"Points breakdown",unavail:"Not available in this 
 streakSheet:"Bouts of the streak",boutSheet:"Bouts",
 srcTitle:"Sources",srcLead:"UWW is the official source. Every record shows whether it is confirmed and where it came from. Old data can only be overwritten from UWW.",
 guideTitle:"Guide",
-foot:"Sample from the database export: UWW whatsmat placements 1896–2026 and UWW result-sheet bouts, selected athletes. Name normalisation in progress.",
+foot:"Wrestat · modern wrestling statistics since 1896. Sources: UWW whatsmat placements and UWW result sheets and final books; details on the Sources page.",
 sample:"sample",h:"Pts",yrs:"yrs",bo:"bouts",custom:"Custom scoring"}};
-let L="hu";const T=()=>TX[L];
+let L=(()=>{try{const sl=localStorage.getItem("wdb-lang")||(/^hu\b/i.test(navigator.language||"hu")?"hu":"en");return sl==="en"?"en":"hu"}catch(_){return "hu"}})();const T=()=>TX[L];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nf=n=>Number(n).toLocaleString(L==="hu"?"hu-HU":"en-GB");
 const $=s=>document.querySelector(s);
@@ -693,7 +693,7 @@ function card(id,entries,style,list){const t=T(),cat=LK[list];const li=cardLis(i
  return cardShell(id,li,style,list,cat,more)}
 function cardLis(id,entries,style,list){const t=T(),d=CARD_DEF[id],cat=LK[list];
  return (entries||[]).map(e=>{let sub="",val=d.val(e),valH=esc(val);
-  if(d.medals&&e.m){const ms=e.m.map((n,i)=>d.nation?`<button class="md ${"gsb"[i]} ${n?"":"z"}" data-nation="${esc(e.n)}" data-cat="${cat}" data-style="${style}" data-m="${i+1}">${n}</button>`:`<button class="md ${"gsb"[i]} ${n?"":"z"}" data-med="${e.p}" data-cat="${cat}" data-style="${style}" data-m="${i+1}" ${d.lvl?`data-lvl="${d.lvl}"`:""} aria-label="${["arany","ezüst","bronz"][i]} ${n}">${n}</button>`).join("");sub=`<span class="medals" style="margin-top:4px">${ms}</span>`}
+  if(d.medals&&e.m){const ms=e.m.map((n,i)=>d.nation?`<button class="md ${"gsb"[i]} ${n?"":"z"}" data-nation="${esc(e.n)}" data-cat="${cat}" data-style="${style}" data-m="${i+1}">${n}</button>`:`<button class="md ${"gsb"[i]} ${n?"":"z"}" data-med="${e.p}" data-cat="${cat}" data-style="${style}" data-m="${i+1}" ${d.lvl?`data-lvl="${d.lvl}"`:""} aria-label="${(L==="hu"?["arany","ezüst","bronz"]:["gold","silver","bronze"])[i]} ${n}">${n}</button>`).join("");sub=`<span class="medals" style="margin-top:4px">${ms}</span>`}
   if(d.years&&e.y)sub=`<span class="sub">${e.y.join(", ")}</span>`;
   if(d.range&&e.f)sub=`<span class="sub">${e.f}–${e.t}</span>`;
   if(d.streak){valH=`<button class="lnk" data-bouts="${e.p}" data-style="${style}" data-cat="${cat}" data-from="${e.f}" data-to="${e.t}" data-title="${esc(t.streakSheet)}">${val}</button>`;sub=`<span class="sub">${esc(e.f)} – ${esc(e.t)}</span>`}
@@ -784,7 +784,7 @@ async function shotAthlete(pid){const t=T(),hu=L==="hu",a=A[pid];if(!a)return;co
  txt("Wrestat",140,110,`700 40px ${disp}`,"#fff");txt(t.shotSlogan,W-60,108,`500 24px ${body}`,"#9fc3e6","right");
  // portrait
  const im=new Image();const phs=phSrc(pid);im.src=phs||("img/face-"+(FEM.has(+pid)?"f":"m")+".png");await new Promise(r=>{im.onload=r;im.onerror=r});
- g.save();g.beginPath();g.arc(190,330,130,0,7);g.fillStyle="rgba(124,196,255,.15)";g.fill();g.clip();if(im.naturalWidth){if(phs)g.drawImage(im,60,200-32,260,325);else g.drawImage(im,60,200,260,260)}g.restore();if(phs){const ph=PHM.get(+pid);txt(fit((hu?"Fotó: ":"Photo: ")+ph.author+", "+ph.license,`400 16px ${body}`,300),190,486,`400 16px ${body}`,"#9fc3e6","center")}
+ g.save();g.beginPath();g.arc(190,330,130,0,7);g.fillStyle="rgba(124,196,255,.15)";g.fill();g.clip();if(im.naturalWidth){if(phs)g.drawImage(im,60,200-32,260,325);else g.drawImage(im,60,200,260,260)}g.restore();if(phs){const ph=PHM.get(+pid);txt(fit((hu?"Fotó: ":"Photo: ")+phAu(ph)+", "+phLi(ph),`400 16px ${body}`,300),190,486,`400 16px ${body}`,"#9fc3e6","center")}
  const nm=nice(a.n);let ny=300;for(const l of lines(nm,`800 62px ${disp}`,660).slice(0,2)){txt(l,360,ny,`800 62px ${disp}`,"#fff");ny+=66}
  const p1=root.querySelector("h1 + p");txt(fit(p1?p1.textContent.trim():a.c.join(" · "),`600 28px ${body}`,660),360,ny+4,`600 28px ${body}`,"#7cc4ff");
  const sty=root.querySelector(".pts span");if(sty)txt(fit(sty.textContent.trim(),`500 24px ${body}`,660),360,ny+44,`500 24px ${body}`,"#a9bdd6");
@@ -865,7 +865,9 @@ const SILS={
 
 let SILK='A';try{SILK=localStorage.getItem('wdb-sil')||'A'}catch(_){}
 const phSrc=p=>{const ph=PHM.get(+p);return ph?"img/ph/"+ph.key+"."+(ph.ext||"jpg"):null};
-const silh=p=>{const ph=PHM.get(+p);return ph?`<img class="sil portrait photo${ph.cut?" cut":""}" src="img/ph/${ph.key}.${ph.ext||"jpg"}" alt="${esc(ph.name)}" title="${esc((L==="hu"?"Fotó: ":"Photo: ")+ph.author+", "+ph.license)}">`:`<img class="sil portrait" src="img/face-${FEM.has(+p)?"f":"m"}.png" alt="" aria-hidden="true">`};
+const phAu=ph=>L==='hu'?ph.author:String(ph.author||'').replace(/^Ismeretlen fotós/,'Unknown photographer').replace('Japán miniszterelnöki hivatal','Prime Minister\'s Office of Japan');
+const phLi=ph=>L==='hu'?ph.license:(ph.license==='Jogvédett'?'All rights reserved':ph.license);
+const silh=p=>{const ph=PHM.get(+p);return ph?`<img class="sil portrait photo${ph.cut?" cut":""}" src="img/ph/${ph.key}.${ph.ext||"jpg"}" alt="${esc(ph.name)}" title="${esc((L==="hu"?"Fotó: ":"Photo: ")+phAu(ph)+", "+phLi(ph))}">`:`<img class="sil portrait" src="img/face-${FEM.has(+p)?"f":"m"}.png" alt="" aria-hidden="true">`};
 function setSil(k){SILK=k;document.querySelectorAll("#sils button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.sk===k));try{localStorage.setItem("wdb-sil",k)}catch(_){}rerender()}
 /* fogásnem-ábrák a névkártyán: azok a fogásnemek, amelyekben felnőtt világversenyen (OG, VB, kontinensbajnokság) indult */
 function worldStyles(p){const rs=PB.get(+p)||[];let st=[...new Set(rs.filter(r=>{const e=D.ev[r[1]];return e&&catOf(e)==="sw"}).map(r=>D.ev[r[1]][2]))];
@@ -1025,7 +1027,7 @@ V.sources=e=>{const t=T(),hu=L==="hu",tab=e&&e.tab==="ph"?"ph":"src";
  if(tab==="ph")return `<section class="band">${tabs}${photoCredits()}</section>`;
  const S=[
  ["UWW whatsmat","https://whatsmat.uww.org","ok",hu?"Hivatalos, megerősített":"Official, confirmed",hu?"Helyezések 1896–2026: olimpia, VB, kontinensbajnokság, utánpótlás, veterán, tornák.":"Placements 1896–2026: Olympics, Worlds, continentals, youth, veterans, tournaments."],
- ["UWW eredménylisták és versenykönyvek (PDF)","https://uww.org","ok",hu?"Hivatalos, megerősített":"Official, confirmed",hu?"Mérkőzések kb. 2014-től: forduló, pontszám, győzelem módja.":"Bouts from about 2014: round, score, type of victory."],
+ [hu?"UWW eredménylisták és versenykönyvek (PDF)":"UWW result sheets and final books (PDF)","https://uww.org","ok",hu?"Hivatalos, megerősített":"Official, confirmed",hu?"Mérkőzések kb. 2014-től: forduló, pontszám, győzelem módja.":"Bouts from about 2014: round, score, type of victory."],
  ["Olympedia","https://www.olympedia.org","plan",hu?"Tervezett, még nem használt":"Planned, not used yet",hu?"Régi olimpiák, születési évek, névváltozatok.":"Older Olympics, birth years, name variants."],
  ["Wikipedia","https://en.wikipedia.org","plan",hu?"Kiegészítő, nem megerősített":"Supplementary, unconfirmed",hu?"Hiányzó éremlisták és régi olimpiai mérkőzések (1912–1996), mindig jelölve.":"Missing medal lists and early Olympic bouts (1912–1996), always flagged."]];
  return `<section class="band">${tabs}<div class="wrap"><h1 class="h2">${esc(t.srcTitle)}</h1><p class="lead">${esc(t.srcLead)}</p>
@@ -1038,7 +1040,7 @@ function photoCredits(){const c=T().ct,hu=L==="hu";return `<div class="wrap pros
  <table class="ptab phcred"><thead><tr><th>${hu?"Versenyző":"Athlete"}</th><th>${hu?"Fotós":"Photographer"}</th><th>${hu?"Licenc":"Licence"}</th><th>${hu?"Forrás":"Source"}</th></tr></thead><tbody>
  ${[...PHOTOS].sort((a,b)=>nice(a.name).localeCompare(nice(b.name),L)).map(ph=>{const id=[...PHM].find(([k,v])=>v===ph);const nm=id?`<a href="#athlete-${id[0]}" data-go="athlete" data-id="${id[0]}">${esc(nice(ph.name))}</a>`:esc(nice(ph.name));
   const lic=ph.free&&ph.licUrl?`<a href="${esc(ph.licUrl)}" target="_blank" rel="noopener">${esc(ph.license)}</a>`:esc(ph.free?ph.license:(hu?"Jogvédett":"All rights reserved"));
-  return `<tr><td>${nm} <span class="mute">${esc(ph.nat)}</span>${ph.note?`<br><span class="mute">${esc(ph.note)}${ph.year?", "+esc(ph.year):""}</span>`:""}</td><td>${esc(ph.author)}</td><td>${lic}${ph.free?`<br><span class="mute">${hu?"kivágva":"cropped"}</span>`:""}</td><td>${ph.src?`<a href="${esc(ph.src)}" target="_blank" rel="noopener">${esc(ph.srcName||ph.src)}</a>`:esc(ph.srcName||"")}</td></tr>`}).join("")}
+  return `<tr><td>${nm} <span class="mute">${esc(ph.nat)}</span>${ph.note?`<br><span class="mute">${esc(ph.note)}${ph.year?", "+esc(ph.year):""}</span>`:""}</td><td>${esc(phAu(ph))}</td><td>${lic}${ph.free?`<br><span class="mute">${hu?"kivágva":"cropped"}</span>`:""}</td><td>${ph.src?`<a href="${esc(ph.src)}" target="_blank" rel="noopener">${esc(ph.srcName||ph.src)}</a>`:esc(ph.srcName||"")}</td></tr>`}).join("")}
  </tbody></table></div></section>`}
 V.contact=e=>{const c=T().ct,hu=L==="hu";
  return `<section class="band"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;align-items:start">
@@ -1144,7 +1146,7 @@ document.addEventListener("click",ev=>{const el=ev.target.closest("button,a,circ
  if(d.tab){upd(x=>x.tab=d.tab);return}
  if(d.d){setDir(d.d);return}
  if(d.sk){setSil(d.sk);return}
- if(d.l){L=d.l;document.documentElement.lang=L;document.querySelectorAll(".lang button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.l===L));chrome();rerender();return}
+ if(d.l){L=d.l;try{localStorage.setItem("wdb-lang",L)}catch(_){}document.documentElement.lang=L;document.querySelectorAll(".lang button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.l===L));chrome();rerender();return}
 });
 document.addEventListener("keydown",ev=>{if(ev.key==="Escape"&&idx>baseIdx(idx))goTo(idx-1);if(ev.key==="Enter"&&ev.target.matches("circle.dot"))ev.target.dispatchEvent(new MouseEvent("click",{bubbles:true}))});
 $("#veil").addEventListener("click",()=>goTo(baseIdx(idx)));
@@ -1167,13 +1169,13 @@ qi.addEventListener("blur",()=>setTimeout(()=>sg.classList.remove("on"),200));
 function setDir(d){document.documentElement.dataset.dir=d;document.querySelectorAll("#dirs button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.d===d));try{localStorage.setItem("wdb-dir2",d)}catch(_){}rerender()}
 const ICON={home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',rankings:'<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9 17h6"/>',events:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3v3H8z"/>',cross:'<path d="M3 20h5v-5h5v-5h5V5M15 5h3"/><circle cx="20" cy="5" r="1.5"/>',bouts:'<circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/>',sources:'<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/>',guide:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.5M12 17h.01"/>',contact:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'};
 const ico=(k,sz)=>`<svg viewBox="0 0 24 24" width="${sz||22}" height="${sz||22}" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
-function chrome(){const t=T();$("#pLbl").textContent=t.p;$("#pNote").textContent=t.pn;$("#wn").textContent=t.wn;qi.placeholder=t.q;
+function chrome(){const t=T(),hu=L==="hu";$("#brandA").setAttribute("aria-label",t.nav.home);$("#qLbl").textContent=hu?"Keresés":"Search";$("#tabbar").setAttribute("aria-label",hu?"Fő menü":"Main menu");$("#pLbl").textContent=t.p;$("#pNote").textContent=t.pn;$("#wn").textContent=t.wn;qi.placeholder=t.q;
  $("#nav").innerHTML=`<div class="nmain">${NAV_MAIN.map(v=>`<a href="#${v}" data-v="${v}">${ico(v)}<span>${esc(t.nav[v])}</span></a>`).join("")}</div><div class="nsub">${NAV_SUB.map(v=>`<a href="#${v}" data-v="${v}">${ico(v,18)}<span>${esc(t.nav[v])}</span></a>`).join("")}</div>`;
  $("#tabbar").innerHTML=NAV_MAIN.map(v=>`<a href="#${v}" data-v="${v}">${ico(v)}<span>${esc(t.nav[v])}</span></a>`).join("");$("#foot").textContent=t.foot}
 
 /* =============== boot =============== */
-(async()=>{try{const r=await fetch("data.json?v="+VER);const rd=r.body.getReader();let got=0,chunks=[];for(;;){const {done,value}=await rd.read();if(done)break;chunks.push(value);got+=value.length;$("#ld").textContent=`Adatok betöltése… ${(got/1e6).toFixed(1)} MB`}
- D=JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()));}catch(err){$("#ld").textContent="Az adatok nem töltődtek be.";return}
+(async()=>{try{const r=await fetch("data.json?v="+VER);const rd=r.body.getReader();let got=0,chunks=[];for(;;){const {done,value}=await rd.read();if(done)break;chunks.push(value);got+=value.length;$("#ld").textContent=`${L==="hu"?"Adatok betöltése…":"Loading data…"} ${(got/1e6).toFixed(1)} MB`}
+ D=JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()));}catch(err){$("#ld").textContent=L==="hu"?"Az adatok nem töltődtek be.":"The data could not be loaded.";return}
  A=D.ath;for(const k in A)A[k].c=A[k].c.filter(Boolean);for(const r of D.pl){if(!PB.has(r[0]))PB.set(r[0],[]);PB.get(r[0]).push(r)}
  for(const r of D.mr){if(!PB.has(r[0]))PB.set(r[0],[]);PB.get(r[0]).push(r)}
  try{PHOTOS=await (await fetch("img/ph/photos.json?v="+VER)).json()}catch(_){PHOTOS=[]}
@@ -1182,6 +1184,7 @@ function chrome(){const t=T();$("#pLbl").textContent=t.p;$("#pNote").textContent
  SI=Object.keys(A).map(p=>[+p,norm(nice(A[p].n)+" "+A[p].n)]);
  try{const sd=localStorage.getItem("wdb-dir2");if(sd)setDir(sd)}catch(_){}
  document.querySelectorAll("#sils button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.sk===SILK));
+ document.documentElement.lang=L;document.querySelectorAll(".lang button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.l===L));
  chrome();H=[fromHash()];idx=0;history.replaceState({idx:0},"","#"+hashOf(0));render();
  addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h!==hashOf(idx)){const e=fromHash();push(e)}});
 })();
