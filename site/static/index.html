@@ -522,7 +522,13 @@ srcTitle:"Sources",srcLead:"UWW is the official source. Every record shows wheth
 guideTitle:"Guide",
 foot:"Wrestat · modern wrestling statistics since 1896. Sources: UWW whatsmat placements and UWW result sheets and final books; details on the Sources page.",
 sample:"sample",h:"Pts",yrs:"yrs",bo:"bouts",custom:"Custom scoring"}};
-let L=(()=>{try{const sl=localStorage.getItem("wdb-lang")||(/^hu\b/i.test(navigator.language||"hu")?"hu":"en");return sl==="en"?"en":"hu"}catch(_){return "hu"}})();const T=()=>TX[L];
+/* saját webcímek (élő oldal, window.WRESTAT.paths): /hu/versenyzo/<id>-<név>, /en/event/<id>-<verseny>…; a mintában maradnak a #címek. A PT és a slug a worker/seo.mjs-sel egyezik. */
+const PATHM=!!(window.WRESTAT&&window.WRESTAT.paths);
+const PT={hu:{athlete:"versenyzo",event:"verseny",rankings:"rangsorok",events:"versenyek",cross:"korosztalyok",bouts:"merkozesek",sources:"forrasok",guide:"utmutato",contact:"kapcsolat"},en:{athlete:"athlete",event:"event",rankings:"rankings",events:"events",cross:"age-groups",bouts:"bouts",sources:"sources",guide:"guide",contact:"contact"}};
+const slug=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+const pathLang=()=>{const m=PATHM&&/^\/(hu|en)(\/|$)/.exec(location.pathname);return m?m[1]:null};
+const INIT={path:PATHM?location.pathname:null,title:document.title};
+let L=pathLang()||(()=>{try{const sl=localStorage.getItem("wdb-lang")||(/^hu\b/i.test(navigator.language||"hu")?"hu":"en");return sl==="en"?"en":"hu"}catch(_){return "hu"}})();const T=()=>TX[L];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nf=n=>Number(n).toLocaleString(L==="hu"?"hu-HU":"en-GB");
 const $=s=>document.querySelector(s);
@@ -558,6 +564,23 @@ function evName(e){return e[0]}
 /* =============== navigation with context stack =============== */
 let H=[],idx=-1,rendered=null;
 const VIEWS=["home","rankings","events","cross","bouts","sources","guide","contact"];const NAV_MAIN=["home","rankings","events","cross","bouts"],NAV_SUB=["sources","guide","contact"];
+const viewHref=v=>PATHM?`/${L}/${v==="home"?"":PT[L][v]}`:"#"+v;
+const withSlug=(id,s)=>s?id+"-"+s:String(id);
+const evPath=id=>`/${L}/${PT[L].event}/${withSlug(id,slug(D.ev[id][1].slice(0,4)+" "+D.ev[id][0]))}`;
+const evSheet=(id,w)=>{const v=D.ev[id];return {t:"event",eid:String(id),w:w||null,title:`${v[1].slice(0,4)} ${v[0]}`,ctx:""}};
+function urlOf(i){if(!PATHM)return "#"+hashOf(i);const e=H[i];if(e.k==="s"&&e.t==="event"&&D.ev[e.eid])return evPath(e.eid);const b=H[baseIdx(i)];
+ if(b.v==="athlete")return `/${L}/${PT[L].athlete}/${withSlug(b.id,slug(nice(A[b.id].n)))}`;return b.v==="home"&&location.pathname==="/"?"/":viewHref(b.v)}
+/* a cím, a canonical és a nyelv kövesse a nézetet */
+function syncUrl(){if(!PATHM)return;const u=urlOf(idx);if(location.pathname!==u||location.hash){try{history.replaceState({idx},"",u)}catch(_){}}
+ const e=H[idx];if(e.k==="s"&&e.t==="event")document.title=e.title+" · Wrestat";else{const b=H[baseIdx(idx)];document.title=viewTitle(b)}
+ if(INIT.path===u)document.title=INIT.title;
+ const c=document.querySelector('link[rel="canonical"]');if(c)c.href="https://wrestat.com"+u}
+/* a megnyitott cím → előzménysor (versenynél: Versenyek + a verseny rétege) */
+function fromLoc(){if(!PATHM||location.hash.length>1)return [fromHash()];const m=/^\/(hu|en)\/([^/]+)(?:\/(\d+)(?:-[^/]*)?)?\/?$/.exec(location.pathname);if(!m)return [fromHash()];
+ const k=Object.keys(PT[m[1]]).find(x=>PT[m[1]][x]===m[2]),id=m[3];
+ if(k==="athlete"&&id&&A[id])return [{k:"v",v:"athlete",id:+id,tab:"ov"}];
+ if(k==="event"&&id&&D.ev[id])return [defaults({k:"v",v:"events"}),{k:"s",...evSheet(id)}];
+ return [defaults({k:"v",v:VIEWS.includes(k)?k:"home"})]}
 function fromHash(){const h=location.hash.slice(1);let m=h.match(/^athlete-(\d+)$/);if(m&&A[m[1]])return{k:"v",v:"athlete",id:+m[1],tab:"ov"};
  if(VIEWS.includes(h))return defaults({k:"v",v:h});return defaults({k:"v",v:"home"})}
 function defaults(e){if(e.v==="rankings"){e.style=e.style||"GR";e.list=e.list||"senior_world";e.cards=e.cards||["points","medalTable","nations","unbeatenStreak","winRatio","elo"]}
@@ -567,13 +590,13 @@ function defaults(e){if(e.v==="rankings"){e.style=e.style||"GR";e.list=e.list||"
  if(e.v==="rankings"||e.v==="events"){if(e.y0===undefined)e.y0=null;if(e.y1===undefined)e.y1=null;if(e.nat===undefined)e.nat=""}return e}
 function hashOf(i){for(let j=i;j>=0;j--)if(H[j].k==="v"){const e=H[j];return e.v==="athlete"?"athlete-"+e.id:e.v}return "home"}
 function push(e){if(H[idx]&&baseIdx(idx)===idx)H[idx].scroll=scrollY;else if(H[baseIdx(idx)])H[baseIdx(idx)].scroll=scrollY;
- H=H.slice(0,idx+1);H.push(e.k==="v"?defaults(e):e);idx++;try{history.pushState({idx},"","#"+hashOf(idx))}catch(_){}render()}
+ H=H.slice(0,idx+1);H.push(e.k==="v"?defaults(e):e);idx++;try{history.pushState({idx},"",urlOf(idx))}catch(_){}render()}
 function baseIdx(i){for(let j=i;j>=0;j--)if(H[j]&&H[j].k==="v")return j;return 0}
 addEventListener("popstate",ev=>{const i=ev.state&&ev.state.idx;const b=H[baseIdx(idx)];if(b)b.scroll=scrollY;
- if(i!=null&&H[i]){idx=i}else{H=[fromHash()];idx=0}render()});
+ if(i!=null&&H[i]){idx=i}else{H=fromLoc();idx=H.length-1}render()});
 let NAVT=null;function goTo(i){if(i===idx||!H[i])return;const want=i;let done=false;const on=()=>{done=true;removeEventListener("popstate",on)};addEventListener("popstate",on);
  try{history.go(i-idx)}catch(_){}
- clearTimeout(NAVT);NAVT=setTimeout(()=>{removeEventListener("popstate",on);if(!done&&idx!==want){const b=H[baseIdx(idx)];if(b)b.scroll=scrollY;idx=want;try{history.replaceState({idx},"","#"+hashOf(idx))}catch(_){}render()}},250)}
+ clearTimeout(NAVT);NAVT=setTimeout(()=>{removeEventListener("popstate",on);if(!done&&idx!==want){const b=H[baseIdx(idx)];if(b)b.scroll=scrollY;idx=want;try{history.replaceState({idx},"",urlOf(idx))}catch(_){}render()}},250)}
 function crumbLabel(e){const t=T();if(e.k==="v"){if(e.v==="athlete")return nice(A[e.id].n);let s=t.nav[e.v];if(e.v==="rankings"||e.v==="bouts")s+=" · "+t.style[e.style]+" · "+t.list[e.list]+(e.nat?" · "+e.nat:"");if(e.y0!=null)s+=` · ${e.y0}–${e.y1}`;return s}return e.title||"…"}
 function render(){const b=baseIdx(idx),base=H[b];
  const key=JSON.stringify(base)+L;
@@ -583,6 +606,7 @@ function render(){const b=baseIdx(idx),base=H[b];
  const cr=$("#crumbs");const items=H.slice(0,idx+1);
  cr.innerHTML=(idx>0?`<button class="back" data-crumb="${idx-1}">← ${esc(T().back)}</button><span class="sep">|</span>`:"")+
   items.map((e,i)=>`<span class="cr ${i<idx-1?"old":""}"><button data-crumb="${i}" ${i===idx?'aria-current="page"':""} title="${esc(crumbLabel(e))}">${esc(crumbLabel(e))}</button></span>`).slice(-6).join('<span class="sep">›</span>');
+ syncUrl();
 }
 function rerender(){rendered=null;render()}
 function upd(fn){const b=H[baseIdx(idx)];fn(b);b.scroll=scrollY;rendered=null;render()}
@@ -1094,7 +1118,8 @@ V.guide=()=>{const t=T(),hu=L==="hu";
  <p>${hu?"Tisztában vagyok vele, hogy a különböző korszakok nagyjait valójában nem lehet egymással összemérni: mindegyikük a maga idejében volt kiemelkedő, más szabályok, más mezőny és más körülmények között.":"I am well aware that the greats of different eras cannot truly be measured against each other: each of them stood out in their own time, under different rules, against different fields and in different circumstances."}</p>
  <p>${hu?"A Wrestat rajongói oldal. Nem célja, hogy bármelyik legenda eredményeit kisebbítse, épp ellenkezőleg: azért készült, hogy megőrizze és bemutassa mindannyiuk teljesítményét. Kérlek, ennek szellemében böngészd.":"Wrestat is a fan site. It does not set out to diminish any legend's achievements; quite the opposite, it exists to preserve and celebrate all of them. Please browse it in that spirit."}</p></div>
  </div></section>`};
-function renderView(e){const t=T();$("#view").innerHTML=V[e.v](e);if(e.v==="contact"&&$("#cf"))formInit();document.title=(e.v==="athlete"?nice(A[e.id].n):t.nav[e.v])+" · Wrestat";if(e.v==="athlete"&&e.tab==="ov")drawArc(e.id)}
+const viewTitle=e=>(e.v==="athlete"?nice(A[e.id].n):T().nav[e.v])+" · Wrestat";
+function renderView(e){const t=T();$("#view").innerHTML=V[e.v](e);if(e.v==="contact"&&$("#cf"))formInit();document.title=viewTitle(e);if(e.v==="athlete"&&e.tab==="ov")drawArc(e.id)}
 
 /* =============== contact form =============== */
 function formInit(){const f=$("#cf"),c=T().ct,t0=Date.now(),st=$("#cf-st");
@@ -1128,15 +1153,17 @@ function drawArc(pid){const svg=$("#arc");if(!svg)return;const t=T();const draw=
  if(arcRO)arcRO.disconnect();arcRO=new ResizeObserver(draw);arcRO.observe(svg)}
 
 /* =============== events =============== */
-document.addEventListener("click",ev=>{const el=ev.target.closest("button,a,circle");if(!el)return;
+document.addEventListener("click",ev=>{const el=ev.target.closest("button,a,circle");if(!el||!D)return;
  {const sc=el.closest(".stack .sc");if(sc&&!sc.classList.contains("p0")){ev.preventDefault();stackFront(sc.parentElement,+sc.dataset.k);return}
   if(el.dataset.sdot!=null){stackFront(el.closest(".lcol").querySelector(".stack"),+el.dataset.sdot);return}}const d=el.dataset,t=T(),b=H[baseIdx(idx)];
  if(d.crumb!=null){goTo(+d.crumb);return}
  if(el.hasAttribute("data-close")){closeAll();return}
  if(d.go==="athlete"){push({k:"v",v:"athlete",id:+d.id,tab:"ov"});$("#sugg").classList.remove("on");$("#q").value="";return}
  if(d.rk){ev.preventDefault();push({k:"v",v:"rankings",style:d.rk,list:"senior_world",nat:d.nat||""});return}
+ if(PATHM&&el.tagName==="A"&&(ev.ctrlKey||ev.metaKey||ev.shiftKey))return;
+ if(el.tagName==="A"&&(el.dataset.v||el.id==="brandA")){ev.preventDefault();push({k:"v",v:el.dataset.v||"home"});return}
  if(el.tagName==="A"&&el.getAttribute("href")?.startsWith("#")){ev.preventDefault();const v=el.getAttribute("href").slice(1);push({k:"v",v:VIEWS.includes(v)?v:"home"});return}
- if(d.div){const i=d.div.indexOf("|"),eid=d.div.slice(0,i),w=d.div.slice(i+1);const e=D.ev[eid];openSheet({t:"event",eid,w,title:`${e[1].slice(0,4)} ${e[0]}`,ctx:""});return}
+ if(d.div){const i=d.div.indexOf("|"),eid=d.div.slice(0,i),w=d.div.slice(i+1);openSheet(evSheet(eid,w));return}
  if(d.sel!=null){H[idx].w=d.sel;renderSheets(H.slice(baseIdx(idx)+1,idx+1));const fr=document.querySelector(".sheet:last-child #fullres");if(fr)fr.scrollIntoView({behavior:rm.matches?"auto":"smooth"});return}
  if(el.hasAttribute("data-yall")){upd(x=>{x.y0=x.y1=null;x.n=48});return}
  if(d.yd){const dd=+d.yd,Y=D.stats.years;upd(x=>{const y0=x.y0??Y[0],y1=x.y1??Y[1];
@@ -1158,7 +1185,7 @@ document.addEventListener("click",ev=>{const el=ev.target.closest("button,a,circ
  if(d.cardT){upd(x=>x.cards=x.cards.includes(d.cardT)?x.cards.filter(c=>c!==d.cardT):[...x.cards,d.cardT]);return}
  if(d.style&&el.classList.contains("chip")){upd(x=>{x.style=d.style;const av=Object.keys(D.lists).filter(k=>k.startsWith(d.style+":")&&Object.values(D.lists[k]).some(a=>a&&a.length>=(D.minCard||3))).map(k=>k.split(":")[1]);if(!av.includes(x.list))x.list="senior_world"});return}
  if(d.list){upd(x=>x.list=d.list);return}
- if(d.evt){const v=D.ev[d.evt];openSheet({t:"event",eid:d.evt,w:null,title:`${v[1].slice(0,4)} ${v[0]}`,ctx:""});return}
+ if(d.evt){openSheet(evSheet(d.evt));return}
  if(d.evstyle){upd(x=>{x.style=d.evstyle;x.n=48});return}
  if(d.evcat){upd(x=>{x.cat=d.evcat;x.n=48});return}
  if(d.evlvl){upd(x=>{x.lvl=d.evlvl;x.n=48});return}
@@ -1194,13 +1221,13 @@ qi.addEventListener("blur",()=>setTimeout(()=>sg.classList.remove("on"),200));
 function setDir(d){document.documentElement.dataset.dir=d;document.querySelectorAll("#dirs button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.d===d));try{localStorage.setItem("wdb-dir2",d)}catch(_){}rerender()}
 const ICON={home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',rankings:'<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9 17h6"/>',events:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3v3H8z"/>',cross:'<path d="M3 20h5v-5h5v-5h5V5M15 5h3"/><circle cx="20" cy="5" r="1.5"/>',bouts:'<circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/>',sources:'<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/>',guide:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.5M12 17h.01"/>',contact:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'};
 const ico=(k,sz)=>`<svg viewBox="0 0 24 24" width="${sz||22}" height="${sz||22}" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
-function chrome(){const t=T(),hu=L==="hu";$("#brandA").setAttribute("aria-label",t.nav.home);$("#qLbl").textContent=hu?"Keresés":"Search";$("#tabbar").setAttribute("aria-label",hu?"Fő menü":"Main menu");$("#pLbl").textContent=t.p;$("#pNote").textContent=t.pn;$("#wn").textContent=t.wn;qi.placeholder=t.q;
- $("#nav").innerHTML=`<div class="nmain">${NAV_MAIN.map(v=>`<a href="#${v}" data-v="${v}">${ico(v)}<span>${esc(t.nav[v])}</span></a>`).join("")}</div><div class="nsub">${NAV_SUB.map(v=>`<a href="#${v}" data-v="${v}">${ico(v,18)}<span>${esc(t.nav[v])}</span></a>`).join("")}</div>`;
- $("#tabbar").innerHTML=NAV_MAIN.map(v=>`<a href="#${v}" data-v="${v}">${ico(v)}<span>${esc(t.nav[v])}</span></a>`).join("");$("#foot").textContent=t.foot}
+function chrome(){const t=T(),hu=L==="hu";$("#brandA").setAttribute("aria-label",t.nav.home);if(PATHM)$("#brandA").href=viewHref("home");$("#qLbl").textContent=hu?"Keresés":"Search";$("#tabbar").setAttribute("aria-label",hu?"Fő menü":"Main menu");$("#pLbl").textContent=t.p;$("#pNote").textContent=t.pn;$("#wn").textContent=t.wn;qi.placeholder=t.q;
+ $("#nav").innerHTML=`<div class="nmain">${NAV_MAIN.map(v=>`<a href="${viewHref(v)}" data-v="${v}">${ico(v)}<span>${esc(t.nav[v])}</span></a>`).join("")}</div><div class="nsub">${NAV_SUB.map(v=>`<a href="${viewHref(v)}" data-v="${v}">${ico(v,18)}<span>${esc(t.nav[v])}</span></a>`).join("")}</div>`;
+ $("#tabbar").innerHTML=NAV_MAIN.map(v=>`<a href="${viewHref(v)}" data-v="${v}">${ico(v)}<span>${esc(t.nav[v])}</span></a>`).join("");$("#foot").textContent=t.foot}
 
 /* =============== boot =============== */
 (async()=>{try{const r=await fetch("data.json?v="+VER);const rd=r.body.getReader();let got=0,chunks=[];for(;;){const {done,value}=await rd.read();if(done)break;chunks.push(value);got+=value.length;$("#ld").textContent=`${L==="hu"?"Adatok betöltése…":"Loading data…"} ${(got/1e6).toFixed(1)} MB`}
- D=JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()));}catch(err){$("#ld").textContent=L==="hu"?"Az adatok nem töltődtek be.":"The data could not be loaded.";return}
+ D=JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()));}catch(err){if($("#view .seo")){$("#ld").remove();return}$("#ld").textContent=L==="hu"?"Az adatok nem töltődtek be.":"The data could not be loaded.";return}
  A=D.ath;for(const k in A)A[k].c=A[k].c.filter(Boolean);for(const r of D.pl){if(!PB.has(r[0]))PB.set(r[0],[]);PB.get(r[0]).push(r)}
  for(const r of D.mr){if(!PB.has(r[0]))PB.set(r[0],[]);PB.get(r[0]).push(r)}
  try{PHOTOS=await (await fetch("img/ph/photos.json?v="+VER)).json()}catch(_){PHOTOS=[]}
@@ -1210,8 +1237,9 @@ function chrome(){const t=T(),hu=L==="hu";$("#brandA").setAttribute("aria-label"
  try{const sd=localStorage.getItem("wdb-dir2");if(sd)setDir(sd)}catch(_){}
  document.querySelectorAll("#sils button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.sk===SILK));
  document.documentElement.lang=L;document.querySelectorAll(".lang button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.l===L));
- chrome();H=[fromHash()];idx=0;history.replaceState({idx:0},"","#"+hashOf(0));render();
- addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h!==hashOf(idx)){const e=fromHash();push(e)}});
+ chrome();H=fromLoc();idx=0;history.replaceState({idx:0},"",urlOf(0)+(PATHM&&H.length===1&&location.pathname===urlOf(0)?location.search:""));
+ for(let i=1;i<H.length;i++){idx=i;history.pushState({idx:i},"",urlOf(i))}render();
+ addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h&&h!==hashOf(idx)){const e=fromHash();push(e)}});
 })();
 }
 </script>

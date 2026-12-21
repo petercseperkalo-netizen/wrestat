@@ -7,7 +7,8 @@ Forrás és automatikus frissítés a **wrestat.com**-hoz.
 - `pipeline/scripts/` – az adatbázis eredeti építő szkriptjei (dokumentációként és a hozzáfűző lépés feldolgozásához; a mester adatbázist nem építik újra).
 - `pipeline/state/athlete_ids.json` – állandó versenyzőazonosítók (linkek és fotók ehhez kötődnek).
 - `site/` – a weboldal (`static/`) és az adatelőkészítő (`prep.js`).
-- `worker/` – Cloudflare Worker: statikus oldal + kapcsolati űrlap + futás-értesítő.
+- `worker/` – Cloudflare Worker: statikus oldal + kapcsolati űrlap + futás-értesítő; `worker/seo.mjs` a versenyzők és versenyek saját oldala a keresőknek (cím, leírás, tartalom).
+- `scripts/build_seo.mjs` – kész kezdőlap/menüpontok, `_seo/` adatdarabok, `robots.txt`, oldaltérképek a `dist/`-be; `scripts/test_seo.mjs` ellenőrzi őket. Helyi próba: `npx wrangler dev`.
 - `scripts/build_site.sh` – weboldal építése a mester adatbázisból; `scripts/fetch_new.sh` – heti letöltés; `scripts/deploy.sh` – telepítés.
 - `.github/workflows/weekly.yml` – kézzel indítható (Actions → Run workflow): telepítés a mester adatbázisból, illetve (fetch) új versenyek hozzáfűzése. A heti ütemezés a hozzáfűző lépés jóváhagyásáig ki van kapcsolva.
 
