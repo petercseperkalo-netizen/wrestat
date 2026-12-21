@@ -257,13 +257,17 @@ button.md:hover{transform:translateY(-2px);box-shadow:0 4px 10px #0004}
 .sban img{width:124px;height:96px;object-fit:contain;filter:drop-shadow(0 0 1px #fffa) drop-shadow(0 6px 10px #0008);flex:none}
 .sban h3{font-size:28px;line-height:1}
 .sban .sbk{position:absolute;right:-6px;bottom:-26px;font:900 110px/1 var(--disp);color:transparent;-webkit-text-stroke:1.5px #ffffff30;pointer-events:none}
-.stack{position:relative;height:440px;perspective:1200px}
+.stack{position:relative;height:440px;perspective:1200px;touch-action:pan-y}
 .stack .sc{position:absolute;left:0;right:0;top:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),filter .35s;transform-origin:50% 100%}
 .stack .sc .body{min-height:360px}
-.stack .s1{z-index:3}
-.stack .s2{z-index:2;transform:translateY(40px) scale(.95);filter:brightness(.88)}
-.stack .s3{z-index:1;transform:translateY(80px) scale(.9);filter:brightness(.76)}
-.stack .s2:hover,.stack .s3:hover,.stack .s2:focus-visible,.stack .s3:focus-visible{z-index:5;transform:translateY(-6px) scale(1);filter:none}
+.stack .p0{z-index:3}
+.stack .p1{z-index:2;transform:translateY(40px) scale(.95);filter:brightness(.88);cursor:pointer}
+.stack .p2{z-index:1;transform:translateY(80px) scale(.9);filter:brightness(.76);cursor:pointer}
+.stack .p1:hover,.stack .p2:hover{filter:brightness(1)}
+.sdots{display:flex;justify-content:center;gap:10px;margin:2px 0 10px}
+.sdots button{width:30px;height:30px;border-radius:50%;border:2px solid var(--line);background:var(--chip);font:800 13px var(--body);color:var(--mute);cursor:pointer;padding:0}
+.sdots button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+@media (prefers-reduced-motion:reduce){.stack .sc{transition:none}}
 .srow{display:flex;align-items:center;gap:8px;font:700 14px var(--body)}.srow b{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rkc{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font:900 14px Inter;color:#1b1406;background:var(--g);flex:none}
 .rkc.r2{background:var(--s)}.rkc.r3{background:var(--b)}
@@ -663,7 +667,7 @@ function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(
  return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
 function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
 const RES={},RESL={};
-const VER="20261221-1005";
+const VER="20261221-1040";
 const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
 function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
  const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];
@@ -884,7 +888,7 @@ function hcard(p,i,sub){const a=A[p],n=nice(a.n);const pts=sub||"";return `<butt
  <div class="top"><div class="nm">${esc(n)}</div><div class="meta cn">${esc(a.c.join(" · "))}</div>${styIcons(p)}</div>
  <div>${pts}</div></div></button>`}
 function stackCard(x,j,i){const t=T(),a=A[x.p];if(!a)return "";const fam=nice(a.n).split(" ").slice(-1)[0];
- return `<button class="hcard sc s${j+1}" data-go="athlete" data-id="${x.p}" style="--glow:${GLOW[(i+j)%4]}"><div class="body"><div class="gloss"></div>${silh(x.p)}
+ return `<button class="hcard sc p${j}" data-k="${j}" data-go="athlete" data-id="${x.p}" style="--glow:${GLOW[(i+j)%4]}"><div class="body"><div class="gloss"></div>${silh(x.p)}
  <div class="top"><div class="nm">${esc(nice(a.n))}</div><div class="meta cn">${esc(a.c.join(" · "))}</div>${styIcons(x.p)}</div>
  <div><div class="medals" style="margin:8px 0 10px">${x.m.map((n,k)=>`<span class="md ${"gsb"[k]}">${n}</span>`).join("")}</div>
  <div class="srow"><span class="rkc r${j+1}">${j+1}</span><b>${esc(fam)}</b><span>${nf(x.v)} ${t.h}</span></div></div></div></button>`}
@@ -893,12 +897,22 @@ function pict(st){const pair=(l,r)=>`<g transform="${l}">${FIG}</g><g transform=
  if(st==="FS")return `<g fill="currentColor" stroke="currentColor">${pair("translate(-40 70) rotate(38 270 280)","translate(600 0) scale(-1 1)")}</g>`;
  if(st==="WW")return `<g fill="currentColor" stroke="currentColor">${pair("translate(0 0)","translate(600 0) scale(-1 1)")}<path d="M282 204q-18-4-24 14M318 204q18-4 24 14" stroke-width="7" fill="none" stroke-linecap="round"/></g>`;
  return `<g fill="currentColor" stroke="currentColor">${pair("translate(0 0)","translate(600 0) scale(-1 1)")}</g>`}
+/* főoldali pakli: kattintásra / húzásra lapoz, egérmozgásra nem mozdul */
+function stackFront(stk,k){if(!stk)return;const cs=[...stk.querySelectorAll(".sc")],n=cs.length;
+ cs.forEach(c=>{const pos=(+c.dataset.k-k+n)%n;c.classList.remove("p0","p1","p2");c.classList.add("p"+pos);c.tabIndex=0});
+ stk.dataset.front=k;const d=stk.parentElement.querySelector(".sdots");if(d)d.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.sdot===k))}
+let SWX=null;
+document.addEventListener("pointerdown",e=>{const st=e.target.closest(".stack");SWX=st?{st,x:e.clientX,y:e.clientY}:null});
+document.addEventListener("pointerup",e=>{if(!SWX)return;const dx=e.clientX-SWX.x,dy=e.clientY-SWX.y,st=SWX.st;SWX=null;
+ if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5){const n=st.querySelectorAll(".sc").length,f=+(st.dataset.front||0);stackFront(st,(f+(dx<0?1:-1)+n)%n);SWIPED=Date.now()}});
+let SWIPED=0;
+document.addEventListener("click",e=>{if(Date.now()-SWIPED<350&&e.target.closest(".stack")){e.preventDefault();e.stopImmediatePropagation()}},true);
 function styleBanner(st){const t=T();return `<div class="sban sb-${st}"><img src="img/style-${st}-fig.webp?v=${VER}" alt=""><div><span class="sbk">${st}</span><h3>${esc(t.style[st])}</h3></div></div>`}
 V.home=e=>{const t=T(),s=D.stats;const ttl=$("html").dataset.dir==="almanac"?t.heroB:$("html").dataset.dir==="mat"?t.heroC:t.heroA;
  const nat=e.nat||"";const legs=["GR","FS","WW"].map((st,i)=>{let top;
   if(nat){top=((D.natTop[nat]||{})[st]||[]).slice(0,3).map((x,j)=>({p:x[0],v:x[1],m:[x[2],x[3],x[4]],r:j+1}))}else top=D.lists[st+":senior_world"].points.slice(0,3);
   const cards=top.map((x,j)=>stackCard(x,j,i)).reverse().join("");
-  return `<div class="lcol">${styleBanner(st)}<div class="stack" data-n="${top.length}">${cards||`<p class="note" style="padding:20px">${esc(t.nat.none)}</p>`}</div>
+  return `<div class="lcol">${styleBanner(st)}<div class="stack" data-n="${top.length}">${cards||`<p class="note" style="padding:20px">${esc(t.nat.none)}</p>`}</div>${top.length>1?`<div class="sdots" role="group" aria-label="${L==="hu"?"Helyezések":"Places"}">${top.map((x,j)=>`<button data-sdot="${j}" aria-pressed="${j===0}" aria-label="${j+1}.">${j+1}</button>`).join("")}</div>`:""}
   <a class="full" href="#rankings" data-rk="${st}" data-nat="${esc(nat)}">${esc(t.fullRk)} → ${esc(t.style[st])}${nat?" · "+esc(nat):""}</a></div>`}).join("");
  const others=NATS.filter(n=>n!=="HUN");
  const natBar=`<div class="natbar"><button class="chip" aria-pressed="${!nat}" data-hnat="">${esc(t.nat.all)}</button>
@@ -1114,7 +1128,9 @@ function drawArc(pid){const svg=$("#arc");if(!svg)return;const t=T();const draw=
  if(arcRO)arcRO.disconnect();arcRO=new ResizeObserver(draw);arcRO.observe(svg)}
 
 /* =============== events =============== */
-document.addEventListener("click",ev=>{const el=ev.target.closest("button,a,circle");if(!el)return;const d=el.dataset,t=T(),b=H[baseIdx(idx)];
+document.addEventListener("click",ev=>{const el=ev.target.closest("button,a,circle");if(!el)return;
+ {const sc=el.closest(".stack .sc");if(sc&&!sc.classList.contains("p0")){ev.preventDefault();stackFront(sc.parentElement,+sc.dataset.k);return}
+  if(el.dataset.sdot!=null){stackFront(el.closest(".lcol").querySelector(".stack"),+el.dataset.sdot);return}}const d=el.dataset,t=T(),b=H[baseIdx(idx)];
  if(d.crumb!=null){goTo(+d.crumb);return}
  if(el.hasAttribute("data-close")){closeAll();return}
  if(d.go==="athlete"){push({k:"v",v:"athlete",id:+d.id,tab:"ov"});$("#sugg").classList.remove("on");$("#q").value="";return}
