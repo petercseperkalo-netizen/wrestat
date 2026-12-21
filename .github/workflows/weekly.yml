@@ -1,20 +1,21 @@
-name: Heti frissítés és telepítés
+name: Frissítés és telepítés
 
+# A mester adatbázis (db-master release asset; első alkalommal a repóbeli data/wrestling.sqlite.gz) az alap.
+# A heti futás CSAK hozzáfűz: a még nem tárolt versenyeket veszi fel. Régi adat változása csak javaslatként
+# kerül a jelentésbe és az email-értesítőbe, jóváhagyás nélkül nem íródik be.
 on:
-  schedule:
-    - cron: "0 3 * * 1"   # hétfő 03:00 UTC (04:00 magyar idő)
   workflow_dispatch:
     inputs:
       fetch:
-        description: "Új eredmények letöltése az UWW-ről (nem: csak újraépítés és telepítés)"
+        description: "Új eredmények letöltése és hozzáfűzése (nem: csak a weboldal telepítése a mester adatbázisból)"
         type: boolean
-        default: true
-  push:
-    branches: [main]
-    paths: ["site/**", "worker/**", "wrangler.template.jsonc"]
+        default: false
+  # Heti ütemezés: a hozzáfűző lépés kipróbálása és Peter jóváhagyása után kapcsoljuk be.
+  # schedule:
+  #   - cron: "0 3 * * 1"
 
 concurrency:
-  group: weekly
+  group: wrestat
   cancel-in-progress: false
 
 permissions:
@@ -29,7 +30,6 @@ jobs:
       FETCH: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.fetch) }}
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
@@ -42,46 +42,45 @@ jobs:
           pip install -q pypdf
           npm install --no-save --silent wrangler@4
 
-      - name: Előző heti adatbázis (az összehasonlításhoz)
+      - name: Mester adatbázis
         run: |
-          mkdir -p /tmp/prev
-          gh release download db-latest -p wrestling.sqlite.gz -D /tmp/prev && gunzip /tmp/prev/wrestling.sqlite.gz || echo "nincs előző adatbázis (első futás)"
+          mkdir -p /tmp/db
+          if gh release download db-master -p wrestling.sqlite.gz -D /tmp/db 2>/dev/null; then echo "forrás: db-master release"; else cp data/wrestling.sqlite.gz /tmp/db/ && echo "forrás: repó (data/wrestling.sqlite.gz)"; fi
+          gunzip -f /tmp/db/wrestling.sqlite.gz && cp /tmp/db/wrestling.sqlite /tmp/db/before.sqlite
+          sha256sum /tmp/db/wrestling.sqlite
 
       - name: Új eredmények letöltése
         id: fetch
         if: env.FETCH == 'true'
-        continue-on-error: true   # ha az UWW nem elérhető, a meglévő adatokkal épül és települ; az értesítő jelzi
         run: scripts/fetch_new.sh /tmp/wrestat-fetch
 
-      - name: Adatbázis és weboldal építése
+      - name: Új versenyek hozzáfűzése (régi adat nem változik)
+        id: append
+        if: env.FETCH == 'true' && steps.fetch.outcome == 'success'
+        run: python3 -I pipeline/scripts/append_new.py /tmp/db/wrestling.sqlite /tmp/wrestat-fetch /tmp/report.md
+
+      - name: Weboldal építése
         env:
           TURNSTILE_SITEKEY: ${{ vars.TURNSTILE_SITEKEY }}
           CF_ANALYTICS_TOKEN: ${{ vars.CF_ANALYTICS_TOKEN }}
-        run: scripts/build.sh /tmp/wrestat-work
-
-      - name: Változásjelentés
         run: |
-          D=$(date -u +%Y-%m-%d); mkdir -p reports
-          if [ -s /tmp/prev/wrestling.sqlite ]; then
-            python3 -I pipeline/scripts/diff_db.py /tmp/prev/wrestling.sqlite /tmp/wrestat-work/new.sqlite reports/$D.md
-          else
-            printf '# Heti frissítés – %s\n\nElső futás, nincs előző adatbázis az összehasonlításhoz.\n' "$D" > reports/$D.md
-          fi
-          cp reports/$D.md /tmp/report.md
-          grep -h "FOTÓ LEVÉVE\|TÚL NAGY" /tmp/wrestat-work/build.log >> /tmp/report.md || true
-          cat /tmp/report.md
+          scripts/build_site.sh /tmp/db/wrestling.sqlite /tmp/wrestat-site
+          grep -h "FOTÓ LEVÉVE\|TÚL NAGY" /tmp/wrestat-site/site.log >> /tmp/report.md || true
 
-      - name: Nyers adatok és jelentés mentése a repóba
+      - name: Mester adatbázis mentése (csak ha hozzáfűzés történt)
+        if: steps.append.outcome == 'success'
         run: |
+          if cmp -s /tmp/db/before.sqlite /tmp/db/wrestling.sqlite; then echo "nincs változás"; exit 0; fi
+          D=$(date -u +%Y-%m-%d)
+          gzip -c /tmp/db/before.sqlite > /tmp/wrestling-$D-elotte.sqlite.gz
+          gzip -c /tmp/db/wrestling.sqlite > /tmp/wrestling.sqlite.gz
+          gh release view db-master >/dev/null 2>&1 || gh release create db-master -t "Mester adatbázis" -n "A Wrestat mester adatbázisa. Mentések: wrestling-DÁTUM-elotte.sqlite.gz" --latest=false
+          gh release upload db-master /tmp/wrestling-$D-elotte.sqlite.gz --clobber
+          gh release upload db-master /tmp/wrestling.sqlite.gz --clobber
+          mkdir -p reports && cp /tmp/report.md reports/$D.md
           git config user.name "wrestat-bot"; git config user.email "actions@users.noreply.github.com"
-          git add pipeline/raw pipeline/state reports
-          git diff --cached --quiet || { git commit -q -m "Heti frissítés $(date -u +%Y-%m-%d)"; git push -q; }
-
-      - name: Adatbázis mentése (release asset)
-        run: |
-          gzip -c /tmp/wrestat-work/new.sqlite > /tmp/wrestling.sqlite.gz
-          gh release view db-latest >/dev/null 2>&1 || gh release create db-latest -t "Legutóbbi adatbázis" -n "A heti futás tölti fel." --latest=false
-          gh release upload db-latest /tmp/wrestling.sqlite.gz --clobber
+          git add pipeline/raw reports
+          git diff --cached --quiet || { git commit -q -m "Heti hozzáfűzés $D [skip ci]"; git push -q; }
 
       - name: Telepítés a Cloudflare-re
         env:

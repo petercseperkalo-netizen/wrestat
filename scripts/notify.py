@@ -5,10 +5,12 @@ rep = open("/tmp/report.md", encoding="utf-8").read() if os.path.exists("/tmp/re
 m = re.search(r"Új helyezés:\s*(\d+)", rep)
 new = m.group(1) if m else "?"
 ok = status == "success"
-subj = f"Wrestat heti frissítés: {'SIKERES' if ok else 'HIBA'} – új helyezés: {new}"
+fo0 = os.environ.get("FETCH_OUTCOME", "")
+kind = "heti frissítés" if fo0 else "telepítés (letöltés nélkül)"
+subj = f"Wrestat {kind}: {'SIKERES' if ok else 'HIBA'}" + (f" – új helyezés: {new}" if fo0 else "")
 fo = os.environ.get("FETCH_OUTCOME", "")
 if fo == "failure":
-    subj += " (FIGYELEM: az UWW-letöltés hibás volt, a meglévő adatokkal épült)"
+    subj += " (az UWW-letöltés hibás volt, az oldal a változatlan adatbázisból épült)"
 text = f"Állapot: {status}\nLetöltés: {fo or 'kihagyva'}\nFutás: {os.environ.get('RUN_URL', '')}\n\n{rep or 'Jelentés nem készült (a futás korábban megállt).'}\n"
 url = os.environ.get("NOTIFY_URL") or "https://wrestat.com/api/notify"
 tok = os.environ.get("NOTIFY_TOKEN", "")

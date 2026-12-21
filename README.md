@@ -2,13 +2,14 @@
 
 Forrás és automatikus frissítés a **wrestat.com**-hoz.
 
-- `pipeline/raw/` – nyers adatok (UWW, final bookok, Wikipédia-kiegészítés). A heti futás frissíti és commitolja.
-- `pipeline/scripts/` – adatbázis-építés (`build_db.py` → `wiki_supplement.py` → `stable_ids.py` → `apply_merges.py` → `export_jsonl.py`). Régi adatot csak UWW-forrás írhat felül.
+- **Mester adatbázis:** `data/wrestling.sqlite.gz` (kiinduló állapot), később a `db-master` release asset. Ez az érték: soha nem épül újra. A heti futás csak a még nem tárolt versenyeket fűzi hozzá; régi adat változása csak javaslatként jelenik meg a jelentésben, és csak jóváhagyással kerülhet be.
+- `pipeline/raw/` – nyers letöltések archívuma (a heti futás commitolja).
+- `pipeline/scripts/` – az adatbázis eredeti építő szkriptjei (dokumentációként és a hozzáfűző lépés feldolgozásához; a mester adatbázist nem építik újra).
 - `pipeline/state/athlete_ids.json` – állandó versenyzőazonosítók (linkek és fotók ehhez kötődnek).
 - `site/` – a weboldal (`static/`) és az adatelőkészítő (`prep.js`).
 - `worker/` – Cloudflare Worker: statikus oldal + kapcsolati űrlap + futás-értesítő.
-- `scripts/build.sh` – teljes építés `dist/`-be; `scripts/fetch_new.sh` – heti letöltés; `scripts/deploy.sh` – telepítés.
-- `.github/workflows/weekly.yml` – hétfőnként 03:00 UTC: letöltés, építés, változásjelentés (`reports/`), telepítés, email-értesítő. Kézzel is indítható (Actions → Run workflow).
+- `scripts/build_site.sh` – weboldal építése a mester adatbázisból; `scripts/fetch_new.sh` – heti letöltés; `scripts/deploy.sh` – telepítés.
+- `.github/workflows/weekly.yml` – kézzel indítható (Actions → Run workflow): telepítés a mester adatbázisból, illetve (fetch) új versenyek hozzáfűzése. A heti ütemezés a hozzáfűző lépés jóváhagyásáig ki van kapcsolva.
 
 Szükséges beállítások (Settings → Secrets and variables → Actions):
 secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `MAIL_TO`, `NOTIFY_TOKEN`, `TURNSTILE_SECRET`;

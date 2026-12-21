@@ -1,0 +1,21 @@
+#!/bin/bash
+# Weboldal építése egy KÉSZ adatbázisból (a mester DB-ből): export -> prep.js -> dist/. Az adatbázist nem módosítja.
+# Használat: scripts/build_site.sh DB [WORK_DIR]
+set -euo pipefail
+ROOT=$(cd "$(dirname "$0")/.." && pwd); P=$ROOT/pipeline; S=$P/scripts
+DB=$1; W=${2:-/tmp/wrestat-site}; mkdir -p "$W"; LOG=$W/site.log; : > "$LOG"
+step(){ echo "== $(date -u +%H:%M:%S) $*" | tee -a "$LOG"; }
+step "export (csak olvasás)"
+rm -rf "$W/export"; mkdir -p "$W/export"; cp "$DB" "$W/ro.sqlite"
+python3 -I $S/export_jsonl.py "$W/ro.sqlite" "$W/export" >> "$LOG" 2>&1
+step "weboldal adatai"
+D=$ROOT/dist; rm -rf "$D"; mkdir -p "$D"
+cp -r $ROOT/site/static/. "$D/"; cp $P/rankings/rankings.js "$D/rankings.js"
+python3 -I $ROOT/scripts/evmeta.py "$W/ro.sqlite" "$D/evmeta.json"
+RANKINGS_JS=$P/rankings/rankings.js EXPORT_DIR="$W/export" OUT_DIR="$D" node --max-old-space-size=${NODE_MEM:-6000} $ROOT/site/prep.js | tee -a "$LOG"
+rm -f "$D/evmeta.json"
+step "fotók ellenőrzése (azonosító ↔ név)"
+python3 -I $ROOT/scripts/check_photos.py "$D" | tee -a "$LOG"
+python3 -I $ROOT/scripts/live_config.py "$D/index.html" | tee -a "$LOG"
+find "$D" -type f -size +24M -print | sed 's/^/TÚL NAGY FÁJL (Cloudflare limit 25 MiB): /' | tee -a "$LOG"
+echo "SITE OK $(find "$D" -type f | wc -l) fájl, $(du -sh "$D" | cut -f1)" | tee -a "$LOG"
