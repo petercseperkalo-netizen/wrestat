@@ -13,6 +13,7 @@ cfg = json.loads(s.replace("__MAIL_TO__", mail))
 if not custom: cfg.pop("routes", None)
 json.dump(cfg, open("wrangler.jsonc", "w"), indent=2)
 P
+echo "CUSTOM_DOMAIN=${CUSTOM_DOMAIN:-<üres>}"; python3 -c "import json;c=json.load(open('wrangler.jsonc'));print('routes:',[r['pattern'] for r in c.get('routes',[])],'workers_dev:',c.get('workers_dev'))"
 W="npx --no-install wrangler"
 $W deploy
 [ -n "${NOTIFY_TOKEN:-}" ] && printf '%s' "$NOTIFY_TOKEN" | $W secret put NOTIFY_TOKEN >/dev/null
