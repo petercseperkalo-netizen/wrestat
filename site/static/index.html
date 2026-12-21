@@ -251,6 +251,9 @@ button.md:hover{transform:translateY(-2px);box-shadow:0 4px 10px #0004}
 .lcol{display:flex;flex-direction:column;gap:14px;min-width:0}
 .sban{position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;border-radius:20px;padding:12px 16px;min-height:104px;color:#fff;background:linear-gradient(135deg,#0a1f3d,#1f6fd1);box-shadow:0 18px 36px -20px #0a1f3daa}
 .sban.sb-FS{background:linear-gradient(135deg,#06323a,#0e9aa7)}.sban.sb-WW{background:linear-gradient(135deg,#1d1747,#5b5bd6)}
+.notebox{border:2px solid var(--acc);border-radius:var(--radius);padding:18px 22px;margin:28px 0 8px;background:color-mix(in srgb,var(--acc) 7%,var(--card))}
+.notebox h3{margin-top:0}
+.notebox p:last-child{margin-bottom:0}
 .sban img{width:124px;height:96px;object-fit:contain;filter:drop-shadow(0 0 1px #fffa) drop-shadow(0 6px 10px #0008);flex:none}
 .sban h3{font-size:28px;line-height:1}
 .sban .sbk{position:absolute;right:-6px;bottom:-26px;font:900 110px/1 var(--disp);color:transparent;-webkit-text-stroke:1.5px #ffffff30;pointer-events:none}
@@ -660,7 +663,7 @@ function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(
  return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
 function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
 const RES={},RESL={};
-const VER="20261221-0035";
+const VER="20261221-1005";
 const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
 function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
  const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];
@@ -1072,7 +1075,10 @@ V.guide=()=>{const t=T(),hu=L==="hu";
  <tr><td>${hu?"Kontinentális játékok × erősség (egyéb lista)":"Continental games × strength (other list)"}</td><td>3</td><td>2</td><td>1</td></tr>
  <tr><td>Ranking Series (${hu?"egyéb lista":"other list"})</td><td>2</td><td>1,5</td><td>1</td></tr></tbody></table>
  <div class="weights"><b>${esc(t.weighted)}:</b> ${hu?"Ahol szorzó vagy szubjektív súly van (kontinens-erősség, csökkenő érték az 5. kontinenséremtől, Elo K-tényező), a kártya elején mindig kiírjuk. A darabszámon alapuló kártyákon ezt is jelöljük.":"Wherever a multiplier or subjective weight applies (continent strength, half value from the 5th continental medal, Elo K-factor), the card shows it up front. Count-based cards say so too."}</div>
- <h3>${hu?"Egyedi pontozás":"Custom scoring"}</h3><p>${hu?"A haladó panelen saját súlyokat adhatsz meg. Az így készült rangsor mindenhol, linkben és exportban is, jól láthatóan „Egyedi pontozás” jelölést kap.":"In the advanced panel you can set your own weights. Such a ranking carries a clear “Custom scoring” label everywhere, in links and exports too."} <span class="tag" style="background:var(--acc);color:#fff;border-radius:999px;padding:3px 10px;font:700 12px Inter">${esc(t.custom)}</span></p>
+ <div class="notebox" role="note"><h3>${hu?"Egy szó a rangsorokról":"A word about the rankings"}</h3>
+ <p>${hu?"A rangsorok pontozása szubjektív. Igyekeztem igazságos és reális szabályokat felállítani, és minden súlyozást nyíltan feltüntetek, de egy pontrendszer soha nem mondhat végső ítéletet.":"The scoring behind the rankings is subjective. I have tried to set fair and realistic rules, and every weighting is shown openly, but no points system can deliver a final verdict."}</p>
+ <p>${hu?"Tisztában vagyok vele, hogy a különböző korszakok nagyjait valójában nem lehet egymással összemérni: mindegyikük a maga idejében volt kiemelkedő, más szabályok, más mezőny és más körülmények között.":"I am well aware that the greats of different eras cannot truly be measured against each other: each of them stood out in their own time, under different rules, against different fields and in different circumstances."}</p>
+ <p>${hu?"A Wrestat rajongói oldal. Nem célja, hogy bármelyik legenda eredményeit kisebbítse, épp ellenkezőleg: azért készült, hogy megőrizze és bemutassa mindannyiuk teljesítményét. Kérlek, ennek szellemében böngészd.":"Wrestat is a fan site. It does not set out to diminish any legend's achievements; quite the opposite, it exists to preserve and celebrate all of them. Please browse it in that spirit."}</p></div>
  </div></section>`};
 function renderView(e){const t=T();$("#view").innerHTML=V[e.v](e);if(e.v==="contact"&&$("#cf"))formInit();document.title=(e.v==="athlete"?nice(A[e.id].n):t.nav[e.v])+" · Wrestat";if(e.v==="athlete"&&e.tab==="ov")drawArc(e.id)}
 
