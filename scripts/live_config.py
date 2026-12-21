@@ -5,6 +5,8 @@ fn = sys.argv[1]
 s = open(fn, encoding="utf-8").read()
 cfg = {"live": bool(os.environ.get("TURNSTILE_SITEKEY")), "turnstile": os.environ.get("TURNSTILE_SITEKEY", "")}
 tag = f"<script>window.WRESTAT={json.dumps(cfg)}</script>"
+if cfg["live"]:
+    tag += "<style>.proto{display:none!important}</style>"  # a minta design-választó sávja az élő oldalon nem látszik
 tok = os.environ.get("CF_ANALYTICS_TOKEN", "")
 if tok:
     tag += f"<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{json.dumps({'token': tok})}'></script>"
