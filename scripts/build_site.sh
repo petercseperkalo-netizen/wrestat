@@ -22,4 +22,4 @@ node $ROOT/scripts/build_seo.mjs "$D" | tee -a "$LOG"
 node $ROOT/scripts/test_seo.mjs "$D" | tee -a "$LOG"
 find "$D" -type f -size +24M -print | sed 's/^/TÚL NAGY FÁJL (Cloudflare limit 25 MiB): /' | tee -a "$LOG"
 N=$(find "$D" -type f | wc -l); [ "$N" -le 19000 ] || { echo "TÚL SOK FÁJL: $N (Cloudflare ingyenes korlát: 20 000)" | tee -a "$LOG"; exit 1; }
-echo "SITE OK $(find "$D" -type f | wc -l) fájl, $(du -sh "$D" | cut -f1)" | tee -a "$LOG"
+echo "SITE OK $(find "$D" -type f | wc -l) fájl (korlát 20 000), összesen $(du -sh "$D" | cut -f1); legnagyobb: $(find "$D" -type f -printf '%s %P\n' | sort -rn | head -1 | awk '{printf "%s, %.1f MB (korlát 25 MiB)", $2, $1/1048576}')" | tee -a "$LOG"
