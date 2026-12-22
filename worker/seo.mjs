@@ -43,7 +43,7 @@ const VIEWTX = {
     bouts: ["Birkózó mérkőzések: veretlenségi sorozatok, győzelmi arány | Wrestat", "Veretlenségi sorozatok, győzelmi arány és Elo-alapú erő-rangsor a rögzített nemzetközi birkózómérkőzésekből.", "Mérkőzések"],
     sources: ["Források | Wrestat", "Honnan származnak a Wrestat birkózó eredményei: UWW-eredménylisták, versenykönyvek és további források.", "Források"],
     guide: ["Útmutató: így készülnek a rangsorok | Wrestat", "Hogyan használd a Wrestatot, és hogyan számoljuk a birkózó rangsorokat: pontértékek, szorzók, korosztályok.", "Útmutató"],
-    contact: ["Kapcsolat | Wrestat", "Hibát találtál, vagy hiányzik egy birkózó eredmény? Írj az űrlapon.", "Kapcsolat"],
+    contact: ["Kapcsolat | Wrestat", "Hiányzik egy nemzetközi birkózóverseny? Küldd el az eredménylistát bármilyen formátumban, vagy tölts fel fotót.", "Kapcsolat"],
   },
   en: {
     home: ["Wrestat – wrestling results and rankings since 1896", "Modern wrestling statistics since 1896: Olympics, World and continental championships, youth and veteran results, rankings and athlete profiles.", "Modern wrestling statistics – since 1896"],
@@ -53,7 +53,7 @@ const VIEWTX = {
     bouts: ["Wrestling bouts: unbeaten streaks, win ratio | Wrestat", "Unbeaten streaks, win ratio and an Elo-style power ranking from recorded international wrestling bouts.", "Bouts"],
     sources: ["Sources | Wrestat", "Where the wrestling results on Wrestat come from: UWW result sheets, final books and other sources.", "Sources"],
     guide: ["Guide: how the rankings work | Wrestat", "How to use Wrestat and how the wrestling rankings are scored: points, multipliers and age groups.", "Guide"],
-    contact: ["Contact | Wrestat", "Found an error, or is a wrestling result missing? Write through the form.", "Contact"],
+    contact: ["Contact | Wrestat", "Is an international wrestling event missing? Send the results in any format, or upload a photo.", "Contact"],
   },
 };
 const HOMEBI = "Wrestat – birkózó eredmények és rangsorok / wrestling results since 1896";

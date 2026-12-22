@@ -374,8 +374,25 @@ th{font-size:13px;color:var(--mute);font-weight:600}
 [data-dir=mat] .cform{border:1px solid #c9dbee;box-shadow:0 24px 50px -24px #0a1f3d66}
 .cform label{font-weight:600;font-size:14px;margin-top:8px}
 .cform input,.cform select,.cform textarea{font-size:16px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);min-height:44px}
-.cform .ck{display:flex;gap:10px;align-items:flex-start;font-weight:400}.cform .ck input{min-height:0;width:20px;height:20px;margin-top:3px}
+.cform .ck{display:flex;gap:10px;align-items:flex-start;font-weight:400}.cform .ck input{min-height:0;width:22px;height:22px;padding:0;flex:none;margin-top:1px;accent-color:var(--acc)}
 .cform .btn{margin-top:12px;justify-self:start}
+.cform .kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;border:0;padding:0;margin:0}.cform .kinds legend{font-weight:600;font-size:14px;padding:0;margin-bottom:6px}
+.cform .kinds label{margin:0;position:relative;display:grid;place-items:center;text-align:center;min-height:52px;padding:8px 6px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);cursor:pointer;line-height:1.2}
+.cform .kinds input{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;opacity:0;cursor:pointer}
+.cform .kinds label:has(:checked){background:var(--ink);border-color:var(--ink);color:var(--bg)}.cform .kinds label:has(:focus-visible){outline:3px solid var(--acc2);outline-offset:2px}
+.cform .opt{font-weight:400;color:var(--mute)}.cform .fld{display:grid;gap:6px}.cform [hidden]{display:none}
+.drop{position:relative;display:grid;gap:4px;justify-items:center;text-align:center;border:2px dashed var(--acc);border-radius:14px;padding:20px 14px;background:color-mix(in srgb,var(--acc) 6%,transparent)}
+.drop.over{background:color-mix(in srgb,var(--acc) 18%,transparent)}.drop b{color:var(--acc);font-size:17px}.drop:has(:focus-visible){outline:3px solid var(--acc2);outline-offset:2px}
+.cform .drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;padding:0;border:0}
+.flist{list-style:none;margin:0;padding:0;display:grid;gap:6px}.flist:empty{display:none}.flist li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:4px 4px 4px 12px}
+.flist span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.flist button{border:0;background:none;min-width:44px;min-height:44px;font-size:20px}
+#cf-st{font-weight:600;min-height:1.5em}
+.callout{background:linear-gradient(120deg,#0a1f3d,#134a8e 60%,#0e7f95);color:#fff;border-radius:var(--radius);padding:clamp(22px,4vw,44px);display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px 40px;align-items:center;box-shadow:0 24px 50px -24px #0a1f3d99}
+.callout h2{font-size:clamp(28px,4.4vw,46px);color:#fff}.callout p{margin:12px 0 0;max-width:62ch}.callout .big{font-size:clamp(18px,2vw,21px);line-height:1.45;font-weight:600}
+.callout ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.callout li{border:1px solid #ffffff80;border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
+.callout .acts{display:grid;gap:10px}.callout .btn{justify-content:center;text-align:center;background:#fff;border-color:#fff;color:#0a1f3d}.callout .btn.ghost{background:transparent;color:#fff}.callout .acts p{font-size:14px;margin:4px 0 0}
+#cf{scroll-margin-top:36px}.cgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px 40px;align-items:start}@media(hover:none){.drop .dd{display:none}}
+@media(max-width:760px){.cgrid{grid-template-columns:minmax(0,1fr)}.callout{grid-template-columns:minmax(0,1fr)}}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 /* ---------- prose ---------- */
 .prose{max-width:760px}
@@ -445,7 +462,13 @@ const TX={
 hu:{p:"Design irány:",pn:"Kattintható minta valós UWW-adatból, 1896–2026",wn:"wrestat.com",q:"Versenyző keresése…",
 nav:{home:"Kezdőlap",rankings:"Rangsorok",events:"Versenyek",cross:"Korosztályok",bouts:"Mérkőzések",sources:"Források",guide:"Útmutató",contact:"Kapcsolat"},
 nat:{all:"Minden ország",hun:"Magyarország",other:"Más ország…",lbl:"Ország:",clear:"Szűrés törlése",none:"Ebben a fogásnemben nincs felnőtt világversenyes érem.",note:"Országra szűrve csak az összesített pontrangsor érhető el a mintában; a végleges oldalon minden kártya szűrhető lesz."},fullRk:"Teljes rangsor",yr:{lbl:"Időszak:",all:"Teljes",hint:"Évtizedre kattintva bővítheted az időszakot (a közbülső évtizedek is bekerülnek), a kijelölt széle újabb kattintással kivehető. Középről nem vehető ki évtized, mert az időszak nem lehet lyukas. Pontos éveket a mezőkben adhatsz meg.",inner:"Középső évtized: csak a tartomány széléről lehet kivenni",from:"Ettől",to:"Eddig"},boutNote:"",boutLoad:"Mérkőzésadatok betöltése a szűréshez…",podTitle:"Dobogósok",fullList:"Teljes eredménylista",loading:"Eredmények betöltése…",onlyMedals:"Ehhez a versenyzőhöz a mintában csak az érmes helyezések vannak betöltve.",legendsP2:"Fogásnemenként az örök rangsor első három helyezettje. Vidd az egeret a hátsó kártyákra, hogy előre kerüljenek.",ev:{t:"Versenyek",lead:"Olimpiák, világ- és kontinensbajnokságok, kontinentális játékok. Szűrj, és kattints egy versenyre a súlycsoportok eredményeiért.",lvlLbl:"Szint:",catLbl:"Korosztály:",decLbl:"Évtized:",q:"Verseny vagy város keresése…",more:"További versenyek",found:"verseny",weights:"súlycsoport",full:"Teljes verseny",withBouts:"mérkőzésadattal",all:"Mind"},
-ct:{t:"Kapcsolat",lead:"Hibát találtál, vagy hiányzik egy eredmény? Írj, minden üzenetet elolvasok.",data:"A rangsorok és statisztikák a nyilvánosan elérhető, feldolgozott verseny- és mérkőzésadatokból készülnek, ezért nem teljes körűek. Ha bárki megbízható adattal rendelkezik, amely kiegészíti az oldal bármely hiányosságát, örömmel feldolgozom: vedd fel velem a kapcsolatot az űrlapon.",name:"Neved",email:"E-mail-címed",subj:"Téma",subjs:["Általános kérdés","Adathiba vagy hiányzó eredmény","Adatot tudok küldeni","Fotó eltávolítása","Együttműködés"],phRemove:"Ha szerepelsz valamelyik fotón, és nem szeretnéd, hogy az oldalon látható legyen, jelezd az űrlapon, és természetesen leveszem.",msg:"Üzenet",consent:"Hozzájárulok, hogy az adataimat csak a válaszadáshoz használja fel az oldal készítője.",send:"Üzenet küldése",ok:"Köszönjük! (Ez minta: az üzenet nem ment el.)",spam:"Az üzenet nem ment át a spamszűrőn.",short:"Írj legalább 10 karaktert.",bad:"Adj meg érvényes e-mail-címet.",how:"Rejtett csapdamező, minimális kitöltési idő, Cloudflare Turnstile ellenőrzés és az ismétlődő küldések korlátozása."},
+ct:{up:{h:"Hiányzik egy nemzetközi verseny? Küldd el az eredménylistát!",big:"Bármilyen formátumban jó. Ha van eredménylistád olyan nemzetközi versenyről, amely itt nem szerepel vagy hiányos, küldd el úgy, ahogy van.",fm:["PDF","Excel","Word","Szkennelt jegyzőkönyv","Fotó a papírról","Képernyőkép","Link"],bR:"Eredménylista küldése",bP:"Fotó küldése",chk:"Minden beküldött anyagot átnézek. Az oldalra csak ellenőrzés és jóváhagyás után kerül fel bármi.",
+kind:"Mit küldesz?",kinds:{result:"Eredmény",photo:"Fotó",msg:"Üzenet"},ev:"Melyik verseny?",evPh:"Verseny neve, helyszíne, éve",ath:"Ki látható a fotón?",athPh:"Versenyző neve",src:{result:"Honnan származik az adat?",photo:"Ki készítette a fotót, honnan való?"},opt:"(ha tudod)",
+files:{result:"Eredménylista",photo:"Fotó"},pick:"Fájl kiválasztása",drag:"vagy húzd ide",lim:{result:"Bármilyen formátum, legfeljebb 5 fájl, összesen 10 MB. Nagyobb fájlnál írj linket a megjegyzésbe.",photo:"A versenyzőről azt a képet küldd, amelyet szívesen látnál az oldalon. Legfeljebb 5 kép, összesen 10 MB."},
+note:"Megjegyzés vagy link",optional:"(nem kötelező)",rm:"Eltávolítás",send:{result:"Eredmény küldése",photo:"Fotó küldése"},
+consent:"Hozzájárulok, hogy az oldal készítője a beküldött anyagot átnézze, és jóváhagyás után az oldalon felhasználja. Az elérhetőségemet csak kapcsolattartásra használhatja.",
+ok:"Köszönöm, megérkezett! Átnézem, és csak jóváhagyás után kerül fel az oldalra.",demo:"Ez előnézet: a fájl nem ment el. Az élő oldalon itt a visszaigazolás jelenik meg.",
+eEv:"Írd be, melyik versenyről van szó.",eAth:"Írd be, ki látható a fotón.",eFile:"Válassz ki egy fájlt, vagy írj linket a megjegyzésbe.",eImg:"Ide képfájlt válassz (JPG, PNG, WebP, HEIC).",eBad:"Ezt a fájltípust az e-mail-szolgáltatók biztonsági okból nem engedik át: ",eBig:"A fájlok együtt legfeljebb 10 MB-osak lehetnek. Nagyobb anyagnál írj linket a megjegyzésbe.",eMany:"Egyszerre legfeljebb 5 fájl küldhető.",eEmpty:"Ez a fájl üres: ",eOk:"A küldéshez a hozzájárulást is jelöld be."},t:"Kapcsolat",lead:"Eredményt, fotót vagy üzenetet is itt küldhetsz. Mindent elolvasok.",data:"A rangsorok és statisztikák a nyilvánosan elérhető, feldolgozott verseny- és mérkőzésadatokból készülnek, ezért nem teljes körűek. Ha bárki megbízható adattal rendelkezik, amely kiegészíti az oldal bármely hiányosságát, örömmel feldolgozom: vedd fel velem a kapcsolatot az űrlapon.",name:"Neved",email:"E-mail-címed",subj:"Téma",subjs:["Általános kérdés","Adathiba","Fotó eltávolítása","Együttműködés"],phRemove:"Ha szerepelsz valamelyik fotón, és nem szeretnéd, hogy az oldalon látható legyen, jelezd az űrlapon, és természetesen leveszem.",msg:"Üzenet",consent:"Hozzájárulok, hogy az adataimat csak a válaszadáshoz használja fel az oldal készítője.",send:"Üzenet küldése",ok:"Köszönjük! (Ez minta: az üzenet nem ment el.)",spam:"Az üzenet nem ment át a spamszűrőn.",short:"Írj legalább 10 karaktert.",bad:"Adj meg érvényes e-mail-címet.",how:"Rejtett csapdamező, minimális kitöltési idő, Cloudflare Turnstile ellenőrzés és az ismétlődő küldések korlátozása."},
 back:"Vissza",close:"Bezárás",flip:"Mit mér?",fullList:"Teljes lista ↗",shot:"Kép mentése / megosztása",shotDone:"A kép elkészült",shotSrc:"Forrás: UWW, Wikipédia",shotSlogan:"Az újkori birkózás statisztikái – 1896 óta",flipBack:"Vissza a listához",hide:"Kártya elrejtése",
 heroA:"Minden <em>fogás</em> a történelemben",heroB:"Harminchat év <em>birkózás</em>, egy helyen",heroAlt:"Ókori birkózómérkőzés kőarénában, tomboló tömeg előtt",heroC:"Az újkori birkózás statisztikái&nbsp;– <em>1896&nbsp;óta</em>",capt:"Ideiglenes rajz: ide kerül a végleges ókori aréna-illusztráció",
 heroP:"Olimpiák, világ- és kontinensbajnokságok, utánpótlás és veterán eredmények a kezdetektől máig. Keress versenyzőt, kattints bármelyik éremre, és nézd meg, honnan jött.",
@@ -485,7 +508,13 @@ sample:"minta",h:"Pont",yrs:"év",bo:"mérk.",custom:"Egyedi pontozás"},
 en:{p:"Design direction:",pn:"Clickable sample from real UWW data, 1896–2026",wn:"wrestat.com",q:"Search athletes…",
 nav:{home:"Home",rankings:"Rankings",events:"Events",cross:"Age groups",bouts:"Bouts",sources:"Sources",guide:"Guide",contact:"Contact"},
 nat:{all:"All nations",hun:"Hungary",other:"Other nation…",lbl:"Nation:",clear:"Clear filter",none:"No senior world-level medal in this style.",note:"Filtered by nation, only the overall points ranking is available in the sample; on the final site every card will be filterable."},fullRk:"Full ranking",yr:{lbl:"Period:",all:"All",hint:"Click a decade to extend the period (decades in between are included); click a selected edge decade again to remove it. Middle decades cannot be removed, as the period cannot have gaps. Enter exact years in the fields.",inner:"Middle decade: only edge decades can be removed",from:"From",to:"To"},boutNote:"",boutLoad:"Loading bout data for this filter…",podTitle:"Podiums",fullList:"Full results",loading:"Loading results…",onlyMedals:"For this athlete only medal placements are loaded in the sample.",legendsP2:"The all-time top three in each style. Hover the cards at the back to bring them forward.",ev:{t:"Events",lead:"Olympics, World and continental championships, continental games. Filter, then click an event for its weight-class results.",lvlLbl:"Level:",catLbl:"Age group:",decLbl:"Decade:",q:"Search event or city…",more:"More events",found:"events",weights:"weight classes",full:"Whole event",withBouts:"with bouts",all:"All"},
-ct:{t:"Contact",lead:"Found an error, or is a result missing? Write, I read every message.",data:"Rankings and statistics are built from publicly available, processed competition and bout data, so they are not complete. If you have reliable data that fills any gap on the site, I will gladly process it: get in touch through the form.",name:"Your name",email:"Your email",subj:"Topic",subjs:["General question","Data error or missing result","I can send data","Photo removal","Cooperation"],phRemove:"If you appear in one of the photos and would prefer it not to be shown on this site, let me know using the form and I will of course remove it.",msg:"Message",consent:"I agree that the site's creator uses my details only to reply.",send:"Send message",ok:"Thank you! (This is a sample: the message was not sent.)",spam:"The message did not pass the spam filter.",short:"Write at least 10 characters.",bad:"Enter a valid email address.",how:"Hidden honeypot field, minimum fill-in time, Cloudflare Turnstile check and rate limiting of repeated sends."},
+ct:{up:{h:"Is an international event missing? Send me the results!",big:"Any format is fine. If you have a results list from an international event that is missing or incomplete here, send it just as it is.",fm:["PDF","Excel","Word","Scanned protocol","Photo of a printout","Screenshot","Link"],bR:"Send a results list",bP:"Send a photo",chk:"I review everything that is sent in. Nothing appears on the site until it has been checked and approved.",
+kind:"What are you sending?",kinds:{result:"Event results",photo:"Photo",msg:"Message"},ev:"Which event?",evPh:"Event name, place, year",ath:"Who is in the photo?",athPh:"Athlete's name",src:{result:"Where does the data come from?",photo:"Who took the photo, where is it from?"},opt:"(if you know)",
+files:{result:"Results list",photo:"Photo"},pick:"Choose a file",drag:"or drop it here",lim:{result:"Any format, up to 5 files, 10 MB in total. For anything larger, put a link in the note.",photo:"Send the picture of the athlete you would like to see on the site. Up to 5 pictures, 10 MB in total."},
+note:"Note or link",optional:"(optional)",rm:"Remove",send:{result:"Send results",photo:"Send photo"},
+consent:"I agree that the site's creator may review what I send and, once approved, use it on the site. My contact details may only be used to get in touch with me.",
+ok:"Thank you, it has arrived! I will review it, and it will only appear on the site once approved.",demo:"This is a preview: the file was not sent. The live site shows the confirmation here.",
+eEv:"Tell me which event this is.",eAth:"Tell me who is in the photo.",eFile:"Choose a file, or put a link in the note.",eImg:"Please choose an image file here (JPG, PNG, WebP, HEIC).",eBad:"Email providers block this file type for security reasons: ",eBig:"The files can be 10 MB in total at most. For anything larger, put a link in the note.",eMany:"You can send up to 5 files at once.",eEmpty:"This file is empty: ",eOk:"Please tick the consent box to send."},t:"Contact",lead:"Send results, a photo or a message here. I read everything.",data:"Rankings and statistics are built from publicly available, processed competition and bout data, so they are not complete. If you have reliable data that fills any gap on the site, I will gladly process it: get in touch through the form.",name:"Your name",email:"Your email",subj:"Topic",subjs:["General question","Data error","Photo removal","Cooperation"],phRemove:"If you appear in one of the photos and would prefer it not to be shown on this site, let me know using the form and I will of course remove it.",msg:"Message",consent:"I agree that the site's creator uses my details only to reply.",send:"Send message",ok:"Thank you! (This is a sample: the message was not sent.)",spam:"The message did not pass the spam filter.",short:"Write at least 10 characters.",bad:"Enter a valid email address.",how:"Hidden honeypot field, minimum fill-in time, Cloudflare Turnstile check and rate limiting of repeated sends."},
 back:"Back",close:"Close",flip:"What is this?",fullList:"Full list ↗",shot:"Save / share as image",shotDone:"Image ready",shotSrc:"Source: UWW, Wikipedia",shotSlogan:"Modern wrestling statistics – since 1896",flipBack:"Back to list",hide:"Hide card",
 heroA:"Every <em>hold</em> in history",heroB:"Thirty-six years of <em>wrestling</em>, in one place",heroAlt:"Ancient wrestling bout in a stone arena before a roaring crowd",heroC:"Modern wrestling statistics&nbsp;– <em>since&nbsp;1896</em>",capt:"Placeholder drawing: the final ancient-arena illustration goes here",
 heroP:"Olympics, World and continental championships, youth and veterans from the beginnings to today. Find an athlete, click any medal and see where it came from.",
@@ -1086,20 +1115,29 @@ function photoCredits(){const c=T().ct,hu=L==="hu";return `<div class="wrap pros
   const lic=ph.free&&ph.licUrl?`<a href="${esc(ph.licUrl)}" target="_blank" rel="noopener">${esc(ph.license)}</a>`:esc(ph.free?ph.license:(hu?"Jogvédett":"All rights reserved"));
   return `<tr><td>${nm} <span class="mute">${esc(ph.nat)}</span>${ph.note?`<br><span class="mute">${esc(ph.note)}${ph.year?", "+esc(ph.year):""}</span>`:""}</td><td>${esc(phAu(ph))}</td><td>${lic}${ph.free?`<br><span class="mute">${hu?"kivágva":"cropped"}</span>`:""}</td><td>${ph.src?`<a href="${esc(ph.src)}" target="_blank" rel="noopener">${esc(ph.srcName||ph.src)}</a>`:esc(ph.srcName||"")}</td></tr>`}).join("")}
  </tbody></table></div></section>`}
-V.contact=e=>{const c=T().ct,hu=L==="hu";
- return `<section class="band"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;align-items:start">
- <div><h1 class="h2">${esc(c.t)}</h1><p class="lead">${esc(c.lead)}</p><div class="weights" style="margin-bottom:12px"><b>${L==="hu"?"Adatok":"Data"}:</b> ${esc(c.data)}</div><div class="weights"><b>${L==="hu"?"Spamszűrés":"Spam filter"}:</b> ${esc(c.how)}</div>
- <div class="weights" style="margin-top:12px"><b>${L==="hu"?"Fotók":"Photos"}:</b> ${esc(c.phRemove)}</div>
- <div class="weights" style="margin-top:12px"><b>${L==="hu"?"Az oldal készítője":"Created by"}:</b> ${L==="hu"?"Cseperkáló Péter":"Péter Cseperkáló"}<br><span class="mute">${L==="hu"?"Nem kereskedelmi, rajongói statisztikai oldal. Kapcsolat csak az űrlapon keresztül.":"A non-commercial fan statistics site. Contact via the form only."}</span></div></div>
+V.contact=e=>{const c=T().ct,u=c.up,hu=L==="hu",opt=x=>`<span class="opt">${esc(x)}</span>`;
+ return `<section class="band"><div class="wrap"><h1 class="h2">${esc(c.t)}</h1><p class="lead">${esc(c.lead)}</p>
+ <div class="callout"><div><h2>${esc(u.h)}</h2><p class="big">${esc(u.big)}</p><ul>${u.fm.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p>${esc(c.data)}</p></div>
+ <div class="acts"><button class="btn" type="button" data-kind="result">${esc(u.bR)}</button><button class="btn ghost" type="button" data-kind="photo">${esc(u.bP)}</button><p>${esc(u.chk)}</p></div></div></div></section>
+ <section class="band"><div class="wrap cgrid">
  <form id="cf" class="cform" novalidate>
-  <label for="cf-name">${esc(c.name)}</label><input id="cf-name" name="name" autocomplete="name" required>
+  <fieldset class="kinds"><legend>${esc(u.kind)}</legend>${["result","photo","msg"].map(k=>`<label><input type="radio" name="kind" value="${k}"${k==="result"?" checked":""}><span>${esc(u.kinds[k])}</span></label>`).join("")}</fieldset>
+  <div class="fld" data-for="result"><label for="cf-ev">${esc(u.ev)}</label><input id="cf-ev" maxlength="200" placeholder="${esc(u.evPh)}"></div>
+  <div class="fld" data-for="photo"><label for="cf-ath">${esc(u.ath)}</label><input id="cf-ath" maxlength="200" placeholder="${esc(u.athPh)}"></div>
+  <div class="fld" data-for="result photo"><label for="cf-files" id="cf-fl"></label>
+   <div class="drop"><b>${esc(u.pick)}</b><span class="dd">${esc(u.drag)}</span><span class="small mute" id="cf-lim"></span><input id="cf-files" type="file" multiple aria-describedby="cf-lim"></div><ul class="flist" id="cf-list"></ul>
+   <label for="cf-src"><span id="cf-srcl"></span> ${opt(u.opt)}</label><input id="cf-src" maxlength="300"></div>
+  <div class="fld" data-for="msg"><label for="cf-subj">${esc(c.subj)}</label><select id="cf-subj" name="subj">${c.subjs.map((x,i)=>`<option value="${i}">${esc(x)}</option>`).join("")}</select></div>
+  <label for="cf-msg" id="cf-msgl"></label><textarea id="cf-msg" name="msg" rows="4" maxlength="5000"></textarea>
+  <label for="cf-name">${esc(c.name)}</label><input id="cf-name" name="name" autocomplete="name">
   <label for="cf-email">${esc(c.email)}</label><input id="cf-email" name="email" type="email" autocomplete="email" required>
-  <label for="cf-subj">${esc(c.subj)}</label><select id="cf-subj" name="subj">${c.subjs.map((x,i)=>`<option value="${i}">${esc(x)}</option>`).join("")}</select>
-  <label for="cf-msg">${esc(c.msg)}</label><textarea id="cf-msg" name="msg" rows="6" required></textarea>
   <div class="hp" aria-hidden="true"><label for="cf-web">Website</label><input id="cf-web" name="website" tabindex="-1" autocomplete="off"></div>
-  <label class="ck"><input id="cf-ok" type="checkbox" required> <span>${esc(c.consent)}</span></label>
-  <div id="cf-ts"></div><button class="btn" type="submit">${esc(c.send)}</button><p id="cf-st" role="status" class="note"></p>
- </form></div></section>`};
+  <label class="ck"><input id="cf-ok" type="checkbox" required> <span id="cf-okl"></span></label>
+  <div id="cf-ts"></div><button class="btn" type="submit"></button><p id="cf-st" role="status" class="note"></p>
+ </form>
+ <div><div class="weights" style="margin-top:0"><b>${hu?"Fotók":"Photos"}:</b> ${esc(c.phRemove)}</div>
+ <div class="weights" style="margin-top:12px"><b>${hu?"Az oldal készítője":"Created by"}:</b> ${hu?"Cseperkáló Péter":"Péter Cseperkáló"}<br><span class="mute">${hu?"Nem kereskedelmi, rajongói statisztikai oldal. Kapcsolat csak az űrlapon keresztül.":"A non-commercial fan statistics site. Contact via the form only."}</span></div>
+ <div class="weights" style="margin-top:12px"><b>${hu?"Spamszűrés":"Spam filter"}:</b> ${esc(c.how)}</div></div></div></section>`};
 V.guide=()=>{const t=T(),hu=L==="hu";
  return `<section class="band"><div class="wrap prose"><h1 class="h2">${esc(t.guideTitle)}</h1>
  <h3>${hu?"Navigálás és visszalépés":"Navigating and going back"}</h3>
@@ -1122,21 +1160,45 @@ const viewTitle=e=>(e.v==="athlete"?nice(A[e.id].n):T().nav[e.v])+" · Wrestat";
 function renderView(e){const t=T();$("#view").innerHTML=V[e.v](e);if(e.v==="contact"&&$("#cf"))formInit();document.title=viewTitle(e);if(e.v==="athlete"&&e.tab==="ov")drawArc(e.id)}
 
 /* =============== contact form =============== */
-function formInit(){const f=$("#cf"),c=T().ct,t0=Date.now(),st=$("#cf-st");
- f.addEventListener("submit",ev=>{ev.preventDefault();const em=$("#cf-email").value.trim(),m=$("#cf-msg").value.trim();
-  if($("#cf-web").value||Date.now()-t0<3000){st.textContent=c.spam;return}
-  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){st.textContent=c.bad;$("#cf-email").focus();return}
-  if(m.length<10){st.textContent=c.short;$("#cf-msg").focus();return}
-  if(!$("#cf-ok").checked){$("#cf-ok").focus();return}
-  const W=window.WRESTAT||{};if(!W.live){st.textContent=c.ok;f.reset();return}
-  /* élő oldal (wrestat.com): Turnstile + /api/contact (Cloudflare Worker), a címzett csak a szerveren ismert */
-  const hu=L==="hu",tok=window.turnstile&&W.tsId!=null?turnstile.getResponse(W.tsId):"";
-  if(!tok){st.textContent=hu?"Várj a robotszűrő ellenőrzésére, majd küldd újra.":"Please wait for the bot check, then send again.";return}
-  const btn=f.querySelector("button[type=submit]");btn.disabled=true;st.textContent=hu?"Küldés…":"Sending…";
-  fetch("/api/contact",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({name:$("#cf-name").value.trim(),email:em,subject:$("#cf-subj").selectedOptions[0].textContent,message:m,website:$("#cf-web").value,elapsed:Date.now()-t0,token:tok,lang:L})})
-   .then(r=>r.json().catch(()=>({ok:false})))
-   .then(j=>{if(j.ok){st.textContent=c.ok.replace(/\s*\(.*\)\s*$/,"");f.reset()}else st.textContent=j.error==="spam"?c.spam:j.error==="rate"?(hu?"Túl sok üzenet rövid idő alatt, próbáld később.":"Too many messages, please try later."):(hu?"Az üzenet nem ment el, próbáld újra később.":"The message could not be sent, please try again later.")})
-   .catch(()=>{st.textContent=hu?"Az üzenet nem ment el, próbáld újra később.":"The message could not be sent, please try again later."})
+/* Feltöltési korlátok: a worker/index.js ugyanezeket ellenőrzi. A fájl e-mail-mellékletként megy a készítőnek, az oldalra magától semmi nem kerül ki. */
+const UP_MAX=10*1024*1024,UP_N=5,UP_BLOCK=/\.(ade|adp|apk|appx|bat|cab|chm|cmd|com|cpl|dll|dmg|exe|hta|ins|iso|isp|jar|jse?|lib|lnk|mde|ms[cipt]|msix|nsh|pif|ps1|sc[rt]|shb|sys|vb[es]?|vhd|vxd|ws[cfh]|xll)$/i,UP_IMG=/\.(jpe?g|png|webp|heic|heif|gif|tiff?|bmp|avif)$/i;
+function formInit(){const f=$("#cf"),c=T().ct,u=c.up,hu=L==="hu",t0=Date.now(),st=$("#cf-st"),btn=f.querySelector("button[type=submit]");let files=[];
+ const kind=()=>f.elements.kind.value,mb=n=>n<1e6?Math.max(1,Math.round(n/1024))+" kB":(n/1048576).toFixed(1).replace(".",hu?",":".")+" MB";
+ const check=k=>{const b=files.find(x=>UP_BLOCK.test(x.name)),z=files.find(x=>!x.size);
+  return b?u.eBad+b.name:z?u.eEmpty+z.name:k==="photo"&&files.some(x=>!UP_IMG.test(x.name))?u.eImg:files.length>UP_N?u.eMany:files.reduce((a,x)=>a+x.size,0)>UP_MAX?u.eBig:""};
+ const list=()=>{const ul=$("#cf-list");ul.innerHTML=files.map((x,i)=>`<li><span>${esc(x.name)}</span><span class="small mute">${mb(x.size)}</span><button type="button" data-i="${i}" aria-label="${esc(u.rm+": "+x.name)}">×</button></li>`).join("");st.textContent=files.length?check(kind()):""};
+ const setKind=k=>{f.elements.kind.value=k;f.querySelectorAll("[data-for]").forEach(x=>{x.hidden=!x.dataset.for.split(" ").includes(k)});const up=k!=="msg";
+  if(up){$("#cf-fl").textContent=u.files[k];$("#cf-lim").textContent=u.lim[k];$("#cf-srcl").textContent=u.src[k];$("#cf-files").accept=k==="photo"?"image/*,.heic,.heif":""}
+  $("#cf-msgl").innerHTML=up?`${esc(u.note)} <span class="opt">${esc(u.optional)}</span>`:esc(c.msg);$("#cf-okl").textContent=up?u.consent:c.consent;btn.textContent=up?u.send[k]:c.send;list()};
+ const reset=()=>{const k=kind();f.reset();files=[];setKind(k)};
+ const add=fs=>{files=files.concat([...fs].filter(x=>!files.some(y=>y.name===x.name&&y.size===x.size)));list()};
+ f.addEventListener("change",ev=>{if(ev.target.name==="kind")setKind(kind());if(ev.target.id==="cf-files"){add(ev.target.files);ev.target.value=""}});
+ $("#cf-list").addEventListener("click",ev=>{const b=ev.target.closest("button");if(b){files.splice(+b.dataset.i,1);list();$("#cf-files").focus()}});
+ const dz=f.querySelector(".drop");["dragenter","dragover"].forEach(x=>dz.addEventListener(x,ev=>{ev.preventDefault();dz.classList.add("over")}));["dragleave","drop"].forEach(x=>dz.addEventListener(x,()=>dz.classList.remove("over")));
+ dz.addEventListener("drop",ev=>{ev.preventDefault();add(ev.dataTransfer.files)});
+ document.querySelectorAll("#view .callout [data-kind]").forEach(b=>b.addEventListener("click",()=>{setKind(b.dataset.kind);f.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});$(b.dataset.kind==="photo"?"#cf-ath":"#cf-ev").focus({preventScroll:true})}));
+ setKind("result");
+ f.addEventListener("submit",ev=>{ev.preventDefault();const k=kind(),up=k!=="msg",em=$("#cf-email").value.trim(),m=$("#cf-msg").value.trim(),about=up?$(k==="photo"?"#cf-ath":"#cf-ev").value.trim():"";
+  const stop=(msg,id)=>{st.textContent=msg;if(id)$(id).focus()};
+  if($("#cf-web").value||Date.now()-t0<3000)return stop(c.spam);
+  if(up){if(!about)return k==="photo"?stop(u.eAth,"#cf-ath"):stop(u.eEv,"#cf-ev");const er=check(k);if(er)return stop(er,"#cf-files");if(!files.length&&!/https?:\/\/|www\./i.test(m))return stop(u.eFile,"#cf-files")}
+  else if(m.length<10)return stop(c.short,"#cf-msg");
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em))return stop(c.bad,"#cf-email");
+  if(!$("#cf-ok").checked)return stop(u.eOk,"#cf-ok");
+  const W=window.WRESTAT||{};if(!W.live){reset();st.textContent=up?u.demo:c.ok;return}
+  /* élő oldal (wrestat.com): Turnstile + /api/contact vagy /api/submit (Cloudflare Worker), a címzett csak a szerveren ismert */
+  const tok=window.turnstile&&W.tsId!=null?turnstile.getResponse(W.tsId):"";
+  if(!tok)return stop(hu?"Várj a robotszűrő ellenőrzésére, majd küldd újra.":"Please wait for the bot check, then send again.");
+  btn.disabled=true;st.textContent=hu?"Küldés…":"Sending…";
+  const d={name:$("#cf-name").value.trim(),email:em,message:m,website:$("#cf-web").value,elapsed:Date.now()-t0,token:tok,lang:L};let req;
+  if(up){/* csomag: 4 bájt fejhossz + JSON fej + a fájlok egymás után (a szerver így feldolgozás nélkül adja tovább) */
+   const sent=files.slice(),head=new TextEncoder().encode(JSON.stringify({...d,kind:k,about,source:$("#cf-src").value.trim(),files:sent.map(x=>({name:x.name,type:x.type,size:x.size}))})),len=new DataView(new ArrayBuffer(4));len.setUint32(0,head.length);
+   req=fetch("/api/submit",{method:"POST",headers:{"content-type":"application/octet-stream"},body:new Blob([len.buffer,head,...sent])})}
+  else req=fetch("/api/contact",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({...d,subject:$("#cf-subj").selectedOptions[0].textContent})});
+  const fail=hu?"A küldés nem sikerült, próbáld újra később.":"Sending failed, please try again later.";
+  req.then(r=>r.json().catch(()=>({ok:false})))
+   .then(j=>{if(j.ok){reset();st.textContent=up?u.ok:c.ok.replace(/\s*\(.*\)\s*$/,"")}else st.textContent=j.error==="spam"?c.spam:j.error==="rate"?(hu?"Túl sok küldés rövid idő alatt, próbáld később.":"Too many submissions, please try later."):j.error==="size"?u.eBig:fail})
+   .catch(()=>{st.textContent=fail})
    .finally(()=>{btn.disabled=false;try{turnstile.reset(W.tsId)}catch(_){}})})
  const W=window.WRESTAT||{};if(W.live&&W.turnstile){const go=()=>{W.tsId=turnstile.render("#cf-ts",{sitekey:W.turnstile,language:L==="hu"?"hu":"en"})};
   if(window.turnstile)go();else if(!document.getElementById("ts-js")){const sc=document.createElement("script");sc.id="ts-js";sc.src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";sc.async=true;sc.onload=go;document.head.appendChild(sc)}else document.getElementById("ts-js").addEventListener("load",go)}}
