@@ -17,7 +17,7 @@ def parse_block(lines, i, mid, cur, rnd):
         raw = lines[i]; ln = raw.strip()
         if not ln:
             i += 1; continue
-        if ln.startswith(("Match Wrestler", "Arena version")) or SEC.match(ln) or (RND.match(ln) and not ROW.match(lines[i])) or "COMPLETE RESULTS" in ln \
+        if re.match(r"Match\s+Wrestler|Arena version", ln) or SEC.match(ln) or (RND.match(ln) and not ROW.match(lines[i])) or "COMPLETE RESULTS" in ln \
            or re.match(r"^\d{4}-\w{3}-\d", ln) or ln.startswith("* This") or re.search(r" - [^-]+ - [+\d.]+ ?kg\s*$", ln) \
            or re.search(r"\d{4}-\d{2}-\d{2}|Number of participants|RANKING|Signature|Rank Team|Weigh-in|Classification Points", ln):
             break
@@ -67,7 +67,7 @@ def parse_text(txt):
                     cur = dict(style_raw=r.group(2), age_raw="", weight_raw=r.group(3), bouts=[]); out.append(cur)
             cur["code"] = (r.group(2), r.group(3))
             i += 1; continue
-        if ln.startswith("Match Wrestler"):
+        if re.match(r"Match\s+Wrestler",ln):
             vpos = lines[i].find("Victory"); mid = vpos if vpos > 0 else 60
             i = parse_block(lines, i + 1, mid, cur, rnd) if cur is not None else i + 1
             continue
