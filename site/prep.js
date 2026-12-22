@@ -103,5 +103,10 @@ for(const st of ['FS','GR','WW']){const lbs=R.leaderboards(PM.filter(r=>sk(r.sty
    natC[n]=(natC[n]||0)+1;if(natPrev[n]!==e.points){natRk[n]=natC[n];natPrev[n]=e.points}const rn=natRk[n];
    if(rk<=100||rn<=100){(RK[e.person_id]=RK[e.person_id]||[]).push([st,lb.list,rk<=100?rk:0,rn<=100?rn:0,n])}})}}
 {const full={};for(const k in FULL){full[k]={};for(const c in FULL[k])full[k][c]=FULL[k][c].map(e=>{const o=slimE(c,false)(e);o.c=(e.nations||[]).filter(Boolean);if(o.p!=null&&!ath[o.p]){delete o.p;o.n=e.name||'?'}return o})}fs.writeFileSync(OUT+'res/boutfull.json',JSON.stringify(full))}
-fs.writeFileSync(OUT+'data.json',JSON.stringify({stats,nm:NM,ath,prof:[...used],ev,evi,pl,mr,by,lists:slim,av:AV,ry,rk:RK,minCard:R.MIN_CARD_ENTRIES,cross:crossTop,hun:hs.map(x=>x[0]),natTop,evList,va:VA}));
+// olimpikonok: tényleges részvétel felnőtt olimpián (helyezés vagy mérkőzés); kvalifikáció, ifjúsági olimpia és az 1906-os, NOB által el nem ismert játékok nem számítanak
+const OGE=new Set(P.filter(r=>r.level===1&&r.age_group==='senior'&&r.event_name==='Olympic Games'&&r.year!==1906).map(r=>r.event_id));
+const ogS=new Set();for(const r of P)if(OGE.has(r.event_id)&&r.person_id!=null&&ath[r.person_id])ogS.add(r.person_id);
+for(const b of B)if(OGE.has(b.event_id))for(const p of [b.a_person,b.b_person])if(p!=null&&ath[p])ogS.add(p);
+const og=[...ogS].sort((a,b)=>a-b);
+fs.writeFileSync(OUT+'data.json',JSON.stringify({stats,nm:NM,ath,prof:[...used],ev,evi,pl,mr,by,lists:slim,av:AV,ry,rk:RK,minCard:R.MIN_CARD_ENTRIES,cross:crossTop,hun:hs.map(x=>x[0]),natTop,evList,va:VA,og}));
 console.log(Object.keys(ath).length,pl.length,mr.length,bo.length,evList.length,Object.keys(ev).length);
