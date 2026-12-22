@@ -3,7 +3,8 @@ const rd=f=>fs.readFileSync(f,'utf8').trim().split('\n').map(JSON.parse);
 const EX=process.env.EXPORT_DIR?process.env.EXPORT_DIR.replace(/\/?$/,'/'):'/mnt/project-files/wrestling-db/export/';
 const OUT=process.env.OUT_DIR?process.env.OUT_DIR.replace(/\/?$/,'/'):'/tmp/proto/';
 const P=rd(EX+'placements.jsonl').filter(r=>r.style_group==='olympic'&&!r.is_team&&!/team/i.test(r.weight_label||'')), B=rd(EX+'bouts.jsonl').filter(b=>b.style_group==='olympic');
-for(const b of B){if(b.source!=='wikipedia')continue;if(b.duration&&b.win_type)b.win_type=b.win_type+' '+b.duration;if(b.a_bad!=null&&b.b_bad!=null)b.cp='H '+b.a_bad+'–'+b.b_bad;else if(b.a_cp!=null&&b.b_cp!=null)b.cp='O '+b.a_cp+'–'+b.b_cp;if(b.judges&&!b.cp)b.cp='J '+b.judges}
+const OLDSRC=new Set(['wikipedia','olympedia','olympic_results_book']);
+for(const b of B){if(!OLDSRC.has(b.source))continue;if(b.duration&&b.win_type)b.win_type=b.win_type+' '+b.duration;if(b.a_bad!=null&&b.b_bad!=null)b.cp='H '+b.a_bad+'–'+b.b_bad;else if(b.a_cp!=null&&b.b_cp!=null)b.cp='O '+b.a_cp+'–'+b.b_cp;if(b.judges&&!b.cp)b.cp='J '+b.judges}
 const ORD={first:1,second:2,third:3,fourth:4,fifth:5,sixth:6,seventh:7,'1st':1,'2nd':2,'3rd':3,'4th':4,'5th':5,'6th':6};
 function nround(x){if(x==null)return x;let r=String(x).trim().toLowerCase();if(!r)return null;
  const M={'round of 64':'r64','round of 32':'r32','1/16 finals':'r32','round of 16':'r16','1/8 finals':'r16','quarterfinals':'qf','quarterfinal':'qf','1/4 finals':'qf','semifinals':'sf','semifinal':'sf','1/2 finals':'sf','final':'final','finals':'final','bronze medal match':'bronze','bronze medal matches':'bronze','qualifications':'qualif','qualification':'qualif'};

@@ -542,13 +542,16 @@
   // ------------------------------------------------------------------ bout cards
   const FINISH = /^(VFA|VIN|VSU|VSU1|VFO|VCA|FALL|TF|TECH)/i;
   function wilsonLower(w, n, z) { if (!n) return 0; z = z || 1.96; const p = w / n; return (p + z * z / (2 * n) - z * Math.sqrt((p * (1 - p) + z * z / (4 * n)) / n)) / (1 + z * z / n); }
-  const ROUND_ORDER = { qualif: 1, r64: 2, r32: 3, r16: 4, qf: 5, sf: 6, repechage: 7, bronze: 8, final: 9 };
+  // qualif comes after the pool rounds (1.1–1.9; Olympics 2004) and before the round of 64; placing bouts before the medal bouts.
+  const ROUND_ORDER = { qualif: 1.95, r64: 2, r32: 3, r16: 4, qf: 5, sf: 6, repechage: 7, classification: 7.99, bronze: 8, final: 9 };
   // Round rank inside one event. Pool rounds ("a | round 2", "Round 3", "repechage 1"), placing bouts ("final 3-4",
   // "Final 3-5") and "gold" are mapped too; anything unknown falls back to the sheet's match number.
   function roundRank(r) {
     r = String(r || "").trim().toLowerCase();
     if (ROUND_ORDER[r]) return ROUND_ORDER[r];
     let m = /^(?:[a-z] \| )?round (\d+)$/.exec(r); if (m) return 1 + Math.min(+m[1], 9) / 10;   // pool / old Olympic rounds
+    if (/^[a-z] \| pool$/.test(r)) return 1;   // pool bout, round unknown
+    if (/^classification/.test(r)) return ROUND_ORDER.classification;
     m = /^repechage\D*(\d+)?/.exec(r); if (m) return 7 + (+m[1] || 0) / 10;
     if (/^final 1-2$|^gold/.test(r)) return 9;
     if (/^final \d/.test(r) || /bronze/.test(r)) return 8;

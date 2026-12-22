@@ -30,8 +30,8 @@ def stage(rd):
     """round -> (stage, pool, round_no). stage: final, bronze, sf, qf, r16, r32, r64, qualif, repechage, pool, round, classification, playoff, other."""
     if not rd: return None, None, None
     x = re.sub(r"(january|february|march|april|may|june|july|august|september|october|november|december)\s*\d+$", "", rd.lower()).strip()
-    m = re.match(r"^([a-h]) \| round (\d+)", x)
-    if m: return "pool", m.group(1).upper(), int(m.group(2))
+    m = re.match(r"^([a-z]) \| (?:round (\d+)|pool$)", x)   # "a | pool": csoportmérkőzés, a forduló nem ismert
+    if m: return "pool", m.group(1).upper(), int(m.group(2)) if m.group(2) else None
     m = re.match(r"^(?:round|pool round) (\d+)(?: \d+)?$", x) or re.match(r"^(\d+)(?:st|nd|rd|th) round$", x)
     if m: return "round", None, int(m.group(1))
     m = re.match(r"^(\w+) round$", x)
