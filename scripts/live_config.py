@@ -3,7 +3,7 @@ Környezeti változók: TURNSTILE_SITEKEY, CF_ANALYTICS_TOKEN (mindkettő nyilv�
 import sys, os, json
 fn = sys.argv[1]
 s = open(fn, encoding="utf-8").read()
-cfg = {"live": bool(os.environ.get("TURNSTILE_SITEKEY")), "turnstile": os.environ.get("TURNSTILE_SITEKEY", "")}
+cfg = {"paths": True, "live": bool(os.environ.get("TURNSTILE_SITEKEY")), "turnstile": os.environ.get("TURNSTILE_SITEKEY", "")}
 tag = f"<script>window.WRESTAT={json.dumps(cfg)}</script>"
 if cfg["live"]:
     tag += "<style>.proto{display:none!important}</style>"  # a minta design-választó sávja az élő oldalon nem látszik

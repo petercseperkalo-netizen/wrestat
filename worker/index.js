@@ -1,7 +1,10 @@
-// Wrestat Cloudflare Worker: a statikus oldalt az ASSETS szolgálja ki; a Worker csak az /api/* kéréseket kapja.
+// Wrestat Cloudflare Worker: a statikus oldalt az ASSETS szolgálja ki; a Worker az /api/* és a versenyzői/versenycímek kéréseit kapja.
+//  GET /hu/versenyzo/…, /en/athlete/…, /hu/verseny/…, /en/event/… – kész tartalmú oldalak a keresőknek (worker/seo.mjs, adatok: dist/_seo/).
 //  POST /api/contact  – kapcsolati űrlap: csapdamező, minimális kitöltési idő, Turnstile, IP-alapú korlát, majd email a készítőnek.
 //  POST /api/notify   – a heti GitHub Actions futás értesítője (Bearer NOTIFY_TOKEN), email a készítőnek.
 // A címzett cím csak a send_email binding beállításában szerepel (a deploy a GitHub secretből írja be), az oldalon soha.
+
+import * as S from "./seo.mjs";
 
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
 const clip = (s, n) => String(s ?? "").replace(/\r/g, "").slice(0, n);
@@ -48,12 +51,35 @@ async function notify(req, env) {
   return json({ ok: true });
 }
 
+// ---------- versenyzői és versenyoldalak ----------
+let TPL = null; // a sablon verziónként állandó, az isolate élettartamára eltesszük
+const asset = (env, url, p) => env.ASSETS.fetch(new Request(new URL(p, url)));
+async function seoPage(req, env, url) {
+  const m = /^\/(hu|en)\/([^/]+)\/(\d{1,9})(?:-[^/]*)?\/?$/.exec(url.pathname);
+  const lang = url.pathname.startsWith("/hu/") ? "hu" : "en";
+  let page = null;
+  if (m) {
+    const id = +m[3], kind = m[2] === S.PATHS[lang].athlete ? "a" : "e";
+    const r = await asset(env, url, `/_seo/${kind}/${Math.floor(id / (kind === "a" ? S.ATHLETE_SHARD : S.EVENT_SHARD))}.json`);
+    if (r.ok) {
+      const j = await r.json();
+      if (kind === "a" && j.A[id]) page = S.athletePage(lang, id, j.A[id], j.E);
+      if (kind === "e" && j.V[id]) page = S.eventPage(lang, id, j.V[id], j.N);
+    }
+  }
+  if (page && url.pathname !== page.path) return Response.redirect(new URL(page.path + url.search, url).href, 301);
+  if (!TPL) { const r = await asset(env, url, "/_seo/template.txt"); if (!r.ok) return new Response("Unavailable", { status: 503 }); TPL = await r.text(); }
+  const html = S.fill(TPL, page || S.notFoundPage(lang));
+  return new Response(req.method === "HEAD" ? null : html, { status: page ? 200 : 404, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=0, must-revalidate" } });
+}
+
 export default {
   async fetch(req, env) {
-    const { pathname } = new URL(req.url);
+    const url = new URL(req.url), { pathname } = url;
     if (req.method === "POST" && pathname === "/api/contact") return contact(req, env);
     if (req.method === "POST" && pathname === "/api/notify") return notify(req, env);
     if (pathname.startsWith("/api/")) return json({ ok: false }, 404);
+    if ((req.method === "GET" || req.method === "HEAD") && /^\/(hu\/verseny(zo)?|en\/(athlete|event))\//.test(pathname)) return seoPage(req, env, url);
     return env.ASSETS.fetch(req);
   },
 };
