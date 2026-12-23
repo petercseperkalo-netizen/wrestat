@@ -754,7 +754,7 @@ function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(
  return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
 function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
 const RES={},RESL={};
-const VER="20261223-1645";
+const VER="20261223-1700";
 const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
 function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
  const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];
@@ -1012,25 +1012,56 @@ async function shotHero(){const hu=L==="hu",ttl=hu?"Egy ország egyetlen hőse":
  const rule=hu?"Akiknek a hazájuk az összes felnőtt olimpiai és világbajnoki birkózóérmét köszönheti. Utánpótlás- és veteránérem, valamint az 1906-os olimpia nem számít; egy ország régi és új kódja összevonva, a semleges csapatok kimaradnak.":"Wrestlers to whom their nation owes every senior Olympic and World Championship wrestling medal. Youth and veteran medals and the 1906 Games do not count; a nation's old and new codes are merged, neutral teams are left out.";
  const recs=onlyHeroes().map(h=>({p:h.p,name:A[h.p]?nice(A[h.p].n):"?",nat:h.n,chip:(NATN[L]||{})[h.n]||h.n,lines:[{lab:"",items:h.rows.map(r=>({r:r.rank,t:(hu?(r.level===1?"Olimpia":"VB"):(r.level===1?"Olympics":"Worlds"))+" "+r.year+" · "+(T().style[r.style]||r.style)}))}]}));
  await shotList(ttl,rule,recs,"",ttl)}
-async function shotIVB(){const hu=L==="hu",card=document.querySelector(".funcard.ivb");if(!card)return;const ttl=card.querySelector("h2").childNodes[0].textContent.trim();
+async function shotIVB(){const hu=L==="hu",card=document.querySelector(".funcard.ivb");if(!card)return;const sec=card.querySelectorAll("section")[0];const ttl=(sec.querySelector("h3.t")||{}).textContent||"";
  const kg=(document.getElementById("ivbO")||{}).textContent||"",st=document.querySelector('[data-ivb][aria-pressed="true"]'),stT=st?st.textContent.trim():"";
- const q=(card.querySelector("section h3")||{}).textContent||"";
- const K=funCanvas(ttl,(q?q+" ":"")+(hu?"Testsúly: ":"Body weight: ")+kg+" · "+(hu?"Fogásnem: ":"Style: ")+stT,"");const {g,W,txt,fit,body}=K;
- const rows=[...card.querySelectorAll("#ivbR .er:not(.x)")],nEl=document.getElementById("ivbN"),note=nEl?nEl.textContent.trim():"";
+ const K=funCanvas(ttl,(hu?"Testsúly: ":"Body weight: ")+kg+" · "+(hu?"Fogásnem: ":"Style: ")+stT,"");const {g,W,txt,fit,body}=K;
+ const rows=[...card.querySelectorAll("#ivbR .er:not(.x)")],nEl=sec.querySelector("p.nt"),note=nEl?nEl.textContent.trim():"";
  const bottom=K.H-100-(note?70:0),rh=Math.min(64,(bottom-K.y)/Math.max(rows.length,1)),acc=getComputedStyle(document.documentElement).getPropertyValue("--acc").trim()||"#1f6fd1";
- const bx=270,bw=W-bx-250;rows.forEach((r,i)=>{const top=K.y+i*rh,mid=top+rh/2;if(i%2===0){g.fillStyle="rgba(255,255,255,.05)";g.fillRect(48,top+2,W-96,rh-4)}
+ const bx=250,bw=W-bx-340;rows.forEach((r,i)=>{const top=K.y+i*rh,mid=top+rh/2;if(i%2===0){g.fillStyle="rgba(255,255,255,.05)";g.fillRect(48,top+2,W-96,rh-4)}
   txt(fit((r.querySelector("b")||{}).textContent||"",`700 24px ${body}`,200),64,mid+8,`700 24px ${body}`,"#fff");
   let x=bx;const bh=Math.min(26,rh*.45);for(const seg of r.querySelectorAll(".tr i")){const w=bw*parseFloat(seg.style.width||"0")/100;g.fillStyle=seg.classList.contains("on")?(r.classList.contains("no")?"rgba(255,255,255,.22)":acc):"rgba(255,255,255,.12)";g.fillRect(x+1,mid-bh/2,Math.max(0,w-2),bh);x+=w}
   const u=r.querySelector(".tr u");if(u){const ux=bx+bw*parseFloat(u.style.left||"0")/100;g.fillStyle="#fff";g.fillRect(ux-2,mid-bh/2-6,4,bh+12)}
-  txt(fit((r.querySelector("span")||{}).textContent||"",`600 22px ${body}`,220),W-64,mid+8,`600 22px ${body}`,r.classList.contains("no")?"#a9bdd6":"#cfe0f2","right")});
+  txt(fit((r.querySelector("span")||{}).textContent||"",`600 22px ${body}`,270),W-64,mid+8,`600 22px ${body}`,r.classList.contains("no")?"#a9bdd6":"#cfe0f2","right")});
  if(note)K.lines(note,`400 20px ${body}`,W-120).slice(0,2).forEach((l,j)=>txt(l,60,K.H-150+j*26,`400 20px ${body}`,"#a9bdd6"));
  saveImg(K.c,ttl+"-"+kg.replace(/\s/g,"")+"-"+(st?st.dataset.ivb:""))}
+
+const ivbSec=i=>{const c=document.querySelector(".funcard.ivb");return c?c.querySelectorAll("section")[i]:null};
+const secTxt=(s,q)=>{const e=s&&s.querySelector(q);return e?e.textContent.replace(/\s+/g," ").trim():""};
+async function shotIVBDur(){const s=ivbSec(1);if(!s)return;const K=funCanvas(secTxt(s,"h3.t"),secTxt(s,"p.sub"),"");const {g,W,txt,fit,lines,body}=K,acc=getComputedStyle(document.documentElement).getPropertyValue("--acc").trim()||"#1f6fd1";
+ let y=K.y;const key=[...s.querySelectorAll(".key span")];let kx=64;for(const k of key){const col=(k.querySelector("i")||{}).style;g.fillStyle=col&&col.background&&!/var/.test(col.background)?col.background:acc;g.fillRect(kx,y,18,18);const t=k.textContent.trim();txt(t,kx+26,y+16,`500 20px ${body}`,"#cfe0f2");g.font=`500 20px ${body}`;kx+=g.measureText(t).width+60}y+=40;
+ const note=secTxt(s,"p.nt"),nl=note?lines(note,`400 19px ${body}`,W-120).slice(0,3):[];const rows=[...s.querySelectorAll(".br")],bottom=K.H-100-nl.length*25-(nl.length?12:0),rh=(bottom-y)/Math.max(rows.length,1);
+ const bx=250,bw=W-bx-64,bh=Math.min(26,rh*.42);
+ rows.forEach((r,i)=>{const top=y+i*rh;if(i%2===0){g.fillStyle="rgba(255,255,255,.05)";g.fillRect(48,top+1,W-96,rh-2)}
+  txt(fit(secTxt(r,"b"),`700 22px ${body}`,180),64,top+bh+4,`700 22px ${body}`,"#fff");let x=bx;
+  for(const seg of r.querySelectorAll(".ps i")){const w=bw*parseFloat(seg.style.width||"0")/100;if(seg.classList.contains("inf")){const gr=g.createLinearGradient(x,0,x+w,0);gr.addColorStop(0,acc);gr.addColorStop(1,"rgba(31,111,209,0)");g.fillStyle=gr}else g.fillStyle=seg.classList.contains("g")?"#0b7f8a":acc;
+   g.fillRect(x+1,top+6,Math.max(0,w-3),bh);const n=seg.textContent.trim();if(n)txt(n,x+w/2,top+6+bh*.75,`700 ${Math.round(bh*.7)}px ${body}`,"#fff","center");x+=w}
+  const sm=secTxt(r,"small");if(sm)txt(fit(sm,`400 18px ${body}`,W-128),64,top+bh+30,`400 18px ${body}`,"#a9bdd6")});
+ nl.forEach((l,j)=>txt(l,60,K.H-95-(nl.length-1-j)*25,`400 19px ${body}`,"#a9bdd6"));saveImg(K.c,secTxt(s,"h3.t"))}
+async function shotIVBFall(){const s=ivbSec(2);if(!s)return;const K=funCanvas(secTxt(s,"h3.t"),secTxt(s,"p.sub"),"");const {g,W,txt,lines,body}=K,acc=getComputedStyle(document.documentElement).getPropertyValue("--acc").trim()||"#1f6fd1";
+ const note=secTxt(s,"p.nt"),nl=note?lines(note,`400 20px ${body}`,W-120).slice(0,4):[];const bars=[...s.querySelectorAll(".fc > div")];
+ const top=K.y+40,base=K.H-150-nl.length*27,ch=base-top,n=bars.length,gap=6,bw=(W-120-gap*(n-1))/n;
+ bars.forEach((d,i)=>{const h=ch*parseFloat((d.querySelector("i")||{style:{}}).style.height||"0")/100,x=60+i*(bw+gap);g.fillStyle=acc;g.fillRect(x,base-h,bw,h);
+  txt(secTxt(d,"b"),x+bw/2,base-h-8,`800 ${Math.min(24,Math.round(bw*.5))}px ${body}`,"#fff","center");const yr=(d.getAttribute("title")||"").split(":")[0];
+  g.save();g.translate(x+bw/2,base+14);g.rotate(-Math.PI/4);txt(yr,0,0,`500 17px ${body}`,"#cfe0f2","right");g.restore()});
+ g.fillStyle="rgba(255,255,255,.4)";g.fillRect(56,base,W-112,2);
+ nl.forEach((l,j)=>txt(l,60,K.H-95-(nl.length-1-j)*27,`400 20px ${body}`,"#a9bdd6"));saveImg(K.c,secTxt(s,"h3.t"))}
+const IVB_TL_PER=5;
+function ivbTlPages(){const s=ivbSec(3);const n=s?s.querySelectorAll(".tl li").length:0,pg=[];for(let i=0;i<n;i+=IVB_TL_PER)pg.push([i,Math.min(n,i+IVB_TL_PER)]);return pg}
+async function shotIVBTl(ix){const s=ivbSec(3);if(!s)return;const pg=ivbTlPages(),[a,b]=pg[ix]||[0,0],hu=L==="hu";
+ const K=funCanvas(secTxt(s,"h3.t"),"",pg.length>1?`${ix+1}/${pg.length}`:"");const {g,W,txt,fit,lines,body}=K;let y=K.y+10;
+ const items=[...s.querySelectorAll(".tl li")].slice(a,b);
+ for(const li of items){const yr=secTxt(li,".y"),h=secTxt(li,"h3"),ps=[...li.querySelectorAll("p:not(.s)")].map(p=>p.textContent.replace(/\s+/g," ").trim()),src=secTxt(li,"p.s");
+  {const yf=`800 ${yr.length>6?22:34}px ${K.disp}`;txt(fit(yr,yf,132),60,y+30,yf,"#7cc4ff")}txt(h,200,y+28,`700 27px ${body}`,"#fff");y+=44;
+  for(const p of ps){for(const l of lines(p,`400 21px ${body}`,W-260)){txt(l,200,y+20,`400 21px ${body}`,"#e6f0fb");y+=28}}
+  if(src){for(const l of lines(src,`400 17px ${body}`,W-260)){txt(l,200,y+18,`400 17px ${body}`,"#a9bdd6");y+=23}}
+  y+=22;if(y>K.H-120)break}
+ saveImg(K.c,secTxt(s,"h3.t")+"-"+(ix+1))}
 /* ugrógombok a lap tetején: a kártyák címeiből készülnek, új kártyánál nem kell hozzányúlni */
 const funNav=h=>{const ts=[...h.matchAll(/<article class="funcard[^>]*><header><h2>(.*?)<\/h2>/g)].map(m=>m[1]);return ts.length<2?h:h.replace("<article class=\"funcard",`<div class="chips">${ts.map((x,i)=>`<button type="button" class="chip" data-fj="${i}">${x}</button>`).join("")}</div>$&`)};
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-fj]");if(b){const c=document.querySelectorAll(".funcard")[+b.dataset.fj];if(c)c.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}});
 const SHOT_IC=`<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="vertical-align:-2px"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const funShotBtns=h=>{const hu=L==="hu",mt=hu?"Multi-talentum":"Multi-talent",he=hu?"Egy ország egyetlen hőse":"One nation's only hero";
- return h.replace(/(<article class="funcard[^>]*><header>)<h2>(.*?)<\/h2>/g,(m,a,ti)=>{const kind=ti===famTtl(hu)?"fam":ti===mt?"mt":ti===he?"hero":/class="funcard ivb/.test(a)?"ivb":"";if(!kind)return m;
+ return h.replace(/(<article class="funcard[^>]*><header>)<h2>(.*?)<\/h2>/g,(m,a,ti)=>{const kind=ti===famTtl(hu)?"fam":ti===mt?"mt":ti===he?"hero":"";if(!kind)return m;
   const extra=kind==="mt"&&MT?`<div class="chips funpg" hidden><span>${hu?"Kép mentése:":"Save image:"}</span>${mtPages(hu).map((p,i)=>`<button class="chip" data-mtpg="${i}">${p.youth?(hu?"Utánpótlás":"Youth"):p.from+"–"+p.to}</button>`).join("")}</div>`:"";
   return `${a}<h2 class="funh">${ti}<button class="funshot" data-funshot="${kind}" aria-label="${esc(T().shot)}" title="${esc(T().shot)}">${SHOT_IC}</button></h2>${extra}`})};
 /* Birkózó családok: kutatott lista (fun/families.json), az érmek élőben az adatbázisból.
@@ -1072,10 +1103,15 @@ async function shotFamTop(){const hu=L==="hu",fam=famSort((FAM||[]).filter(f=>f.
 async function shotFamOne(i){const hu=L==="hu",f=(FAM||[])[i];if(!f)return;const cp=f.kind==="couple",ttl=cp?(hu?"Birkózó házastársak":"Wrestling couples"):famTtl(hu);
  await shotList(ttl,cp?FAM_RULE_CP(hu):FAM_RULE(hu).replace(/ (Sorrend|Order):.*$/,""),f.members.map(m=>({p:m.pid,name:famNm(m),nat:A[m.pid]?(A[m.pid].c||[]).join(", "):"",chip:hu?f.rel_hu:f.rel_en,lines:famLines(m.pid,hu)})),"",ttl+"-"+f.members.map(famNm).join("-"))}
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest('[data-funshot="fam"],[data-famshot]');if(!b)return;e.preventDefault();e.stopPropagation();if(b.dataset.famshot!=null)shotFamOne(+b.dataset.famshot);else shotFamTop()},true);
-V.fun=()=>funShotBtns(funNav(funBody()));
-document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-funshot],[data-mtpg],[data-mtshot]");if(!b)return;e.preventDefault();e.stopPropagation();
+const ivbBtns=h=>{let i=0;const hu=L==="hu";return h.replace(/<section><h3 class="t">(.*?)<\/h3>/g,(m,ti)=>{const k=i++;const pgs=k===3?ivbTlPages0():0;
+ return `<section><h3 class="t funh">${ti}<button class="funshot" data-ivbsec="${k}" aria-label="${esc(T().shot)}" title="${esc(T().shot)}">${SHOT_IC}</button></h3>${pgs>1?`<div class="chips funpg" hidden><span>${hu?"Kép mentése:":"Save image:"}</span>${Array.from({length:pgs},(_,j)=>`<button class="chip" data-ivbtl="${j}">${j+1}/${pgs}</button>`).join("")}</div>`:""}`})};
+const ivbTlPages0=()=>{const n=(funBody.__tl!=null)?funBody.__tl:0;return Math.ceil(n/IVB_TL_PER)};
+V.fun=()=>{const h=funNav(funBody());const m=h.match(/<ol class="tl">([\s\S]*?)<\/ol>/);funBody.__tl=m?(m[1].match(/<li>/g)||[]).length:0;return funShotBtns(ivbBtns(h))};
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-funshot],[data-mtpg],[data-mtshot],[data-ivbsec],[data-ivbtl]");if(!b)return;e.preventDefault();e.stopPropagation();
  if(b.dataset.funshot==="mt"){const c=b.closest(".funcard").querySelector(".funpg");if(c)c.hidden=!c.hidden;return}
  if(b.dataset.funshot==="hero"){shotHero();return}if(b.dataset.funshot==="ivb"){shotIVB();return}
+ if(b.dataset.ivbsec!=null){const k=+b.dataset.ivbsec;if(k===0)shotIVB();else if(k===1)shotIVBDur();else if(k===2)shotIVBFall();else if(k===3){if(ivbTlPages().length>1){const c=b.closest("section").querySelector(".funpg");if(c)c.hidden=!c.hidden}else shotIVBTl(0)}return}
+ if(b.dataset.ivbtl!=null){shotIVBTl(+b.dataset.ivbtl);return}
  if(b.dataset.mtpg!=null){shotMT(+b.dataset.mtpg);return}if(b.dataset.mtshot!=null){shotMTOne(+b.dataset.mtshot)}},true);
 const funBody=()=>{const t=T(),hu=L==="hu";if(MT===null)loadMT();
  const fy=x=>Math.min(...[...(x.wrestling||[]),...(x.other||[])].map(m=>m.year),9999);const ok=a=>a.slice().sort((p,q)=>fy(p)-fy(q)||(p.name||"").localeCompare(q.name||""));
