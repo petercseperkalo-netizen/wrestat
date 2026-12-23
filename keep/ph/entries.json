@@ -1,0 +1,116 @@
+[
+ {
+  "key": "12051",
+  "id": 12051,
+  "name": "Georgi Kogouoashvili",
+  "nat": "RUS",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://awf.az/en/freestyle-wrestlers/",
+  "srcName": "awf.az",
+  "lists": [
+   "intl"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "19854",
+  "id": 19854,
+  "name": "Georgiy Tsurtsumia",
+  "nat": "KAZ",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.tumblr.com/happypuppypuppy/733159441402347520/nugzar-tsurtsumia-greco-roman-georgian",
+  "srcName": "tumblr.com",
+  "lists": [
+   "og"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "15650",
+  "id": 15650,
+  "name": "Mourat Umakhanov",
+  "nat": "RUS",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://sportnews.az/en/wrestling/azerbaijani-wrestlers-won-6-medals-at-the-soslan-andiyev-and-shamil-umakhanov-memorial-tournaments-in-russia",
+  "srcName": "sportnews.az",
+  "lists": [
+   "og"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "3534",
+  "id": 3534,
+  "name": "Osman Duraliev",
+  "nat": "BUL",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://alchetron.com/Aleksandr-Medved",
+  "srcName": "alchetron.com",
+  "lists": [
+   "og"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "1877",
+  "id": 1877,
+  "name": "Ahmet Mersinli Kirecci",
+  "nat": "TUR",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://onedio.com/haber/olimpiyat-ta-madalya-kazanan-ilk-turk-milli-guresci-ahmet-kirecci-88-yil-once-tarih-yazdi-1235030",
+  "srcName": "onedio.com",
+  "lists": [
+   "og"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "2094",
+  "id": 2094,
+  "name": "Muhlis Tayfur",
+  "nat": "TUR",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.haberturk.com/olimpiyat-3704758-spor",
+  "srcName": "haberturk.com",
+  "lists": [
+   "og"
+  ],
+  "ext": "webp",
+  "cut": true
+ }
+]
