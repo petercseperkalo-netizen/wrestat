@@ -364,11 +364,11 @@ th{font-size:13px;color:var(--mute);font-weight:600}
 [data-dir=mat] .won{color:#0d7a3e}
 
 /* ---------- cross-age ---------- */
-.xrow{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.xrow{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) 250px;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
 .track{position:relative;height:34px;background:var(--bg2);border-radius:999px}
 .track .seg{position:absolute;top:13px;height:8px;border-radius:999px}
 .track .pin{position:absolute;top:5px;width:24px;height:24px;margin-left:-12px;border-radius:50%;border:3px solid var(--card);display:flex;align-items:center;justify-content:center;font:800 10px Inter;color:#fff}
-.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-left:244px;margin-right:0}
+.axis{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) 250px;gap:14px;font-size:12px;color:var(--mute)}.axis .ticks{position:relative;height:18px}.axis .ticks span{position:absolute;transform:translateX(-50%)}
 .pills{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .pill{border:0;border-radius:999px;padding:6px 10px;font:700 12.5px Inter;color:#fff;min-height:34px}
 
@@ -445,7 +445,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color
  .ahero{grid-template-columns:1fr}
  .ahero .hcard{max-width:340px}
  .xrow{grid-template-columns:1fr}
- .axis{margin-left:0}
+ .axis{grid-template-columns:1fr;gap:0}.axis>span,.axis .ticks span.o{display:none}
  .pills{justify-content:flex-start}
  .bar{grid-template-columns:minmax(0,1fr) 70px}.bar .t{grid-column:1/-1;order:3}
 }
@@ -661,7 +661,7 @@ let NAVT=null;function goTo(i){if(i===idx||!H[i])return;const want=i;let done=fa
  try{history.go(i-idx)}catch(_){}
  clearTimeout(NAVT);NAVT=setTimeout(()=>{removeEventListener("popstate",on);if(!done&&idx!==want){const b=H[baseIdx(idx)];if(b)b.scroll=scrollY;idx=want;try{history.replaceState({idx},"",urlOf(idx))}catch(_){}render()}},250)}
 function crumbLabel(e){const t=T();if(e.k==="v"){if(e.v==="athlete")return nice(A[e.id].n);let s=t.nav[e.v];if(e.v==="rankings"||e.v==="bouts")s+=" · "+t.style[e.style]+" · "+t.list[e.list]+(e.nat?" · "+e.nat:"");if(e.y0!=null)s+=` · ${e.y0}–${e.y1}`;return s}return e.title||"…"}
-function render(){const b=baseIdx(idx),base=H[b];
+function render(){if(!D)return;/* adatbetöltés előtti visszalépés ne dobjon hibát */const b=baseIdx(idx),base=H[b];
  const key=JSON.stringify(base)+L;
  if(rendered!==b+"|"+key){rendered=b+"|"+key;renderView(base);requestAnimationFrame(()=>scrollTo(0,base.scroll||0))}
  renderSheets(H.slice(b+1,idx+1));
@@ -754,7 +754,7 @@ function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(
  return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
 function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
 const RES={},RESL={};
-const VER="20261223-1730";
+const VER="20261223-1745";
 const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
 function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
  const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];
@@ -1309,7 +1309,9 @@ V.bouts=e=>{const t=T(),c=D.stats.cov;
  return `<section class="band" style="background:var(--bg2)"><div class="wrap"><h1 class="h2">${esc(t.boutsTitle)}</h1><p class="lead">${esc(t.boutsLead)}</p>
  <h3 style="font-size:22px;margin:10px 0">${esc(t.cov)}: ${Math.round(c.eventShare*100)}% · ${c.eventsWithBouts}/${c.events} ${esc(t.covEv)}</h3><div class="bars">${bars}</div></div></section>`+cardsView(e,"","",["unbeatenStreak","winRatio","elo","finalsKing","mostWins"])};
 V.cross=e=>{const t=T();let xs=D.cross.filter(x=>e.type==="up"?(x.cats.includes("up")&&x.cats.includes("senior")):x.cats.includes("vet"));if(e.style!=="ALL")xs=xs.filter(x=>x.st.includes(e.style));
- const y0=1990,y1=2026,pc=y=>(y-y0)/(y1-y0)*100;
+ /* idővonal: a tengely a teljes adatból számol (évtizedre kerekítve), a jelölők a sávon belül maradnak */
+ const yAll=D.cross.flatMap(x=>[x.fu,x.fs,x.fv]).filter(Boolean),y0=Math.floor(Math.min(...yAll)/10)*10,y1=Math.ceil(Math.max(2026,...yAll)/10)*10,pc=y=>3+(y-y0)/(y1-y0)*94;
+ const ticks=[];for(let y=y0;y<=y1;y+=10)ticks.push(y);
  const rows=xs.map(x=>{const a=A[x.p];const pins=[["up",x.fu,"#1f9d8f","U"],["sw",x.fs,"#d6283c","F"],["vet",x.fv,"#6b7280","V"]].filter(p=>p[1]);
   const seg=pins.length>1?`<span class="seg" style="left:${pc(pins[0][1])}%;width:${pc(pins[pins.length-1][1])-pc(pins[0][1])}%;background:linear-gradient(90deg,${pins.map(p=>p[2]).join(",")})"></span>`:"";
   const pill=(c,v,col)=>v?`<button class="pill" style="background:${col}" data-med="${x.p}" data-cat="${c}" data-style="${e.style==="ALL"?"":e.style}">${esc(t.catS[c])} ${nf(v)} ${t.h}</button>`:"";
@@ -1320,7 +1322,7 @@ V.cross=e=>{const t=T();let xs=D.cross.filter(x=>e.type==="up"?(x.cats.includes(
  <div style="display:grid;gap:10px">${chips(t.styleLbl,["ALL","FS","GR","WW"].map(s=>[s,t.style[s]]),e.style,"xstyle")}${chips("",[["up",t.crossType.up],["vet",t.crossType.vet]],e.type,"xtype")}</div>
  <div class="weights" style="max-width:900px"><b>${esc(t.weighted)}:</b> ${esc(t.catS.up)}: ${WEIGHT_TEXT[L].up}<br>${esc(t.catS.sw)}: ${WEIGHT_TEXT[L].sw}<br>${esc(t.catS.vet)}: ${WEIGHT_TEXT[L].vet}</div>
  <div class="legend"><span><span class="kat k-up">U</span> ${esc(t.catS.up)} ${esc(t.firstMedal)}</span><span><span class="kat k-sw">F</span> ${esc(t.catS.sw)} ${esc(t.firstMedal)}</span><span><span class="kat k-vet">V</span> ${esc(t.catS.vet)} ${esc(t.firstMedal)}</span></div>
- <div class="axis"><span>1990</span><span>2000</span><span>2010</span><span>2020</span><span>2026</span></div>${rows}</div></section>`};
+ <div class="axis"><span></span><div class="ticks">${ticks.map(y=>`<span class="${(y-y0)%20?"o":""}" style="left:${pc(y)}%">${y}</span>`).join("")}</div><span></span></div>${rows}</div></section>`};
 const RMERGED=new Set();function athR(pid){if(RMERGED.has(pid))return true;const ys=(D.ry||{})[pid]||[];const miss=ys.filter(y=>!RES[y]);if(miss.length){miss.forEach(loadYear);return false}
  if(!PB.has(pid))PB.set(pid,[]);const L=PB.get(pid),have=new Set(L.map(r=>r[1]+"|"+r[2]));
  for(const y of ys)for(const k in RES[y]){const i=k.indexOf("|"),eid=+k.slice(0,i),w=k.slice(i+1);if(have.has(eid+"|"+w))continue;for(const r of RES[y][k].r)if(r[1]===pid){L.push([pid,eid,w,r[0],r[2]]);have.add(eid+"|"+w);break}}
