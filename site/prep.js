@@ -26,7 +26,7 @@ const merge=r=>r.age_group==='veteran'?{...r,vet_cat:null}:r;
 const PM=P.map(merge), BM=B.map(merge);
 const lists={};const AV={};const FULL={};const used=new Set();
 const CC=['points','medalTable','worldTitles','titleStreak','careerSpan','olympicLegends','currentForm','versatility','nations'];
-const BC=['unbeatenStreak','winRatio','elo','finalsKing','mostWins'];
+const BC=['unbeatenStreak','winRatio','elo','mostWins']; // finalsKing megszűnt (Peter 12-23)
 for(const st of ['FS','GR','WW']){
   const rows=PM.filter(r=>sk(r.style)===st), bouts=BM.filter(b=>sk(b.style)===st);
   const cc=R.competitionCards(rows,null,CC,{limit:10});const bc=[];for(const pp of R.boutCards(bouts,BC,{placements:rows})){if(!['senior_world','senior_other','youth','veteran'].includes(pp.list))continue;const k=st+':'+pp.list;AV[k]=AV[k]||{};
