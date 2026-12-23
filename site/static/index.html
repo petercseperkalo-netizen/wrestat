@@ -478,6 +478,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color
 <footer><div class="wrap" id="foot"></div></footer>
 
 <script src="rankings.js"></script>
+<script src="fun/valtozas.js?v=20261223-1530"></script>
 <script>
 {
 /* =============== i18n =============== */
@@ -743,7 +744,7 @@ function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(
  return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
 function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
 const RES={},RESL={};
-const VER="20261223-1500";
+const VER="20261223-1530";
 const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
 function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
  const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];
@@ -926,13 +927,18 @@ function mtRow(x,hu){const has=x.pid!=null&&A[x.pid];const sp=hu?x.sport_hu:x.sp
  return `<li class="mtr">${fig}<div class="mtb"><div class="mth"><b class="mtn">${nm}</b> ${natTag(x.nat)}${has&&OLY.has(+x.pid)?`<span class="olyS" title="${hu?"Olimpikon":"Olympian"}"><img src="img/olympian.webp?v=${VER}" alt=""></span>`:""}<span class="chip mts">${esc(hu?"Birkózás":"Wrestling")} + ${esc(sp)}</span></div>
   <div class="mtc"><div><h4>${hu?"Birkózás":"Wrestling"}</h4>${mtMedals(x.wrestling,hu)}</div><div><h4>${esc(sp.charAt(0).toUpperCase()+sp.slice(1))}</h4>${mtMedals(x.other,hu,multi)}</div></div>
   ${note?`<p class="note">${esc(note)}</p>`:""}<p class="mtsrc">${hu?"Forrás":"Source"}: ${src||"–"}${x.wiki_only?` <span class="wo">(${hu?"csak Wikipédia":"Wikipedia only"})</span>`:""}</p></div></li>`}
-V.fun=()=>{const t=T(),hu=L==="hu";if(MT===null)loadMT();
+/* ugrógombok a lap tetején: a kártyák címeiből készülnek, új kártyánál nem kell hozzányúlni */
+const funNav=h=>{const ts=[...h.matchAll(/<article class="funcard[^>]*><header><h2>(.*?)<\/h2>/g)].map(m=>m[1]);return ts.length<2?h:h.replace("<article class=\"funcard",`<div class="chips">${ts.map((x,i)=>`<button type="button" class="chip" data-fj="${i}">${x}</button>`).join("")}</div>$&`)};
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-fj]");if(b){const c=document.querySelectorAll(".funcard")[+b.dataset.fj];if(c)c.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}});
+V.fun=()=>funNav(funBody());
+const funBody=()=>{const t=T(),hu=L==="hu";if(MT===null)loadMT();
  const fy=x=>Math.min(...[...(x.wrestling||[]),...(x.other||[])].map(m=>m.year),9999);const ok=a=>a.slice().sort((p,q)=>fy(p)-fy(q)||(p.name||"").localeCompare(q.name||""));
  const sen=MT?ok(MT.filter(x=>!x.youth)):[],yo=MT?ok(MT.filter(x=>x.youth)):[];
  const body=MT===null?`<p class="note">${hu?"Betöltés…":"Loading…"}</p>`:!MT.length?`<p class="note">${hu?"Hamarosan.":"Coming soon."}</p>`:
   `<ol class="mtl">${sen.map(x=>mtRow(x,hu)).join("")}</ol>${yo.length?`<h3 class="mty">${hu?"Utánpótlás":"Youth"}</h3><p class="note">${hu?"Akiknek legalább az egyik sportágban csak utánpótlás-érmük van.":"Athletes whose medals in at least one of the sports are youth medals only."}</p><ol class="mtl">${yo.map(x=>mtRow(x,hu)).join("")}</ol>`:""}`;
  return `<section class="band"><div class="wrap"><h1 class="h2">${esc(t.nav.fun)}</h1>
  <p class="lead">${hu?"Különleges történetek és rekordok a birkózás világából, az adatbázis és megbízható források alapján.":"Remarkable stories and records from the world of wrestling, based on the database and reliable sources."}</p>
+ ${window.IVB?IVB.html(hu):""}
  <article class="funcard"><header><h2>${hu?"Multi-talentum":"Multi-talent"}</h2>
  <p>${hu?"Birkózók, akik egy másik sportágban is érmet szereztek világversenyen (olimpia, világbajnokság, kontinensbajnokság). Csak a sportág hivatalos nemzetközi szövetségének versenyei számítanak; a Világjátékok és a magánszervezetek bajnokságai nem.":"Wrestlers who also won a medal in another sport at a world-level event (Olympics, World or continental championships). Only events of the sport's official international federation count; the World Games and championships of private organisations do not."}</p></header>
  ${body}</article></div></section>`};
