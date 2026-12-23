@@ -4,11 +4,14 @@ import sys, os, json, sqlite3
 db, outd = sys.argv[1], sys.argv[2]
 c = sqlite3.connect(db); c.row_factory = sqlite3.Row
 os.makedirs(outd, exist_ok=True)
+has_bd = c.execute("SELECT 1 FROM sqlite_master WHERE name='athlete_birth'").fetchone()
+bd = "(SELECT birth_date FROM athlete_birth WHERE status='ok' AND athlete_id=COALESCE((SELECT person_id FROM person_map WHERE athlete_id=a.id),a.id))" if has_bd else "NULL"
+hold = "EXISTS(SELECT 1 FROM athlete_birth_hold h WHERE h.event_id=e.id AND (h.athlete_id IS NULL OR h.athlete_id=COALESCE((SELECT person_id FROM person_map WHERE athlete_id=a.id),a.id)))" if has_bd else "0"
 pid = lambda col: f"COALESCE((SELECT person_id FROM person_map WHERE athlete_id={col}),{col})"
 q = f"""SELECT {pid('a.id')} person_id, COALESCE((SELECT canonical_name FROM athlete WHERE id=COALESCE((SELECT person_id FROM person_map WHERE athlete_id=a.id),a.id)),a.canonical_name) name, (SELECT family_name FROM athlete WHERE id=COALESCE((SELECT person_id FROM person_map WHERE athlete_id=a.id),a.id)) name_family, (SELECT given_name FROM athlete WHERE id=COALESCE((SELECT person_id FROM person_map WHERE athlete_id=a.id),a.id)) name_given, a.display_name uww_name, a.is_team, p.nation, e.id event_id, e.name event_name, e.year, e.date, e.style,
  e.age_group, e.style_group, e.level, e.continent, d.weight_label, d.weight_kg, p.rank, p.confirmed, d.n_entries, d.n_ranked, d.bouts_status,
  d.vet_cat, COALESCE(e.age_label, CASE e.age_group WHEN 'senior' THEN 'Senior' WHEN 'veteran' THEN 'Veteran' || COALESCE(' ' || d.vet_cat, '') ELSE upper(e.age_group) END) age_label, e.age_limit,
- CASE d.vet_cat WHEN 'A' THEN '35-40' WHEN 'B' THEN '41-45' WHEN 'C' THEN '46-50' WHEN 'D' THEN '51-55' WHEN 'E' THEN '56-60' WHEN 'F' THEN '61-65' WHEN 'G' THEN '66-70' END vet_age, e.age_raw, d.id division_id, a.birth_year, s.kind source
+ CASE d.vet_cat WHEN 'A' THEN '35-40' WHEN 'B' THEN '41-45' WHEN 'C' THEN '46-50' WHEN 'D' THEN '51-55' WHEN 'E' THEN '56-60' WHEN 'F' THEN '61-65' WHEN 'G' THEN '66-70' END vet_age, e.age_raw, d.id division_id, a.birth_year, {bd} birth_date, {hold} age_hold, s.kind source
  FROM placement p JOIN athlete a ON a.id=p.athlete_id JOIN division d ON d.id=p.division_id JOIN event e ON e.id=d.event_id
  JOIN source s ON s.id=p.source_id WHERE e.duplicate_of IS NULL AND a.is_team=0 AND d.is_team=0 ORDER BY e.date, e.id, d.weight_kg, p.rank"""
 n = 0

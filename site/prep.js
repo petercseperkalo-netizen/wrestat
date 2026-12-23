@@ -112,5 +112,9 @@ const OGE=new Set(P.filter(r=>r.level===1&&r.age_group==='senior'&&r.event_name=
 const ogS=new Set();for(const r of P)if(OGE.has(r.event_id)&&r.person_id!=null&&ath[r.person_id])ogS.add(r.person_id);
 for(const b of B)if(OGE.has(b.event_id))for(const p of [b.a_person,b.b_person])if(p!=null&&ath[p])ogS.add(p);
 const og=[...ogS].sort((a,b)=>a-b);
-fs.writeFileSync(OUT+'data.json',JSON.stringify({stats,nm:NM,ath,prof:[...used],ev,evi,pl,mr,by,lists:slim,av:AV,ry,rk:RK,minCard:R.MIN_CARD_ENTRIES,cross:crossTop,hun:hs.map(x=>x[0]),natTop,evList,va:VA,og}));
+// születési dátum (vagy csak évszám) a felnőtt érmeseknél: a legidősebb / legfiatalabb érmesek kártyához. Ma 18 év alattiaké nem kerül ki.
+const bh=[...new Set(P.filter(r=>r.age_hold).map(r=>r.person_id+'|'+r.event_id))]; // kétes eredmények, amelyek az életkor-kártyákon nem számítanak
+const LIM=new Date();LIM.setUTCFullYear(LIM.getUTCFullYear()-18);const lim=LIM.toISOString().slice(0,10);const bd={};
+for(const r of P)if(r.birth_date&&r.age_group==='senior'&&r.rank>=1&&r.rank<=3&&ath[r.person_id]&&(r.birth_date.length===4?r.birth_date+'-12-31':r.birth_date)<=lim)bd[r.person_id]=r.birth_date;
+fs.writeFileSync(OUT+'data.json',JSON.stringify({stats,nm:NM,ath,prof:[...used],ev,evi,pl,mr,by,lists:slim,av:AV,ry,rk:RK,minCard:R.MIN_CARD_ENTRIES,cross:crossTop,hun:hs.map(x=>x[0]),natTop,evList,va:VA,og,bd,bh}));
 console.log(Object.keys(ath).length,pl.length,mr.length,bo.length,evList.length,Object.keys(ev).length);

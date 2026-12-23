@@ -103,6 +103,27 @@ for (const st of ["FS", "GR", "WW"]) for (const part of R.competitionCards(PL.fi
   check(a.join() === b.join(), `éremkártya ≠ lista: ${card}`, () => `${name(x.person_id)} ${st}/${part.list}: kártya ${a}, lista ${b}`);
 }
 
+// --- 6. életkor-kártyák: minden érték független számolással (az export születési és versenydátumából), csak felnőtt érmek, ma 18 év alatti nincs ---
+{
+  const best = new Map(), lim = new Date(); lim.setUTCFullYear(lim.getUTCFullYear() - 18);
+  const yrs = (b, d) => { let n = +d.slice(0, 4) - +b.slice(0, 4); if (d.slice(5) < b.slice(5)) n--; return n; };
+  const held = new Set(D.bh || []);
+  const rowsA = PL.filter((r) => D.bd && D.bd[r.person_id]).map((r) => ({ ...r, birth_date: D.bd[r.person_id], age_hold: held.has(r.person_id + "|" + r.event_id) }));
+  for (const r of rowsA) {
+    const c = R.categorize(r); if (!c || r.age_group !== "senior" || !(r.rank >= 1 && r.rank <= 3) || held.has(r.person_id + "|" + r.event_id)) continue;
+    const b = r.birth_date, lo = b.length === 4 ? b + "-12-31" : b, hi = b.length === 4 ? b + "-01-01" : b, d2 = /-01-01$/.test(r.date) ? r.date.slice(0, 4) + "-12-31" : r.date;
+    const k = r.person_id + "|" + R.styleKey(r.style) + "|" + c.list, o = best.get(k) || [-1, 999];
+    best.set(k, [Math.max(o[0], yrs(lo, r.date)), Math.min(o[1], yrs(hi, d2))]);
+  }
+  for (const [p, b] of Object.entries(D.bd || {})) check((b.length === 4 ? b + "-12-31" : b) <= lim.toISOString().slice(0, 10), "18 év alatti születési adata az oldalon", () => name(p));
+  for (const st of ["FS", "GR", "WW"]) for (const part of R.competitionCards(rowsA.filter((r) => R.styleKey(r.style) === st), null, ["oldestMedalists", "youngestMedalists"])) for (const card in part.cards) {
+    check(part.list.startsWith("senior") || !part.cards[card].length, "életkor-kártya nem felnőtt listán", () => part.list);
+    if (part.list.startsWith("senior")) check(part.cards[card].length === [...best.keys()].filter((k) => k.endsWith("|" + st + "|" + part.list)).length, "életkor-kártya: hiányzó versenyző", () => st + part.list);
+    for (const x of part.cards[card]) { const w = (best.get(x.person_id + "|" + st + "|" + part.list) || [])[card === "oldestMedalists" ? 0 : 1];
+      check(w === x.value, `életkor ≠ dátumokból számolt: ${card}`, () => `${name(x.person_id)} ${st}/${part.list}: kártya ${x.value}, számolt ${w}`); }
+  }
+}
+
 const nFail = [...fails.values()].reduce((a, x) => a + x.length, 0);
 for (const [t, xs] of fails) { console.log(`KONZISZTENCIA HIBA – ${t}: ${xs.length}`); xs.slice(0, 5).forEach((x) => console.log("   " + x)); }
 const self = B.filter((b) => b.a_person === b.b_person).length;
