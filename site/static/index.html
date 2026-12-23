@@ -62,6 +62,10 @@ nav.main .nsub{display:flex;gap:4px}
 #tabbar{display:none}
 nav.main .nsub a{display:flex;align-items:center;gap:6px;text-decoration:none;padding:8px 10px;min-height:44px;font-size:14px;font-weight:600;color:var(--mute);border-radius:10px}
 nav.main .nsub a:hover,nav.main .nsub a.on{color:var(--ink);background:var(--bg2)}
+/* menü: széles ablakban egy sor mindkét nyelven; 761–1239 px között mindkét nyelven két sor (Peter 12-23) */
+nav.main{gap:8px 12px}nav.main .nmain{gap:4px}nav.main .nmain a{padding:8px 10px}nav.main .nsub{gap:2px}nav.main .nsub a{padding:8px 6px}
+@media(max-width:1239px){nav.main .nsub{width:100%}}
+@media(max-width:760px){nav.main .nsub{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}nav.main .nsub a{padding:6px 8px;min-height:40px}}
 @media(max-width:760px){
  nav.main .nmain{display:none}
  #tabbar{display:flex;position:fixed;left:8px;right:8px;bottom:8px;z-index:35;gap:4px;padding:5px;border-radius:22px;justify-content:space-between;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(12px);box-shadow:0 10px 30px -8px #0a1f3d66,0 0 0 1px var(--line)}
@@ -739,7 +743,7 @@ function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(
  return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
 function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
 const RES={},RESL={};
-const VER="20261223-1420";
+const VER="20261223-1500";
 const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
 function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
  const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];
