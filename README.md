@@ -15,3 +15,7 @@ Forrás és automatikus frissítés a **wrestat.com**-hoz.
 Szükséges beállítások (Settings → Secrets and variables → Actions):
 secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `MAIL_TO`, `NOTIFY_TOKEN`, `TURNSTILE_SECRET`;
 variables: `TURNSTILE_SITEKEY`, `CF_ANALYTICS_TOKEN`, `CUSTOM_DOMAIN` (=1, ha a wrestat.com be van kötve), `NOTIFY_URL` (opcionális).
+
+## Számok egyezése (állandó teszt)
+
+`scripts/test_consistency.mjs` minden építéskor lefut (`build_site.sh`). Minden versenyzőre ellenőrzi, hogy a rangsorkártya, a kártyáról nyíló lista, az adatlap mérlege és az adatbázis ugyanazt mutatja-e. Eltérésnél az építés leáll, és a korábbi oldal marad élesben. A mérkőzés kimenetelét egyetlen függvény dönti el (`rankings.js`: `outcome`), a listák szűrését egyetlen másik (`index.html`: `selB`).

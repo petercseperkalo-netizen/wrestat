@@ -445,7 +445,9 @@
       run: (rows) => {
         const out = [];
         for (const rs of byPerson(rows).values()) {
-          const ev = rs.filter((r) => r.level === 1 || r.level === 2 || isYOG(r)).sort(chrono);
+          // one row per event: whoever won any weight class there won the event (1906: two titles and an unplaced start at one Games)
+          const per = new Map(); for (const r of rs) if (r.level === 1 || r.level === 2 || isYOG(r)) { const c = per.get(r.event_id); if (!c || (r.rank || 999) < (c.rank || 999)) per.set(r.event_id, r); }
+          const ev = [...per.values()].sort(chrono);
           let best = 0, cur = 0, from = null, bestFrom = null, bestTo = null;
           for (const r of ev) {
             if (r.rank === 1) { if (!cur) from = r.year; cur++; if (cur > best) { best = cur; bestFrom = from; bestTo = r.year; } }
@@ -488,7 +490,7 @@
         for (const rs of byPerson(rows).values()) {
           const med = rs.filter((r) => medalIndex(r.rank) >= 0);
           if (!med.length) continue;
-          const weights = new Set(med.map((r) => r.weight_label)), styles = new Set(med.map((r) => styleKey(r.style)));
+          const weights = new Set(med.map((r) => String(r.weight_label || "?").replace(/\.0 kg$/, " kg"))), styles = new Set(med.map((r) => styleKey(r.style)));
           const value = weights.size + styles.size - 1;
           if (value > 1) out.push({ ...ident(rs), value, weights: [...weights], styles: [...styles], medals: med.length });
         }
@@ -555,7 +557,7 @@
       // points of the last 4 years (one Olympic cycle), relative to opts.refYear or the newest year in the data
       run: (rows, cfg, opts) => {
         const ref = (opts && opts.refYear) || rows.reduce((m, r) => Math.max(m, +r.year || 0), 0);
-        return scoreRows(rows.filter((r) => r.year > ref - 4), cfg).map((e) => ({ ...e, value: e.points }));
+        return scoreRows(rows.filter((r) => r.year > ref - 4), cfg).map((e) => ({ ...e, value: e.points, from: ref - 3, to: ref }));
       },
     },
   };
@@ -615,10 +617,21 @@
 
   /** Each bout seen from both sides: {pid, opp, won, pf, pa, ...}. */
   const isNum = (x) => x !== null && x !== undefined && x !== "" && isFinite(+x);
-  // winner null means a draw only when the scores are equal or the result says so; otherwise the winner is
-  // unknown in the source and the bout is left out of every bout statistic.
-  const isDraw = (b) => b.winner == null && ((isNum(b.a_pts) && isNum(b.b_pts) && +b.a_pts === +b.b_pts) || /draw|döntetlen|tie|^=$/i.test(String(b.win_type || b.result_raw || "")));
-  const known = (b) => b.winner === "a" || b.winner === "b" || isDraw(b);
+  /**
+   * The one definition of a bout's outcome, used by every card, the athlete page and the bout lists: "a" | "b" | "draw" | null.
+   * No winner is a draw only when the source says so. Both disqualified / both forfeited (2DSQ, 2VFO, 2VIN) at 0-0 is not
+   * a draw, and an unknown winner stays unknown: these bouts are listed but left out of every bout statistic.
+   * The same holds when both sides are linked to one person (an identity error in the data): we cannot tell who won.
+   */
+  const outcome = (b) => (b.a_person != null && b.a_person === b.b_person) ? null : (b.winner === "a" || b.winner === "b") ? b.winner : /^(tie|draw|döntetlen|=)/i.test(String(b.win_type || b.result_raw || "").trim()) ? "draw" : null;
+  const isDraw = (b) => outcome(b) === "draw";
+  const known = (b) => outcome(b) !== null;
+  /** One athlete's record over a list of bouts: {w, l, d, x (no result), n (all)}. */
+  function boutRecord(bouts, pid) {
+    const r = { w: 0, l: 0, d: 0, x: 0, n: bouts.length };
+    for (const b of bouts) { const o = outcome(b); if (!o) r.x++; else if (o === "draw") r.d++; else if ((o === "a" ? b.a_person : b.b_person) === pid) r.w++; else r.l++; }
+    return r;
+  }
   // sides/perAthlete/elo are computed once per bouts array (all cards of one list share it)
   const memo = (fn) => { const m = new WeakMap(); return (arr, ...x) => { if (x.length && x[0] !== undefined) return fn(arr, ...x); if (!m.has(arr)) m.set(arr, fn(arr)); return m.get(arr); }; };
   const sides = memo(function sides(bouts) {
@@ -665,14 +678,15 @@
         const out = [];
         for (const a of perAthlete(bouts).values()) {
           const g = (gaps.get(a.person_id) || []).map((e) => String(e.date)).sort();
-          let best = 0, cur = 0, start = null, bs = null, be = null, gi = 0, cut = 0;
+          let best = 0, cur = 0, start = null, bs = null, be = null, gi = 0, cut = 0, run = [], ids = [];
           for (const s of a.list) {
             while (gi < g.length && g[gi] < String(s.b.date)) { if (cur) cut++; cur = 0; gi++; }
-            if (s.won) { if (!cur) start = s.b.date; cur++; if (cur > best) { best = cur; bs = start; be = s.b.date; } }
+            if (s.won) { if (!cur) { start = s.b.date; run = []; } cur++; run.push(s.b.bout_id); if (cur > best) { best = cur; bs = start; be = s.b.date; ids = run.slice(); } }
             else if (s.lost) cur = 0;
+            else if (cur) run.push(s.b.bout_id);
           }
           if (!best) continue;
-          out.push({ ...idOf(a), value: best, from: bs, to: be, gapCuts: cut });
+          out.push({ ...idOf(a), value: best, from: bs, to: be, gapCuts: cut, ids });
         }
         out.sort((x, y) => y.value - x.value || String(x.from).localeCompare(String(y.from)));
         return assignRanks(out, (x) => x.value);
@@ -1029,7 +1043,7 @@
     DEFAULT_CONFIG, LIMITS, TIER_CHAINS, I18N, COMP_CARDS, BOUT_CARDS,
     normalizeConfig, mergeConfig, configDiff, isCustom, describeCustom, encodeConfig, decodeConfig,
     categorize, tierOf, partition, continentOf, styleKey,
-    scoreRows, leaderboards, competitionCards, boutCards, boutCoverage, eventsWithoutBouts, cardAvailability, BOUT_MINIMUMS, MIN_CARD_ENTRIES, minimumsFor, roundRank, wilsonLower, elo,
+    scoreRows, leaderboards, competitionCards, boutCards, outcome, boutRecord, isFinal, boutCoverage, eventsWithoutBouts, cardAvailability, BOUT_MINIMUMS, MIN_CARD_ENTRIES, minimumsFor, roundRank, wilsonLower, elo,
     drill, drillBouts, athleteProfile, crossAge, medalIndex, weightingNotes, cardMethod, dedupe, dedupeBouts, dataChecks,
   };
 });

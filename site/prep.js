@@ -11,6 +11,7 @@ function nround(x){if(x==null)return x;let r=String(x).trim().toLowerCase();if(!
  if(M[r])return M[r];let m=/^repechage round (\d+)/.exec(r);if(m)return 'repechage '+m[1];if(/repechage/.test(r))return 'repechage';
  m=/^(first|second|third|fourth|fifth|sixth|seventh|1st|2nd|3rd|4th|5th|6th) round$/.exec(r);if(m)return 'round '+ORD[m[1]];return r}
 for(const b of B){if(b.source==='wikipedia')b.round=nround(b.round)}
+for(const b of B)if(b.stage==='final')b.round='final'; // „gold”, „finals” stb. is döntő: a lista ugyanazt számolja, mint a kártya
 for(const b of B){if(b.a_periods&&b.b_periods){const x=String(b.a_periods).split(',').map(v=>v.trim()),y=String(b.b_periods).split(',').map(v=>v.trim());b.per=x.map((v,i)=>v+'-'+(y[i]??'')).join(', ')}}
 
 const YOUTH=['u23','u20','u18','u17','u16','u15','junior','espoir','cadet'];
@@ -36,7 +37,7 @@ for(const st of ['FS','GR','WW']){
 const slim={};
 const slimE=(c,mark)=>e=>{const o={r:e.rank,v:e.value};if(e.person_id!=null&&!String(e.person_id).startsWith('N:')){o.p=e.person_id;if(mark)used.add(e.person_id)}else o.n=e.nation||e.name;
  if(e.golds!=null){o.m=[e.golds,e.silvers,e.bronzes]}else if(e.g!=null)o.m=[e.g,e.s,e.b];
- if(e.from)o.f=e.from;if(e.to)o.t=e.to;if(e.years)o.y=e.years;if(e.bouts)o.bo=e.bouts;if(e.won!=null)o.w=e.won;if(c==='winRatio'){o.w=e.wins;o.l=e.losses;o.ra=e.ratio}if(e.finals)o.fi=e.finals;if(e.peak)o.pk=e.peak;if(e.n!=null&&c!=='elo')o.nb=e.n;return o};
+ if(e.from)o.f=e.from;if(e.to)o.t=e.to;if(e.years)o.y=e.years;if(e.bouts)o.bo=e.bouts;if(e.won!=null)o.w=e.won;if(c==='winRatio'){o.w=e.wins;o.l=e.losses;o.ra=e.ratio}if(e.ids)o.ids=e.ids;if(e.finals)o.fi=e.finals;if(e.peak)o.pk=e.peak;if(e.n!=null&&c!=='elo')o.nb=e.n;return o};
 for(const k in lists){slim[k]={};for(const c in lists[k])slim[k][c]=lists[k][c].map(slimE(c,true))}
 
 // cross-age careers: world-level medals (level 1-3) in >=2 age categories
@@ -67,6 +68,7 @@ for(const p of used){const rs=byP.get(p);if(!rs)continue;
  for(const r of rs){addA(p,r);if(!(r.level<=5||r.rank<=3))continue;ev[r.event_id]=ev[r.event_id]||evRow(r);pl.push([p,r.event_id,W(r),r.rank,r.nation])}}
 for(const r of P){if(!(r.rank>=1&&r.rank<=3)||used.has(r.person_id))continue;addA(r.person_id,r);ev[r.event_id]=ev[r.event_id]||evRow(r);mr.push([r.person_id,r.event_id,W(r),r.rank,r.nation])}
 for(const r of P){if(r.level<=4&&!ev[r.event_id])ev[r.event_id]=evRow(r)}
+for(const b of B){if(!ev[b.event_id])ev[b.event_id]=evRow(b)} // helyezés nélküli, de mérkőzéses versenyek: a kártyák számolják, tehát a listában is látszaniuk kell
 for(const r of P){if(ev[r.event_id]&&r.person_id!=null)addA(r.person_id,r)}
 const ry={};for(const r of P){if(!ev[r.event_id]||r.person_id==null||used.has(r.person_id))continue;const y=+r.date.slice(0,4);(ry[r.person_id]=ry[r.person_id]||new Set()).add(y)}for(const p in ry)ry[p]=[...ry[p]].sort();
 const evList=Object.keys(ev).map(Number).filter(id=>ev[id][4]<=4);
@@ -75,7 +77,7 @@ const NM=[],NI=new Map();const ni=n=>{if(!NI.has(n)){NI.set(n,NM.length);NM.push
 const res={},evi={};
 for(const r of P){if(!ev[r.event_id])continue;const y=+r.date.slice(0,4),k=r.event_id+'|'+W(r);const Y=(res[y]=res[y]||{});const d=(Y[k]=Y[k]||{r:[],b:[]});d.r.push([r.rank,ath[r.person_id]?r.person_id:r.name,r.nation])}
 for(const b of B){if(!ev[b.event_id])continue;const y=+String(b.date).slice(0,4),k=b.event_id+'|'+(divW.get(b.division_id)||(shortW(b.weight_label)+(b.vet_cat?'~'+b.vet_cat:'')));const Y=(res[y]=res[y]||{});const d=(Y[k]=Y[k]||{r:[],b:[]});
- const sd=(p,n)=>p!=null&&ath[p]?p:n;d.b.push([b.round,sd(b.a_person,b.a_name),b.a_nation,sd(b.b_person,b.b_name),b.b_nation,b.winner,b.a_pts,b.b_pts,b.win_type,b.cp||null,b.per||null])}
+ const sd=(p,n)=>p!=null&&ath[p]?p:n;d.b.push([b.round,sd(b.a_person,b.a_name),b.a_nation,sd(b.b_person,b.b_name),b.b_nation,b.winner,b.a_pts,b.b_pts,b.win_type,b.cp||null,b.per||null,b.bout_id])}
 fs.mkdirSync(OUT+'res',{recursive:true});
 for(const y in res){for(const k in res[y]){res[y][k].r.sort((a,b)=>(a[0]??999)-(b[0]??999));const e=+k.split('|')[0];evi[e]=evi[e]||[0,0];evi[e][0]++;if(res[y][k].b.length)evi[e][1]=1}
  fs.writeFileSync(OUT+'res/'+y+'.json',JSON.stringify(res[y]))}
@@ -103,6 +105,7 @@ for(const st of ['FS','GR','WW']){const lbs=R.leaderboards(PM.filter(r=>sk(r.sty
   es.forEach((e,i)=>{if(e.points!==pv){rk=i+1;pv=e.points}const n=(ath[e.person_id]&&ath[e.person_id].c[0])||(e.nations||[])[0]||'';
    natC[n]=(natC[n]||0)+1;if(natPrev[n]!==e.points){natRk[n]=natC[n];natPrev[n]=e.points}const rn=natRk[n];
    if(rk<=100||rn<=100){(RK[e.person_id]=RK[e.person_id]||[]).push([st,lb.list,rk<=100?rk:0,rn<=100?rn:0,n])}})}}
+for(const k in slim)for(const c in slim[k])slim[k][c].forEach((o,i)=>{if(o.p!=null&&!ath[o.p]){delete o.p;o.n=lists[k][c][i].name||'?'}}); // adatlap nélküli név ne legyen halott hivatkozás
 {const full={};for(const k in FULL){full[k]={};for(const c in FULL[k])full[k][c]=FULL[k][c].map(e=>{const o=slimE(c,false)(e);o.c=(e.nations||[]).filter(Boolean);if(o.p!=null&&!ath[o.p]){delete o.p;o.n=e.name||'?'}return o})}fs.writeFileSync(OUT+'res/boutfull.json',JSON.stringify(full))}
 // olimpikonok: tényleges részvétel felnőtt olimpián (helyezés vagy mérkőzés); kvalifikáció, ifjúsági olimpia és az 1906-os, NOB által el nem ismert játékok nem számítanak
 const OGE=new Set(P.filter(r=>r.level===1&&r.age_group==='senior'&&r.event_name==='Olympic Games'&&r.year!==1906).map(r=>r.event_id));
