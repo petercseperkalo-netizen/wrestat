@@ -80,7 +80,11 @@ rows, minors, sus = [], 0, []
 for p in sorted(medal):
     cs = sorted(set(cand.get(p, [])))
     if not cs: continue
-    b, s, u, st, note = decide(p, cs)
+    use = cs
+    if len({x[:4] for _, x, _ in cs}) > 1:   # vitás évszám: ha van olyan dátum, amely minden versenyzett korosztállyal összefér, a többit elvetjük
+        use = [x for x in cs if not misfit(p, x[1])] or cs
+    b, s, u, st, note = decide(p, use)
+    if len(use) < len(cs) and st == "ok" and not note: note = "eltérő évszám a forrásokban, csak ez fér össze a versenyzett korosztályokkal"
     if any((x if len(x) == 10 else x + "-12-31") > lim18 for _, x, _ in cs): minors += 1; continue
     split(p, b); m = misfit(p, b)
     if m:   # rossz dátum, vagy a versenyzőhöz tévesen kötött eredmény (névrokon); csak 1-2 utánpótlás-eredmény miatt a dátum még használható
