@@ -136,6 +136,15 @@ button.md:hover{transform:translateY(-2px);box-shadow:0 4px 10px #0004}
 .mtsrc{font-size:12.5px;color:var(--mute);margin:8px 0 0}.mtsrc .wo{font-style:italic}.mty{margin:22px 0 4px}
 @media(max-width:640px){.mtr{grid-template-columns:64px 1fr}.mtph{width:64px;height:80px}.mtc{grid-template-columns:1fr}.mts{margin-left:0}}
 .funh{display:flex;align-items:center;gap:10px}.funshot{border:1px solid var(--line);background:var(--card);border-radius:999px;min-width:36px;min-height:36px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink)}.funshot.sm{min-width:30px;min-height:30px}.funpg{margin:0 0 10px}
+.fml{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fml{grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr))}
+.fmr{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--bg2,transparent)}
+.fmh{display:flex;align-items:center;justify-content:space-between;gap:8px}.fmh .funshot{margin-left:auto}.fmg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:10px}
+.fmp{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:start}.fmp .mtph{width:64px;height:80px}
+.fmp .mtn{font-size:17px;line-height:1.25}.fmr .mts{margin-left:0}
+.fmm{list-style:none;margin:5px 0 0;padding:0;font-size:13.5px;display:grid;gap:3px}.fmm li{display:flex;flex-wrap:wrap;align-items:center;gap:3px 8px;padding:0;margin:0;border:0;min-height:0;background:none}
+.fmm .fc{display:inline-flex;align-items:center;gap:4px;font-weight:700}.fmm .dot{width:11px;height:11px;border-radius:50%}.fmm .dot.g{background:#e3b535}.fmm .dot.s{background:#b9c2cc}.fmm .dot.b{background:#c57b45}
+.fmmore{margin-top:14px}
 .rc .csub{margin:2px 0 8px;font-size:13px;line-height:1.4;color:var(--mute)}
 .rc .tag{display:inline-block;font:700 11px Inter;background:var(--acc);color:#fff;border-radius:999px;padding:3px 8px;margin-top:4px}
 .gloss{position:absolute;inset:0;pointer-events:none;border-radius:inherit;opacity:0;transition:opacity .3s}
@@ -745,7 +754,7 @@ function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(
  return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
 function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
 const RES={},RESL={};
-const VER="20261223-1630";
+const VER="20261223-1645";
 const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
 function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
  const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];
@@ -1021,9 +1030,48 @@ const funNav=h=>{const ts=[...h.matchAll(/<article class="funcard[^>]*><header><
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-fj]");if(b){const c=document.querySelectorAll(".funcard")[+b.dataset.fj];if(c)c.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}});
 const SHOT_IC=`<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style="vertical-align:-2px"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 17v3h16v-3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const funShotBtns=h=>{const hu=L==="hu",mt=hu?"Multi-talentum":"Multi-talent",he=hu?"Egy ország egyetlen hőse":"One nation's only hero";
- return h.replace(/(<article class="funcard[^>]*><header>)<h2>(.*?)<\/h2>/g,(m,a,ti)=>{const kind=ti===mt?"mt":ti===he?"hero":/class="funcard ivb/.test(a)?"ivb":"";if(!kind)return m;
+ return h.replace(/(<article class="funcard[^>]*><header>)<h2>(.*?)<\/h2>/g,(m,a,ti)=>{const kind=ti===famTtl(hu)?"fam":ti===mt?"mt":ti===he?"hero":/class="funcard ivb/.test(a)?"ivb":"";if(!kind)return m;
   const extra=kind==="mt"&&MT?`<div class="chips funpg" hidden><span>${hu?"Kép mentése:":"Save image:"}</span>${mtPages(hu).map((p,i)=>`<button class="chip" data-mtpg="${i}">${p.youth?(hu?"Utánpótlás":"Youth"):p.from+"–"+p.to}</button>`).join("")}</div>`:"";
   return `${a}<h2 class="funh">${ti}<button class="funshot" data-funshot="${kind}" aria-label="${esc(T().shot)}" title="${esc(T().shot)}">${SHOT_IC}</button></h2>${extra}`})};
+/* Birkózó családok: kutatott lista (fun/families.json), az érmek élőben az adatbázisból.
+   Szabály (Peter 12-23): csak szülő–gyermek és testvér, legalább két tagnak felnőtt olimpiai vagy vb-érme; házastársak külön. */
+let FAM=null,FAML=false,FAMM=null,FAMALL=false;
+function loadFAM(){if(FAML)return;FAML=true;fetch("fun/families.json?v="+VER).then(r=>r.ok?r.json():[]).then(j=>{FAM=Array.isArray(j)?j:[];rerender()}).catch(()=>{FAM=[];rerender()})}
+function famMedals(){if(FAMM)return FAMM;const ids=new Set(FAM.flatMap(f=>f.members.map(m=>m.pid)));FAMM=new Map();
+ for(const r of engineRows()){if(!ids.has(r.person_id)||r.age_group!=="senior"||r.year===1906||!(r.level>=1&&r.level<=3)||!(r.rank>=1&&r.rank<=3))continue;
+  if(!FAMM.has(r.person_id))FAMM.set(r.person_id,{1:[0,0,0],2:[0,0,0],3:[0,0,0]});FAMM.get(r.person_id)[r.level][r.rank-1]++}
+ return FAMM}
+const famKey=f=>{const k=[0,0,0,0,0,0];for(const m of f.members){const x=famMedals().get(m.pid);if(x)for(let i=0;i<3;i++){k[i*2]+=x[1][i];k[i*2+1]+=x[2][i]}}return k};
+const famSort=a=>a.map(f=>({f,k:famKey(f)})).sort((p,q)=>{for(let i=0;i<6;i++)if(p.k[i]!==q.k[i])return q.k[i]-p.k[i];return 0}).map(x=>x.f);
+function famRow(f,hu){const MN=hu?["arany","ezüst","bronz"]:["gold","silver","bronze"],LV=hu?{1:"Olimpia",2:"Világbajnokság",3:"Kontinensbajnokság"}:{1:"Olympics",2:"Worlds",3:"Continentals"};
+ const mem=f.members.map(m=>{const has=!!A[m.pid],x=famMedals().get(m.pid)||{1:[0,0,0],2:[0,0,0],3:[0,0,0]},sum=l=>x[l][0]+x[l][1]+x[l][2],lv=sum(1)+sum(2)?[1,2]:[3];
+  return `<div class="fmp"><div class="mtph">${has?silh(m.pid):""}</div><div><b class="mtn">${has?`<button class="lnk" data-go="athlete" data-id="${m.pid}">${esc(m.show||nice(A[m.pid].n))}</button>`:esc(m.show||m.name)}</b> ${has?(A[m.pid].c||[]).map(natTag).join(" "):""}${OLY.has(+m.pid)?` <span class="olyS"><img src="img/olympian.webp?v=${VER}" alt="${hu?"Olimpikon":"Olympian"}" title="${hu?"Olimpikon":"Olympian"}"></span>`:""}
+  <ul class="fmm">${lv.filter(sum).map(l=>`<li><span>${LV[l]}</span>${x[l].map((n,i)=>n?`<span class="fc" aria-label="${n} ${MN[i]}" title="${n} ${MN[i]}"><span class="dot ${"gsb"[i]}"></span>${n}</span>`:"").join("")}</li>`).join("")}</ul></div></div>`}).join("");
+ const src=f.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(hu?s.label:s.label_en)}</a>`).join(" · "),note=hu?f.note_hu:f.note_en;
+ return `<li class="fmr"><div class="fmh">${f.kind==="couple"?"":`<span class="chip mts">${esc(hu?f.rel_hu:f.rel_en)}</span>`}<button class="funshot sm" data-famshot="${FAM.indexOf(f)}" aria-label="${esc(T().shot)}" title="${esc(T().shot)}">${SHOT_IC}</button></div><div class="fmg">${mem}</div>${note?`<p class="note">${esc(note)}</p>`:""}<p class="mtsrc">${hu?"A rokonság forrása":"Source of the relationship"}: ${src}</p></li>`}
+function famCard(hu){if(FAM===null)loadFAM();const N=10;
+ const fam=FAM?famSort(FAM.filter(f=>f.kind==="family")):[],cp=FAM?famSort(FAM.filter(f=>f.kind==="couple")):[];
+ const body=FAM===null?`<p class="note">${hu?"Betöltés…":"Loading…"}</p>`:!FAM.length?`<p class="note">${hu?"Hamarosan.":"Coming soon."}</p>`:
+  `<ol class="fml">${(FAMALL?fam:fam.slice(0,N)).map(f=>famRow(f,hu)).join("")}</ol>${fam.length>N?`<button type="button" class="chip fmmore" data-fam aria-expanded="${FAMALL}">${FAMALL?(hu?"Csak az első 10 család":"First 10 families only"):(hu?`Mind a ${fam.length} család`:`All ${fam.length} families`)}</button>`:""}
+  <h3 class="mty">${hu?"Házastársak":"Married couples"}</h3><ol class="fml">${cp.map(f=>famRow(f,hu)).join("")}</ol>`;
+ return `<article class="funcard" id="famcard"><header><h2>${hu?"Birkózó családok":"Wrestling families"}</h2>
+ <p>${hu?"Szülők, gyermekek és testvérek, akik közül legalább ketten felnőtt olimpiai vagy világbajnoki érmet nyertek. A rokonságot minden családnál forrás igazolja, a közös vezetéknév önmagában nem elég. Sorrend: a család olimpiai aranyai, majd vb-aranyai, azután ugyanígy az ezüstök és a bronzok. Kontinensbajnoki érem csak annál látszik, akinek nincs olimpiai vagy vb-érme. A lista nem teljes.":"Parents, children and siblings of whom at least two won a senior Olympic or World Championship medal. Every relationship is backed by a source; a shared surname alone is not enough. Order: the family's Olympic golds, then World golds, then silvers and bronzes in the same way. Continental medals are shown only for those without an Olympic or World medal. The list is not complete."}</p></header>${body}</article>`}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-fam]");if(!b)return;FAMALL=!FAMALL;const c=document.getElementById("famcard");if(c){c.outerHTML=funShotBtns(famCard(L==="hu"));if(!FAMALL)document.querySelector("[data-fam]").scrollIntoView({block:"center"})}});
+/* kép-export: az első 8 család egy képen, illetve egy család külön */
+const FAM_RULE=hu=>hu?"Szülők, gyermekek és testvérek, akik közül legalább ketten felnőtt olimpiai vagy világbajnoki érmet nyertek. A rokonságot forrás igazolja. Sorrend: a család olimpiai aranyai, majd vb-aranyai, azután ugyanígy az ezüstök és a bronzok.":"Parents, children and siblings of whom at least two won a senior Olympic or World Championship medal. Every relationship is backed by a source. Order: the family's Olympic golds, then World golds, then silvers and bronzes in the same way.";
+const FAM_RULE_CP=hu=>hu?"Házastársak, akik közül legalább ketten felnőtt olimpiai vagy világbajnoki érmet nyertek. A rokonságot forrás igazolja.":"Married couples of whom at least two won a senior Olympic or World Championship medal. Every relationship is backed by a source.";
+const famTtl=hu=>hu?"Birkózó családok":"Wrestling families";
+const famNm=m=>m.show||(A[m.pid]?nice(A[m.pid].n):m.name);
+function famLines(pid,hu){const x=famMedals().get(pid);if(!x)return [];const LV=hu?{1:"Olimpia",2:"VB",3:"Kontinens"}:{1:"Olympics",2:"Worlds",3:"Continental"},sum=l=>x[l][0]+x[l][1]+x[l][2];
+ return (sum(1)+sum(2)?[1,2]:[3]).filter(sum).map(l=>({lab:LV[l],items:x[l].map((n,i)=>({r:i+1,t:String(n),n})).filter(q=>q.n)}))}
+async function shotFamTop(){const hu=L==="hu",fam=famSort((FAM||[]).filter(f=>f.kind==="family")).slice(0,8);if(!fam.length)return;const K=funCanvas(famTtl(hu),FAM_RULE(hu),hu?"1–8.":"1–8"),{g,W,H,txt,fit,body}=K,rh=(H-100-K.y)/fam.length;
+ for(let i=0;i<fam.length;i++){const top=K.y+i*rh,f=fam[i],cw=(W-120)/f.members.length;if(i%2===0){g.fillStyle="rgba(255,255,255,.05)";g.fillRect(48,top+2,W-96,rh-4)}
+  for(let j=0;j<f.members.length;j++){const m=f.members[j],x=60+j*cw,ph=rh-14,pw=ph*.8;await drawPhoto(K,m.pid,x,top+7,pw,ph);const x0=x+pw+14,mw=cw-pw-24;txt(fit(famNm(m),`700 25px ${body}`,mw),x0,top+34,`700 25px ${body}`,"#fff");
+   famLines(m.pid,hu).forEach((ln,q)=>{const y=top+62+q*27;let xx=x0;txt(ln.lab.toUpperCase(),xx,y,`700 15px ${body}`,"#7cc4ff");g.font=`700 15px ${body}`;xx+=g.measureText(ln.lab.toUpperCase()).width+10;for(const it of ln.items){g.fillStyle=MCOL[mtRank(it.r)];g.beginPath();g.arc(xx+7,y-6,7,0,7);g.fill();txt(it.t,xx+19,y,`700 20px ${body}`,"#e6f0fb");g.font=`700 20px ${body}`;xx+=g.measureText(it.t).width+31}})}}
+ saveImg(K.c,famTtl(hu)+"-1-8")}
+async function shotFamOne(i){const hu=L==="hu",f=(FAM||[])[i];if(!f)return;const cp=f.kind==="couple",ttl=cp?(hu?"Birkózó házastársak":"Wrestling couples"):famTtl(hu);
+ await shotList(ttl,cp?FAM_RULE_CP(hu):FAM_RULE(hu).replace(/ (Sorrend|Order):.*$/,""),f.members.map(m=>({p:m.pid,name:famNm(m),nat:A[m.pid]?(A[m.pid].c||[]).join(", "):"",chip:hu?f.rel_hu:f.rel_en,lines:famLines(m.pid,hu)})),"",ttl+"-"+f.members.map(famNm).join("-"))}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest('[data-funshot="fam"],[data-famshot]');if(!b)return;e.preventDefault();e.stopPropagation();if(b.dataset.famshot!=null)shotFamOne(+b.dataset.famshot);else shotFamTop()},true);
 V.fun=()=>funShotBtns(funNav(funBody()));
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-funshot],[data-mtpg],[data-mtshot]");if(!b)return;e.preventDefault();e.stopPropagation();
  if(b.dataset.funshot==="mt"){const c=b.closest(".funcard").querySelector(".funpg");if(c)c.hidden=!c.hidden;return}
@@ -1042,7 +1090,8 @@ const funBody=()=>{const t=T(),hu=L==="hu";if(MT===null)loadMT();
  ${body}</article>
  <article class="funcard"><header><h2>${hu?"Egy ország egyetlen hőse":"One nation's only hero"}</h2>
  <p>${hu?"Akiknek a hazájuk az összes felnőtt olimpiai és világbajnoki birkózóérmét köszönheti: az ország minden ilyen érmét ő szerezte. Csak felnőtt verseny számít (az utánpótlás- és veteránérmek nem), az 1906-os olimpia nem. Egy ország régi és új kódja összevonva számít, a semleges csapatok kimaradnak. Az adatbázisban rögzített eredmények alapján.":"Wrestlers to whom their nation owes every senior Olympic and World Championship wrestling medal it has ever won. Only senior events count (no youth or veteran medals), and the 1906 Games do not. A nation's old and new codes are counted together; neutral teams are left out. Based on the results recorded in the database."}</p></header>
- <ol class="mtl">${onlyHeroes().map(h=>heroRow(h,hu)).join("")}</ol></article></div></section>`};
+ <ol class="mtl">${onlyHeroes().map(h=>heroRow(h,hu)).join("")}</ol></article>
+ ${famCard(hu)}</div></section>`};
 
 function chips(lbl,opts,cur,attr){return `<div class="chips"><span>${esc(lbl)}</span>${opts.map(([v,txt,off])=>off?`<button class="chip off" disabled aria-disabled="true">${esc(txt)}</button>`:`<button class="chip" aria-pressed="${v===cur}" data-${attr}="${v}">${esc(txt)}</button>`).join("")}</div>`}
 const heroArt=()=>`
