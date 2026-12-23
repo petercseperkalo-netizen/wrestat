@@ -744,7 +744,7 @@ function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(
  return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
 function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
 const RES={},RESL={};
-const VER="20261223-1545";
+const VER="20261223-1600";
 const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
 function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
  const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];
@@ -927,6 +927,21 @@ function mtRow(x,hu){const has=x.pid!=null&&A[x.pid];const sp=hu?x.sport_hu:x.sp
  return `<li class="mtr">${fig}<div class="mtb"><div class="mth"><b class="mtn">${nm}</b> ${natTag(x.nat)}${has&&OLY.has(+x.pid)?`<span class="olyS" title="${hu?"Olimpikon":"Olympian"}"><img src="img/olympian.webp?v=${VER}" alt=""></span>`:""}<span class="chip mts">${esc(hu?"Birkózás":"Wrestling")} + ${esc(sp)}</span></div>
   <div class="mtc"><div><h4>${hu?"Birkózás":"Wrestling"}</h4>${mtMedals(x.wrestling,hu)}</div><div><h4>${esc(sp.charAt(0).toUpperCase()+sp.slice(1))}</h4>${mtMedals(x.other,hu,multi)}</div></div>
   ${note?`<p class="note">${esc(note)}</p>`:""}<p class="mtsrc">${hu?"Forrás":"Source"}: ${src||"–"}${x.wiki_only?` <span class="wo">(${hu?"csak Wikipédia":"Wikipedia only"})</span>`:""}</p></div></li>`}
+/* Egy ország egyetlen hőse: az ország összes felnőtt olimpiai és vb-érme egyetlen versenyzőé (Peter 12-23).
+   Semleges / csapat-kódok kimaradnak, egy ország régi és új kódja összevonva; 1906 nem számít. */
+const HERO_SKIP=new Set(["","ROC","EUN","AIN","IOA","IOP","UWW","RWF","ANA","MIX","ZZX","UNK","EOR","IWF"]);
+const HERO_ALIAS={ALL:"GER",FRG:"GER",ROU:"ROM",TCH:"CSR",IRN:"IRI",HOL:"NED",SAF:"RSA",BUR:"MYA",CEY:"SRI",DAH:"BEN",ZAI:"COD",RHO:"ZIM",SRB:"SER",SCG:"SER"};
+const NATN={hu:{ARG:"Argentína",TKM:"Türkmenisztán",BRA:"Brazília",TUN:"Tunézia",CHI:"Chile",SMR:"San Marino"},en:{ARG:"Argentina",TKM:"Turkmenistan",BRA:"Brazil",TUN:"Tunisia",CHI:"Chile",SMR:"San Marino"}};
+let HEROES=null;
+function onlyHeroes(){if(HEROES)return HEROES;const by=new Map();
+ for(const r of engineRows()){if(r.age_group!=="senior"||(r.level!==1&&r.level!==2)||r.year===1906)continue;const n=HERO_ALIAS[r.nation]||r.nation;if(!n||HERO_SKIP.has(n))continue;
+  if(!by.has(n))by.set(n,{n,ps:new Set(),rows:[]});const g=by.get(n);g.ps.add(r.person_id);g.rows.push(r)}
+ return HEROES=[...by.values()].filter(g=>g.ps.size===1).map(g=>({n:g.n,p:[...g.ps][0],rows:g.rows.sort((a,b)=>a.year-b.year||a.level-b.level)})).sort((a,b)=>a.rows[0].year-b.rows[0].year||a.n.localeCompare(b.n))}
+function heroRow(h,hu){const t=T(),p=h.p,has=!!A[p];const nm=has?`<button class="lnk" data-go="athlete" data-id="${p}">${esc(nice(A[p].n))}</button>`:esc(String(p));
+ const fig=`<div class="mtph">${has?silh(p):""}</div>`;
+ const li=h.rows.map(r=>`<li><span class="dot ${mtRank(r.rank)}" aria-label="${r.rank}."></span><span>${hu?(r.level===1?"Olimpia":"Világbajnokság"):(r.level===1?"Olympic Games":"World Championships")} · ${esc(t.style[r.style]||r.style)} · ${esc(/^[+]?[0-9.]+$/.test(r.weight_label||"")?r.weight_label+" kg":(r.weight_label||""))} <b class="mtyr">${r.year}</b></span></li>`).join("");
+ return `<li class="mtr">${fig}<div class="mtb"><div class="mth"><b class="mtn">${nm}</b> ${natTag(h.n)}${OLY.has(+p)?`<span class="olyS"><img src="img/olympian.webp" alt="${hu?"Olimpikon":"Olympian"}" title="${hu?"Olimpikon":"Olympian"}"></span>`:""}<span class="chip mts">${esc((NATN[L]||{})[h.n]||h.n)}</span></div>
+  <ul class="mtm" style="margin-top:8px">${li}</ul></div></li>`}
 /* ugrógombok a lap tetején: a kártyák címeiből készülnek, új kártyánál nem kell hozzányúlni */
 const funNav=h=>{const ts=[...h.matchAll(/<article class="funcard[^>]*><header><h2>(.*?)<\/h2>/g)].map(m=>m[1]);return ts.length<2?h:h.replace("<article class=\"funcard",`<div class="chips">${ts.map((x,i)=>`<button type="button" class="chip" data-fj="${i}">${x}</button>`).join("")}</div>$&`)};
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-fj]");if(b){const c=document.querySelectorAll(".funcard")[+b.dataset.fj];if(c)c.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}});
@@ -941,7 +956,10 @@ const funBody=()=>{const t=T(),hu=L==="hu";if(MT===null)loadMT();
  ${window.IVB?IVB.html(hu):""}
  <article class="funcard"><header><h2>${hu?"Multi-talentum":"Multi-talent"}</h2>
  <p>${hu?"Birkózók, akik egy másik sportágban is érmet szereztek világversenyen (olimpia, világbajnokság, kontinensbajnokság). Csak a sportág hivatalos nemzetközi szövetségének versenyei számítanak; a Világjátékok és a magánszervezetek bajnokságai nem.":"Wrestlers who also won a medal in another sport at a world-level event (Olympics, World or continental championships). Only events of the sport's official international federation count; the World Games and championships of private organisations do not."}</p></header>
- ${body}</article></div></section>`};
+ ${body}</article>
+ <article class="funcard"><header><h2>${hu?"Egy ország egyetlen hőse":"One nation's only hero"}</h2>
+ <p>${hu?"Akiknek a hazájuk az összes felnőtt olimpiai és világbajnoki birkózóérmét köszönheti: az ország minden ilyen érmét ő szerezte. Csak felnőtt verseny számít (az utánpótlás- és veteránérmek nem), az 1906-os olimpia nem. Egy ország régi és új kódja összevonva számít, a semleges csapatok kimaradnak. Az adatbázisban rögzített eredmények alapján.":"Wrestlers to whom their nation owes every senior Olympic and World Championship wrestling medal it has ever won. Only senior events count (no youth or veteran medals), and the 1906 Games do not. A nation's old and new codes are counted together; neutral teams are left out. Based on the results recorded in the database."}</p></header>
+ <ol class="mtl">${onlyHeroes().map(h=>heroRow(h,hu)).join("")}</ol></article></div></section>`};
 
 function chips(lbl,opts,cur,attr){return `<div class="chips"><span>${esc(lbl)}</span>${opts.map(([v,txt,off])=>off?`<button class="chip off" disabled aria-disabled="true">${esc(txt)}</button>`:`<button class="chip" aria-pressed="${v===cur}" data-${attr}="${v}">${esc(txt)}</button>`).join("")}</div>`}
 const heroArt=()=>`
