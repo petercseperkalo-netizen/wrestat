@@ -878,6 +878,25 @@
   "cut": true
  },
  {
+  "key": "12051",
+  "id": 12051,
+  "name": "Georgi Kogouoashvili",
+  "nat": "RUS",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://awf.az/en/freestyle-wrestlers/",
+  "srcName": "awf.az",
+  "lists": [
+   "intl"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
   "key": "36587",
   "id": 36587,
   "name": "Aisuluu Tynybekova",
@@ -6730,6 +6749,25 @@
   "cut": true
  },
  {
+  "key": "19854",
+  "id": 19854,
+  "name": "Georgiy Tsurtsumia",
+  "nat": "KAZ",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.tumblr.com/happypuppypuppy/733159441402347520/nugzar-tsurtsumia-greco-roman-georgian",
+  "srcName": "tumblr.com",
+  "lists": [
+   "og"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
   "key": "17749",
   "id": 17749,
   "name": "Stephen Abas",
@@ -6913,6 +6951,25 @@
   "free": false,
   "src": "https://www.jpost.com/middle-east/iran-news/article-695189",
   "srcName": "jpost.com",
+  "lists": [
+   "og"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "15650",
+  "id": 15650,
+  "name": "Mourat Umakhanov",
+  "nat": "RUS",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://sportnews.az/en/wrestling/azerbaijani-wrestlers-won-6-medals-at-the-soslan-andiyev-and-shamil-umakhanov-memorial-tournaments-in-russia",
+  "srcName": "sportnews.az",
   "lists": [
    "og"
   ],
@@ -8643,6 +8700,25 @@
   "cut": true
  },
  {
+  "key": "3534",
+  "id": 3534,
+  "name": "Osman Duraliev",
+  "nat": "BUL",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://alchetron.com/Aleksandr-Medved",
+  "srcName": "alchetron.com",
+  "lists": [
+   "og"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
   "key": "3394",
   "id": 3394,
   "name": "Petros Galaktopoulos",
@@ -9802,6 +9878,25 @@
   "cut": true
  },
  {
+  "key": "1877",
+  "id": 1877,
+  "name": "Ahmet Mersinli Kirecci",
+  "nat": "TUR",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://onedio.com/haber/olimpiyat-ta-madalya-kazanan-ilk-turk-milli-guresci-ahmet-kirecci-88-yil-once-tarih-yazdi-1235030",
+  "srcName": "onedio.com",
+  "lists": [
+   "og"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
   "key": "2015",
   "id": 2015,
   "name": "Nasuh Akar",
@@ -9947,6 +10042,25 @@
   "free": false,
   "src": "https://www.olympedia.org/athletes/60304",
   "srcName": "olympedia.org",
+  "lists": [
+   "og"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "2094",
+  "id": 2094,
+  "name": "Muhlis Tayfur",
+  "nat": "TUR",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.haberturk.com/olimpiyat-3704758-spor",
+  "srcName": "haberturk.com",
   "lists": [
    "og"
   ],
@@ -17230,9 +17344,9 @@
   "cut": true
  },
  {
-  "key": "12051",
-  "id": 12051,
-  "name": "Georgi Kogouoashvili",
+  "key": "58223",
+  "id": 58223,
+  "name": "Magomed Kurbanov",
   "nat": "RUS",
   "author": "Ismeretlen fotós",
   "license": "Jogvédett",
@@ -17240,18 +17354,419 @@
   "year": "",
   "note": "",
   "free": false,
-  "src": "https://awf.az/en/freestyle-wrestlers/",
-  "srcName": "awf.az",
+  "src": "https://wrestliga.com/en/wrestler/magomed-kurbanov-wrestler/",
+  "srcName": "wrestliga.com",
   "lists": [
-   "intl"
+   "intl",
+   "wc"
   ],
   "ext": "webp",
   "cut": true
  },
  {
-  "key": "19854",
-  "id": 19854,
-  "name": "Georgiy Tsurtsumia",
+  "key": "55922",
+  "id": 55922,
+  "name": "Anshu Anshu",
+  "nat": "IND",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://scroll.in/field/1007089/wrestling-world-cships-anshu-malik-becomes-first-ever-indian-woman-to-reach-final",
+  "srcName": "scroll.in",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "31571",
+  "id": 31571,
+  "name": "Lenur Temirov",
+  "nat": "UKR",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.flowrestling.org/people/7084393-lenur-temirov",
+  "srcName": "flowrestling.org",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "31594",
+  "id": 31594,
+  "name": "Gevorg Sahakyan",
+  "nat": "POL",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.ringen.de/bundesliga/sportler/gevorg-sahakyan/",
+  "srcName": "ringen.de",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "46864",
+  "id": 46864,
+  "name": "Timur Bizhoev",
+  "nat": "RUS",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.realamericanfreestyle.com/athletes/timur-bizhoev",
+  "srcName": "realamericanfreestyle.com",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "50002",
+  "id": 50002,
+  "name": "Fazli Eryilmaz",
+  "nat": "TUR",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.trthaber.com/haber/spor/fazli-eryilmaz-dunya-ucuncusu-oldu-613779.html",
+  "srcName": "trthaber.com",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "51855",
+  "id": 51855,
+  "name": "Abubakr Abakarov",
+  "nat": "RUS",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.realamericanfreestyle.com/athletes/abubakr-abakarov",
+  "srcName": "realamericanfreestyle.com",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "34544",
+  "id": 34544,
+  "name": "Katarzyna Krawczyk",
+  "nat": "POL",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://sport.tvp.pl/50676522/zapasy-poland-open-katarzyna-krawczyk-druga-w-wadze-53-kg",
+  "srcName": "sport.tvp.pl",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "39181",
+  "id": 39181,
+  "name": "Sarita Sarita",
+  "nat": "IND",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://thebridge.in/wrestling/who-sarita-mor-10-things-to-know-her-20891",
+  "srcName": "thebridge.in",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "44790",
+  "id": 44790,
+  "name": "Roland Schwarz",
+  "nat": "GER",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.ringen.de/roland-schwarz-im-em-finale-em-silber-fuer-anna-schell/",
+  "srcName": "ringen.de",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "33199",
+  "id": 33199,
+  "name": "Arkadiusz Kułynycz",
+  "nat": "POL",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://sbcportalsportowy.pl/igrzyska-olimpijskie-arkadiusz-kulynycz-powalczy-o-braz/",
+  "srcName": "sbcportalsportowy.pl",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "36866",
+  "id": 36866,
+  "name": "Artem Surkov",
+  "nat": "ROC",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.flowrestling.org/people/0Dl1xpxVLAuKbECVb-artem-surkov",
+  "srcName": "flowrestling.org",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "49959",
+  "id": 49959,
+  "name": "David Baev",
+  "nat": "RUS",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.realamericanfreestyle.com/ru/athletes/david-baev",
+  "srcName": "realamericanfreestyle.com",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "45339",
+  "id": 45339,
+  "name": "Rustam Assakalov",
+  "nat": "UZB",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.flowrestling.org/people/5951522-rustam-assakalov",
+  "srcName": "flowrestling.org",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "31951",
+  "id": 31951,
+  "name": "Aleksandr Chekhirkin",
+  "nat": "ROC",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://24smi.org/celebrity/167690-aleksandr-chekhirkin.html",
+  "srcName": "24smi.org",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "26347",
+  "id": 26347,
+  "name": "Vasilisa Marzaliuk",
+  "nat": "BLR",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://noc.by/en/media/photo/summer/xxxii-letnie-olimpiyskie-igry-v-g-tokio-yaponiya-23-iyulya-po-8-avgusta-2021/2021-08-01-borba-zhenskaya-vasilisa-marzalyuk/",
+  "srcName": "noc.by",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "31784",
+  "id": 31784,
+  "name": "Anastasija Grigorjeva",
+  "nat": "LAT",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.delfi.lv/temas/45455986/anastasija-grigorjeva",
+  "srcName": "delfi.lv",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "30121",
+  "id": 30121,
+  "name": "Elvin Mursaliyev",
+  "nat": "AZE",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://awf.az/en/info/elvin-mursaliyev/",
+  "srcName": "awf.az",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "25543",
+  "id": 25543,
+  "name": "Atakan Yuksel",
+  "nat": "TUR",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.ntv.com.tr/spor/atakan-yuksel-dunya-ucuncusu-oldu,ZOT-LN7EnU69O97-ipzE5w",
+  "srcName": "ntv.com.tr",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "15656",
+  "id": 15656,
+  "name": "Andrii Yatsenko",
+  "nat": "UKR",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.realamericanfreestyle.com/athletes/andrii-yatsenko",
+  "srcName": "realamericanfreestyle.com",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "21828",
+  "id": 21828,
+  "name": "Selcuk Cebi",
+  "nat": "TUR",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://m.haber7.com/diger-branslar/haber/2233033-sampiyon-guresci-selcuk-cebi-sporu-birakti",
+  "srcName": "m.haber7.com",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "31332",
+  "id": 31332,
+  "name": "Doszhan Kartikov",
   "nat": "KAZ",
   "author": "Ismeretlen fotós",
   "license": "Jogvédett",
@@ -17259,18 +17774,139 @@
   "year": "",
   "note": "",
   "free": false,
-  "src": "https://www.tumblr.com/happypuppypuppy/733159441402347520/nugzar-tsurtsumia-greco-roman-georgian",
-  "srcName": "tumblr.com",
+  "src": "https://www.olympedia.org/athletes/134868",
+  "srcName": "olympedia.org",
   "lists": [
-   "og"
+   "intl",
+   "wc"
   ],
   "ext": "webp",
   "cut": true
  },
  {
-  "key": "15650",
-  "id": 15650,
-  "name": "Mourat Umakhanov",
+  "key": "32434",
+  "id": 32434,
+  "name": "Pirozhkova",
+  "nat": "USA",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://sports.yahoo.com/elena-pirozhkovas-improbable-journey-from-russia-to-become-an-american-wrestler-205218457.html",
+  "srcName": "sports.yahoo.com",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "27284",
+  "id": 27284,
+  "name": "Aline da Silva Ferreira",
+  "nat": "BRA",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.olimpiadatododia.com.br/atletas/wrestling/aline-silva-ate-76kg-toquio-2020/",
+  "srcName": "olimpiadatododia.com.br",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "29960",
+  "id": 29960,
+  "name": "Sohsuke Takatani",
+  "nat": "JPN",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.flowrestling.org/people/5951683-sohsuke-takatani",
+  "srcName": "flowrestling.org",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "27610",
+  "id": 27610,
+  "name": "Laura Skujina",
+  "nat": "LAT",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://uww.org/people/laura-skujina",
+  "srcName": "uww.org",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "25542",
+  "id": 25542,
+  "name": "Edgaras Venckaitis",
+  "nat": "LTU",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.imtynes.lt/2021/03/12/olimpinio-kelialapio-sieksiantis-imtynininkas-edgaras-venckaitis-esu-kovotojas-ir-turiu-medziotojo-instinkta/",
+  "srcName": "imtynes.lt",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "31451",
+  "id": 31451,
+  "name": "Devid Safaryan",
+  "nat": "ARM",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "http://www.armnoc.am/eng/news/1259/david-safaryan-poterpel-porazhenie-v-pervom-poedinke.html",
+  "srcName": "armnoc.am",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "28821",
+  "id": 28821,
+  "name": "Nikita Melnikov",
   "nat": "RUS",
   "author": "Ismeretlen fotós",
   "license": "Jogvédett",
@@ -17278,18 +17914,39 @@
   "year": "",
   "note": "",
   "free": false,
-  "src": "https://sportnews.az/en/wrestling/azerbaijani-wrestlers-won-6-medals-at-the-soslan-andiyev-and-shamil-umakhanov-memorial-tournaments-in-russia",
-  "srcName": "sportnews.az",
+  "src": "https://en.wikipedia.org/wiki/Nikita_Melnikov_(wrestler)",
+  "srcName": "en.wikipedia.org",
   "lists": [
-   "og"
+   "intl",
+   "wc"
   ],
   "ext": "webp",
   "cut": true
  },
  {
-  "key": "3534",
-  "id": 3534,
-  "name": "Osman Duraliev",
+  "key": "10217",
+  "id": 10217,
+  "name": "Bogdan Daras",
+  "nat": "POL",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://slaskie.eska.pl/bogdan-daras-nie-zyje-dwukrotny-mistrz-swiata-przez-lata-reprezentowal-klub-ze-slaska-aa-JVDC-AxuJ-ttsP.html",
+  "srcName": "slaskie.eska.pl",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "4993",
+  "id": 4993,
+  "name": "Nikola Dinev",
   "nat": "BUL",
   "author": "Ismeretlen fotós",
   "license": "Jogvédett",
@@ -17297,18 +17954,159 @@
   "year": "",
   "note": "",
   "free": false,
-  "src": "https://alchetron.com/Aleksandr-Medved",
-  "srcName": "alchetron.com",
+  "src": "https://www.iskra.bg/pochina-shampionat-nikola-dinev/",
+  "srcName": "iskra.bg",
   "lists": [
-   "og"
+   "intl",
+   "wc"
   ],
   "ext": "webp",
   "cut": true
  },
  {
-  "key": "1877",
-  "id": 1877,
-  "name": "Ahmet Mersinli Kirecci",
+  "key": "4204",
+  "id": 4204,
+  "name": "Salman Khasimikov",
+  "nat": "URS",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://24smi.org/celebrity/408441-salman-khasimikov.html",
+  "srcName": "24smi.org",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "36898",
+  "id": 36898,
+  "name": "Viktor Nemeš",
+  "nat": "SER",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://uww.org/athletes/nemes-viktor",
+  "srcName": "uww.org",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "37386",
+  "id": 37386,
+  "name": "Elizbar Odikadze",
+  "nat": "GEO",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.worldsport.ge/en/page/143483_elizbat-odikadze-is-in-quarter-final-video?media=normal",
+  "srcName": "worldsport.ge",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "36590",
+  "id": 36590,
+  "name": "Pooja Dhanda",
+  "nat": "IND",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://yourstory.com/2018/01/pooja-dhanda-wrestler-haryana",
+  "srcName": "yourstory.com",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "36884",
+  "id": 36884,
+  "name": "Mateusz Bernatek",
+  "nat": "POL",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.piotrkowski24.pl/piotrkowianin-mateusz-bernatek-srebrnym-medalista-mistrzostw-europy-zdjecia-film/",
+  "srcName": "piotrkowski24.pl",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "36524",
+  "id": 36524,
+  "name": "Bekhbayar Erdenebat",
+  "nat": "MGL",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.flocollege.com/people/5950514-bekhbayar-erdenebat",
+  "srcName": "flocollege.com",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "35253",
+  "id": 35253,
+  "name": "Pascal Eisele",
+  "nat": "GER",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://ie.phantom-athletics.com/blogs/athletes/pascal-eisele",
+  "srcName": "ie.phantom-athletics.com",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "35276",
+  "id": 35276,
+  "name": "Aslan Atem",
   "nat": "TUR",
   "author": "Ismeretlen fotós",
   "license": "Jogvédett",
@@ -17316,29 +18114,171 @@
   "year": "",
   "note": "",
   "free": false,
-  "src": "https://onedio.com/haber/olimpiyat-ta-madalya-kazanan-ilk-turk-milli-guresci-ahmet-kirecci-88-yil-once-tarih-yazdi-1235030",
-  "srcName": "onedio.com",
+  "src": "https://sporakademisi.com/tag/aslan-atem/",
+  "srcName": "sporakademisi.com",
   "lists": [
-   "og"
+   "intl",
+   "wc"
   ],
   "ext": "webp",
   "cut": true
  },
  {
-  "key": "2094",
-  "id": 2094,
-  "name": "Muhlis Tayfur",
-  "nat": "TUR",
+  "key": "35227",
+  "id": 35227,
+  "name": "László Szabó",
+  "nat": "HUN",
   "author": "Ismeretlen fotós",
   "license": "Jogvédett",
   "licUrl": "",
   "year": "",
   "note": "",
   "free": false,
-  "src": "https://www.haberturk.com/olimpiyat-3704758-spor",
-  "srcName": "haberturk.com",
+  "src": "https://www.nemzetisport.hu/egyeb-egyeni/2021/10/birkozo-vb-szabo-laszlo-a-16-koze-jutott-osloban",
+  "srcName": "nemzetisport.hu",
   "lists": [
-   "og"
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "31220",
+  "id": 31220,
+  "name": "Amit Kumar",
+  "nat": "IND",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.indiatoday.in/sports/other-sports/story/amit-kumar-dahiya-wins-silver-at-world-wrestling-championships-211248-2013-09-16",
+  "srcName": "indiatoday.in",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "31039",
+  "id": 31039,
+  "name": "Stacie Anaka",
+  "nat": "CAN",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://athletics.sfu.ca/sports/womens-wrestling/roster/coaches/stacie-anaka/332",
+  "srcName": "athletics.sfu.ca",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "34007",
+  "id": 34007,
+  "name": "Yan Hong",
+  "nat": "CHN",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.olympedia.org/athletes/46113",
+  "srcName": "olympedia.org",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "30839",
+  "id": 30839,
+  "name": "Xiaomei Li",
+  "nat": "CHN",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.olympedia.org/athletes/116993",
+  "srcName": "olympedia.org",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "28095",
+  "id": 28095,
+  "name": "Justine Bouchard",
+  "nat": "CAN",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://bearsandpandas.ca/sports/pandas-wrestling/roster/coaches/justine-bouchard/2074",
+  "srcName": "bearsandpandas.ca",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "30063",
+  "id": 30063,
+  "name": "Kumari Babita",
+  "nat": "IND",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://www.indiatoday.in/world/story/cwg-2014-babita-kumari-indian-wrestler-wins-gold-freestyle-202419-2014-07-31",
+  "srcName": "indiatoday.in",
+  "lists": [
+   "intl",
+   "wc"
+  ],
+  "ext": "webp",
+  "cut": true
+ },
+ {
+  "key": "27158",
+  "id": 27158,
+  "name": "Geeta Geeta",
+  "nat": "IND",
+  "author": "Ismeretlen fotós",
+  "license": "Jogvédett",
+  "licUrl": "",
+  "year": "",
+  "note": "",
+  "free": false,
+  "src": "https://en.wikipedia.org/wiki/Geeta_Phogat",
+  "srcName": "en.wikipedia.org",
+  "lists": [
+   "intl",
+   "wc"
   ],
   "ext": "webp",
   "cut": true
