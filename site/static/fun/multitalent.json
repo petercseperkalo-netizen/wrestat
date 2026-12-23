@@ -2359,6 +2359,778 @@
   "note_en": "She won the judo medal representing Cuba."
  },
  {
+  "pid": 11551,
+  "name": "Kismóni János",
+  "nat": "HUN",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1998,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "GR"
+   }
+  ],
+  "other": [
+   {
+    "year": 2000,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2001,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2001,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2002,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2002,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Nemzetközi Szumó Szövetség",
+    "url": "http://www.ifs-sumo.org/19-result-men-i2.html"
+   },
+   {
+    "label": "Magyar Szumó Szövetség",
+    "url": "https://sumo.hu/a-nagy-sportagvalaszto-honlapjara-felkerult-a-sumo-sport-egyesuleteink-felkerultek-a-klubkeresobe/"
+   },
+   {
+    "label": "Sumo Cup",
+    "url": "https://sumocup.com/events/sumo-world-championships-2000-sao-paulo-d1ba"
+   },
+   {
+    "label": "nyibamester.eu",
+    "url": "https://nyibamester.eu/nemeth-nyiba-sandor-a-zenesz/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 20685,
+  "name": "Edyta Witkowska",
+  "nat": "POL",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1998,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2000,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2000,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2001,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2001,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2002,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2000,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2005,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2005,
+    "event_hu": "Európa-bajnokság (nyitott kategória)",
+    "event_en": "European Championships (openweight)",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2006,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2007,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2008,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2008,
+    "event_hu": "Európa-bajnokság (nyitott kategória)",
+    "event_en": "European Championships (openweight)",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2009,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2010,
+    "event_hu": "Európa-bajnokság (nyitott kategória)",
+    "event_en": "European Championships (openweight)",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2012,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2012,
+    "event_hu": "Európa-bajnokság (nyitott kategória)",
+    "event_en": "European Championships (openweight)",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://pl.wikipedia.org/wiki/Edyta_Witkowska"
+   },
+   {
+    "label": "Sumo Cup",
+    "url": "https://sumocup.com/events/european-sumo-championships-2000-krakow-smay"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 30808,
+  "name": "Epp Mäe",
+  "nat": "EST",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2015,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2017,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2019,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2019,
+    "event_hu": "Európa Játékok",
+    "event_en": "European Games",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2021,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2021,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2022,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2022,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2008,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2009,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2010,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Nemzetközi Szumó Szövetség",
+    "url": "http://www.ifs-sumo.org/19-result-women-i1.html"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://et.wikipedia.org/wiki/Epp_M%C3%A4e"
+   },
+   {
+    "label": "Sumo Cup",
+    "url": "https://sumocup.com/events/european-sumo-championships-2009-renen-rxnn"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 43859,
+  "name": "Giorgi Meshvildishvili",
+  "nat": "AZE",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2023,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "FS"
+   },
+   {
+    "year": 2024,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 3,
+    "style": "FS"
+   },
+   {
+    "year": 2024,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "FS"
+   },
+   {
+    "year": 2025,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 2025,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "FS"
+   },
+   {
+    "year": 2026,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "FS"
+   },
+   {
+    "year": 2026,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 2015,
+    "event_hu": "Európa-bajnokság (nyitott kategória)",
+    "event_en": "European Championships (openweight)",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2015,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2016,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2016,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Nemzetközi Szumó Szövetség",
+    "url": "http://www.ifs-sumo.org/19-result-men-i2.html"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Giorgi_Meshvildishvili"
+   },
+   {
+    "label": "Sumo Cup",
+    "url": "https://sumocup.com/events/european-sumo-championships-2015-siauliai-r2sd"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "A szumóérmeket Georgia színeiben nyerte.",
+  "note_en": "He won the sumo medals representing Georgia."
+ },
+ {
+  "pid": 34631,
+  "name": "Levan Berianidze",
+  "nat": "ARM",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2010,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "FS"
+   },
+   {
+    "year": 2017,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "FS"
+   },
+   {
+    "year": 2017,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 2013,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2013,
+    "event_hu": "Európa-bajnokság (nyitott kategória)",
+    "event_en": "European Championships (openweight)",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Sumo Cup",
+    "url": "https://sumocup.com/events/european-sumo-championships-2013-warsaw-s3j2"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Levan_Berianidze"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "A szumóérmeket Georgia színeiben nyerte.",
+  "note_en": "He won the sumo medals representing Georgia."
+ },
+ {
+  "pid": 11858,
+  "name": "Gudrun Høie",
+  "nat": "NOR",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1989,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 1990,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 1991,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 1993,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 1998,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 1999,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2000,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2002,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 1998,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Store norske leksikon",
+    "url": "https://snl.no/Gudrun_H%C3%B8ie"
+   },
+   {
+    "label": "Sumo Cup",
+    "url": "https://sumocup.com/events/european-sumo-championships-1998-riesa-rn64"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 9596,
+  "name": "Sławomir Luto",
+  "nat": "POL",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1985,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "GR"
+   }
+  ],
+  "other": [
+   {
+    "year": 1997,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 1997,
+    "event_hu": "Európa-bajnokság (nyitott kategória)",
+    "event_en": "European Championships (openweight)",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 1999,
+    "event_hu": "Európa-bajnokság (nyitott kategória)",
+    "event_en": "European Championships (openweight)",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://pl.wikipedia.org/wiki/S%C5%82awomir_Luto"
+   },
+   {
+    "label": "Sumo Cup",
+    "url": "https://sumocup.com/events/european-sumo-championships-1997-riesa-ssga"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 18576,
+  "name": "Artur Michalkiewicz",
+  "nat": "POL",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2006,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "GR"
+   }
+  ],
+  "other": [
+   {
+    "year": 2004,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Nemzetközi Szumó Szövetség",
+    "url": "http://www.ifs-sumo.org/19-result-men-i2.html"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://pl.wikipedia.org/wiki/Artur_Michalkiewicz"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 64666,
+  "name": "Végh Richárd",
+  "nat": "HUN",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2025,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 2023,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Magyar Szumó Szövetség",
+    "url": "https://sumo.hu/szumo-europa-bajnoksag-egy-csapat-es-hat-egyeni-erem/"
+   },
+   {
+    "label": "Magyar Szumó Szövetség",
+    "url": "https://www.sumo.hu/wp-content/uploads/2023/09/OFFICIAL-RESULTS-AND-PROTOCOLS-ESC-SENIORS-2023_POLAND_KROTOSZYN.pdf"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "Juniorként 2018-ban szumó-világbajnok volt.",
+  "note_en": "He was junior world champion in sumo in 2018."
+ },
+ {
   "pid": 59771,
   "name": "Elekes Enikő",
   "nat": "HUN",
@@ -2432,6 +3204,24 @@
   ],
   "other": [
    {
+    "year": 2019,
+    "event_hu": "U16 Európa-bajnokság",
+    "event_en": "U16 European Championships",
+    "rank": 1,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2022,
+    "event_hu": "U18 Európa-bajnokság",
+    "event_en": "U18 European Championships",
+    "rank": 1,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
     "year": 2023,
     "event_hu": "Világbajnokság",
     "event_en": "World Championships",
@@ -2449,54 +3239,14 @@
    {
     "label": "Telex",
     "url": "https://telex.hu/sport/2023/10/08/elekes-eniko-noi-szumo-vilagbajnok-lett-o-az-elso-magyar-no-a-dobogo-tetejen"
-   }
-  ],
-  "wiki_only": false,
-  "note_hu": "",
-  "note_en": ""
- },
- {
-  "pid": 64666,
-  "name": "Végh Richárd",
-  "nat": "HUN",
-  "sport_hu": "szumó",
-  "sport_en": "sumo",
-  "youth": true,
-  "wrestling": [
-   {
-    "year": 2022,
-    "event_hu": "U23 Európa-bajnokság",
-    "event_en": "U23 European Championships",
-    "rank": 3,
-    "style": "FS"
-   },
-   {
-    "year": 2025,
-    "event_hu": "Európa-bajnokság",
-    "event_en": "European Championships",
-    "rank": 3,
-    "style": "FS"
-   }
-  ],
-  "other": [
-   {
-    "year": 2018,
-    "event_hu": "junior Világbajnokság",
-    "event_en": "junior World Championships",
-    "rank": 1,
-    "federation": "IFS",
-    "sport_hu": "szumó",
-    "sport_en": "sumo"
-   }
-  ],
-  "sources": [
-   {
-    "label": "Nemzetközi Szumó Szövetség",
-    "url": "http://www.ifs-sumo.org/19-result-jr-men-i2.html"
    },
    {
     "label": "Magyar Szumó Szövetség",
-    "url": "https://sumo.hu/szumo-vb-vegh-richard-junior-vilagbajnok-lett/"
+    "url": "https://sumo.hu/2019-szeptemberi-sumo-utanpotlas-europa-bajnoksag-magyar-eredmenyei/"
+   },
+   {
+    "label": "Magyar Szumó Szövetség",
+    "url": "https://sumo.hu/sikeres-utanpotlas-eb-a-sportdiplomacia-nagyjainak-sportagaban/"
    }
   ],
   "wiki_only": false,
@@ -2602,6 +3352,484 @@
    }
   ],
   "wiki_only": true,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 65816,
+  "name": "Zsivnovszki Péter",
+  "nat": "HUN",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": true,
+  "wrestling": [
+   {
+    "year": 2022,
+    "event_hu": "U17 Európa-bajnokság",
+    "event_en": "U17 European Championships",
+    "rank": 2,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 2019,
+    "event_hu": "U14 Európa-bajnokság",
+    "event_en": "U14 European Championships",
+    "rank": 2,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2019,
+    "event_hu": "U16 Európa-bajnokság",
+    "event_en": "U16 European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2022,
+    "event_hu": "U18 Európa-bajnokság",
+    "event_en": "U18 European Championships",
+    "rank": 1,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2023,
+    "event_hu": "U18 Európa-bajnokság",
+    "event_en": "U18 European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2024,
+    "event_hu": "U21 Európa-bajnokság",
+    "event_en": "U21 European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2024,
+    "event_hu": "U23 Európa-bajnokság",
+    "event_en": "U23 European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2025,
+    "event_hu": "U21 Európa-bajnokság",
+    "event_en": "U21 European Championships",
+    "rank": 2,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2026,
+    "event_hu": "U21 Európa-bajnokság",
+    "event_en": "U21 European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2026,
+    "event_hu": "U23 Európa-bajnokság",
+    "event_en": "U23 European Championships",
+    "rank": 1,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Magyar Szumó Szövetség",
+    "url": "https://sumo.hu/2019-szeptemberi-sumo-utanpotlas-europa-bajnoksag-magyar-eredmenyei/"
+   },
+   {
+    "label": "Magyar Szumó Szövetség",
+    "url": "https://sumo.hu/sikeres-utanpotlas-eb-a-sportdiplomacia-nagyjainak-sportagaban/"
+   },
+   {
+    "label": "NVESZ",
+    "url": "https://nvesz.hu/cikk/szumo-eb-18-magyar-ermet-gyujtottek-be-a-fiatalok"
+   },
+   {
+    "label": "Sumo Cup",
+    "url": "https://sumocup.com/events/european-sumo-championships-u23-2024-loutraki-fg21"
+   },
+   {
+    "label": "Utánpótlássport",
+    "url": "https://www.utanpotlassport.hu/2025/05/24/tizennegy-u21-es-magyar-erem-a-hazai-szumo-eb-elso-napjan"
+   },
+   {
+    "label": "Sportolhat",
+    "url": "https://www.sportolhat.hu/2026/09/15/szumo-eremeso-varsoban-veszpremben-folytatodik-az-utanpotlas-europa-bajnoki-sorozat/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 75262,
+  "name": "Sillei Janka",
+  "nat": "HUN",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": true,
+  "wrestling": [
+   {
+    "year": 2023,
+    "event_hu": "U15 Európa-bajnokság",
+    "event_en": "U15 European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2024,
+    "event_hu": "U15 Európa-bajnokság",
+    "event_en": "U15 European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2025,
+    "event_hu": "U17 Világbajnokság",
+    "event_en": "U17 World Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2025,
+    "event_hu": "U15 Európa-bajnokság",
+    "event_en": "U15 European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2025,
+    "event_hu": "U17 Európa-bajnokság",
+    "event_en": "U17 European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2026,
+    "event_hu": "U17 Európa-bajnokság",
+    "event_en": "U17 European Championships",
+    "rank": 1,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2024,
+    "event_hu": "U15 Európa-bajnokság",
+    "event_en": "U15 European Championships",
+    "rank": 1,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2025,
+    "event_hu": "U15 Európa-bajnokság",
+    "event_en": "U15 European Championships",
+    "rank": 1,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2026,
+    "event_hu": "U18 Európa-bajnokság",
+    "event_en": "U18 European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2026,
+    "event_hu": "U18 Világbajnokság",
+    "event_en": "U18 World Championships",
+    "rank": 1,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Szoljon.hu",
+    "url": "https://www.szoljon.hu/helyi-sport/2026/05/sillei-janka-u-17-birkozo-eb-2026"
+   },
+   {
+    "label": "Magyar Szumó Szövetség",
+    "url": "https://sumo.hu/magyar-eremeso-bakuban-vilagbajnoki-arany-ezustok-es-bronz-a-szumo-vb-n/"
+   },
+   {
+    "label": "Nemzeti Sport",
+    "url": "https://www.nemzetisport.hu/utanpotlassport/2024/06/szumo-tizenot-magyar-erem-az-utanpotlas-eb-n"
+   },
+   {
+    "label": "NVESZ",
+    "url": "http://www.nvesz.hu/cikk/ket-eremmel-zarta-a-magyar-szumo-valogatott-az-utanpotlas-europa-bajnoksagot"
+   },
+   {
+    "label": "Sportolhat",
+    "url": "https://www.sportolhat.hu/2026/09/21/kilenc-magyar-erem-a-veszpremi-utanpotlas-szumo-europa-bajnoksagon/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 59748,
+  "name": "Borsos Viktória",
+  "nat": "HUN",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": true,
+  "wrestling": [
+   {
+    "year": 2018,
+    "event_hu": "U15 Európa-bajnokság",
+    "event_en": "U15 European Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2019,
+    "event_hu": "U15 Európa-bajnokság",
+    "event_en": "U15 European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2022,
+    "event_hu": "U20 Világbajnokság",
+    "event_en": "U20 World Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2022,
+    "event_hu": "U20 Európa-bajnokság",
+    "event_en": "U20 European Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2018,
+    "event_hu": "U14 Európa-bajnokság",
+    "event_en": "U14 European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2018,
+    "event_hu": "U16 Európa-bajnokság",
+    "event_en": "U16 European Championships",
+    "rank": 2,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2019,
+    "event_hu": "U16 Európa-bajnokság",
+    "event_en": "U16 European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Magyar Szumó Szövetség",
+    "url": "https://sumo.hu/2018-oktober-31-utanpotlas-eb-a-fiatal-magyar-szumosok-meghoditottak-esztorszagot/"
+   },
+   {
+    "label": "Magyar Szumó Szövetség",
+    "url": "https://sumo.hu/2019-szeptemberi-sumo-utanpotlas-europa-bajnoksag-magyar-eredmenyei/"
+   },
+   {
+    "label": "Kőbánya SC",
+    "url": "https://kobanyasc.hu/index-3-1.html"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 74593,
+  "name": "Müller Petra",
+  "nat": "HUN",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": true,
+  "wrestling": [
+   {
+    "year": 2023,
+    "event_hu": "U17 Európa-bajnokság",
+    "event_en": "U17 European Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2019,
+    "event_hu": "U14 Európa-bajnokság",
+    "event_en": "U14 European Championships",
+    "rank": 1,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Magyar Szumó Szövetség",
+    "url": "https://sumo.hu/2019-szeptemberi-sumo-utanpotlas-europa-bajnoksag-magyar-eredmenyei/"
+   },
+   {
+    "label": "Vira.hu",
+    "url": "https://vira.hu/2023/06/16/muller-petra-bronzermet-szerzett-az-u17-es-europa-bajnoksagon/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 71507,
+  "name": "Németh Szonja",
+  "nat": "HUN",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": true,
+  "wrestling": [
+   {
+    "year": 2022,
+    "event_hu": "U15 Európa-bajnokság",
+    "event_en": "U15 European Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2024,
+    "event_hu": "U17 Európa-bajnokság",
+    "event_en": "U17 European Championships",
+    "rank": 2,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2021,
+    "event_hu": "U14 Európa-bajnokság",
+    "event_en": "U14 European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Magyar Szumó Szövetség",
+    "url": "https://sumo.hu/utanpotlas-szumo-eb-kivalo-magyar-eredmenyek-lengyelorszagban/"
+   },
+   {
+    "label": "Magyar Birkózó Szövetség",
+    "url": "https://birkozoszov.hu/cikk/u17-eb-tudositas-1-nap-noi-2024-ujvidek"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 65622,
+  "name": "Karolina Domaszuk",
+  "nat": "POL",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": true,
+  "wrestling": [
+   {
+    "year": 2024,
+    "event_hu": "U20 Világbajnokság",
+    "event_en": "U20 World Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2025,
+    "event_hu": "U23 Európa-bajnokság",
+    "event_en": "U23 European Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2021,
+    "event_hu": "U23 Európa-bajnokság",
+    "event_en": "U23 European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2022,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://pl.wikipedia.org/wiki/Karolina_Domaszuk"
+   },
+   {
+    "label": "Sumo Cup",
+    "url": "https://sumocup.com/events/european-sumo-championships-2022-krotoszyn-rqsd"
+   },
+   {
+    "label": "Sumo Cup",
+    "url": "https://sumocup.com/events/european-sumo-championships-u23-2021-kazan-y6wb"
+   }
+  ],
+  "wiki_only": false,
   "note_hu": "",
   "note_en": ""
  }
