@@ -2179,6 +2179,186 @@
   "note_en": ""
  },
  {
+  "pid": 14355,
+  "name": "Laura Martinel",
+  "nat": "ARG",
+  "sport_hu": "dzsúdó, szambó",
+  "sport_en": "judo, sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1990,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 1982,
+    "event_hu": "Pánamerika-bajnokság",
+    "event_en": "Pan American Championships",
+    "rank": 1,
+    "federation": null,
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1982,
+    "event_hu": "Pánamerika-bajnokság (nyitott kategória)",
+    "event_en": "Pan American Championships (open)",
+    "rank": 3,
+    "federation": null,
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1983,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 1,
+    "federation": "PASO",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   },
+   {
+    "year": 1988,
+    "event_hu": "Pánamerika-bajnokság",
+    "event_en": "Pan American Championships",
+    "rank": 3,
+    "federation": null,
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1991,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 2,
+    "federation": "PASO",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1992,
+    "event_hu": "Pánamerika-bajnokság",
+    "event_en": "Pan American Championships",
+    "rank": 2,
+    "federation": null,
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Argentin Olimpiai Bizottság",
+    "url": "https://www.coarg.org.ar/noticias/item/13037-laura-alejandra-martinel-oly"
+   },
+   {
+    "label": "Olympedia",
+    "url": "https://www.olympedia.org/athletes/33254"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Laura_Martinel"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "Három sportágban nyert érmet kontinentális vagy világversenyen: birkózásban, dzsúdóban és szambóban.",
+  "note_en": "She won continental or world-level medals in three sports: wrestling, judo and sambo."
+ },
+ {
+  "pid": 24937,
+  "name": "Mabel Fonseca",
+  "nat": "PUR",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2000,
+    "event_hu": "Pánamerika-bajnokság",
+    "event_en": "Pan American Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2001,
+    "event_hu": "Pánamerika-bajnokság",
+    "event_en": "Pan American Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2002,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2002,
+    "event_hu": "Pánamerika-bajnokság",
+    "event_en": "Pan American Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2003,
+    "event_hu": "Pánamerika-bajnokság",
+    "event_en": "Pan American Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2003,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2007,
+    "event_hu": "Pánamerika-bajnokság",
+    "event_en": "Pan American Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2007,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 1991,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 1,
+    "federation": "PASO",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Olympedia",
+    "url": "https://www.olympedia.org/athletes/107554"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Judo_at_the_1991_Pan_American_Games"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "A dzsúdóérmet még Kuba színeiben nyerte.",
+  "note_en": "She won the judo medal representing Cuba."
+ },
+ {
   "pid": 59771,
   "name": "Elekes Enikő",
   "nat": "HUN",
