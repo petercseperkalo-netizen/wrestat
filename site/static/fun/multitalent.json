@@ -1,0 +1,2428 @@
+[
+ {
+  "pid": 1,
+  "name": "Carl Schuhmann",
+  "nat": "GER",
+  "sport_hu": "torna",
+  "sport_en": "gymnastics",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1896,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 1,
+    "style": "GR"
+   }
+  ],
+  "other": [
+   {
+    "year": 1896,
+    "event_hu": "Olimpia (ugrás)",
+    "event_en": "Olympic Games (vault)",
+    "rank": 1,
+    "federation": "NOB",
+    "sport_hu": "torna",
+    "sport_en": "gymnastics"
+   },
+   {
+    "year": 1896,
+    "event_hu": "Olimpia (korlát, csapat)",
+    "event_en": "Olympic Games (parallel bars, team)",
+    "rank": 1,
+    "federation": "NOB",
+    "sport_hu": "torna",
+    "sport_en": "gymnastics"
+   },
+   {
+    "year": 1896,
+    "event_hu": "Olimpia (nyújtó, csapat)",
+    "event_en": "Olympic Games (horizontal bar, team)",
+    "rank": 1,
+    "federation": "NOB",
+    "sport_hu": "torna",
+    "sport_en": "gymnastics"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Olympedia",
+    "url": "https://www.olympedia.org/athletes/70502"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Carl_Schuhmann"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 74,
+  "name": "Frank Kugler",
+  "nat": "USA",
+  "sport_hu": "súlyemelés, kötélhúzás",
+  "sport_en": "weightlifting, tug of war",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1904,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 2,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 1904,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 3,
+    "federation": "NOB",
+    "sport_hu": "súlyemelés",
+    "sport_en": "weightlifting"
+   },
+   {
+    "year": 1904,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 3,
+    "federation": "NOB",
+    "sport_hu": "súlyemelés",
+    "sport_en": "weightlifting"
+   },
+   {
+    "year": 1904,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 3,
+    "federation": "NOB",
+    "sport_hu": "kötélhúzás",
+    "sport_en": "tug of war"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Olympedia",
+    "url": "https://www.olympedia.org/athletes/18274"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Frank_Kugler"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "Egyetlen olimpián három sportágban nyert érmet.",
+  "note_en": "He won medals in three sports at a single Olympic Games."
+ },
+ {
+  "pid": 329,
+  "name": "Edward Barrett",
+  "nat": "GBR",
+  "sport_hu": "kötélhúzás",
+  "sport_en": "tug of war",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1908,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 3,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 1908,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 1,
+    "federation": "NOB",
+    "sport_hu": "kötélhúzás",
+    "sport_en": "tug of war"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Olympedia",
+    "url": "https://www.olympedia.org/athletes/68865"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Edward_Barrett_(Irish_sportsman)"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 111417,
+  "name": "Heinrich Rondi",
+  "nat": "GER",
+  "sport_hu": "súlyemelés",
+  "sport_en": "weightlifting",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1907,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "GR"
+   }
+  ],
+  "other": [
+   {
+    "year": 1907,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "federation": "IWF",
+    "sport_hu": "súlyemelés",
+    "sport_en": "weightlifting"
+   },
+   {
+    "year": 1910,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "federation": "IWF",
+    "sport_hu": "súlyemelés",
+    "sport_en": "weightlifting"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Olympedia",
+    "url": "https://www.olympedia.org/athletes/79916"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://ru.wikipedia.org/wiki/Ронди,_Хайнрих"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "Az 1920 előtti súlyemelő-világbajnokságokat a szövetség 1983-ban ismerte el hivatalosnak.",
+  "note_en": "Weightlifting World Championships before 1920 were recognised as official in 1983."
+ },
+ {
+  "pid": 2043,
+  "name": "Fritz Stöckli",
+  "nat": "SUI",
+  "sport_hu": "bob",
+  "sport_en": "bobsleigh",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1946,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1948,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 2,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 1953,
+    "event_hu": "Világbajnokság (kettes)",
+    "event_en": "World Championships (two-man)",
+    "rank": 1,
+    "federation": "FIBT",
+    "sport_hu": "bob",
+    "sport_en": "bobsleigh"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Olympedia",
+    "url": "https://www.olympedia.org/athletes/59986"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Fritz_Stöckli"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 3577,
+  "name": "Vladimir Saunin",
+  "nat": "URS",
+  "sport_hu": "dzsúdó, szambó",
+  "sport_en": "judo, sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1967,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 1965,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1966,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1968,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "federation": "EJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1969,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "EJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1974,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "federation": "FILA",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://ru.wikipedia.org/wiki/Саунин,_Владимир_Иванович"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/1968_European_Judo_Championships"
+   },
+   {
+    "label": "vsambo.ru",
+    "url": "http://vsambo.ru/sorevnovaniya/muzhchiny-sorevnovaniya/chempionat-mira/chempionat-mira-1974/chempionat-mira-1974/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 4334,
+  "name": "Levan Tediashvili",
+  "nat": "URS",
+  "sport_hu": "szambó",
+  "sport_en": "sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1971,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "FS"
+   },
+   {
+    "year": 1972,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 1,
+    "style": "FS"
+   },
+   {
+    "year": 1973,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "FS"
+   },
+   {
+    "year": 1974,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "FS"
+   },
+   {
+    "year": 1974,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "FS"
+   },
+   {
+    "year": 1975,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "FS"
+   },
+   {
+    "year": 1976,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 1,
+    "style": "FS"
+   },
+   {
+    "year": 1976,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "FS"
+   },
+   {
+    "year": 1978,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1978,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 1973,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "federation": "FILA",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Olympedia",
+    "url": "https://www.olympedia.org/athletes/60545"
+   },
+   {
+    "label": "vsambo.ru",
+    "url": "http://vsambo.ru/sorevnovaniya/muzhchiny-sorevnovaniya/chempionat-mira/chempionat-mira-1973/chempionat-mira-1973/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 3682,
+  "name": "Khorloogiin Bayanmönkh",
+  "nat": "MGL",
+  "sport_hu": "szambó",
+  "sport_en": "sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1971,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1972,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1974,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1974,
+    "event_hu": "Ázsia Játékok",
+    "event_en": "Asian Games",
+    "rank": 1,
+    "style": "FS"
+   },
+   {
+    "year": 1974,
+    "event_hu": "Ázsia Játékok",
+    "event_en": "Asian Games",
+    "rank": 2,
+    "style": "GR"
+   },
+   {
+    "year": 1975,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 1974,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "federation": "FILA",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   },
+   {
+    "year": 1975,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "federation": "FILA",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "vsambo.ru",
+    "url": "http://vsambo.ru/sorevnovaniya/muzhchiny-sorevnovaniya/chempionat-mira/chempionat-mira-1974/chempionat-mira-1974/"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Khorloogiin_Bayanmönkh"
+   },
+   {
+    "label": "vsambo.ru",
+    "url": "http://vsambo.ru/sorevnovaniya/muzhchiny-sorevnovaniya/chempionat-mira/chempionat-mira-1975/chempionat-mira-1975/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 4284,
+  "name": "Takashi Tanoue",
+  "nat": "JPN",
+  "sport_hu": "szambó",
+  "sport_en": "sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1970,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "GR"
+   },
+   {
+    "year": 1971,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "GR"
+   }
+  ],
+  "other": [
+   {
+    "year": 1975,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "federation": "FILA",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "vsambo.ru",
+    "url": "http://vsambo.ru/sorevnovaniya/muzhchiny-sorevnovaniya/chempionat-mira/chempionat-mira-1975/chempionat-mira-1975/"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://ru.wikipedia.org/wiki/Таноэ,_Такаси"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 5042,
+  "name": "Rovnyai János",
+  "nat": "HUN",
+  "sport_hu": "szambó, szumó",
+  "sport_en": "sambo, sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1974,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "GR"
+   },
+   {
+    "year": 1975,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "GR"
+   },
+   {
+    "year": 1982,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 1982,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "federation": "FILA",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   },
+   {
+    "year": 2000,
+    "event_hu": "Európa-bajnokság (csapat)",
+    "event_en": "European Championships (team)",
+    "rank": 3,
+    "federation": null,
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Magyar Birkózó Szövetség",
+    "url": "https://birkozoszov.hu/cikk/rovnyai-janos-hetveneves-2021"
+   },
+   {
+    "label": "Hajrá Magyarok",
+    "url": "https://hajramagyarok.hu/birkozas/rovnyai-janos-1951"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 4993,
+  "name": "Nikola Dinev",
+  "nat": "BUL",
+  "sport_hu": "szambó",
+  "sport_en": "sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1975,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "style": "GR"
+   },
+   {
+    "year": 1977,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "GR"
+   },
+   {
+    "year": 1977,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "GR"
+   },
+   {
+    "year": 1978,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "GR"
+   },
+   {
+    "year": 1980,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "GR"
+   },
+   {
+    "year": 1981,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "GR"
+   },
+   {
+    "year": 1982,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "GR"
+   },
+   {
+    "year": 1982,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "GR"
+   },
+   {
+    "year": 1983,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "GR"
+   },
+   {
+    "year": 1983,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "GR"
+   },
+   {
+    "year": 1986,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "GR"
+   }
+  ],
+  "other": [
+   {
+    "year": 1975,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "federation": "FILA",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "vsambo.ru",
+    "url": "http://vsambo.ru/sorevnovaniya/muzhchiny-sorevnovaniya/chempionat-mira/chempionat-mira-1975/chempionat-mira-1975/"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Nikola_Dinev"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 5654,
+  "name": "Marin Gerchev",
+  "nat": "BUL",
+  "sport_hu": "szambó",
+  "sport_en": "sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1977,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1977,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1978,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 1983,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "federation": "FILA",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   },
+   {
+    "year": 1984,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "federation": "FILA",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "vsambo.ru",
+    "url": "http://vsambo.ru/sorevnovaniya/muzhchiny-sorevnovaniya/chempionat-mira/chempionat-mira-1983/chempionat-mira-1983/"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://ru.wikipedia.org/wiki/Герчев,_Марин"
+   },
+   {
+    "label": "vsambo.ru",
+    "url": "http://vsambo.ru/sorevnovaniya/muzhchiny-sorevnovaniya/chempionat-mira/chempionat-mira-1984/chempionat-mira-1984/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 4609,
+  "name": "Bárbaro Morgan",
+  "nat": "CUB",
+  "sport_hu": "szambó",
+  "sport_en": "sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1971,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1975,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 2,
+    "style": "GR"
+   },
+   {
+    "year": 1975,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1978,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "FS"
+   },
+   {
+    "year": 1979,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1979,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 2,
+    "style": "GR"
+   }
+  ],
+  "other": [
+   {
+    "year": 1983,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 1,
+    "federation": "PASO",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Olympedia",
+    "url": "https://www.olympedia.org/athletes/57657"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Bárbaro_Morgan"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 7604,
+  "name": "Nanzadyn Büregdaa",
+  "nat": "MGL",
+  "sport_hu": "szambó",
+  "sport_en": "sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1981,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 1981,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "federation": "FILA",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   },
+   {
+    "year": 1982,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "federation": "FILA",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "vsambo.ru",
+    "url": "http://vsambo.ru/sorevnovaniya/muzhchiny-sorevnovaniya/chempionat-mira/chempionat-mira-1981/chempionat-mira-1981/"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Nanzadyn_Büregdaa"
+   },
+   {
+    "label": "vsambo.ru",
+    "url": "http://vsambo.ru/sorevnovaniya/muzhchiny-sorevnovaniya/chempionat-mira/chempionat-mira-1982/chempionat-mira-1982/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 7412,
+  "name": "Greg Gibson",
+  "nat": "USA",
+  "sport_hu": "szambó",
+  "sport_en": "sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1981,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1982,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "FS"
+   },
+   {
+    "year": 1983,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1983,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 1,
+    "style": "FS"
+   },
+   {
+    "year": 1984,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 2,
+    "style": "GR"
+   }
+  ],
+  "other": [
+   {
+    "year": 1982,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "federation": "FILA",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "vsambo.ru",
+    "url": "http://vsambo.ru/sorevnovaniya/muzhchiny-sorevnovaniya/chempionat-mira/chempionat-mira-1982/chempionat-mira-1982/"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Greg_Gibson_(wrestler)"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 9874,
+  "name": "Kiril Barbutov",
+  "nat": "BUL",
+  "sport_hu": "szambó",
+  "sport_en": "sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1989,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "FS"
+   },
+   {
+    "year": 1990,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "style": "FS"
+   },
+   {
+    "year": 1992,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 1992,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "federation": "FIAS",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "vsambo.ru",
+    "url": "http://vsambo.ru/sorevnovaniya/muzhchiny-sorevnovaniya/chempionat-mira/chempionat-mira-1992-fias/chempionat-mira-1992-fias/"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Kiril_Barbutov"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "1992-ben két rivális szambó-világbajnokság volt; ő a FIAS versenyén nyert.",
+  "note_en": "There were two rival Sambo World Championships in 1992; he won the one held by FIAS."
+ },
+ {
+  "pid": 13460,
+  "name": "Huang Yu-hsin",
+  "nat": "TPE",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1989,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 1990,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 1994,
+    "event_hu": "Ázsia Játékok",
+    "event_en": "Asian Games",
+    "rank": 3,
+    "federation": "OCA",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Judo_at_the_1994_Asian_Games"
+   }
+  ],
+  "wiki_only": true,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 14936,
+  "name": "Huang Ai-chun",
+  "nat": "TPE",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1993,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 1995,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 3,
+    "federation": "JUA",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/1995_Asian_Judo_Championships"
+   }
+  ],
+  "wiki_only": true,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 17917,
+  "name": "Mark Robinson",
+  "nat": "RSA",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1994,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 2,
+    "style": "GR"
+   },
+   {
+    "year": 1994,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 3,
+    "style": "FS"
+   },
+   {
+    "year": 1995,
+    "event_hu": "Afrika Játékok",
+    "event_en": "African Games",
+    "rank": 2,
+    "style": "GR"
+   },
+   {
+    "year": 1996,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 3,
+    "style": "GR"
+   }
+  ],
+  "other": [
+   {
+    "year": 1996,
+    "event_hu": "Világbajnokság (nyitott kategória)",
+    "event_en": "World Championships (openweight)",
+    "rank": 1,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/List_of_World_Sumo_Championships_medalists_(men)"
+   }
+  ],
+  "wiki_only": true,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 20948,
+  "name": "Nadezhda Zheltakova",
+  "nat": "TKM",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1997,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 1999,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 1994,
+    "event_hu": "Ázsia Játékok",
+    "event_en": "Asian Games",
+    "rank": 3,
+    "federation": "OCA",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1995,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 2,
+    "federation": "JUA",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1997,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 3,
+    "federation": "JUA",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1999,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 3,
+    "federation": "JUA",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://ru.wikipedia.org/wiki/Желтакова,_Надежда"
+   }
+  ],
+  "wiki_only": true,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 18224,
+  "name": "Sandra Bacher",
+  "nat": "USA",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1997,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 1997,
+    "event_hu": "Pánamerika-bajnokság",
+    "event_en": "Pan American Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 1998,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 1998,
+    "event_hu": "Pánamerika-bajnokság",
+    "event_en": "Pan American Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 1999,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 1999,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 3,
+    "federation": "PASO",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Olympedia",
+    "url": "https://www.olympedia.org/athletes/33112"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Sandra_Bacher"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 20955,
+  "name": "Olesya Nazarenko",
+  "nat": "TKM",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1999,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2001,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 1995,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 3,
+    "federation": "JUA",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1997,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 3,
+    "federation": "JUA",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 1999,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 2,
+    "federation": "JUA",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2001,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 3,
+    "federation": "JUA",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/1995_Asian_Judo_Championships"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/1997_Asian_Judo_Championships"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/1999_Asian_Judo_Championships"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/2001_Asian_Judo_Championships"
+   }
+  ],
+  "wiki_only": true,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 18194,
+  "name": "Lene Aanes",
+  "nat": "NOR",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 1995,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 1996,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 1996,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 1997,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 1998,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 1998,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2001,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2001,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2002,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2002,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2003,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2005,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2001,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Store norske leksikon",
+    "url": "https://snl.no/Lene_Aanes"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/List_of_World_Sumo_Championships_medalists_(women)"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 26286,
+  "name": "Daniel Kelly",
+  "nat": "AUS",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2002,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 1998,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 2,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2000,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 2,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2002,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2003,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2004,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2008,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2010,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2011,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2012,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Daniel_Kelly_(judoka)"
+   },
+   {
+    "label": "Ausztrál Olimpiai Bizottság",
+    "url": "https://www.olympics.com.au/olympians/daniel-kelly/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 16736,
+  "name": "Bárdosi Sándor",
+  "nat": "HUN",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2000,
+    "event_hu": "Olimpia",
+    "event_en": "Olympic Games",
+    "rank": 2,
+    "style": "GR"
+   },
+   {
+    "year": 2004,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "GR"
+   },
+   {
+    "year": 2005,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "GR"
+   }
+  ],
+  "other": [
+   {
+    "year": 2005,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "federation": null,
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2007,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "federation": null,
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   },
+   {
+    "year": 2007,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Index",
+    "url": "https://index.hu/sport/2005/06/14/bardosi0614/"
+   },
+   {
+    "label": "Index",
+    "url": "https://index.hu/sport/2007/11/18/071118bard/"
+   },
+   {
+    "label": "Nemzetközi Szumó Szövetség",
+    "url": "http://www.ifs-sumo.org/19-result-men-i2.html"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 30739,
+  "name": "Tânia Ferreira",
+  "nat": "BRA",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2005,
+    "event_hu": "Pánamerika-bajnokság",
+    "event_en": "Pan American Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2006,
+    "event_hu": "Pánamerika-bajnokság",
+    "event_en": "Pan American Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2003,
+    "event_hu": "Pánamerikai Játékok",
+    "event_en": "Pan American Games",
+    "rank": 3,
+    "federation": "PASO",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Olympedia",
+    "url": "https://www.olympedia.org/athletes/92235"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Tânia_Ferreira"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 36137,
+  "name": "Asuka Sano",
+  "nat": "JPN",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2009,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 2,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2007,
+    "event_hu": "Ázsia-bajnokság",
+    "event_en": "Asian Championships",
+    "rank": 1,
+    "federation": "JUA",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://ja.wikipedia.org/wiki/佐野明日香"
+   }
+  ],
+  "wiki_only": true,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 38100,
+  "name": "Carli Renzi",
+  "nat": "AUS",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2010,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2003,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 2,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2004,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 2,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2006,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2008,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 2,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2010,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2011,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   },
+   {
+    "year": 2012,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://es.wikipedia.org/wiki/Carli_Renzi"
+   },
+   {
+    "label": "Ausztrál Olimpiai Bizottság",
+    "url": "https://olympics.com.au/olympians/carli-renzi/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 39836,
+  "name": "Edwige Ngono Eyia",
+  "nat": "CMR",
+  "sport_hu": "szambó",
+  "sport_en": "sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2010,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2014,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2015,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 2,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2014,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 3,
+    "federation": "FIAS",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Nemzetközi Szambó Szövetség",
+    "url": "https://sambo.sport/en/news/kak-kamerun-na-chempionate-afriki-pobezhdal/"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Edwige_Ngono_Eyia"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 57462,
+  "name": "Ana Moceyawa",
+  "nat": "NZL",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2016,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2017,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2019,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 2,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2006,
+    "event_hu": "Óceánia-bajnokság",
+    "event_en": "Oceania Championships",
+    "rank": 1,
+    "federation": "OJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://es.wikipedia.org/wiki/Ana_Moceyawa"
+   }
+  ],
+  "wiki_only": true,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 46759,
+  "name": "Berthe Etane Ngolle",
+  "nat": "CMR",
+  "sport_hu": "szambó",
+  "sport_en": "sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2015,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2015,
+    "event_hu": "Afrika Játékok",
+    "event_en": "African Games",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2017,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2018,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2019,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2019,
+    "event_hu": "Afrika Játékok",
+    "event_en": "African Games",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2020,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2022,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 1,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2014,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 2,
+    "federation": "FIAS",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Nemzetközi Szambó Szövetség",
+    "url": "https://sambo.sport/en/news/kak-kamerun-na-chempionate-afriki-pobezhdal/"
+   },
+   {
+    "label": "Wikipédia",
+    "url": "https://fr.wikipedia.org/wiki/Berthe_Etane_Ngolle"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 50904,
+  "name": "Chaima Aouissi",
+  "nat": "ALG",
+  "sport_hu": "szambó",
+  "sport_en": "sambo",
+  "youth": false,
+  "wrestling": [
+   {
+    "year": 2024,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2025,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 1,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2013,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 2,
+    "federation": "FIAS",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   },
+   {
+    "year": 2019,
+    "event_hu": "Afrika-bajnokság",
+    "event_en": "African Championships",
+    "rank": 2,
+    "federation": "FIAS",
+    "sport_hu": "szambó",
+    "sport_en": "sambo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://ru.wikipedia.org/wiki/Ауисси,_Чайма"
+   },
+   {
+    "label": "Nemzetközi Szambó Szövetség",
+    "url": "https://sambo.sport/en/news/pobediteli-i-prizyery-1-dnya-chempionata-afriki-po-sambo/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 59771,
+  "name": "Elekes Enikő",
+  "nat": "HUN",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": true,
+  "wrestling": [
+   {
+    "year": 2019,
+    "event_hu": "U15 Európa-bajnokság",
+    "event_en": "U15 European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2021,
+    "event_hu": "U17 Világbajnokság",
+    "event_en": "U17 World Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2021,
+    "event_hu": "U17 Európa-bajnokság",
+    "event_en": "U17 European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2022,
+    "event_hu": "U20 Európa-bajnokság",
+    "event_en": "U20 European Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2023,
+    "event_hu": "U20 Világbajnokság",
+    "event_en": "U20 World Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2023,
+    "event_hu": "U20 Európa-bajnokság",
+    "event_en": "U20 European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2024,
+    "event_hu": "U20 Európa-bajnokság",
+    "event_en": "U20 European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2025,
+    "event_hu": "U23 Európa-bajnokság",
+    "event_en": "U23 European Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2026,
+    "event_hu": "U23 Világbajnokság",
+    "event_en": "U23 World Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2023,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Nemzetközi Szumó Szövetség",
+    "url": "http://www.ifs-sumo.org/19-result-women-i2.html"
+   },
+   {
+    "label": "Telex",
+    "url": "https://telex.hu/sport/2023/10/08/elekes-eniko-noi-szumo-vilagbajnok-lett-o-az-elso-magyar-no-a-dobogo-tetejen"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 64666,
+  "name": "Végh Richárd",
+  "nat": "HUN",
+  "sport_hu": "szumó",
+  "sport_en": "sumo",
+  "youth": true,
+  "wrestling": [
+   {
+    "year": 2022,
+    "event_hu": "U23 Európa-bajnokság",
+    "event_en": "U23 European Championships",
+    "rank": 3,
+    "style": "FS"
+   },
+   {
+    "year": 2025,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "FS"
+   }
+  ],
+  "other": [
+   {
+    "year": 2018,
+    "event_hu": "junior Világbajnokság",
+    "event_en": "junior World Championships",
+    "rank": 1,
+    "federation": "IFS",
+    "sport_hu": "szumó",
+    "sport_en": "sumo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Nemzetközi Szumó Szövetség",
+    "url": "http://www.ifs-sumo.org/19-result-jr-men-i2.html"
+   },
+   {
+    "label": "Magyar Szumó Szövetség",
+    "url": "https://sumo.hu/szumo-vb-vegh-richard-junior-vilagbajnok-lett/"
+   }
+  ],
+  "wiki_only": false,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 20969,
+  "name": "Joanna Piasecka",
+  "nat": "POL",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": true,
+  "wrestling": [
+   {
+    "year": 1997,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 1,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 1988,
+    "event_hu": "junior Európa-bajnokság",
+    "event_en": "junior European Championships",
+    "rank": 1,
+    "federation": "EJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://pl.wikipedia.org/wiki/Joanna_Piasecka"
+   }
+  ],
+  "wiki_only": true,
+  "note_hu": "",
+  "note_en": ""
+ },
+ {
+  "pid": 32478,
+  "name": "Sona Ahmadli",
+  "nat": "AZE",
+  "sport_hu": "dzsúdó",
+  "sport_en": "judo",
+  "youth": true,
+  "wrestling": [
+   {
+    "year": 2008,
+    "event_hu": "U20 Európa-bajnokság",
+    "event_en": "U20 European Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2009,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 2,
+    "style": "WW"
+   },
+   {
+    "year": 2010,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 1,
+    "style": "WW"
+   },
+   {
+    "year": 2011,
+    "event_hu": "Világbajnokság",
+    "event_en": "World Championships",
+    "rank": 3,
+    "style": "WW"
+   },
+   {
+    "year": 2012,
+    "event_hu": "Európa-bajnokság",
+    "event_en": "European Championships",
+    "rank": 3,
+    "style": "WW"
+   }
+  ],
+  "other": [
+   {
+    "year": 2004,
+    "event_hu": "kadet Európa-bajnokság",
+    "event_en": "cadet European Championships",
+    "rank": 2,
+    "federation": "EJU",
+    "sport_hu": "dzsúdó",
+    "sport_en": "judo"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Wikipédia",
+    "url": "https://en.wikipedia.org/wiki/Sona_Ahmadli"
+   }
+  ],
+  "wiki_only": true,
+  "note_hu": "",
+  "note_en": ""
+ }
+]

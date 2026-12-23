@@ -3,10 +3,10 @@
 // Az oldalon futó alkalmazás útvonalai (site/static/index.html: PT, slug) ezekkel egyeznek; a scripts/test_seo.mjs ellenőrzi.
 export const ORIGIN = "https://wrestat.com";
 export const PATHS = {
-  hu: { athlete: "versenyzo", event: "verseny", rankings: "rangsorok", events: "versenyek", cross: "korosztalyok", bouts: "merkozesek", sources: "forrasok", guide: "utmutato", contact: "kapcsolat" },
-  en: { athlete: "athlete", event: "event", rankings: "rankings", events: "events", cross: "age-groups", bouts: "bouts", sources: "sources", guide: "guide", contact: "contact" },
+  hu: { athlete: "versenyzo", event: "verseny", rankings: "rangsorok", events: "versenyek", cross: "korosztalyok", bouts: "merkozesek", fun: "erdekessegek", sources: "forrasok", guide: "utmutato", contact: "kapcsolat" },
+  en: { athlete: "athlete", event: "event", rankings: "rankings", events: "events", cross: "age-groups", bouts: "bouts", fun: "curiosities", sources: "sources", guide: "guide", contact: "contact" },
 };
-export const VIEWS = ["rankings", "events", "cross", "bouts", "sources", "guide", "contact"];
+export const VIEWS = ["rankings", "events", "cross", "bouts", "fun", "sources", "guide", "contact"];
 export const ATHLETE_SHARD = 100, EVENT_SHARD = 10;
 
 export const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -31,8 +31,8 @@ const TX = {
   },
 };
 const NAV = {
-  hu: { home: "Kezdőlap", rankings: "Rangsorok", events: "Versenyek", cross: "Korosztályok", bouts: "Mérkőzések", sources: "Források", guide: "Útmutató", contact: "Kapcsolat" },
-  en: { home: "Home", rankings: "Rankings", events: "Events", cross: "Age groups", bouts: "Bouts", sources: "Sources", guide: "Guide", contact: "Contact" },
+  hu: { home: "Kezdőlap", rankings: "Rangsorok", events: "Versenyek", cross: "Korosztályok", bouts: "Mérkőzések", fun: "Érdekességek", sources: "Források", guide: "Útmutató", contact: "Kapcsolat" },
+  en: { home: "Home", rankings: "Rankings", events: "Events", cross: "Age groups", bouts: "Bouts", fun: "Curiosities", sources: "Sources", guide: "Guide", contact: "Contact" },
 };
 const VIEWTX = {
   hu: {
@@ -41,6 +41,7 @@ const VIEWTX = {
     events: ["Birkózóversenyek eredményei 1896 óta | Wrestat", "Olimpiák, birkózó világbajnokságok és kontinensbajnokságok eredményei súlycsoportonként, 1896-tól máig.", "Birkózóversenyek eredményei"],
     cross: ["Birkózók több korosztály érmeseként | Wrestat", "Birkózók, akik több korosztályban is érmet nyertek világ- vagy kontinensbajnokságon: utánpótlás, felnőtt, veterán.", "Korosztályokon át"],
     bouts: ["Birkózó mérkőzések: veretlenségi sorozatok, győzelmi arány | Wrestat", "Veretlenségi sorozatok, győzelmi arány és Elo-alapú erő-rangsor a rögzített nemzetközi birkózómérkőzésekből.", "Mérkőzések"],
+    fun: ["Érdekességek | Wrestat", "Különleges történetek és rekordok a birkózás világából: birkózók, akik egy másik sportágban is érmet szereztek világversenyen.", "Érdekességek"],
     sources: ["Források | Wrestat", "Honnan származnak a Wrestat birkózó eredményei: UWW-eredménylisták, versenykönyvek és további források.", "Források"],
     guide: ["Útmutató: így készülnek a rangsorok | Wrestat", "Hogyan használd a Wrestatot, és hogyan számoljuk a birkózó rangsorokat: pontértékek, szorzók, korosztályok.", "Útmutató"],
     contact: ["Kapcsolat | Wrestat", "Hiányzik egy nemzetközi birkózóverseny? Küldd el az eredménylistát bármilyen formátumban, vagy tölts fel fotót.", "Kapcsolat"],
@@ -51,6 +52,7 @@ const VIEWTX = {
     events: ["Wrestling results by event since 1896 | Wrestat", "Results of the Olympic Games, World and continental wrestling championships by weight class, from 1896 to today.", "Wrestling results by event"],
     cross: ["Wrestlers with medals in several age groups | Wrestat", "Wrestlers who won World or continental medals in more than one age group: youth, senior, veteran.", "Across age groups"],
     bouts: ["Wrestling bouts: unbeaten streaks, win ratio | Wrestat", "Unbeaten streaks, win ratio and an Elo-style power ranking from recorded international wrestling bouts.", "Bouts"],
+    fun: ["Curiosities | Wrestat", "Remarkable stories and records from the world of wrestling: wrestlers who also won a medal in another sport at a world-level event.", "Curiosities"],
     sources: ["Sources | Wrestat", "Where the wrestling results on Wrestat come from: UWW result sheets, final books and other sources.", "Sources"],
     guide: ["Guide: how the rankings work | Wrestat", "How to use Wrestat and how the wrestling rankings are scored: points, multipliers and age groups.", "Guide"],
     contact: ["Contact | Wrestat", "Is an international wrestling event missing? Send the results in any format, or upload a photo.", "Contact"],
