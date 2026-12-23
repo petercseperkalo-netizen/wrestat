@@ -594,7 +594,7 @@ const PT={hu:{athlete:"versenyzo",event:"verseny",rankings:"rangsorok",events:"v
 const slug=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
 const pathLang=()=>{const m=PATHM&&/^\/(hu|en)(\/|$)/.exec(location.pathname);return m?m[1]:null};
 const INIT={path:PATHM?location.pathname:null,title:document.title};
-let L=pathLang()||(()=>{try{const sl=localStorage.getItem("wdb-lang")||(/^hu\b/i.test(navigator.language||"hu")?"hu":"en");return sl==="en"?"en":"hu"}catch(_){return "hu"}})();const T=()=>TX[L];
+let L=pathLang()||(()=>{try{const sl=localStorage.getItem("wdb-lang")||localStorage.getItem("wdb-geo")||(/^hu\b/i.test(navigator.language||"hu")?"hu":"en");return sl==="en"?"en":"hu"}catch(_){return "hu"}})();const T=()=>TX[L];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nf=n=>Number(n).toLocaleString(L==="hu"?"hu-HU":"en-GB");
 const $=s=>document.querySelector(s);
@@ -759,7 +759,7 @@ function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(
  return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
 function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
 const RES={},RESL={};
-const VER="20261223-2150";
+const VER="20261223-2200";
 const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
 function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
  const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];
@@ -1567,6 +1567,12 @@ document.addEventListener("click",ev=>{const el=ev.target.closest("button,a,circ
  if(d.sk){setSil(d.sk);return}
  if(d.l){L=d.l;try{localStorage.setItem("wdb-lang",L)}catch(_){}document.documentElement.lang=L;document.querySelectorAll(".lang button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.l===L));chrome();rerender();return}
 });
+/* Nyelv ország szerint (Peter 12-23): ha nincs nyelv a címben és a látogató még nem választott, Magyarországról magyar, máshonnan angol.
+   A /cdn-cgi/trace a Cloudflare saját végpontja, nem Worker-kérés; látogatónként egyszer fut, az eredmény a wdb-geo kulcsban marad. A saját választás (wdb-lang) mindig erősebb. */
+(()=>{try{if(pathLang()||localStorage.getItem("wdb-lang")||localStorage.getItem("wdb-geo"))return}catch(_){return}
+ fetch("/cdn-cgi/trace",{cache:"no-store"}).then(r=>r.ok?r.text():"").then(t=>{const m=/^loc=([A-Z]{2})$/m.exec(t||"");if(!m)return;const g=m[1]==="HU"?"hu":"en";
+  try{localStorage.setItem("wdb-geo",g);if(localStorage.getItem("wdb-lang"))return}catch(_){}
+  if(g!==L){L=g;document.documentElement.lang=L;document.querySelectorAll(".lang button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.l===L));try{chrome();rerender()}catch(_){}}}).catch(()=>{})})();
 document.addEventListener("keydown",ev=>{if(ev.key==="Escape"&&idx>baseIdx(idx))goTo(idx-1);if(ev.key==="Enter"&&ev.target.matches("circle.dot"))ev.target.dispatchEvent(new MouseEvent("click",{bubbles:true}))});
 $("#veil").addEventListener("click",()=>goTo(baseIdx(idx)));
 // 3D tilt + gloss (arena)
