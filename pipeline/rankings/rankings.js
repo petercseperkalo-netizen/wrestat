@@ -496,6 +496,39 @@
         return assignRanks(out, (x) => x.value);
       },
     },
+    grandSlam: {
+      // champion at all three world-level tiers: Olympics (YOG in the youth list), World Ch., continental Ch.
+      run: (rows) => {
+        const out = [];
+        for (const rs of byPerson(rows).values()) {
+          const g = rs.filter((r) => r.rank === 1);
+          const og = g.filter((r) => r.level === 1 || isYOG(r)), wc = g.filter((r) => r.level === 2 && !isYOG(r)), cc = g.filter((r) => r.level === 3 && !isYOG(r));
+          if (!og.length || !wc.length || !cc.length) continue;
+          out.push({ ...ident(rs), value: og.length + wc.length + cc.length, og: og.length, wc: wc.length, cc: cc.length,
+            from: Math.min(...g.map((r) => r.year)), to: Math.max(...g.map((r) => r.year)) });
+        }
+        out.sort((a, b) => b.value - a.value || b.og - a.og || b.wc - a.wc || a.name.localeCompare(b.name));
+        return assignRanks(out, (x) => x.value);
+      },
+    },
+    twoStyles: {
+      // medals in both Greco-Roman and freestyle; the caller passes the rows of both styles.
+      // value = the list's points earned in the two styles together (each style scored with its own weights)
+      run: (rows, cfg) => {
+        const gr = rows.filter((r) => styleKey(r.style) === "GR"), fs = rows.filter((r) => styleKey(r.style) === "FS");
+        const pts = (rs) => new Map(scoreRows(rs, cfg).map((e) => [e.person_id, e.points]));
+        const pg = pts(gr), pf = pts(fs), out = [];
+        for (const rs of byPerson(rows).values()) {
+          const med = rs.filter((r) => medalIndex(r.rank) >= 0);
+          const mg = med.filter((r) => styleKey(r.style) === "GR").length, mf = med.filter((r) => styleKey(r.style) === "FS").length;
+          if (!mg || !mf) continue;
+          const id = rs[0].person_id, a = pg.get(id) || 0, b = pf.get(id) || 0;
+          out.push({ ...ident(rs), value: r1(a + b), gr: mg, fs: mf, grPts: r1(a), fsPts: r1(b), gd: med.filter((r) => r.rank === 1).length });
+        }
+        out.sort((a, b) => b.value - a.value || b.gd - a.gd || a.name.localeCompare(b.name));
+        return assignRanks(out, (x) => x.value);
+      },
+    },
     ageRecords: {
       // youngest champions (value = age at title); needs birth_year
       run: (rows) => {
@@ -941,7 +974,7 @@
       place45: "4–5. hely pontja", youthAge: "Utánpótlás korosztály-szorzók", decay: "Csökkenő érték a kontinensérmeknél", fieldSize: "Mezőnyméret-szorzó", strength: "Kontinens-erősség", on: "be", off: "ki",
       cards: {
         points: "Összesített pontrangsor", medalTable: "Éremtábla", nations: "Országok rangsora", olympicLegends: "Olimpiai legendák", worldTitles: "Világbajnoki címek",
-        dominance: "Dominancia", titleStreak: "Címsorozat", careerSpan: "Hosszú pálya", weightKings: "Súlycsoport-uralkodók", versatility: "Sokoldalúság",
+        dominance: "Dominancia", titleStreak: "Címsorozat", careerSpan: "Hosszú pálya", weightKings: "Súlycsoport-uralkodók", versatility: "Több súlycsoportban sikeres", grandSlam: "Mindent megnyert", twoStyles: "Két fogásnem mestere",
         ageRecords: "Legfiatalabb bajnokok", eternalFourth: "Örök negyedik", currentForm: "Aktuális forma",
         unbeatenStreak: "Leghosszabb veretlenségi sorozat", winRatio: "Győzelmi arány", mostWins: "Legtöbb győzelem", avgScored: "Támadógép", avgConceded: "Fal",
         avgMargin: "Pontkülönbség", finisher: "Befejező", shutouts: "Kapott pont nélkül", elo: "Erő-rangsor (Elo)", giantKiller: "Óriásölő", rivalries: "Nagy párharcok",
@@ -956,7 +989,7 @@
       method: { points: "Súlyozott pontszám a fenti súlyozási logika szerint.", medalTable: "Súlyozás nélkül: arany, majd ezüst, majd bronz.", nations: "Az ország versenyzőinek súlyozott pontjai összesen (a csökkenő érték itt nem érvényes).",
         olympicLegends: "Csak az olimpiai (ifjúsági olimpiai) érmek súlyozott pontja.", worldTitles: "VB-aranyak száma, súlyozás nélkül.", dominance: "Súlyozott pont osztva az aktív évek számával (első és utolsó érem között, legalább 3).",
         titleStreak: "Egymást követő aranyak azokon az olimpiákon és VB-ken, ahol elindult. Súlyozás nélkül.", careerSpan: "Évek az első és az utolsó érem között. Súlyozás nélkül.", weightKings: "Súlycsoportonként a legtöbb súlyozott pont.",
-        versatility: "Érmes súlycsoportok és fogásnemek száma. Súlyozás nélkül.", ageRecords: "Életkor a cím évében. Súlyozás nélkül.", eternalFourth: "4–5. helyek száma érem nélkül. Súlyozás nélkül.", currentForm: "Az utolsó 4 év súlyozott pontja.",
+        versatility: "Érmes súlycsoportok és fogásnemek száma. Súlyozás nélkül.", grandSlam: "Olimpiai, világ- és kontinensbajnoki arany is; az érték a három verseny aranyainak összege. Súlyozás nélkül.", twoStyles: "Kötöttfogásban és szabadfogásban is érem; az érték a két fogásnem pontjainak összege a lista pontrendszere szerint.", ageRecords: "Életkor a cím évében. Súlyozás nélkül.", eternalFourth: "4–5. helyek száma érem nélkül. Súlyozás nélkül.", currentForm: "Az utolsó 4 év súlyozott pontja.",
         unbeatenStreak: "Egymás utáni győzelmek a meglévő mérkőzésadatokban (döntetlen nem szakítja meg). Ha a versenyző közben olyan versenyen indult, amelynek mérkőzései nincsenek meg, a sorozat ott megszakad, mert nem tudjuk, mi történt.", winRatio: "Győzelmek aránya az eldöntött mérkőzésekből (döntetlen és ismeretlen kimenetel nélkül), csak a minimális mérkőzésszám felett. Holtversenynél a több mérkőzés áll elöl.", mostWins: "Győzelmek száma.", avgScored: "Szerzett pont mérkőzésenként.",
         avgConceded: "Kapott pont mérkőzésenként (kevesebb a jobb).", avgMargin: "Átlagos pontkülönbség a győzelmeknél.", finisher: "Tussal vagy technikai fölénnyel nyert mérkőzések.", shutouts: "Győzelmek kapott pont nélkül.",
         elo: "Elo-érték (kezdő 1500, K=32): erősebb ellenfél legyőzése többet ér. A csúcsérték számít.", giantKiller: "Győzelmek legalább 100 Elo-ponttal erősebb ellenfél ellen.", rivalries: "Egymás elleni mérkőzések száma.", finalsKing: "Megnyert döntők aránya.", fastestWins: "Győzelem ideje." },
@@ -970,7 +1003,7 @@
       place45: "Points for 4th–5th", youthAge: "Youth age-group factors", decay: "Diminishing continental medals", fieldSize: "Field-size multiplier", strength: "Continent strength", on: "on", off: "off",
       cards: {
         points: "Overall points", medalTable: "Medal table", nations: "Nations", olympicLegends: "Olympic legends", worldTitles: "World titles",
-        dominance: "Dominance", titleStreak: "Title streak", careerSpan: "Longevity", weightKings: "Weight-class kings", versatility: "Versatility",
+        dominance: "Dominance", titleStreak: "Title streak", careerSpan: "Longevity", weightKings: "Weight-class kings", versatility: "Successful in several weight classes", grandSlam: "Won it all", twoStyles: "Master of both styles",
         ageRecords: "Youngest champions", eternalFourth: "Forever fourth", currentForm: "Current form",
         unbeatenStreak: "Longest unbeaten streak", winRatio: "Win ratio", mostWins: "Most wins", avgScored: "Scoring machine", avgConceded: "The wall",
         avgMargin: "Winning margin", finisher: "Finisher", shutouts: "Shutouts", elo: "Power rating (Elo)", giantKiller: "Giant killer", rivalries: "Great rivalries",
@@ -985,7 +1018,7 @@
       method: { points: "Weighted points, using the weighting logic above.", medalTable: "No weighting: gold, then silver, then bronze.", nations: "Sum of the nation's athletes' weighted points (no diminishing value here).",
         olympicLegends: "Weighted points of Olympic (Youth Olympic) medals only.", worldTitles: "Number of world titles, no weighting.", dominance: "Weighted points divided by active years (first to last medal, at least 3).",
         titleStreak: "Consecutive golds at the Olympics and Worlds the athlete entered. No weighting.", careerSpan: "Years between first and last medal. No weighting.", weightKings: "Most weighted points per weight class.",
-        versatility: "Weight classes and styles with a medal. No weighting.", ageRecords: "Age in the year of the title. No weighting.", eternalFourth: "4th–5th places without a medal. No weighting.", currentForm: "Weighted points of the last 4 years.",
+        versatility: "Weight classes and styles with a medal. No weighting.", grandSlam: "Olympic, world and continental gold; the value is the sum of those golds. No weighting.", twoStyles: "Medals in both Greco-Roman and freestyle; the value is the points of the two styles under the list scoring.", ageRecords: "Age in the year of the title. No weighting.", eternalFourth: "4th–5th places without a medal. No weighting.", currentForm: "Weighted points of the last 4 years.",
         unbeatenStreak: "Consecutive wins in the bout data available (a draw does not end it). If the athlete entered an event whose bouts are missing, the streak stops there, because we do not know what happened.", winRatio: "Share of wins among decided bouts (draws and unknown outcomes left out), only above the minimum number of bouts. On equal ratio, more bouts rank higher.", mostWins: "Number of wins.", avgScored: "Points scored per bout.",
         avgConceded: "Points conceded per bout (fewer is better).", avgMargin: "Average margin in wins.", finisher: "Wins by fall or technical superiority.", shutouts: "Wins without conceding.",
         elo: "Elo rating (start 1500, K=32): beating stronger opponents is worth more. Peak value counts.", giantKiller: "Wins over opponents rated at least 100 Elo higher.", rivalries: "Bouts between the two.", finalsKing: "Share of finals won.", fastestWins: "Time of the win." },
