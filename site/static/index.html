@@ -631,7 +631,7 @@ function evLabel(eid){const e=D.ev[eid];return e?`${e[1].slice(0,4)} ${evName(e)
 function unoffNote(e){const m=UNOFF.exec(e[0]);if(!m)return "";const hu=L==="hu";
  return "* "+(/world/i.test(m[1])
   ?(hu?"Nem hivatalos világbajnokság. A nemzetközi szövetség (IAWF, a mai UWW elődje) 1921-ben alakult meg, ezért az UWW a korábbi világbajnokságokat nem tekinti hivatalosnak. Az első hivatalos világbajnokság az 1921-es helsinki volt. Az itt szerzett érmek a „Felnőtt egyéb” rangsorban számítanak.":"Unofficial World Championship. The international federation (IAWF, the predecessor of today's UWW) was founded in 1921, so UWW does not regard earlier World Championships as official. The first official one was held in Helsinki in 1921. Medals won here count in the “Senior other” ranking.")
-  :(hu?"Az UWW ezt a versenyt nem hivatalos Európa-bajnokságként tartja nyilván. Az itt szerzett érmek a „Felnőtt egyéb” rangsorban számítanak.":"UWW lists this event as an unofficial European Championship. Medals won here count in the “Senior other” ranking."))}
+  :(hu?"Az UWW eredménytára ezt a versenyt nem hivatalos Európa-bajnokságként tartja nyilván; az első hivatalos az 1925-ös milánói volt. Az itt szerzett érmek a „Felnőtt egyéb” rangsorban számítanak.":"UWW's results database lists this event as an unofficial European Championship; the first official one was held in Milan in 1925. Medals won here count in the “Senior other” ranking."))}
 
 /* =============== navigation with context stack =============== */
 let H=[],idx=-1,rendered=null;
@@ -766,7 +766,7 @@ function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(
  return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
 function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
 const RES={},RESL={};
-const VER="20261224-1100";
+const VER="20261224-1130";
 const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
 function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
  const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];

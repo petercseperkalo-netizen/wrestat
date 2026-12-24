@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Az 1921 előtti, az UWW szerint nem hivatalos világbajnokságok átsorolása (Peter, 2026-12-24).
+"""Az UWW szerint nem hivatalos korai világ- és Európa-bajnokságok átsorolása (Peter, 2026-12-24).
+Forrás: az UWW eredménytára („unofficial” megjelölés) és a FILA 75 éves kiadványa, 56. o.: „The World Championships prior to 1921 were unofficial.”
+Az en.wikipedia az 1911-es, 1921-es és 1924-es Eb-t hivatalosnak írja, UWW-forrás nélkül; itt az UWW besorolása érvényes.
 A Wikipedia listájából származó „World Championship” (level 2) és „European Championship” (level 3) sorok ugyanazok a versenyek, mint az UWW
 „unofficial …” sorai, csak hiányosabbak: a másolat event.duplicate_of-ot kap. Az UWW szerint nem hivatalos versenyek szintje: 6 (egyéb nemzetközi).
 Ellenőrzés: a másolat minden helyezésének (súlycsoport, hely) meg kell lennie a megmaradó versenyek valamelyikében, hasonló névvel.
 Használat: fix_nem_hivatalos_vb_2026-12-24.py DB"""
 import sqlite3, sys, datetime, unicodedata, difflib, re
 c = sqlite3.connect(sys.argv[1]); q = lambda s, *a: c.execute(s, a).fetchall()
-at = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"); N = " [Peter 2026-12-24: 1921 előtti nem hivatalos vb-k átsorolása]"
+at = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"); N = " [Peter 2026-12-24: korai nem hivatalos vb-k és Eb-k átsorolása]"
 log = lambda i, f, o, n: c.execute("INSERT INTO change_log(at,tbl,row_id,field,old,new,source_id) VALUES(?,?,?,?,?,?,1)", (at, "event", i, f, None if o is None else str(o), str(n) + N))
 # másolat -> a megfelelő UWW-versenyek (az első kapja a duplicate_of hivatkozást)
-MAP = {5804: [8], 5805: [10, 11], 5806: [18], 5807: [20], 5808: [23], 5809: [28, 29], 5810: [36, 32, 34], 5812: [42], 5813: [47], 5811: [37], 5814: [52]}
+MAP = {5804: [8], 5805: [10, 11], 5806: [18], 5807: [20], 5808: [23], 5809: [28, 29], 5810: [36, 32, 34], 5812: [42], 5813: [47], 5811: [37], 5814: [52], 5815: [56]}
 def nk(s):
     s = (s or "").lower().replace("ø", "o").replace("ß", "ss")
     s = "".join(ch for ch in unicodedata.normalize("NFKD", s) if ch.isalpha() or ch == " ")
