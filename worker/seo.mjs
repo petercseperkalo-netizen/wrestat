@@ -79,6 +79,15 @@ const STARNOTE = {
   hu: { "Intercalated Games*": "* Az UWW eredménytára olimpiaként tartja nyilván, a Nemzetközi Olimpiai Bizottság viszont nem ismeri el hivatalos olimpiának.", "Unofficial World Championship*": "* Az UWW az 1921 előtti világbajnokságokat nem tekinti hivatalosnak. Az első hivatalos világbajnokság az 1921-es helsinki volt.", "Unofficial European Championship*": "* Az UWW eredménytára nem hivatalos Európa-bajnokságként tartja nyilván; az első hivatalos az 1925-ös milánói volt." },
   en: { "Intercalated Games*": "* UWW's results database lists these as Olympic Games, but the International Olympic Committee does not recognise them as official.", "Unofficial World Championship*": "* UWW does not regard World Championships before 1921 as official. The first official one was held in Helsinki in 1921.", "Unofficial European Championship*": "* UWW's results database lists this event as an unofficial European Championship; the first official one was held in Milan in 1925." },
 };
+// 1992–2013-as veterán vb-k hiányos listái (az alkalmazás vetNote-jának párja)
+const vetNote = (e, l) => {
+  if (e[3] !== "veteran" || e[0] !== "World Championship") return "";
+  const hu = l === "hu", y = +e[1].slice(0, 4), k = e[2] + y;
+  if ((y >= 1992 && y <= 1994) || y === 2013) return hu ? "Hiányos eredménylista: súlycsoportonként csak a győztes ismert. Nem megerősített forrás." : "Incomplete results: only the winner of each weight class is known. Unconfirmed source.";
+  if (k === "FS1995") return hu ? "Hiányos eredménylista: a D, E és F korcsoportban csak a lett versenyzők helyezése ismert. Nem megerősített forrás." : "Incomplete results: in age divisions D, E and F only the Latvian wrestlers' places are known. Unconfirmed source.";
+  if (["FS1997", "GR2000", "FS2008", "GR2008", "FS2009"].includes(k)) return hu ? "Hiányos eredménylista: jórészt csak az érmesek ismertek. Nem megerősített forrás." : "Incomplete results: mostly only the medallists are known. Unconfirmed source.";
+  return "";
+};
 const link = (h, t) => `<a href="${esc(h)}">${esc(t)}</a>`;
 const styles = (st, l) => st.map(s => TX[l].style[s]).join(", ");
 const json = o => JSON.stringify(o).replace(/</g, "\\u003c");
@@ -128,7 +137,7 @@ export function eventPage(l, id, v, N) {
   const desc = hu ? `${head}${pl ? `, ${pl}` : ""}: ${sub}. Dobogósok és teljes eredménylista ${ws.length} súlycsoportban.` : `${head}${pl ? `, ${pl}` : ""}: ${sub}. Medallists and full results in ${ws.length} weight class${ws.length === 1 ? "" : "es"}.`;
   const who = x => typeof x === "number" && N[x] ? link(athletePath(l, x, N[x]), nice(N[x])) : esc(nice(typeof x === "number" ? "?" : x || "?"));
   let h = `<h1 class="h2">${esc(head)}</h1><p>${esc([pl, e[1], sub].filter(Boolean).join(" · "))}</p>`;
-  const note = STARNOTE[l][starName(e)];
+  const note = STARNOTE[l][starName(e)] || vetNote(e, l);
   if (note) h += `<p>${esc(note)}</p>`;
   for (const w of ws) h += `<h2>${esc(fmtW(w, l))}</h2><ol class="seor">${v.d[w].map(r => `<li${r[0] ? ` value="${+r[0]}"` : ' class="nr"'}>${who(r[1])}${r[2] ? ` (${esc(r[2])})` : ""}</li>`).join("")}</ol>`;
   h += `<p>${link(viewPath(l, "events"), NAV[l].events)}</p>`;
