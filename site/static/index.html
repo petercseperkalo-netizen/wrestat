@@ -517,7 +517,7 @@ tiles:"Fedezd fel",
 tl:{rankings:["Rangsorok","Ki- és bekapcsolható kártyák, négy külön lista."],cross:["Korosztályokon át","Akik az utánpótlásban és a felnőttek között is nyertek."],bouts:["Mérkőzések","Veretlenségi sorozatok, Elo, győzelmi arány."],guide:["Útmutató","Hogyan használd, és hogyan számolunk."]},
 style:{FS:"Szabadfogás",GR:"Kötöttfogás",WW:"Női",ALL:"Mind"},
 list:{senior_world:"Felnőtt világverseny",senior_other:"Felnőtt egyéb",youth:"Utánpótlás",veteran:"Veterán"},
-listNote:{senior_world:"Olimpia, világbajnokság, kontinensbajnokság.",senior_other:"Kontinentális játékok, Ranking Series, világkupa és egyéb tornák, saját alacsonyabb pontskálán. Soha nem keveredik a világversenyekkel.",youth:"U23, U20, U17 és U15 együtt, korosztály-szorzóval. Csak világ- és kontinensbajnokság, ifjúsági olimpia.",veteran:"Veterán korosztály: világ- és kontinensbajnokság. Nem keveredik a felnőtt versenyekkel."},
+listNote:{senior_world:"Olimpia, világbajnokság, kontinensbajnokság.",senior_other:"Kontinentális játékok, Ranking Series, világkupa, egyéb tornák és a korai, nem hivatalos (*) világ- és Európa-bajnokságok, saját alacsonyabb pontskálán. Soha nem keveredik a világversenyekkel.",youth:"U23, U20, U17 és U15 együtt, korosztály-szorzóval. Csak világ- és kontinensbajnokság, ifjúsági olimpia.",veteran:"Veterán korosztály: világ- és kontinensbajnokság. Nem keveredik a felnőtt versenyekkel."},
 cats:{sw:"Felnőtt világverseny",so:"Felnőtt egyéb",up:"Utánpótlás",vet:"Veterán"},
 catS:{sw:"Felnőtt",so:"Felnőtt egyéb",up:"UP",vet:"Veterán"},
 cards:{points:"Összesített pont",medalTable:"Éremtábla",nations:"Országok",unbeatenStreak:"Veretlenségi sorozat",winRatio:"Győzelmi arány",elo:"Erő-rangsor (Elo)",worldTitles:"Világbajnoki címek",titleStreak:"Címsorozat",careerSpan:"Hosszú pálya",olympicLegends:"Olimpiai legendák",currentForm:"Aktuális forma",versatility:"Több súlycsoportban sikeres",grandSlam:"Mindent megnyert",twoStyles:"Két fogásnem mestere",oldestMedalists:"Legidősebb érmesek",youngestMedalists:"Legfiatalabb érmesek",mostWins:"Legtöbb győzelem"},
@@ -563,7 +563,7 @@ tiles:"Explore",
 tl:{rankings:["Rankings","Toggleable cards, four separate lists."],cross:["Across age groups","Winners as youth and as seniors."],bouts:["Bouts","Unbeaten streaks, Elo, win ratio."],guide:["Guide","How to use it and how we score."]},
 style:{FS:"Freestyle",GR:"Greco-Roman",WW:"Women",ALL:"All"},
 list:{senior_world:"Senior world-level",senior_other:"Senior other",youth:"Youth",veteran:"Veterans"},
-listNote:{senior_world:"Olympic Games, World and continental championships.",senior_other:"Continental games, Ranking Series, World Cup and other tournaments, on a lower scale of their own. Never mixed with world-level events.",youth:"U23, U20, U17 and U15 together, with age multipliers. World and continental championships and Youth Olympics only.",veteran:"Veteran age group: World and continental championships. Never mixed with senior competitions."},
+listNote:{senior_world:"Olympic Games, World and continental championships.",senior_other:"Continental games, Ranking Series, World Cup, other tournaments and the early unofficial (*) World and European Championships, on a lower scale of their own. Never mixed with world-level events.",youth:"U23, U20, U17 and U15 together, with age multipliers. World and continental championships and Youth Olympics only.",veteran:"Veteran age group: World and continental championships. Never mixed with senior competitions."},
 cats:{sw:"Senior world-level",so:"Senior other",up:"Youth",vet:"Veterans"},
 catS:{sw:"Senior",so:"Senior other",up:"Youth",vet:"Veteran"},
 cards:{points:"Overall points",medalTable:"Medal table",nations:"Nations",unbeatenStreak:"Unbeaten streak",winRatio:"Win ratio",elo:"Power ranking (Elo)",worldTitles:"World titles",titleStreak:"Title streak",careerSpan:"Longevity",olympicLegends:"Olympic legends",currentForm:"Current form",versatility:"Successful in several weight classes",grandSlam:"Won it all",twoStyles:"Master of both styles",oldestMedalists:"Oldest medallists",youngestMedalists:"Youngest medallists",mostWins:"Most wins"},
@@ -624,8 +624,14 @@ function nice(n){if(!n)return "";if(n.includes(",")){const [f,g]=n.split(/,\s*/)
 function initials(n){const s=nice(n).split(/\s+/);return (s[0][0]+(s[s.length-1][0]||"")).toUpperCase()}
 function plink(p,extra){const n=esc(nice(nameOf(p)));return p>=0&&A[p]?`<button class="lnk" data-go="athlete" data-id="${p}">${n}</button>${extra||""}`:`<span title="${esc(T().noProfile)}">${n}</span>${extra||""}`}
 const natTag=c=>c?`<span class="nat">${esc(c)}</span>`:"";
-function evLabel(eid){const e=D.ev[eid];return e?`${e[1].slice(0,4)} ${e[0]}`:"?"}
-function evName(e){return e[0]}
+/* az UWW szerint nem hivatalos korai vb-k (1904–1920) és Eb-k (1898–1924): csillag a név után, magyarázat a verseny lapján */
+const UNOFF=/^unoff?ic?i?al (World|European) Championship$/i;
+function evName(e){const m=UNOFF.exec(e[0]);return m?`Unofficial ${m[1]} Championship*`:e[0]}
+function evLabel(eid){const e=D.ev[eid];return e?`${e[1].slice(0,4)} ${evName(e)}`:"?"}
+function unoffNote(e){const m=UNOFF.exec(e[0]);if(!m)return "";const hu=L==="hu";
+ return "* "+(/world/i.test(m[1])
+  ?(hu?"Nem hivatalos világbajnokság. A nemzetközi szövetség (IAWF, a mai UWW elődje) 1921-ben alakult meg, ezért az UWW a korábbi világbajnokságokat nem tekinti hivatalosnak. Az első hivatalos világbajnokság az 1921-es helsinki volt. Az itt szerzett érmek a „Felnőtt egyéb” rangsorban számítanak.":"Unofficial World Championship. The international federation (IAWF, the predecessor of today's UWW) was founded in 1921, so UWW does not regard earlier World Championships as official. The first official one was held in Helsinki in 1921. Medals won here count in the “Senior other” ranking.")
+  :(hu?"Az UWW ezt a versenyt nem hivatalos Európa-bajnokságként tartja nyilván. Az itt szerzett érmek a „Felnőtt egyéb” rangsorban számítanak.":"UWW lists this event as an unofficial European Championship. Medals won here count in the “Senior other” ranking."))}
 
 /* =============== navigation with context stack =============== */
 let H=[],idx=-1,rendered=null;
@@ -633,7 +639,7 @@ const VIEWS=["home","rankings","events","cross","bouts","fun","sources","guide",
 const viewHref=v=>PATHM?`/${L}/${v==="home"?"":PT[L][v]}`:"#"+v;
 const withSlug=(id,s)=>s?id+"-"+s:String(id);
 const evPath=id=>`/${L}/${PT[L].event}/${withSlug(id,slug(D.ev[id][1].slice(0,4)+" "+D.ev[id][0]))}`;
-const evSheet=(id,w)=>{const v=D.ev[id];return {t:"event",eid:String(id),w:w||null,title:`${v[1].slice(0,4)} ${v[0]}`,ctx:""}};
+const evSheet=(id,w)=>{const v=D.ev[id];return {t:"event",eid:String(id),w:w||null,title:`${v[1].slice(0,4)} ${evName(v)}`,ctx:""}};
 function urlOf(i){if(!PATHM)return "#"+hashOf(i);const e=H[i];if(e.k==="s"&&e.t==="event"&&D.ev[e.eid])return evPath(e.eid);const b=H[baseIdx(i)];
  if(b.v==="athlete")return `/${L}/${PT[L].athlete}/${withSlug(b.id,slug(nice(A[b.id].n)))}`;return b.v==="home"&&location.pathname==="/"?"/":viewHref(b.v)}
 /* a cím, a canonical és a nyelv kövesse a nézetet */
@@ -695,7 +701,7 @@ const SHEETS={
   if(!RES[y]){loadYear(y);return `<p class="note">${esc(t.loading)}</p>`}
   const ws=Object.keys(RES[y]).filter(k=>k.split("|")[0]===String(s.eid)).map(k=>k.slice(k.indexOf("|")+1)).sort((a,b)=>(splitW(a).c||"").localeCompare(splitW(b).c||"")||kgOf(a)-kgOf(b));
   const sel=ws.includes(s.w)?s.w:ws[0];
-  let h=`<p class="mute small">${esc([v[6],v[7]].filter(Boolean).join(", "))} · ${esc(v[1])} · ${esc(t.lvl[v[4]])} · ${esc(t.style[v[2]])} · ${esc(ageLbl(v))}</p><h3 class="shh">${esc(t.podTitle)}</h3>`;
+  let h=`<p class="mute small">${esc([v[6],v[7]].filter(Boolean).join(", "))} · ${esc(v[1])} · ${esc(t.lvl[v[4]])} · ${esc(t.style[v[2]])} · ${esc(ageLbl(v))}</p>${UNOFF.test(v[0])?`<p class="note">${esc(unoffNote(v))}</p>`:""}<h3 class="shh">${esc(t.podTitle)}</h3>`;
   h+=ws.map(w=>{const rr=RES[y][s.eid+"|"+w].r;const g=n=>rr.filter(x=>x[0]===n).map(x=>`${nice(typeof x[1]==="number"?nameOf(x[1]):x[1])} (${x[2]||""})`).join(", ");
    return `<button class="wrow ${w===sel?"sel":""}" data-sel="${esc(w)}" aria-pressed="${w===sel}"><span class="wk">${esc(fmtW(w,1))}</span><span class="pd"><span><span class="md g" style="min-width:20px;height:20px;padding:0 5px;font-size:11px">1</span> ${esc(g(1))}</span><span class="mute small">2. ${esc(g(2))} · 3. ${esc(g(3))}</span></span><span aria-hidden="true">${w===sel?"●":"›"}</span></button>`}).join("");
   if(!sel)return h;const d=RES[y][s.eid+"|"+sel];
@@ -760,7 +766,7 @@ function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(
  return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
 function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
 const RES={},RESL={};
-const VER="20261224-1040";
+const VER="20261224-1100";
 const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
 function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
  const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];
@@ -1324,7 +1330,7 @@ const inY=(e,y)=>e.y0==null||(y>=e.y0&&y<=e.y1);
 function evMatch(e,id){const v=D.ev[id];if(!v)return false;if(e.style!=="ALL"&&v[2]!==e.style)return false;if(e.cat!=="ALL"&&(e.cat==="old"?!OLDAGE.includes(v[3]):AGEL[e.cat]?v[3]!==e.cat:catOf(v)!==e.cat))return false;if(e.lvl!=="ALL"&&String(v[4])!==e.lvl)return false;
  if(!inY(e,+v[1].slice(0,4)))return false;if(e.q){const q=norm(e.q);if(!norm(v[0]+" "+(v[6]||"")+" "+(v[7]||"")+" "+v[1].slice(0,4)).includes(q))return false}return true}
 function evCard(id){const t=T(),v=D.ev[id],nw=(D.evi[id]||[0])[0],hb=(D.evi[id]||[0,0])[1];
- return `<button class="evc tilt l${v[4]}" data-evt="${id}"><div class="gloss"></div><span class="yr2">${esc(v[1].slice(0,4))}</span><span class="en">${esc(v[0])}</span><span class="loc">${esc([v[6],v[7]].filter(Boolean).join(", "))}</span>
+ return `<button class="evc tilt l${v[4]}" data-evt="${id}"><div class="gloss"></div><span class="yr2">${esc(v[1].slice(0,4))}</span><span class="en"${UNOFF.test(v[0])?` title="${esc(unoffNote(v))}"`:""}>${esc(evName(v))}</span><span class="loc">${esc([v[6],v[7]].filter(Boolean).join(", "))}</span>
  <span class="tg"><span>${esc(t.style[v[2]])}</span><span>${esc(ageLbl(v))}</span><span>${nw} ${esc(t.ev.weights)}</span>${hb?`<span>${esc(t.ev.withBouts)}</span>`:""}</span></button>`}
 function evList(e){return D.evList.filter(id=>evMatch(e,id)).sort((a,b)=>D.ev[b][1].localeCompare(D.ev[a][1]))}
 function evGridHTML(e){const t=T(),ids=evList(e);return `<p class="note">${nf(ids.length)} ${esc(t.ev.found)}</p><div class="evgrid">${ids.slice(0,e.n).map(evCard).join("")}</div>${ids.length>e.n?`<button class="btn ghost" data-evmore>${esc(t.ev.more)} (${nf(ids.length-e.n)})</button>`:""}`}

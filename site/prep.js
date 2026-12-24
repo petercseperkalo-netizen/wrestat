@@ -71,7 +71,8 @@ for(const r of P){if(r.level<=4&&!ev[r.event_id])ev[r.event_id]=evRow(r)}
 for(const b of B){if(!ev[b.event_id])ev[b.event_id]=evRow(b)} // helyezés nélküli, de mérkőzéses versenyek: a kártyák számolják, tehát a listában is látszaniuk kell
 for(const r of P){if(ev[r.event_id]&&r.person_id!=null)addA(r.person_id,r)}
 const ry={};for(const r of P){if(!ev[r.event_id]||r.person_id==null||used.has(r.person_id))continue;const y=+r.date.slice(0,4);(ry[r.person_id]=ry[r.person_id]||new Set()).add(y)}for(const p in ry)ry[p]=[...ry[p]].sort();
-const evList=Object.keys(ev).map(Number).filter(id=>ev[id][4]<=4);
+// a nem hivatalos korai vb-k és Eb-k is szerepeljenek a versenylistában, a „Felnőtt egyéb” között, csillaggal
+const evList=Object.keys(ev).map(Number).filter(id=>ev[id][4]<=4||/^unoff\w+ (World|European) Championship$/i.test(ev[id][0]));
 const NM=[],NI=new Map();const ni=n=>{if(!NI.has(n)){NI.set(n,NM.length);NM.push(n)}return NI.get(n)};
 // per-year full results + bouts (lazy files)
 const res={},evi={};
