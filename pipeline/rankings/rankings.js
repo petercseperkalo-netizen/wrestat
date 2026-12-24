@@ -707,21 +707,23 @@
     unbeatenStreak: {
       defaultOn: true,
       run: (bouts, opts) => {
-        // Map person_id -> [{event_id,date}]: events where the athlete placed but none of the athlete's bouts are in the
-        // data. A streak never runs across such an event: what happened there is unknown, so the streak stops before it.
-        const gaps = (opts && opts.eventsWithoutBouts) || (opts && opts.placements && eventsWithoutBouts(opts.placements, bouts)) || new Map();
+        // Peter, 2026-12-25: a streak ends at a recorded loss, or at an event the athlete entered but did not win.
+        // An event won with bouts missing from the data does not end it. breaks: person_id -> [{event_id,date}] (streakBreaks).
+        const breaks = (opts && opts.streakBreaks) || (opts && opts.placements && breakMap(streakBreaks(opts.placements, bouts))) || new Map();
         const out = [];
         for (const a of perAthlete(bouts).values()) {
-          const g = (gaps.get(a.person_id) || []).map((e) => String(e.date)).sort();
+          const mine = breaks.get(a.person_id) || [], here = new Set(a.list.map((s) => s.b.event_id));
+          const at = new Set(mine.filter((e) => here.has(e.event_id)).map((e) => e.event_id));               // cut after the last known bout there
+          const g = mine.filter((e) => !here.has(e.event_id)).map((e) => String(e.date)).sort();              // none of the bouts known: cut at its date
+          const last = new Map(); a.list.forEach((s, i) => { if (at.has(s.b.event_id)) last.set(s.b.event_id, i); });
           let best = 0, cur = 0, start = null, bs = null, be = null, gi = 0, cut = 0, run = [], ids = [];
-          for (const s of a.list) {
+          a.list.forEach((s, i) => {
             while (gi < g.length && g[gi] < String(s.b.date)) { if (cur) cut++; cur = 0; gi++; }
-            // bout.partial: only some of the event's bouts are known, so the event counts as a gap, not as part of a streak
-            if (s.b.partial) { if (cur) cut++; cur = 0; continue; }
             if (s.won) { if (!cur) { start = s.b.date; run = []; } cur++; run.push(s.b.bout_id); if (cur > best) { best = cur; bs = start; be = s.b.date; ids = run.slice(); } }
             else if (s.lost) cur = 0;
             else if (cur) run.push(s.b.bout_id);
-          }
+            if (last.get(s.b.event_id) === i) { if (cur) cut++; cur = 0; }
+          });
           if (!best) continue;
           out.push({ ...idOf(a), value: best, from: bs, to: be, gapCuts: cut, ids });
         }
@@ -864,7 +866,9 @@
       .sort((a, b) => LIST_ORDER.indexOf(a.list) - LIST_ORDER.indexOf(b.list) || gi(a.group) - gi(b.group))
       .map((p) => {
         const o = { ...(opts || {}), ...minimumsFor(p.list, opts) };
-        if (opts && opts.placements && !opts.eventsWithoutBouts) o.eventsWithoutBouts = eventsWithoutBouts(opts.placements.filter((r) => { const c = categorize(r); return c && c.list === p.list; }), p.bouts);
+        const inList = (r) => { const c = categorize(r); return c && c.list === p.list; };
+        if (opts && opts.breakRows) o.streakBreaks = breakMap(opts.breakRows.filter(inList));
+        else if (opts && opts.placements && !opts.streakBreaks) o.streakBreaks = breakMap(streakBreaks(opts.placements.filter(inList), p.bouts));
         const want = opts && opts.status ? Object.keys(BOUT_CARDS) : cards.filter((c) => BOUT_CARDS[c]);
         const full = Object.fromEntries(want.map((c) => [c, BOUT_CARDS[c].run(p.bouts, o)]));
         return { list: p.list, group: p.group, key: p.key, minimums: minimumsFor(p.list, opts), bouts: p.bouts.length,
@@ -901,14 +905,20 @@
              divisions: divs.size, divisionsWithBouts: nDivB, divisionShare: divs.size ? r1(nDivB / divs.size) : 0, byLevel };
   }
 
-  /** Placements whose event has no bout data, per person (for the streak "incomplete" flag). */
-  function eventsWithoutBouts(placements, bouts) {
-    // per athlete: an event counts as a gap for that athlete when none of the athlete's bouts there are in the data
-    const withBouts = new Set(); for (const b of bouts) { withBouts.add(b.a_person + "|" + b.event_id); withBouts.add(b.b_person + "|" + b.event_id); }
-    const m = new Map();
-    for (const r of placements) if (!withBouts.has(r.person_id + "|" + r.event_id)) { if (!m.has(r.person_id)) m.set(r.person_id, []); m.get(r.person_id).push({ event_id: r.event_id, date: r.date || String(r.year) }); }
-    return m;
+  /**
+   * Events that end an unbeaten streak although no loss is recorded: the athlete entered (has a placement, or a bout in a
+   * weight class whose winner is known) but did not win. Without a placement, a recorded win in the final counts as winning. One row per athlete and event, with the event's own fields.
+   */
+  function streakBreaks(placements, bouts) {
+    const k = (p, e) => p + "|" + e, div = (x) => x.event_id + "|" + (x.division_id ?? x.weight_label), won = new Set(), lost = new Set(), placed = new Set(placements.map((r) => k(r.person_id, r.event_id))), decided = new Set(), rows = new Map();
+    for (const r of placements) if (r.rank === 1) { won.add(k(r.person_id, r.event_id)); decided.add(div(r)); }
+    for (const s of sides(bouts)) { if (s.lost) lost.add(k(s.pid, s.b.event_id)); if (s.won && isFinal(s.b) && !placed.has(k(s.pid, s.b.event_id))) won.add(k(s.pid, s.b.event_id)); }
+    const add = (p, x) => { const i = k(p, x.event_id); if (p != null && !won.has(i) && !lost.has(i) && !rows.has(i)) rows.set(i, { person_id: p, event_id: x.event_id, event_name: x.event_name, date: x.date || String(x.year), year: x.year, style: x.style, style_group: x.style_group, age_group: x.age_group, level: x.level, continent: x.continent }); };
+    for (const r of placements) add(r.person_id, r);
+    for (const s of sides(bouts)) if (decided.has(div(s.b))) add(s.pid, s.b);
+    return [...rows.values()];
   }
+  function breakMap(rows) { const m = new Map(); for (const r of rows) { if (!m.has(r.person_id)) m.set(r.person_id, []); m.get(r.person_id).push({ event_id: r.event_id, date: r.date }); } return m; }
 
   // ------------------------------------------------------------------ drill-down, athlete page, cross-age
   /**
@@ -1041,7 +1051,7 @@
         olympicLegends: "Csak az olimpiai (ifjúsági olimpiai) érmek súlyozott pontja.", worldTitles: "VB-aranyak száma, súlyozás nélkül.", dominance: "Súlyozott pont osztva az aktív évek számával (első és utolsó érem között, legalább 3).",
         titleStreak: "Egymást követő aranyak azokon az olimpiákon és VB-ken, ahol elindult. Súlyozás nélkül.", careerSpan: "Évek az első és az utolsó érem között. Súlyozás nélkül.", weightKings: "Súlycsoportonként a legtöbb súlyozott pont.",
         versatility: "Érmes súlycsoportok és fogásnemek száma. Súlyozás nélkül.", oldestMedalists: "Életkor a legidősebben szerzett éremnél, a verseny napján. Súlyozás nélkül.", youngestMedalists: "Életkor a legfiatalabban szerzett éremnél, a verseny napján. Súlyozás nélkül.", grandSlam: "Olimpiai, világ- és kontinensbajnoki arany is; az érték a három verseny aranyainak összege. Súlyozás nélkül.", twoStyles: "Kötöttfogásban és szabadfogásban is érem; az érték a két fogásnem pontjainak összege a lista pontrendszere szerint.", ageRecords: "Életkor a cím évében. Súlyozás nélkül.", eternalFourth: "4–5. helyek száma érem nélkül. Súlyozás nélkül.", currentForm: "Az utolsó 4 év súlyozott pontja.",
-        unbeatenStreak: "Egymás utáni győzelmek a meglévő mérkőzésadatokban (döntetlen nem szakítja meg). Ha a versenyző közben olyan versenyen indult, amelynek mérkőzései nincsenek meg vagy hiányosak, a sorozat ott megszakad, mert nem tudjuk, mi történt.", winRatio: "Győzelmek aránya az eldöntött mérkőzésekből (döntetlen és ismeretlen kimenetel nélkül), csak a minimális mérkőzésszám felett. Holtversenynél a több mérkőzés áll elöl.", mostWins: "Győzelmek száma.", avgScored: "Szerzett pont mérkőzésenként.",
+        unbeatenStreak: "Egymás utáni győzelmek a meglévő mérkőzésadatokban (döntetlen nem szakítja meg). A sorozat rögzített vereségnél szakad meg, vagy olyan versenynél, amelyen a versenyző indult, de nem nyerte meg.", winRatio: "Győzelmek aránya az eldöntött mérkőzésekből (döntetlen és ismeretlen kimenetel nélkül), csak a minimális mérkőzésszám felett. Holtversenynél a több mérkőzés áll elöl.", mostWins: "Győzelmek száma.", avgScored: "Szerzett pont mérkőzésenként.",
         avgConceded: "Kapott pont mérkőzésenként (kevesebb a jobb).", avgMargin: "Átlagos pontkülönbség a győzelmeknél.", finisher: "Tussal vagy technikai fölénnyel nyert mérkőzések.", shutouts: "Győzelmek kapott pont nélkül.",
         elo: "Elo-érték (kezdő 1500, K=32): erősebb ellenfél legyőzése többet ér. A csúcsérték számít.", giantKiller: "Győzelmek legalább 100 Elo-ponttal erősebb ellenfél ellen.", rivalries: "Egymás elleni mérkőzések száma.", finalsKing: "Megnyert döntők aránya.", fastestWins: "Győzelem ideje." },
     },
@@ -1070,7 +1080,7 @@
         olympicLegends: "Weighted points of Olympic (Youth Olympic) medals only.", worldTitles: "Number of world titles, no weighting.", dominance: "Weighted points divided by active years (first to last medal, at least 3).",
         titleStreak: "Consecutive golds at the Olympics and Worlds the athlete entered. No weighting.", careerSpan: "Years between first and last medal. No weighting.", weightKings: "Most weighted points per weight class.",
         versatility: "Weight classes and styles with a medal. No weighting.", oldestMedalists: "Age at the medal won when oldest, on the event date. No weighting.", youngestMedalists: "Age at the medal won when youngest, on the event date. No weighting.", grandSlam: "Olympic, world and continental gold; the value is the sum of those golds. No weighting.", twoStyles: "Medals in both Greco-Roman and freestyle; the value is the points of the two styles under the list scoring.", ageRecords: "Age in the year of the title. No weighting.", eternalFourth: "4th–5th places without a medal. No weighting.", currentForm: "Weighted points of the last 4 years.",
-        unbeatenStreak: "Consecutive wins in the bout data available (a draw does not end it). If the athlete entered an event whose bouts are missing or incomplete, the streak stops there, because we do not know what happened.", winRatio: "Share of wins among decided bouts (draws and unknown outcomes left out), only above the minimum number of bouts. On equal ratio, more bouts rank higher.", mostWins: "Number of wins.", avgScored: "Points scored per bout.",
+        unbeatenStreak: "Consecutive wins in the bout data available (a draw does not end it). It ends at a recorded loss, or at an event the athlete entered but did not win.", winRatio: "Share of wins among decided bouts (draws and unknown outcomes left out), only above the minimum number of bouts. On equal ratio, more bouts rank higher.", mostWins: "Number of wins.", avgScored: "Points scored per bout.",
         avgConceded: "Points conceded per bout (fewer is better).", avgMargin: "Average margin in wins.", finisher: "Wins by fall or technical superiority.", shutouts: "Wins without conceding.",
         elo: "Elo rating (start 1500, K=32): beating stronger opponents is worth more. Peak value counts.", giantKiller: "Wins over opponents rated at least 100 Elo higher.", rivalries: "Bouts between the two.", finalsKing: "Share of finals won.", fastestWins: "Time of the win." },
     },
@@ -1080,7 +1090,7 @@
     DEFAULT_CONFIG, LIMITS, TIER_CHAINS, I18N, COMP_CARDS, BOUT_CARDS,
     normalizeConfig, mergeConfig, configDiff, isCustom, describeCustom, encodeConfig, decodeConfig,
     categorize, tierOf, partition, continentOf, styleKey,
-    scoreRows, leaderboards, competitionCards, boutCards, outcome, boutRecord, isFinal, boutCoverage, eventsWithoutBouts, cardAvailability, BOUT_MINIMUMS, MIN_CARD_ENTRIES, minimumsFor, roundRank, wilsonLower, elo,
+    scoreRows, leaderboards, competitionCards, boutCards, outcome, boutRecord, isFinal, boutCoverage, streakBreaks, cardAvailability, BOUT_MINIMUMS, MIN_CARD_ENTRIES, minimumsFor, roundRank, wilsonLower, elo,
     ageAt, ageRange, drill, drillBouts, athleteProfile, crossAge, medalIndex, weightingNotes, cardMethod, dedupe, dedupeBouts, dataChecks,
   };
 });

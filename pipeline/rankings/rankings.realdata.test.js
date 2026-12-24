@@ -35,14 +35,14 @@ for (const style of ["Greco-Roman", "Freestyle", "Female wrestling"]) for (const
   // 2) Elo: every athlete with enough bouts is rated
   const elig2 = [...rec].filter(([, r]) => r.w + r.l + r.d >= min.minEloBouts).length;
   check(part.cards.elo.length === elig2, `${tag} elo rates ${part.cards.elo.length}, ${elig2} have >= ${min.minEloBouts} bouts`);
-  // 3) streak: no loss and no bout-less event of the athlete inside the reported streak; the value is reachable
-  const gaps = new Map(); const withB = new Set(); for (const b of bs) { withB.add(b.a_person + "|" + b.event_id); withB.add(b.b_person + "|" + b.event_id); }
-  for (const r of ps) if (!withB.has(r.person_id + "|" + r.event_id)) { if (!gaps.has(r.person_id)) gaps.set(r.person_id, []); gaps.get(r.person_id).push(r.date || String(r.year)); }
+  // 3) streak: no loss and no event entered but not won inside the reported streak; the value is reachable
+  const won = new Set(ps.filter((r) => r.rank === 1).map((r) => r.person_id + "|" + r.event_id)), gaps = new Map();
+  for (const r of ps) if (!won.has(r.person_id + "|" + r.event_id)) { if (!gaps.has(r.person_id)) gaps.set(r.person_id, []); gaps.get(r.person_id).push(r.date || String(r.year)); }
   for (const e of part.cards.unbeatenStreak.slice(0, 50)) {
     const r = rec.get(e.person_id), inside = r.list.filter((s) => s.b.date >= e.from && s.b.date <= e.to);
     check(inside.filter((s) => s.won).length >= e.value, `${tag} streak ${e.name}: ${e.value} wins claimed, ${inside.filter((s) => s.won).length} in range`);
     const g = (gaps.get(e.person_id) || []).filter((d) => d > e.from && d < e.to);
-    check(!g.length, `${tag} streak ${e.name} runs across event(s) without bout data: ${g.join(",")}`);
+    check(!g.length, `${tag} streak ${e.name} runs across event(s) not won: ${g.join(",")}`);
     // losses inside the range are allowed only on the first or last day (other bouts of the same event)
     const midLoss = inside.filter((s) => s.lost && s.b.date > e.from && s.b.date < e.to);
     check(!midLoss.length, `${tag} streak ${e.name} has a loss inside ${e.from}..${e.to}`);

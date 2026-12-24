@@ -117,12 +117,13 @@ const lorincz = [
   const pl = [res("A", "A", "X", 2017, 2, "World Championship", 1, { event_id: "B0" }), res("A", "A", "X", 2017, 2, "World Championship", 1, { event_id: "NOBOUTS", date: "2017-01-03" })];
   const cov = R.boutCoverage(pl, bouts);
   assert.strictEqual(cov.events, 2); assert.strictEqual(cov.eventsWithBouts, 1); assert.strictEqual(cov.eventShare, 0.5);
-  const gaps = R.eventsWithoutBouts(pl, bouts);
-  const s2 = R.boutCards(bouts, ["unbeatenStreak"], { eventsWithoutBouts: gaps })[0].cards.unbeatenStreak[0];
-  // the no-bout event on 2017-01-03 cuts the streak: wins up to that day before it, 22 after
-  assert.strictEqual(s2.value, 22); assert.strictEqual(s2.gapCuts, 1);
-  const s3 = R.boutCards(bouts, ["unbeatenStreak"], { placements: pl })[0].cards.unbeatenStreak[0];
-  assert.strictEqual(s3.value, 22);
+  // streak (Peter, 2026-12-25): ends at a loss or at an event entered but not won; a won event with missing bouts does not end it
+  const streak = (pls) => R.boutCards(bouts, ["unbeatenStreak"], { placements: pls })[0].cards.unbeatenStreak[0];
+  const at = (ev, rank, date) => res("A", "A", "X", 2017, 2, "World Championship", rank, { event_id: ev, ...(date ? { date } : {}) });
+  assert.strictEqual(streak(pl).value, 25);                                              // NOBOUTS was won
+  assert.strictEqual(streak([at("B0", 1), at("NOBOUTS", 2, "2017-01-03")]).value, 22);   // entered, not won, no bouts: cut at its date
+  assert.strictEqual(streak([at("B0", 2)]).value, 20);                                   // not won, loss not recorded: cut after its last bout
+  assert.strictEqual(streak([at("B0", 2)]).gapCuts, 1);
 }
 
 // 7) field size only when n_entries present, clamped to 0.9..1.1
