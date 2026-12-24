@@ -28,8 +28,9 @@ for r in csv.DictReader(open(os.path.join(raw, "wikidata.csv"), encoding="utf-8"
 for (p, q), m in best.items():
     for b in m.get(True) or m[False]: cand[p].append(("wikidata", b, q.replace("http://", "https://")))
 mf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "birth_dates_manual.csv")   # kézzel megadott dátumok: minden más forrást felülírnak
+manual = {}   # athlete_id;birth_date;source;url;status;note
 if os.path.exists(mf):
-    for r in csv.DictReader(open(mf, encoding="utf-8"), delimiter=";"): cand[P(int(r["athlete_id"]))].append(("manual", norm(r["birth_date"]), r["note"]))
+    for r in csv.DictReader(open(mf, encoding="utf-8"), delimiter=";"): manual[P(int(r["athlete_id"]))] = r
 for p, oid, b in rd("olympedia.tsv"):
     if norm(b): cand[int(p)].append(("olympedia", norm(b), "https://www.olympedia.org/athletes/" + oid))
 
@@ -61,8 +62,7 @@ def misfit(p, b):
         if (g == "senior" and not 13 <= d <= 60) or (g == "veteran" and d < 34) or (g in LIMIT and (d > L + 1 or d < L - 9)): out.append((y, g, d, e))
     return out
 def decide(p, cs):
-    for s, b, ref in cs:
-        if s == "manual": return b, s, None, "ok", ref
+    if p in manual: r = manual[p]; return r["birth_date"], r["source"], r["url"] or None, r["status"], r["note"]
     full = [x for x in cs if len(x[1]) == 10]; cnt = collections.Counter()
     for s, b in {(s, b) for s, b, _ in full}: cnt[b] += 1
     src = lambda b: "+".join(sorted({s for s, x, _ in cs if x == b})); ref = lambda b: next(r for s, x, r in sorted(cs) [::-1] if x == b)
@@ -84,12 +84,12 @@ CREATE TABLE athlete_birth(athlete_id INTEGER PRIMARY KEY REFERENCES athlete, bi
 rows, minors, sus = [], 0, []
 for p in sorted(medal):
     cs = sorted(set(cand.get(p, [])))
-    if not cs: continue
+    if not cs and p not in manual: continue
     use = cs
     if len({x[:4] for _, x, _ in cs}) > 1:   # vitás évszám: ha van olyan dátum, amely minden versenyzett korosztállyal összefér, a többit elvetjük
-        use = [x for x in cs if x[0] == "manual"] or [x for x in cs if not misfit(p, x[1])] or cs
+        use = [x for x in cs if not misfit(p, x[1])] or cs
     b, s, u, st, note = decide(p, use)
-    if len(use) < len(cs) and st == "ok" and not note: note = "eltérő évszám a forrásokban, csak ez fér össze a versenyzett korosztályokkal"
+    if p not in manual and len(use) < len(cs) and st == "ok" and not note: note = "eltérő évszám a forrásokban, csak ez fér össze a versenyzett korosztályokkal"
     if any((x if len(x) == 10 else x + "-12-31") > lim18 for _, x, _ in cs): minors += 1; continue
     split(p, b); m = misfit(p, b)
     if m:   # rossz dátum, vagy a versenyzőhöz tévesen kötött eredmény (névrokon); csak 1-2 utánpótlás-eredmény miatt a dátum még használható
