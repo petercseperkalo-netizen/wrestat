@@ -69,10 +69,10 @@ wr("404.html", S.fill(tpl, S.notFoundPage("en")));
 
 // ---------- robots.txt és oldaltérkép ----------
 // A nagy adatfájlokat a robotok nem tudják feldolgozni (a Googlebot fájlonként 2 MB-ig olvas); a tartalom a HTML-ben is benne van.
-// A csak AI-tanításra gyűjtő robotok ki vannak tiltva: minden versenyzői és versenyoldal egy Worker-kérés, és egy teljes letöltésük túllépi
+// Az AI-tanításra gyűjtő és a látogatót nem hozó, nagy forgalmú robotok ki vannak tiltva (a Cloudflare tűzfalszabálya is ezeket tiltja): minden versenyzői és versenyoldal egy Worker-kérés, és egy teljes letöltésük túllépi
 // az ingyenes napi 100 000-es keretet. A keresőrobotok (Googlebot, Bingbot stb.) és a linkelőnézetek (facebookexternalhit) maradnak.
-const AI_TRAINING = ["ClaudeBot", "GPTBot", "CCBot", "meta-externalagent", "Bytespider", "MistralAI-Training"];
-wr("robots.txt", `User-agent: *\nDisallow: /api/\nDisallow: /data.json\nDisallow: /res/\nDisallow: /_seo/\n\n${AI_TRAINING.map(b => `User-agent: ${b}\n`).join("")}Disallow: /\n\nSitemap: ${S.ORIGIN}/sitemap.xml\n`);
+const BLOCKED_BOTS = ["ClaudeBot", "GPTBot", "CCBot", "meta-externalagent", "Bytespider", "MistralAI-Training", "meta-webindexer", "Epochal-Search", "SERankingBacklinksBot"];
+wr("robots.txt", `User-agent: *\nDisallow: /api/\nDisallow: /data.json\nDisallow: /res/\nDisallow: /_seo/\n\n${BLOCKED_BOTS.map(b => `User-agent: ${b}\n`).join("")}Disallow: /\n\nSitemap: ${S.ORIGIN}/sitemap.xml\n`);
 const files = [], LIM = 40000;
 const map = (name, urls) => { for (let i = 0, n = 1; i < urls.length; i += LIM, n++) { const f = `sitemaps/${name}${urls.length > LIM ? "-" + n : ""}.xml`; wr(f, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.slice(i, i + LIM).map(u => `<url><loc>${S.ORIGIN}${u}</loc></url>`).join("\n")}\n</urlset>\n`); files.push(f) } };
 map("oldalak", ["/", ...["hu", "en"].flatMap(l => ["home", ...S.VIEWS].map(v => S.viewPath(l, v)))]);
