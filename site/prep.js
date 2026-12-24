@@ -63,16 +63,18 @@ const EM=JSON.parse(fs.readFileSync(OUT+'evmeta.json','utf8'));
 // athletes, placements, events
 const evRow=r=>[r.event_name,r.date,sk(r.style),r.age_group,r.level,r.continent,...(EM[r.event_id]||['','']),r.age_label||''];
 const ev={},ath={},pl=[],mr=[];
+// csillagos versenyek: a nem hivatalos korai vb-k és Eb-k, valamint az 1906-os athéni játékok; az adatlapon ezeknek minden helyezése látszik
+const starred=(name,level)=>/^unoff\w+ (World|European) Championship$/i.test(name)||(name==='Olympic Games'&&level===6);
 const addA=(p,r)=>{if(!ath[p])ath[p]={n:r.name,c:[]};if(r.nation&&!ath[p].c.includes(r.nation))ath[p].c.push(r.nation)};
 for(const p of used){const rs=byP.get(p);if(!rs)continue;
- for(const r of rs){addA(p,r);if(!(r.level<=5||r.rank<=3))continue;ev[r.event_id]=ev[r.event_id]||evRow(r);pl.push([p,r.event_id,W(r),r.rank,r.nation])}}
+ for(const r of rs){addA(p,r);if(!(r.level<=5||r.rank<=3||starred(r.event_name,r.level)))continue;ev[r.event_id]=ev[r.event_id]||evRow(r);pl.push([p,r.event_id,W(r),r.rank,r.nation])}}
 for(const r of P){if(!(r.rank>=1&&r.rank<=3)||used.has(r.person_id))continue;addA(r.person_id,r);ev[r.event_id]=ev[r.event_id]||evRow(r);mr.push([r.person_id,r.event_id,W(r),r.rank,r.nation])}
-for(const r of P){if(r.level<=4&&!ev[r.event_id])ev[r.event_id]=evRow(r)}
+for(const r of P){if((r.level<=4||starred(r.event_name,r.level))&&!ev[r.event_id])ev[r.event_id]=evRow(r)}
 for(const b of B){if(!ev[b.event_id])ev[b.event_id]=evRow(b)} // helyezés nélküli, de mérkőzéses versenyek: a kártyák számolják, tehát a listában is látszaniuk kell
 for(const r of P){if(ev[r.event_id]&&r.person_id!=null)addA(r.person_id,r)}
 const ry={};for(const r of P){if(!ev[r.event_id]||r.person_id==null||used.has(r.person_id))continue;const y=+r.date.slice(0,4);(ry[r.person_id]=ry[r.person_id]||new Set()).add(y)}for(const p in ry)ry[p]=[...ry[p]].sort();
-// a nem hivatalos korai vb-k és Eb-k is szerepeljenek a versenylistában, a „Felnőtt egyéb” között, csillaggal
-const evList=Object.keys(ev).map(Number).filter(id=>ev[id][4]<=4||/^unoff\w+ (World|European) Championship$/i.test(ev[id][0]));
+// a nem hivatalos korai vb-k és Eb-k, valamint az 1906-os athéni játékok is szerepeljenek a versenylistában, a „Felnőtt egyéb” között, csillaggal
+const evList=Object.keys(ev).map(Number).filter(id=>ev[id][4]<=4||starred(ev[id][0],ev[id][4]));
 const NM=[],NI=new Map();const ni=n=>{if(!NI.has(n)){NI.set(n,NM.length);NM.push(n)}return NI.get(n)};
 // per-year full results + bouts (lazy files)
 const res={},evi={};

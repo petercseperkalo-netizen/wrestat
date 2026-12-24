@@ -16,7 +16,7 @@ export const homePath = l => `/${l}/`;
 export const viewPath = (l, v) => v === "home" ? homePath(l) : `/${l}/${PATHS[l][v]}`;
 const idSlug = (id, s) => s ? `${id}-${s}` : String(id);
 export const athletePath = (l, id, name) => `/${l}/${PATHS[l].athlete}/${idSlug(id, slug(nice(name)))}`;
-export const eventPath = (l, id, e) => `/${l}/${PATHS[l].event}/${idSlug(id, slug(e[1].slice(0, 4) + " " + e[0]))}`;
+export const eventPath = (l, id, e) => `/${l}/${PATHS[l].event}/${idSlug(id, slug(e[1].slice(0, 4) + " " + (starName(e) || e[0])))}`;
 
 const TX = {
   hu: {
@@ -70,7 +70,15 @@ const kgOf = w => parseFloat(String(w).split("~")[0].replace(/^Vet\s*[A-G]\s*/i,
 const place = e => [e[6], e[7]].filter(Boolean).join(", ");
 // a hivatalos versenynevek magyar megfelelője csak a pontosan ismert neveknél
 const HUEV = { "Olympic Games": "Olimpia", "World Championship": "Világbajnokság", "European Championship": "Európa-bajnokság", "Asian Championship": "Ázsia-bajnokság", "Pan American Championship": "Pánamerikai bajnokság", "African Championship": "Afrika-bajnokság", "Oceania Championship": "Óceánia-bajnokság", "South American Championship": "Dél-amerikai bajnokság" };
-const evName = (e, l) => l === "hu" && HUEV[e[0]] || e[0];
+// nem hivatalos korai vb-k és Eb-k, 1906 (Athén): csillag, mint az alkalmazás evName-jében
+const starName = e => { if (e[0] === "Olympic Games" && e[4] === 6) return "Intercalated Games*"; const m = /^unoff\w+ (World|European) Championship$/i.exec(e[0]); return m && `Unofficial ${m[1]} Championship*` };
+const HUSTAR = { "Intercalated Games*": "Athéni játékok*", "Unofficial World Championship*": "Nem hivatalos világbajnokság*", "Unofficial European Championship*": "Nem hivatalos Európa-bajnokság*" };
+const evName = (e, l) => { const s = starName(e); return l === "hu" ? HUSTAR[s] || HUEV[e[0]] || e[0] : s || e[0] };
+// a csillag magyarázata (rövidített változata az alkalmazás unoffNote-jának)
+const STARNOTE = {
+  hu: { "Intercalated Games*": "* Az UWW eredménytára olimpiaként tartja nyilván, a Nemzetközi Olimpiai Bizottság viszont nem ismeri el hivatalos olimpiának.", "Unofficial World Championship*": "* Az UWW az 1921 előtti világbajnokságokat nem tekinti hivatalosnak. Az első hivatalos világbajnokság az 1921-es helsinki volt.", "Unofficial European Championship*": "* Az UWW eredménytára nem hivatalos Európa-bajnokságként tartja nyilván; az első hivatalos az 1925-ös milánói volt." },
+  en: { "Intercalated Games*": "* UWW's results database lists these as Olympic Games, but the International Olympic Committee does not recognise them as official.", "Unofficial World Championship*": "* UWW does not regard World Championships before 1921 as official. The first official one was held in Helsinki in 1921.", "Unofficial European Championship*": "* UWW's results database lists this event as an unofficial European Championship; the first official one was held in Milan in 1925." },
+};
 const link = (h, t) => `<a href="${esc(h)}">${esc(t)}</a>`;
 const styles = (st, l) => st.map(s => TX[l].style[s]).join(", ");
 const json = o => JSON.stringify(o).replace(/</g, "\\u003c");
@@ -120,6 +128,8 @@ export function eventPage(l, id, v, N) {
   const desc = hu ? `${head}${pl ? `, ${pl}` : ""}: ${sub}. Dobogósok és teljes eredménylista ${ws.length} súlycsoportban.` : `${head}${pl ? `, ${pl}` : ""}: ${sub}. Medallists and full results in ${ws.length} weight class${ws.length === 1 ? "" : "es"}.`;
   const who = x => typeof x === "number" && N[x] ? link(athletePath(l, x, N[x]), nice(N[x])) : esc(nice(typeof x === "number" ? "?" : x || "?"));
   let h = `<h1 class="h2">${esc(head)}</h1><p>${esc([pl, e[1], sub].filter(Boolean).join(" · "))}</p>`;
+  const note = STARNOTE[l][starName(e)];
+  if (note) h += `<p>${esc(note)}</p>`;
   for (const w of ws) h += `<h2>${esc(fmtW(w, l))}</h2><ol class="seor">${v.d[w].map(r => `<li${r[0] ? ` value="${+r[0]}"` : ' class="nr"'}>${who(r[1])}${r[2] ? ` (${esc(r[2])})` : ""}</li>`).join("")}</ol>`;
   h += `<p>${link(viewPath(l, "events"), NAV[l].events)}</p>`;
   const path = eventPath(l, id, e);

@@ -159,7 +159,7 @@
   "note_en": ""
  },
  {
-  "pid": 111417,
+  "pid": 204,
   "name": "Heinrich Rondi",
   "nat": "GER",
   "sport_hu": "súlyemelés",
@@ -167,9 +167,16 @@
   "youth": false,
   "wrestling": [
    {
+    "year": 1906,
+    "event_hu": "Nem hivatalos Európa-bajnokság*",
+    "event_en": "Unofficial European Championship*",
+    "rank": 1,
+    "style": "GR"
+   },
+   {
     "year": 1907,
-    "event_hu": "Világbajnokság",
-    "event_en": "World Championships",
+    "event_hu": "Nem hivatalos világbajnokság*",
+    "event_en": "Unofficial World Championship*",
     "rank": 2,
     "style": "GR"
    }
@@ -205,8 +212,8 @@
    }
   ],
   "wiki_only": false,
-  "note_hu": "Az 1920 előtti súlyemelő-világbajnokságokat a szövetség 1983-ban ismerte el hivatalosnak.",
-  "note_en": "Weightlifting World Championships before 1920 were recognised as official in 1983."
+  "note_hu": "Az 1920 előtti súlyemelő-világbajnokságokat a szövetség 1983-ban ismerte el hivatalosnak. * A birkózásban az UWW az 1921 előtti világbajnokságokat és az 1925 előtti Európa-bajnokságokat nem tekinti hivatalosnak.",
+  "note_en": "Weightlifting World Championships before 1920 were recognised as official in 1983. * In wrestling, UWW does not regard World Championships before 1921 and European Championships before 1925 as official."
  },
  {
   "pid": 2043,
