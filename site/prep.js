@@ -3,6 +3,8 @@ const rd=f=>fs.readFileSync(f,'utf8').trim().split('\n').map(JSON.parse);
 const EX=process.env.EXPORT_DIR?process.env.EXPORT_DIR.replace(/\/?$/,'/'):'/mnt/project-files/wrestling-db/export/';
 const OUT=process.env.OUT_DIR?process.env.OUT_DIR.replace(/\/?$/,'/'):'/tmp/proto/';
 const P=rd(EX+'placements.jsonl').filter(r=>r.style_group==='olympic'&&!r.is_team&&!/team/i.test(r.weight_label||'')), B=rd(EX+'bouts.jsonl').filter(b=>b.style_group==='olympic');
+// a német Wikipédia életrajzaiból vett mérkőzések: a verseny listája nem teljes, veretlenségi sorozatba nem számít
+for(const b of B)if(b.source==='dewiki')b.partial=1;
 const OLDSRC=new Set(['wikipedia','olympedia','olympic_results_book']);
 for(const b of B){if(!OLDSRC.has(b.source))continue;if(b.duration&&b.win_type)b.win_type=b.win_type+' '+b.duration;if(b.a_bad!=null&&b.b_bad!=null)b.cp='H '+b.a_bad+'–'+b.b_bad;else if(b.a_cp!=null&&b.b_cp!=null)b.cp='O '+b.a_cp+'–'+b.b_cp;if(b.judges&&!b.cp)b.cp='J '+b.judges}
 const ORD={first:1,second:2,third:3,fourth:4,fifth:5,sixth:6,seventh:7,'1st':1,'2nd':2,'3rd':3,'4th':4,'5th':5,'6th':6};
@@ -79,7 +81,7 @@ const NM=[],NI=new Map();const ni=n=>{if(!NI.has(n)){NI.set(n,NM.length);NM.push
 // per-year full results + bouts (lazy files)
 const res={},evi={};
 for(const r of P){if(!ev[r.event_id])continue;const y=+r.date.slice(0,4),k=r.event_id+'|'+W(r);const Y=(res[y]=res[y]||{});const d=(Y[k]=Y[k]||{r:[],b:[]});d.r.push([r.rank,ath[r.person_id]?r.person_id:r.name,r.nation])}
-for(const b of B){if(!ev[b.event_id])continue;const y=+String(b.date).slice(0,4),k=b.event_id+'|'+(divW.get(b.division_id)||(shortW(b.weight_label)+(b.vet_cat?'~'+b.vet_cat:'')));const Y=(res[y]=res[y]||{});const d=(Y[k]=Y[k]||{r:[],b:[]});
+for(const b of B){if(!ev[b.event_id])continue;const y=+String(b.date).slice(0,4),k=b.event_id+'|'+(divW.get(b.division_id)||(shortW(b.weight_label)+(b.vet_cat?'~'+b.vet_cat:'')));const Y=(res[y]=res[y]||{});const d=(Y[k]=Y[k]||{r:[],b:[]});if(b.partial)d.p=1;
  const sd=(p,n)=>p!=null&&ath[p]?p:n;d.b.push([b.round,sd(b.a_person,b.a_name),b.a_nation,sd(b.b_person,b.b_name),b.b_nation,b.winner,b.a_pts,b.b_pts,b.win_type,b.cp||null,b.per||null,b.bout_id])}
 fs.mkdirSync(OUT+'res',{recursive:true});
 for(const y in res){for(const k in res[y]){res[y][k].r.sort((a,b)=>(a[0]??999)-(b[0]??999));const e=+k.split('|')[0];evi[e]=evi[e]||[0,0];evi[e][0]++;if(res[y][k].b.length)evi[e][1]=1}
@@ -96,7 +98,7 @@ const by={};for(const b of B){if(!ev[b.event_id])continue;const y=+String(b.date
 for(const st of ['FS','GR','WW']){const E={},rows=[],seen=new Set();
  for(const b of BM){if(sk(b.style)!==st)continue;if(!R.categorize(b))continue;E[b.event_id]=E[b.event_id]||[b.event_name,b.date.slice(0,10),b.age_group,b.level];
   if(b.a_person!=null)seen.add(b.a_person+'|'+b.event_id);if(b.b_person!=null)seen.add(b.b_person+'|'+b.event_id);
-  rows.push([b.event_id,b.date.slice(0,10),b.stage??null,b.round??null,b.round_no??null,b.match_no??null,b.bout_id??null,b.a_person??null,b.b_person??null,b.a_person==null?b.a_name:0,b.b_person==null?b.b_name:0,b.a_nation||0,b.b_nation||0,b.winner||0,b.a_pts??null,b.b_pts??null,b.win_type||0,b.duration_s??null,shortW(b.weight_label)])}
+  rows.push([b.event_id,b.date.slice(0,10),b.stage??null,b.round??null,b.round_no??null,b.match_no??null,b.bout_id??null,b.a_person??null,b.b_person??null,b.a_person==null?b.a_name:0,b.b_person==null?b.b_name:0,b.a_nation||0,b.b_nation||0,b.winner||0,b.a_pts??null,b.b_pts??null,b.win_type||0,b.duration_s??null,shortW(b.weight_label),...(b.partial?[1]:[])])}
  const gaps=[];for(const r of PM){if(sk(r.style)!==st||!R.categorize(r)||r.person_id==null)continue;if(seen.has(r.person_id+'|'+r.event_id))continue;E[r.event_id]=E[r.event_id]||[r.event_name,r.date.slice(0,10),r.age_group,r.level];gaps.push([r.person_id,r.event_id,r.rank,shortW(r.weight_label)])}
  fs.writeFileSync(OUT+'res/bb_'+st+'.json',JSON.stringify({E,b:rows,g:gaps}))}
 
