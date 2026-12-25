@@ -2,6 +2,7 @@
 """Mérkőzések betöltése Wikipédia-életrajzokból (több nyelv), forrás: 'wikibio', nem megerősített, részleges mérkőzéslista.
 Csak hozzáfűz; ha a súlycsoportban a pár mérkőzése már megvan, a sort kihagyja. A sorok saját forráslinkje a result_raw mezőbe kerül.
 Karelin (karelin_bouts_2026-12-25.json): Peter 2026-12-25 10:42: „Kareliné mehet”.
+Nemzetközi top 50 (top50_bouts_2026-12-25.json, 172 mérkőzés): Peter 2026-12-25: „Mérkőzések és összevonás is”.
 Használat: load_wikibio_bouts.py DB SOROK.json "jóváhagyás szövege" """
 import sqlite3, sys, json, datetime
 db, src, ok = sys.argv[1:4]
