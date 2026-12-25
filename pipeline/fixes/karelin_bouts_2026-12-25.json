@@ -1,0 +1,476 @@
+{
+"rows": [
+{
+"div": 5008,
+"round": null,
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "URS",
+"b": 6972,
+"b_name": "Tomas Johansson",
+"b_nation": "SWE",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": "VFA",
+"raw": "Fall",
+"duration": null,
+"sources": [
+"https://de.wikipedia.org/wiki/Alexander_Alexandrowitsch_Karelin"
+]
+},
+{
+"div": 5249,
+"round": null,
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "URS",
+"b": 9680,
+"b_name": "Craig Pittman",
+"b_nation": "USA",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": "VFA",
+"raw": "Fall",
+"duration": "3:16",
+"sources": [
+"https://en.wikipedia.org/wiki/Aleksandr_Karelin"
+]
+},
+{
+"div": 5249,
+"round": "final",
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "URS",
+"b": 11059,
+"b_name": "Laszlo Klauz",
+"b_nation": "HUN",
+"winner": "a",
+"score": [
+7,
+0
+],
+"type": null,
+"raw": null,
+"duration": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Aleksandr_Karelin",
+"https://de.wikipedia.org/wiki/László_Klauz"
+]
+},
+{
+"div": 5679,
+"round": "final",
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "URS",
+"b": 5823,
+"b_name": "Rangel Gerovski",
+"b_nation": "BUL",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": "VPO",
+"raw": "Decision",
+"duration": null,
+"sources": [
+"https://de.wikipedia.org/wiki/Rangel_Gerowski"
+]
+},
+{
+"div": 5532,
+"round": null,
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "URS",
+"b": 5823,
+"b_name": "Rangel Gerovski",
+"b_nation": "BUL",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": "VFA",
+"raw": "Fall",
+"duration": null,
+"sources": [
+"https://de.wikipedia.org/wiki/Rangel_Gerowski"
+]
+},
+{
+"div": 5532,
+"round": null,
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "URS",
+"b": 10142,
+"b_name": "Matt Ghaffari",
+"b_nation": "USA",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": null,
+"raw": null,
+"duration": null,
+"sources": [
+"https://de.wikipedia.org/wiki/Matt_Ghaffari"
+]
+},
+{
+"div": 5882,
+"round": "final",
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "URS",
+"b": 10142,
+"b_name": "Matt Ghaffari",
+"b_nation": "USA",
+"winner": "a",
+"score": [
+3,
+0
+],
+"type": null,
+"raw": null,
+"duration": null,
+"sources": [
+"https://de.wikipedia.org/wiki/Matt_Ghaffari"
+]
+},
+{
+"div": 6476,
+"round": null,
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "RUS",
+"b": 10142,
+"b_name": "Matt Ghaffari",
+"b_nation": "USA",
+"winner": "a",
+"score": [
+2,
+0
+],
+"type": null,
+"raw": null,
+"duration": null,
+"sources": [
+"https://de.wikipedia.org/wiki/Matt_Ghaffari",
+"https://de.wikipedia.org/wiki/Alexander_Alexandrowitsch_Karelin"
+]
+},
+{
+"div": 6476,
+"round": null,
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "RUS",
+"b": 6972,
+"b_name": "Tomas Johansson",
+"b_nation": "SWE",
+"winner": "a",
+"score": [
+12,
+1
+],
+"type": null,
+"raw": null,
+"duration": null,
+"sources": [
+"https://ru.wikipedia.org/wiki/Карелин,_Александр_Александрович",
+"https://lgz.ru/article/s-zolotoy-medalyu-na-slomannykh-ryebrakh/"
+]
+},
+{
+"div": 6476,
+"round": "final",
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "RUS",
+"b": 12970,
+"b_name": "Sergej Mureiko",
+"b_nation": "MDA",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": "VFA",
+"raw": "Fall",
+"duration": "1:40",
+"sources": [
+"https://de.wikipedia.org/wiki/Alexander_Alexandrowitsch_Karelin",
+"https://de.wikipedia.org/wiki/Sergei_Mureiko",
+"https://ru.wikipedia.org/wiki/Карелин,_Александр_Александрович",
+"https://www.sports.ru/wrestling/blogs/3230080.html"
+]
+},
+{
+"div": 6827,
+"round": "final",
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "RUS",
+"b": 11058,
+"b_name": "Hector Milian",
+"b_nation": "CUB",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": null,
+"raw": null,
+"duration": null,
+"sources": [
+"https://ru.wikipedia.org/wiki/Карелин,_Александр_Александрович",
+"https://lgz.ru/article/s-zolotoy-medalyu-na-slomannykh-ryebrakh/"
+]
+},
+{
+"div": 7429,
+"round": null,
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "RUS",
+"b": 12970,
+"b_name": "Sergej Mureiko",
+"b_nation": "MDA",
+"winner": "a",
+"score": [
+8,
+0
+],
+"type": null,
+"raw": null,
+"duration": null,
+"sources": [
+"https://de.wikipedia.org/wiki/Sergei_Mureiko"
+]
+},
+{
+"div": 7094,
+"round": "semifinal",
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "RUS",
+"b": 10142,
+"b_name": "Matt Ghaffari",
+"b_nation": "USA",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": null,
+"raw": null,
+"duration": null,
+"sources": [
+"https://de.wikipedia.org/wiki/Matt_Ghaffari"
+]
+},
+{
+"div": 7094,
+"round": "final",
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "RUS",
+"b": 12970,
+"b_name": "Sergej Mureiko",
+"b_nation": "MDA",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": "VPO",
+"raw": "Decision",
+"duration": null,
+"sources": [
+"https://de.wikipedia.org/wiki/Sergei_Mureiko",
+"https://ru.wikipedia.org/wiki/Карелин,_Александр_Александрович"
+]
+},
+{
+"div": 7696,
+"round": null,
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "RUS",
+"b": 11188,
+"b_name": "Rene Schiekel",
+"b_nation": "GER",
+"winner": "a",
+"score": [
+4,
+1
+],
+"type": null,
+"raw": null,
+"duration": null,
+"sources": [
+"https://de.wikipedia.org/wiki/Alexander_Alexandrowitsch_Karelin"
+]
+},
+{
+"div": 7696,
+"round": "final",
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "RUS",
+"b": 16367,
+"b_name": "Piotr Kotok",
+"b_nation": "UKR",
+"winner": "a",
+"score": [
+3,
+0
+],
+"type": null,
+"raw": null,
+"duration": null,
+"sources": [
+"https://ru.wikipedia.org/wiki/Карелин,_Александр_Александрович",
+"https://de.wikipedia.org/wiki/Alexander_Alexandrowitsch_Karelin",
+"https://www.sports.ru/wrestling/blogs/3230080.html"
+]
+},
+{
+"div": 8496,
+"round": null,
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "RUS",
+"b": 12970,
+"b_name": "Sergej Mureiko",
+"b_nation": "BUL",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": "VFA",
+"raw": "Fall",
+"duration": "2:24",
+"sources": [
+"https://de.wikipedia.org/wiki/Sergei_Mureiko"
+]
+},
+{
+"div": 8496,
+"round": "final",
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "RUS",
+"b": 15637,
+"b_name": "Georgi Saldadze",
+"b_nation": "UKR",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": null,
+"raw": null,
+"duration": "2:27",
+"sources": [
+"https://ru.wikipedia.org/wiki/Карелин,_Александр_Александрович"
+]
+},
+{
+"div": 9233,
+"round": "final",
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "RUS",
+"b": 12970,
+"b_name": "Sergej Mureiko",
+"b_nation": "BUL",
+"winner": "a",
+"score": [
+2,
+0
+],
+"type": null,
+"raw": null,
+"duration": null,
+"sources": [
+"https://de.wikipedia.org/wiki/Sergei_Mureiko"
+]
+},
+{
+"div": 4558,
+"round": null,
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "URS",
+"b": 6265,
+"b_name": "Jeffrey Blatnick",
+"b_nation": "USA",
+"winner": "a",
+"score": [
+13,
+0
+],
+"type": "VDQ",
+"raw": "Disqualification",
+"duration": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Aleksandr_Karelin"
+]
+},
+{
+"div": 4558,
+"round": null,
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "URS",
+"b": 11840,
+"b_name": "Juan Poulot",
+"b_nation": "CUB",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": "VFA",
+"raw": "Fall",
+"duration": "1:26",
+"sources": [
+"https://en.wikipedia.org/wiki/Aleksandr_Karelin"
+]
+},
+{
+"div": 4558,
+"round": null,
+"a": 10904,
+"a_name": "Alexander Karelin",
+"a_nation": "URS",
+"b": 11841,
+"b_name": "Kenichi Mikosawa",
+"b_nation": "JPN",
+"winner": "a",
+"score": [
+null,
+null
+],
+"type": null,
+"raw": null,
+"duration": null,
+"sources": [
+"https://en.wikipedia.org/wiki/Aleksandr_Karelin"
+]
+}
+]
+}
