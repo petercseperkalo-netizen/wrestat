@@ -118,6 +118,8 @@ async function seoPage(req, env, url) {
     if (r.ok) {
       const j = await r.json();
       if (kind === "a" && j.A[id]) page = S.athletePage(lang, id, j.A[id], j.E);
+      const to = kind === "a" && !page && j.M?.[id]; // beolvasztott rekord: a megmaradó versenyző adatlapjára
+      if (to) return Response.redirect(new URL(S.athletePath(lang, to[0], to[1]) + url.search, url).href, 301);
       if (kind === "e" && j.V[id]) page = S.eventPage(lang, id, j.V[id], j.N);
     }
   }

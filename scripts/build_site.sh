@@ -18,6 +18,12 @@ step "számok egyezése (kártyák, listák, adatlapok, adatbázis)"
 node --max-old-space-size=${NODE_MEM:-6000} $ROOT/scripts/test_consistency.mjs "$D" "$W/export" | tee -a "$LOG"
 step "fotók ellenőrzése (azonosító ↔ név)"
 python3 -I $ROOT/scripts/check_photos.py "$D" | tee -a "$LOG"
+# beolvasztott rekord -> megmaradó versenyző: a régi webcímek átirányításához (build_seo.mjs használja fel és törli)
+python3 -I - "$W/ro.sqlite" "$D/merged.json" <<'PY'
+import json, sqlite3, sys
+c = sqlite3.connect(sys.argv[1])
+json.dump(dict(c.execute("SELECT athlete_id, person_id FROM person_map WHERE athlete_id<>person_id")), open(sys.argv[2], "w"))
+PY
 python3 -I $ROOT/scripts/live_config.py "$D/index.html" | tee -a "$LOG"
 step "keresőbarát oldalak, oldaltérkép"
 node $ROOT/scripts/build_seo.mjs "$D" | tee -a "$LOG"

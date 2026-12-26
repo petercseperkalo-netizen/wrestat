@@ -55,6 +55,14 @@ for (const [id, a] of ath) {
 }
 const shards = (m, size, make) => { const g = new Map(); for (const [id, v] of m) { const k = Math.floor(id / size); if (!g.has(k)) g.set(k, []); g.get(k).push([id, v]) } for (const [k, l] of g) make(k, l); return g.size };
 const na = shards(ath, S.ATHLETE_SHARD, (k, l) => { const E = {}; for (const [, a] of l) for (const r of a.r) E[r[0]] = EV[r[0]]; wr(`_seo/a/${k}.json`, JSON.stringify({ A: Object.fromEntries(l), E })) });
+// Beolvasztott rekordok: régi azonosító -> [megmaradó azonosító, név]; a Worker ezekről a címekről 301-gyel a megmaradó adatlapra visz
+let moved = 0; const mf = path.join(D, "merged.json");
+if (fs.existsSync(mf)) {
+  const g = new Map();
+  for (const [o, t] of Object.entries(rd("merged.json"))) if (ath.has(t) && !ath.has(+o)) { const k = Math.floor(o / S.ATHLETE_SHARD); if (!g.has(k)) g.set(k, {}); g.get(k)[o] = [t, A[t].n]; moved++ }
+  for (const [k, M] of g) { const f = `_seo/a/${k}.json`, j = fs.existsSync(path.join(D, f)) ? rd(f) : { A: {}, E: {} }; j.M = M; wr(f, JSON.stringify(j)) }
+  fs.unlinkSync(mf);
+}
 const ne = shards(evs, S.EVENT_SHARD, (k, l) => { const N = {}; for (const [, v] of l) for (const w in v.d) for (const r of v.d[w]) if (typeof r[1] === "number" && A[r[1]]) N[r[1]] = A[r[1]].n; wr(`_seo/e/${k}.json`, JSON.stringify({ V: Object.fromEntries(l), N })) });
 
 // ---------- kezdőlap, menüpontok, 404 ----------
@@ -81,4 +89,4 @@ for (const l of ["hu", "en"]) {
   map(`versenyzok-${l}`, [...ath].filter(([, a]) => !a.x).map(([id, a]) => S.athletePath(l, id, a.n)));
 }
 wr("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${files.map(f => `<sitemap><loc>${S.ORIGIN}/${f}</loc></sitemap>`).join("\n")}\n</sitemapindex>\n`);
-console.log(`SEO: ${ath.size} versenyző (${idx} indexelhető, ${minor} friss U18-as érdemi eredménnyel, noindex), ${evs.size} verseny, ${na}+${ne} adatdarab, ${files.length} oldaltérkép`);
+console.log(`SEO: ${ath.size} versenyző (${idx} indexelhető, ${minor} friss U18-as érdemi eredménnyel, noindex), ${evs.size} verseny, ${na}+${ne} adatdarab, ${files.length} oldaltérkép, ${moved} átirányított régi versenyzői cím`);

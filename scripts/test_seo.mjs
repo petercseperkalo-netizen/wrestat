@@ -20,4 +20,6 @@ for (const f of fs.readdirSync(D + "/sitemaps")) for (const [, u] of fs.readFile
   assert.strictEqual(p.path, u); assert(!p.noindex, u);
   assert(!/\b(undefined|NaN|null)\b/.test(p.title + p.desc) && !/>(undefined|NaN|null)</.test(p.html), u);
 }
-console.log(`SEO-ellenőrzés rendben: ${n} cím`);
+let mv = 0; // átirányítások: a cél létező adatlap, és nem irányít tovább
+for (const f of fs.readdirSync(D + "/_seo/a")) { const j = rd("_seo/a/" + f); for (const o in j.M || {}) { const [t, nm] = j.M[o], k = shard("a", Math.floor(t / S.ATHLETE_SHARD)); assert(!j.A[o] && k.A[t]?.n === nm && !k.M?.[t], "hibás átirányítás: " + o); mv++ } }
+console.log(`SEO-ellenőrzés rendben: ${n} cím, ${mv} átirányítás`);
