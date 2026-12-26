@@ -1,0 +1,10687 @@
+{
+"new": [
+{
+"id": -1,
+"name": "Stivilla",
+"land": "Italien",
+"nat": "ITA",
+"st": "FS",
+"kg": 48.0
+},
+{
+"id": -2,
+"name": "Pank Chang Ryong",
+"land": "Korea",
+"nat": "KOR",
+"st": "FS",
+"kg": 48.0
+},
+{
+"id": -3,
+"name": "Ali Hadi",
+"land": "Irak",
+"nat": "IRQ",
+"st": "FS",
+"kg": 52.0
+},
+{
+"id": -4,
+"name": "Pak Sung Gul",
+"land": "Korea",
+"nat": "KOR",
+"st": "FS",
+"kg": 52.0
+},
+{
+"id": -5,
+"name": "Klimcak",
+"land": "CSSR",
+"nat": "CSR",
+"st": "FS",
+"kg": 52.0
+},
+{
+"id": -6,
+"name": "Kraft",
+"land": "USA",
+"nat": "USA",
+"st": "FS",
+"kg": 52.0
+},
+{
+"id": -7,
+"name": "Achour",
+"land": "Libanon",
+"nat": "LIB",
+"st": "FS",
+"kg": 52.0
+},
+{
+"id": -8,
+"name": "Choi Seung Gil",
+"land": "Korea",
+"nat": "KOR",
+"st": "FS",
+"kg": 57.0
+},
+{
+"id": -9,
+"name": "B. Müller",
+"land": "Schweiz",
+"nat": "SUI",
+"st": "FS",
+"kg": 57.0
+},
+{
+"id": -10,
+"name": "Djahangier",
+"land": "Iran",
+"nat": "IRI",
+"st": "FS",
+"kg": 57.0
+},
+{
+"id": -11,
+"name": "Sajar",
+"land": "Israel",
+"nat": "ISR",
+"st": "FS",
+"kg": 57.0
+},
+{
+"id": -12,
+"name": "Sembroni",
+"land": "Italien",
+"nat": "ITA",
+"st": "FS",
+"kg": 57.0
+},
+{
+"id": -13,
+"name": "Ballery",
+"land": "Frankreich",
+"nat": "FRA",
+"st": "FS",
+"kg": 57.0
+},
+{
+"id": -14,
+"name": "Brötzner",
+"land": "Österreich",
+"nat": "AUT",
+"st": "FS",
+"kg": 62.0
+},
+{
+"id": -15,
+"name": "Abdulah",
+"land": "Irak",
+"nat": "IRQ",
+"st": "FS",
+"kg": 62.0
+},
+{
+"id": -16,
+"name": "Zun Dong Ruil",
+"land": "Korea",
+"nat": "KOR",
+"st": "FS",
+"kg": 62.0
+},
+{
+"id": -17,
+"name": "Mavrouk",
+"land": "Tunesien",
+"nat": "TUN",
+"st": "FS",
+"kg": 62.0
+},
+{
+"id": -18,
+"name": "Nikolow",
+"land": "Bulgarien",
+"nat": "BUL",
+"st": "FS",
+"kg": 62.0
+},
+{
+"id": -19,
+"name": "Riad",
+"land": "Libanon",
+"nat": "LIB",
+"st": "FS",
+"kg": 62.0
+},
+{
+"id": -20,
+"name": "Nanchen",
+"land": "Schweiz",
+"nat": "SUI",
+"st": "FS",
+"kg": 62.0
+},
+{
+"id": -21,
+"name": "Kolton",
+"land": "Israel",
+"nat": "ISR",
+"st": "FS",
+"kg": 74.0
+},
+{
+"id": -22,
+"name": "Symons",
+"land": "Kanada",
+"nat": "CAN",
+"st": "FS",
+"kg": 74.0
+},
+{
+"id": -23,
+"name": "Zun Gil Song",
+"land": "Korea",
+"nat": "KOR",
+"st": "FS",
+"kg": 74.0
+},
+{
+"id": -24,
+"name": "Milhit",
+"land": "Schweiz",
+"nat": "SUI",
+"st": "FS",
+"kg": 74.0
+},
+{
+"id": -25,
+"name": "Callego",
+"land": "USA",
+"nat": "USA",
+"st": "FS",
+"kg": 74.0
+},
+{
+"id": -26,
+"name": "Djemil",
+"land": "Zypern",
+"nat": "CYP",
+"st": "FS",
+"kg": 74.0
+},
+{
+"id": -27,
+"name": "Gouassi",
+"land": "Libanon",
+"nat": "LIB",
+"st": "FS",
+"kg": 74.0
+},
+{
+"id": -28,
+"name": "Choi Sang Sup",
+"land": "Korea",
+"nat": "KOR",
+"st": "FS",
+"kg": 68.0
+},
+{
+"id": -29,
+"name": "Tosti",
+"land": "Italien",
+"nat": "ITA",
+"st": "FS",
+"kg": 68.0
+},
+{
+"id": -30,
+"name": "Rasih",
+"land": "Zypern",
+"nat": "CYP",
+"st": "FS",
+"kg": 68.0
+},
+{
+"id": -31,
+"name": "Abdouli",
+"land": "Irak",
+"nat": "IRQ",
+"st": "FS",
+"kg": 68.0
+},
+{
+"id": -32,
+"name": "Eserdine",
+"land": "Libanon",
+"nat": "LIB",
+"st": "FS",
+"kg": 68.0
+},
+{
+"id": -33,
+"name": "Aschuri",
+"land": "Israel",
+"nat": "ISR",
+"st": "FS",
+"kg": 100.0
+},
+{
+"id": -34,
+"name": "Khalid",
+"land": "Irak",
+"nat": "IRQ",
+"st": "FS",
+"kg": 100.0
+},
+{
+"id": -35,
+"name": "Ruggero",
+"land": "Italien",
+"nat": "ITA",
+"st": "FS",
+"kg": 82.0
+},
+{
+"id": -36,
+"name": "Afzal",
+"land": "Pakistan",
+"nat": "PAK",
+"st": "FS",
+"kg": 82.0
+},
+{
+"id": -37,
+"name": "El Mohdat",
+"land": "Libanon",
+"nat": "LIB",
+"st": "FS",
+"kg": 82.0
+},
+{
+"id": -38,
+"name": "Mahlew",
+"land": "Israel",
+"nat": "ISR",
+"st": "FS",
+"kg": 82.0
+},
+{
+"id": -39,
+"name": "Taberna",
+"land": "Frankreich",
+"nat": "FRA",
+"st": "FS",
+"kg": 82.0
+},
+{
+"id": -40,
+"name": "Steinberger",
+"land": "Österreich",
+"nat": "AUT",
+"st": "FS",
+"kg": 82.0
+},
+{
+"id": -41,
+"name": "Ayaki",
+"land": "Tunesien",
+"nat": "TUN",
+"st": "FS",
+"kg": 82.0
+},
+{
+"id": -42,
+"name": "Abboud",
+"land": "Irak",
+"nat": "IRQ",
+"st": "FS",
+"kg": 82.0
+},
+{
+"id": -43,
+"name": "Tsherkez",
+"land": "Zypern",
+"nat": "CYP",
+"st": "FS",
+"kg": 90.0
+},
+{
+"id": -44,
+"name": "Mohawed",
+"land": "Libanon",
+"nat": "LIB",
+"st": "FS",
+"kg": 90.0
+},
+{
+"id": -45,
+"name": "Lundaa",
+"land": "Mongolei",
+"nat": "MGL",
+"st": "FS",
+"kg": 90.0
+},
+{
+"id": -46,
+"name": "Pureusuren",
+"land": "Mongolei",
+"nat": "MGL",
+"st": "FS",
+"kg": 100.0
+},
+{
+"id": -47,
+"name": "Kalianas",
+"land": "Kanada",
+"nat": "CAN",
+"st": "GR",
+"kg": 48.0
+},
+{
+"id": -48,
+"name": "Jarosik",
+"land": "Polen",
+"nat": "POL",
+"st": "GR",
+"kg": 48.0
+},
+{
+"id": -49,
+"name": "Matsuda",
+"land": "Japan",
+"nat": "JPN",
+"st": "GR",
+"kg": 48.0
+},
+{
+"id": -50,
+"name": "Gibu",
+"land": "Rumänien",
+"nat": "ROM",
+"st": "GR",
+"kg": 48.0
+},
+{
+"id": -51,
+"name": "Chaia",
+"land": "Libanon",
+"nat": "LIB",
+"st": "GR",
+"kg": 52.0
+},
+{
+"id": -52,
+"name": "Costales",
+"land": "Spanien",
+"nat": "ESP",
+"st": "GR",
+"kg": 52.0
+},
+{
+"id": -53,
+"name": "Reda",
+"land": "Libanon",
+"nat": "LIB",
+"st": "GR",
+"kg": 62.0
+},
+{
+"id": -54,
+"name": "Khemou",
+"land": "Algerien",
+"nat": "ALG",
+"st": "GR",
+"kg": 62.0
+},
+{
+"id": -55,
+"name": "Fossati",
+"land": "Frankreich",
+"nat": "FRA",
+"st": "GR",
+"kg": 62.0
+},
+{
+"id": -56,
+"name": "Grausaz",
+"land": "Schweiz",
+"nat": "SUI",
+"st": "GR",
+"kg": 62.0
+},
+{
+"id": -57,
+"name": "Virtosu",
+"land": "Rumänien",
+"nat": "ROM",
+"st": "GR",
+"kg": 62.0
+},
+{
+"id": -58,
+"name": "Khelafi",
+"land": "Algerien",
+"nat": "ALG",
+"st": "GR",
+"kg": 57.0
+},
+{
+"id": -59,
+"name": "Krogsgawe",
+"land": "Dänemark",
+"nat": "DEN",
+"st": "GR",
+"kg": 57.0
+},
+{
+"id": -60,
+"name": "Nanao",
+"land": "Japan",
+"nat": "JPN",
+"st": "GR",
+"kg": 57.0
+},
+{
+"id": -61,
+"name": "Mezri",
+"land": "Tunesien",
+"nat": "TUN",
+"st": "GR",
+"kg": 57.0
+},
+{
+"id": -62,
+"name": "Atala",
+"land": "Lybien",
+"nat": "LBA",
+"st": "GR",
+"kg": 57.0
+},
+{
+"id": -63,
+"name": "Dada",
+"land": "Libanon",
+"nat": "LIB",
+"st": "GR",
+"kg": 68.0
+},
+{
+"id": -64,
+"name": "Beufatit",
+"land": "Algerien",
+"nat": "ALG",
+"st": "GR",
+"kg": 68.0
+},
+{
+"id": -65,
+"name": "Weisbaum",
+"land": "Schweiz",
+"nat": "SUI",
+"st": "GR",
+"kg": 68.0
+},
+{
+"id": -66,
+"name": "Nepustil",
+"land": "CSSR",
+"nat": "CSR",
+"st": "GR",
+"kg": 68.0
+},
+{
+"id": -67,
+"name": "Mylleri",
+"land": "Schweden",
+"nat": "SWE",
+"st": "GR",
+"kg": 68.0
+},
+{
+"id": -68,
+"name": "Romano",
+"land": "Spanien",
+"nat": "ESP",
+"st": "GR",
+"kg": 68.0
+},
+{
+"id": -69,
+"name": "Schöffler",
+"land": "BRD",
+"nat": "GER",
+"st": "GR",
+"kg": 68.0
+},
+{
+"id": -70,
+"name": "Kalid",
+"land": "Libanon",
+"nat": "LIB",
+"st": "GR",
+"kg": 74.0
+},
+{
+"id": -71,
+"name": "Abdijeli",
+"land": "Tunesien",
+"nat": "TUN",
+"st": "GR",
+"kg": 74.0
+},
+{
+"id": -72,
+"name": "Brugnolo",
+"land": "Italien",
+"nat": "ITA",
+"st": "GR",
+"kg": 74.0
+},
+{
+"id": -73,
+"name": "Paverd",
+"land": "Holland",
+"nat": "NED",
+"st": "GR",
+"kg": 74.0
+},
+{
+"id": -74,
+"name": "Alvarez",
+"land": "Spanien",
+"nat": "ESP",
+"st": "GR",
+"kg": 74.0
+},
+{
+"id": -75,
+"name": "Spycher",
+"land": "Schweiz",
+"nat": "SUI",
+"st": "GR",
+"kg": 74.0
+},
+{
+"id": -76,
+"name": "Chames",
+"land": "Libanon",
+"nat": "LIB",
+"st": "GR",
+"kg": 82.0
+},
+{
+"id": -77,
+"name": "Djamal",
+"land": "Iran",
+"nat": "IRI",
+"st": "GR",
+"kg": 82.0
+},
+{
+"id": -78,
+"name": "Bello",
+"land": "Spanien",
+"nat": "ESP",
+"st": "GR",
+"kg": 82.0
+},
+{
+"id": -79,
+"name": "Markon",
+"land": "Kanada",
+"nat": "CAN",
+"st": "GR",
+"kg": 82.0
+},
+{
+"id": -80,
+"name": "Müller",
+"land": "CSSR",
+"nat": "CSR",
+"st": "GR",
+"kg": 90.0
+},
+{
+"id": -81,
+"name": "Ksroni",
+"land": "Italien",
+"nat": "ITA",
+"st": "GR",
+"kg": 90.0
+},
+{
+"id": -82,
+"name": "Mermoud",
+"land": "Schweiz",
+"nat": "SUI",
+"st": "GR",
+"kg": 90.0
+},
+{
+"id": -83,
+"name": "Yamaguchi",
+"land": "Japan",
+"nat": "JPN",
+"st": "GR",
+"kg": 100.0
+},
+{
+"id": -84,
+"name": "Goudarzi",
+"land": "Iran",
+"nat": "IRI",
+"st": "GR",
+"kg": 100.0
+},
+{
+"id": -85,
+"name": "Labjon",
+"land": "DDR",
+"nat": "GDR",
+"st": "GR",
+"kg": 100.0
+},
+{
+"id": -86,
+"name": "Noushad",
+"land": "Iran",
+"nat": "IRI",
+"st": "GR",
+"kg": 100.0
+}
+],
+"merge": [
+[
+3445,
+112213
+],
+[
+4273,
+112203
+],
+[
+4818,
+112290
+],
+[
+4114,
+112303
+],
+[
+4049,
+112308
+],
+[
+5033,
+112328
+],
+[
+112227,
+112300
+],
+[
+5363,
+4598
+],
+[
+4434,
+5085
+]
+],
+"bouts": [
+[
+1342,
+1,
+4426,
+3851,
+"a",
+1.0,
+3.0,
+"Gonzales",
+"Baygin",
+"USA",
+"TUR"
+],
+[
+1342,
+1,
+4313,
+4575,
+null,
+2.0,
+2.0,
+"Latak",
+"Cordero",
+"HUN",
+"CUB"
+],
+[
+1342,
+1,
+3990,
+112263,
+"a",
+0.5,
+3.5,
+"Jayadi",
+"Tzabari",
+"IRI",
+"ISR"
+],
+[
+1342,
+1,
+3854,
+3992,
+"b",
+4.0,
+0.0,
+"Micek",
+"Jamsram",
+"CSR",
+"MGL"
+],
+[
+1342,
+1,
+4697,
+3849,
+"b",
+3.0,
+1.0,
+"Arapou",
+"Dimitriew",
+"ROM",
+"URS"
+],
+[
+1342,
+1,
+-1,
+3852,
+"b",
+4.0,
+0.0,
+"Stivilla",
+"Möbius",
+"ITA",
+"GDR"
+],
+[
+1342,
+1,
+3991,
+-2,
+"a",
+0.0,
+4.0,
+"Umeda",
+"Pank Chang Ryong",
+"JPN",
+"KOR"
+],
+[
+1342,
+1,
+3850,
+116018,
+"a",
+0.0,
+4.0,
+"Nikolow",
+"Mansour",
+"BUL",
+"IRQ"
+],
+[
+1342,
+2,
+4426,
+4313,
+"a",
+1.0,
+3.0,
+"Gonzales",
+"Latak",
+"USA",
+"HUN"
+],
+[
+1342,
+2,
+3851,
+4575,
+"a",
+1.0,
+3.0,
+"Baygin",
+"Cordero",
+"TUR",
+"CUB"
+],
+[
+1342,
+2,
+3990,
+3854,
+"a",
+0.0,
+4.0,
+"Jayadi",
+"Micek",
+"IRI",
+"CSR"
+],
+[
+1342,
+2,
+112263,
+3992,
+"b",
+4.0,
+0.0,
+"Tzabari",
+"Jamsram",
+"ISR",
+"MGL"
+],
+[
+1342,
+2,
+4697,
+-1,
+"a",
+0.0,
+4.0,
+"Arapou",
+"Stivilla",
+"ROM",
+"ITA"
+],
+[
+1342,
+2,
+-2,
+116018,
+"a",
+0.0,
+4.0,
+"Pank Chang Ryong",
+"Mansour",
+"KOR",
+"IRQ"
+],
+[
+1342,
+3,
+4426,
+4575,
+"a",
+1.0,
+3.0,
+"Gonzales",
+"Cordero",
+"USA",
+"CUB"
+],
+[
+1342,
+3,
+3851,
+4313,
+"a",
+0.5,
+3.5,
+"Baygin",
+"Latak",
+"TUR",
+"HUN"
+],
+[
+1342,
+3,
+3990,
+3992,
+"a",
+0.5,
+3.5,
+"Jayadi",
+"Jamsram",
+"IRI",
+"MGL"
+],
+[
+1342,
+3,
+4697,
+3852,
+"a",
+1.0,
+3.0,
+"Arapou",
+"Möbius",
+"ROM",
+"GDR"
+],
+[
+1342,
+3,
+-2,
+3850,
+"b",
+3.0,
+1.0,
+"Pank Chang Ryong",
+"Nikolow",
+"KOR",
+"BUL"
+],
+[
+1342,
+4,
+4426,
+3990,
+"b",
+3.5,
+0.5,
+"Gonzales",
+"Jayadi",
+"USA",
+"IRI"
+],
+[
+1342,
+4,
+3851,
+3992,
+"b",
+3.0,
+1.0,
+"Baygin",
+"Jamsram",
+"TUR",
+"MGL"
+],
+[
+1342,
+4,
+4697,
+3991,
+"b",
+4.0,
+0.0,
+"Arapou",
+"Umeda",
+"ROM",
+"JPN"
+],
+[
+1342,
+5,
+3990,
+3991,
+"a",
+1.0,
+3.0,
+"Jayadi",
+"Umeda",
+"IRI",
+"JPN"
+],
+[
+1343,
+1,
+-3,
+4167,
+"b",
+4.0,
+0.0,
+"Ali Hadi",
+"Darlew",
+"IRQ",
+"YUG"
+],
+[
+1343,
+1,
+3426,
+5616,
+"a",
+0.5,
+3.5,
+"Gaudinot",
+"Köb",
+"FRA",
+"AUT"
+],
+[
+1343,
+1,
+3522,
+-4,
+"a",
+0.0,
+4.0,
+"Chorbani",
+"Pak Sung Gul",
+"IRI",
+"KOR"
+],
+[
+1343,
+1,
+4354,
+4316,
+"b",
+4.0,
+0.0,
+"Alonso",
+"Kudelski",
+"CUB",
+"POL"
+],
+[
+1343,
+1,
+4263,
+4583,
+"a",
+0.0,
+4.0,
+"Ganbat",
+"Bertie",
+"MGL",
+"CAN"
+],
+[
+1343,
+1,
+-5,
+3862,
+"b",
+4.0,
+0.0,
+"Klimcak",
+"Ali Riza",
+"CSR",
+"TUR"
+],
+[
+1343,
+1,
+3864,
+3546,
+"a",
+0.0,
+4.0,
+"Sabatini",
+"Erdös",
+"GER",
+"HUN"
+],
+[
+1343,
+1,
+3860,
+-6,
+"a",
+0.0,
+4.0,
+"Nasrulaew",
+"Kraft",
+"URS",
+"USA"
+],
+[
+1343,
+1,
+4160,
+5666,
+"a",
+0.0,
+4.0,
+"Hadzionidis",
+"Hilden",
+"GRE",
+"FIN"
+],
+[
+1343,
+1,
+-7,
+6199,
+"b",
+4.0,
+0.0,
+"Achour",
+"Alon Horvard",
+"LIB",
+"ISR"
+],
+[
+1343,
+2,
+-3,
+3426,
+"b",
+3.5,
+0.5,
+"Ali Hadi",
+"Gaudinot",
+"IRQ",
+"FRA"
+],
+[
+1343,
+2,
+4167,
+5616,
+"a",
+0.0,
+4.0,
+"Darlew",
+"Köb",
+"YUG",
+"AUT"
+],
+[
+1343,
+2,
+3522,
+4354,
+"a",
+0.5,
+3.5,
+"Chorbani",
+"Alonso",
+"IRI",
+"CUB"
+],
+[
+1343,
+2,
+-4,
+4316,
+"b",
+4.0,
+0.0,
+"Pak Sung Gul",
+"Kudelski",
+"KOR",
+"POL"
+],
+[
+1343,
+2,
+4263,
+-5,
+"a",
+0.0,
+4.0,
+"Ganbat",
+"Klimcak",
+"MGL",
+"CSR"
+],
+[
+1343,
+2,
+4583,
+3862,
+"b",
+3.0,
+1.0,
+"Bertie",
+"Ali Riza",
+"CAN",
+"TUR"
+],
+[
+1343,
+2,
+3864,
+3860,
+"b",
+3.0,
+1.0,
+"Sabatini",
+"Nasrulaew",
+"GER",
+"URS"
+],
+[
+1343,
+2,
+3546,
+-6,
+"b",
+3.0,
+1.0,
+"Erdös",
+"Kraft",
+"HUN",
+"USA"
+],
+[
+1343,
+2,
+4160,
+3863,
+"b",
+3.0,
+1.0,
+"Hadzionidis",
+"Bock",
+"GRE",
+"GDR"
+],
+[
+1343,
+2,
+6199,
+4090,
+"a",
+0.0,
+4.0,
+"Alon Horvard",
+"Kato",
+"ISR",
+"JPN"
+],
+[
+1343,
+3,
+3861,
+4167,
+"a",
+0.0,
+4.0,
+"Ciarnau",
+"Darlew",
+"ROM",
+"YUG"
+],
+[
+1343,
+3,
+3426,
+3522,
+"b",
+3.5,
+0.5,
+"Gaudinot",
+"Chorbani",
+"FRA",
+"IRI"
+],
+[
+1343,
+3,
+4316,
+4263,
+"b",
+3.0,
+1.0,
+"Kudelski",
+"Ganbat",
+"POL",
+"MGL"
+],
+[
+1343,
+3,
+3862,
+3864,
+"a",
+0.5,
+3.5,
+"Ali Riza",
+"Sabatini",
+"TUR",
+"GER"
+],
+[
+1343,
+3,
+3860,
+4160,
+"a",
+0.5,
+3.5,
+"Nasrulaew",
+"Hadzionidis",
+"URS",
+"GRE"
+],
+[
+1343,
+3,
+-6,
+3863,
+"b",
+3.0,
+1.0,
+"Kraft",
+"Bock",
+"USA",
+"GDR"
+],
+[
+1343,
+3,
+3208,
+6199,
+"a",
+0.0,
+4.0,
+"Baew",
+"Alon Horvard",
+"BUL",
+"ISR"
+],
+[
+1343,
+4,
+3861,
+3426,
+"a",
+1.0,
+3.0,
+"Ciarnau",
+"Gaudinot",
+"ROM",
+"FRA"
+],
+[
+1343,
+4,
+3522,
+4316,
+"a",
+0.5,
+3.5,
+"Chorbani",
+"Kudelski",
+"IRI",
+"POL"
+],
+[
+1343,
+4,
+4263,
+3862,
+"a",
+0.0,
+4.0,
+"Ganbat",
+"Ali Riza",
+"MGL",
+"TUR"
+],
+[
+1343,
+4,
+3860,
+3863,
+null,
+2.0,
+2.0,
+"Nasrulaew",
+"Bock",
+"URS",
+"GDR"
+],
+[
+1343,
+5,
+3861,
+3522,
+"b",
+3.0,
+1.0,
+"Ciarnau",
+"Chorbani",
+"ROM",
+"IRI"
+],
+[
+1343,
+5,
+4263,
+3860,
+null,
+2.0,
+2.0,
+"Ganbat",
+"Nasrulaew",
+"MGL",
+"URS"
+],
+[
+1343,
+6,
+3522,
+4263,
+"a",
+1.0,
+3.0,
+"Chorbani",
+"Ganbat",
+"IRI",
+"MGL"
+],
+[
+1344,
+1,
+5230,
+-8,
+null,
+4.0,
+4.0,
+"E. Müller",
+"Choi Seung Gil",
+"GER",
+"KOR"
+],
+[
+1344,
+1,
+-9,
+4095,
+"b",
+4.0,
+0.0,
+"B. Müller",
+"Yanagida",
+"SUI",
+"JPN"
+],
+[
+1344,
+1,
+4356,
+6197,
+"a",
+0.0,
+4.0,
+"Ramos",
+"Amirik",
+"CUB",
+"GBR"
+],
+[
+1344,
+1,
+-10,
+3753,
+"a",
+0.0,
+4.0,
+"Djahangier",
+"Hack",
+"IRI",
+"AUT"
+],
+[
+1344,
+1,
+4317,
+3867,
+"a",
+0.0,
+4.0,
+"Karaman",
+"Damnianidis",
+"TUR",
+"GRE"
+],
+[
+1344,
+1,
+4586,
+-11,
+"a",
+0.0,
+4.0,
+"Edouardo",
+"Sajar",
+"ARG",
+"ISR"
+],
+[
+1344,
+1,
+3869,
+3750,
+"b",
+3.0,
+1.0,
+"Klinga",
+"Mayer",
+"HUN",
+"GDR"
+],
+[
+1344,
+1,
+3919,
+3553,
+"b",
+4.0,
+0.0,
+"Nouredine",
+"Zedzicki",
+"TUN",
+"POL"
+],
+[
+1344,
+1,
+-12,
+3745,
+"b",
+3.5,
+0.5,
+"Sembroni",
+"Dumitru",
+"ITA",
+"ROM"
+],
+[
+1344,
+1,
+4427,
+-13,
+"a",
+0.0,
+4.0,
+"Khoilogdor",
+"Ballery",
+"MGL",
+"FRA"
+],
+[
+1344,
+2,
+5230,
+-9,
+"a",
+0.0,
+4.0,
+"E. Müller",
+"B. Müller",
+"GER",
+"SUI"
+],
+[
+1344,
+2,
+-8,
+4095,
+"b",
+4.0,
+0.0,
+"Choi Seung Gil",
+"Yanagida",
+"KOR",
+"JPN"
+],
+[
+1344,
+2,
+4356,
+-10,
+"b",
+3.0,
+1.0,
+"Ramos",
+"Djahangier",
+"CUB",
+"IRI"
+],
+[
+1344,
+2,
+6197,
+3753,
+"b",
+3.0,
+1.0,
+"Amirik",
+"Hack",
+"GBR",
+"AUT"
+],
+[
+1344,
+2,
+4317,
+3673,
+"b",
+4.0,
+0.0,
+"Karaman",
+"Behm",
+"TUR",
+"USA"
+],
+[
+1344,
+2,
+3867,
+4428,
+"b",
+3.0,
+1.0,
+"Damnianidis",
+"Chertkow",
+"GRE",
+"URS"
+],
+[
+1344,
+2,
+4586,
+3869,
+"b",
+3.0,
+1.0,
+"Edouardo",
+"Klinga",
+"ARG",
+"HUN"
+],
+[
+1344,
+2,
+-11,
+3750,
+"b",
+4.0,
+0.0,
+"Sajar",
+"Mayer",
+"ISR",
+"GDR"
+],
+[
+1344,
+2,
+3919,
+3432,
+"b",
+4.0,
+0.0,
+"Nouredine",
+"Patrikow",
+"TUN",
+"BUL"
+],
+[
+1344,
+2,
+-12,
+4427,
+"b",
+3.5,
+0.5,
+"Sembroni",
+"Khoilogdor",
+"ITA",
+"MGL"
+],
+[
+1344,
+2,
+3745,
+-13,
+"a",
+0.0,
+4.0,
+"Dumitru",
+"Ballery",
+"ROM",
+"FRA"
+],
+[
+1344,
+3,
+4356,
+3753,
+"a",
+0.0,
+4.0,
+"Ramos",
+"Hack",
+"CUB",
+"AUT"
+],
+[
+1344,
+3,
+-10,
+4317,
+"b",
+3.0,
+1.0,
+"Djahangier",
+"Karaman",
+"IRI",
+"TUR"
+],
+[
+1344,
+3,
+4428,
+3869,
+"a",
+1.0,
+3.0,
+"Chertkow",
+"Klinga",
+"URS",
+"HUN"
+],
+[
+1344,
+4,
+4356,
+4317,
+"a",
+1.0,
+3.0,
+"Ramos",
+"Karaman",
+"CUB",
+"TUR"
+],
+[
+1344,
+4,
+-10,
+3673,
+"b",
+3.0,
+1.0,
+"Djahangier",
+"Behm",
+"IRI",
+"USA"
+],
+[
+1344,
+4,
+4428,
+3750,
+"a",
+1.0,
+3.0,
+"Chertkow",
+"Mayer",
+"URS",
+"GDR"
+],
+[
+1344,
+5,
+3745,
+4427,
+"b",
+3.0,
+1.0,
+"Dumitru",
+"Khoilogdor",
+"ROM",
+"MGL"
+],
+[
+1345,
+1,
+3329,
+-14,
+"a",
+0.5,
+3.5,
+"F. Ramos",
+"Brötzner",
+"CUB",
+"AUT"
+],
+[
+1345,
+1,
+4429,
+3307,
+"b",
+3.0,
+1.0,
+"Davis",
+"Seving",
+"USA",
+"TUR"
+],
+[
+1345,
+1,
+3877,
+4320,
+null,
+2.0,
+2.0,
+"Colantoni",
+"Tuma",
+"ITA",
+"CSR"
+],
+[
+1345,
+1,
+4430,
+-15,
+"a",
+0.0,
+4.0,
+"Toulotte",
+"Abdulah",
+"FRA",
+"IRQ"
+],
+[
+1345,
+1,
+3442,
+4101,
+"b",
+4.0,
+0.0,
+"Coman",
+"Abe",
+"ROM",
+"JPN"
+],
+[
+1345,
+1,
+4818,
+3441,
+"b",
+3.5,
+0.5,
+"Oidow",
+"Todorow",
+"MGL",
+"BUL"
+],
+[
+1345,
+1,
+-16,
+-17,
+"a",
+0.5,
+3.5,
+"Zun Dong Ruil",
+"Mavrouk",
+"KOR",
+"TUN"
+],
+[
+1345,
+1,
+-18,
+4179,
+"b",
+3.0,
+1.0,
+"Nikolow",
+"Weisenberger",
+"BUL",
+"GER"
+],
+[
+1345,
+1,
+3756,
+3871,
+"b",
+3.0,
+1.0,
+"Liimatainen",
+"Abdul Bekow",
+"FIN",
+"URS"
+],
+[
+1345,
+1,
+3562,
+3527,
+"a",
+0.0,
+4.0,
+"Jirmann",
+"Godyn",
+"GDR",
+"POL"
+],
+[
+1345,
+1,
+3631,
+-19,
+"a",
+0.0,
+4.0,
+"Bolger",
+"Riad",
+"CAN",
+"LIB"
+],
+[
+1345,
+1,
+3674,
+-20,
+"a",
+0.0,
+4.0,
+"Abbassi",
+"Nanchen",
+"IRI",
+"SUI"
+],
+[
+1345,
+2,
+3329,
+4429,
+"b",
+4.0,
+0.0,
+"F. Ramos",
+"Davis",
+"CUB",
+"USA"
+],
+[
+1345,
+2,
+-14,
+3307,
+"b",
+4.0,
+0.0,
+"Brötzner",
+"Seving",
+"AUT",
+"TUR"
+],
+[
+1345,
+2,
+3877,
+4430,
+"b",
+4.0,
+0.0,
+"Colantoni",
+"Toulotte",
+"ITA",
+"FRA"
+],
+[
+1345,
+2,
+4320,
+-15,
+"b",
+4.0,
+0.0,
+"Tuma",
+"Abdulah",
+"CSR",
+"IRQ"
+],
+[
+1345,
+2,
+3442,
+4818,
+"a",
+0.0,
+4.0,
+"Coman",
+"Oidow",
+"ROM",
+"MGL"
+],
+[
+1345,
+2,
+4101,
+3441,
+"a",
+1.0,
+3.0,
+"Abe",
+"Todorow",
+"JPN",
+"BUL"
+],
+[
+1345,
+2,
+-16,
+-18,
+"a",
+1.0,
+3.0,
+"Zun Dong Ruil",
+"Nikolow",
+"KOR",
+"BUL"
+],
+[
+1345,
+2,
+-17,
+4179,
+"b",
+4.0,
+0.0,
+"Mavrouk",
+"Weisenberger",
+"TUN",
+"GER"
+],
+[
+1345,
+2,
+3756,
+3562,
+"a",
+1.0,
+3.0,
+"Liimatainen",
+"Jirmann",
+"FIN",
+"GDR"
+],
+[
+1345,
+2,
+3871,
+3527,
+"a",
+0.0,
+4.0,
+"Abdul Bekow",
+"Godyn",
+"URS",
+"POL"
+],
+[
+1345,
+2,
+3631,
+3674,
+"b",
+3.0,
+1.0,
+"Bolger",
+"Abbassi",
+"CAN",
+"IRI"
+],
+[
+1345,
+2,
+-19,
+-20,
+"b",
+4.0,
+0.0,
+"Riad",
+"Nanchen",
+"LIB",
+"SUI"
+],
+[
+1345,
+3,
+3329,
+3307,
+"a",
+1.0,
+3.0,
+"F. Ramos",
+"Seving",
+"CUB",
+"TUR"
+],
+[
+1345,
+3,
+4429,
+4430,
+"a",
+0.0,
+4.0,
+"Davis",
+"Toulotte",
+"USA",
+"FRA"
+],
+[
+1345,
+3,
+-15,
+3442,
+"b",
+4.0,
+0.0,
+"Abdulah",
+"Coman",
+"IRQ",
+"ROM"
+],
+[
+1345,
+3,
+4101,
+-16,
+"a",
+0.0,
+4.0,
+"Abe",
+"Zun Dong Ruil",
+"JPN",
+"KOR"
+],
+[
+1345,
+3,
+3756,
+3631,
+null,
+4.0,
+4.0,
+"Liimatainen",
+"Bolger",
+"FIN",
+"CAN"
+],
+[
+1345,
+3,
+3871,
+3674,
+"b",
+3.0,
+1.0,
+"Abdul Bekow",
+"Abbassi",
+"URS",
+"IRI"
+],
+[
+1345,
+3,
+3562,
+-20,
+"a",
+0.0,
+4.0,
+"Jirmann",
+"Nanchen",
+"GDR",
+"SUI"
+],
+[
+1345,
+4,
+3329,
+4430,
+"b",
+4.0,
+0.0,
+"F. Ramos",
+"Toulotte",
+"CUB",
+"FRA"
+],
+[
+1345,
+4,
+4429,
+3442,
+"a",
+0.0,
+4.0,
+"Davis",
+"Coman",
+"USA",
+"ROM"
+],
+[
+1345,
+4,
+3307,
+4101,
+"b",
+3.0,
+1.0,
+"Seving",
+"Abe",
+"TUR",
+"JPN"
+],
+[
+1345,
+4,
+3441,
+-16,
+"a",
+1.0,
+3.0,
+"Todorow",
+"Zun Dong Ruil",
+"BUL",
+"KOR"
+],
+[
+1345,
+4,
+3562,
+3674,
+"b",
+4.0,
+0.0,
+"Jirmann",
+"Abbassi",
+"GDR",
+"IRI"
+],
+[
+1345,
+5,
+4429,
+4101,
+"b",
+3.5,
+0.5,
+"Davis",
+"Abe",
+"USA",
+"JPN"
+],
+[
+1345,
+5,
+4430,
+3871,
+"b",
+3.5,
+0.5,
+"Toulotte",
+"Abdul Bekow",
+"FRA",
+"URS"
+],
+[
+1345,
+5,
+3441,
+3674,
+null,
+2.0,
+2.0,
+"Todorow",
+"Abbassi",
+"BUL",
+"IRI"
+],
+[
+1345,
+6,
+3674,
+4101,
+"b",
+3.0,
+1.0,
+"Abbassi",
+"Abe",
+"IRI",
+"JPN"
+],
+[
+1345,
+6,
+4101,
+3871,
+"b",
+3.0,
+1.0,
+"Abe",
+"Abdul Bekow",
+"JPN",
+"URS"
+],
+[
+1347,
+1,
+4568,
+112227,
+"b",
+3.0,
+1.0,
+"Djelasi",
+"Shacklady",
+"TUN",
+"GBR"
+],
+[
+1347,
+1,
+4332,
+-21,
+"a",
+0.0,
+4.0,
+"Uzun",
+"Kolton",
+"TUR",
+"ISR"
+],
+[
+1347,
+1,
+3760,
+3767,
+"b",
+3.0,
+1.0,
+"Pajak",
+"Ambrus",
+"POL",
+"ROM"
+],
+[
+1347,
+1,
+3883,
+-22,
+"a",
+0.0,
+4.0,
+"Seger",
+"Symons",
+"GER",
+"CAN"
+],
+[
+1347,
+1,
+3595,
+3762,
+"b",
+4.0,
+0.0,
+"Rossi",
+"Buzas",
+"ITA",
+"HUN"
+],
+[
+1347,
+1,
+4362,
+-23,
+null,
+2.0,
+2.0,
+"Lebeque",
+"Zun Gil Song",
+"CUB",
+"KOR"
+],
+[
+1347,
+1,
+3996,
+3540,
+null,
+2.0,
+2.0,
+"Sereeter",
+"Farhangdust",
+"MGL",
+"IRI"
+],
+[
+1347,
+1,
+3046,
+-24,
+"a",
+0.0,
+4.0,
+"Robin",
+"Milhit",
+"FRA",
+"SUI"
+],
+[
+1347,
+1,
+-25,
+3696,
+"b",
+3.0,
+1.0,
+"Callego",
+"Kuzmanow",
+"USA",
+"BUL"
+],
+[
+1347,
+1,
+-26,
+-27,
+"b",
+4.0,
+0.0,
+"Djemil",
+"Gouassi",
+"CYP",
+"LIB"
+],
+[
+1347,
+2,
+4568,
+4332,
+"b",
+4.0,
+0.0,
+"Djelasi",
+"Uzun",
+"TUN",
+"TUR"
+],
+[
+1347,
+2,
+3767,
+-22,
+"a",
+0.0,
+4.0,
+"Ambrus",
+"Symons",
+"ROM",
+"CAN"
+],
+[
+1347,
+2,
+3595,
+4362,
+"b",
+4.0,
+0.0,
+"Rossi",
+"Lebeque",
+"ITA",
+"CUB"
+],
+[
+1347,
+2,
+3762,
+-23,
+"a",
+0.0,
+4.0,
+"Buzas",
+"Zun Gil Song",
+"HUN",
+"KOR"
+],
+[
+1347,
+2,
+3540,
+-24,
+"a",
+0.0,
+4.0,
+"Farhangdust",
+"Milhit",
+"IRI",
+"SUI"
+],
+[
+1347,
+2,
+-25,
+-26,
+"a",
+0.0,
+4.0,
+"Callego",
+"Djemil",
+"USA",
+"CYP"
+],
+[
+1347,
+2,
+3696,
+-27,
+"a",
+0.0,
+4.0,
+"Kuzmanow",
+"Gouassi",
+"BUL",
+"LIB"
+],
+[
+1347,
+3,
+112227,
+4332,
+"b",
+4.0,
+0.0,
+"Shacklady",
+"Uzun",
+"GBR",
+"TUR"
+],
+[
+1347,
+3,
+3762,
+4362,
+"b",
+3.0,
+1.0,
+"Buzas",
+"Lebeque",
+"HUN",
+"CUB"
+],
+[
+1347,
+3,
+3996,
+4823,
+"a",
+1.0,
+3.0,
+"Sereeter",
+"Nagano",
+"MGL",
+"JPN"
+],
+[
+1347,
+3,
+3882,
+-25,
+"a",
+1.0,
+3.0,
+"Nitschke",
+"Callego",
+"GDR",
+"USA"
+],
+[
+1347,
+4,
+-27,
+4332,
+"b",
+4.0,
+0.0,
+"Gouassi",
+"Uzun",
+"LIB",
+"TUR"
+],
+[
+1347,
+4,
+3767,
+3762,
+"a",
+0.0,
+4.0,
+"Ambrus",
+"Buzas",
+"ROM",
+"HUN"
+],
+[
+1347,
+4,
+3883,
+4362,
+"a",
+1.0,
+3.0,
+"Seger",
+"Lebeque",
+"GER",
+"CUB"
+],
+[
+1347,
+5,
+3696,
+4332,
+"a",
+1.0,
+3.0,
+"Kuzmanow",
+"Uzun",
+"BUL",
+"TUR"
+],
+[
+1347,
+5,
+3767,
+3996,
+"b",
+3.0,
+1.0,
+"Ambrus",
+"Sereeter",
+"ROM",
+"MGL"
+],
+[
+1347,
+6,
+4332,
+3540,
+"b",
+3.0,
+1.0,
+"Uzun",
+"Farhangdust",
+"TUR",
+"IRI"
+],
+[
+1347,
+6,
+3696,
+3767,
+"b",
+3.0,
+1.0,
+"Kuzmanow",
+"Ambrus",
+"BUL",
+"ROM"
+],
+[
+1347,
+6,
+4332,
+3767,
+"b",
+3.0,
+1.0,
+"Uzun",
+"Ambrus",
+"TUR",
+"ROM"
+],
+[
+1347,
+6,
+3540,
+3767,
+null,
+2.0,
+2.0,
+"Farhangdust",
+"Ambrus",
+"IRI",
+"ROM"
+],
+[
+1346,
+1,
+-28,
+3043,
+"b",
+3.0,
+1.0,
+"Choi Sang Sup",
+"Rost",
+"KOR",
+"GER"
+],
+[
+1346,
+1,
+3564,
+3454,
+"b",
+4.0,
+0.0,
+"Chardonnes",
+"Poaleluni",
+"SUI",
+"ROM"
+],
+[
+1346,
+1,
+4038,
+-29,
+"a",
+0.5,
+3.5,
+"Wada",
+"Tosti",
+"JPN",
+"ITA"
+],
+[
+1346,
+1,
+3931,
+-30,
+"a",
+1.0,
+3.0,
+"Soudani",
+"Rasih",
+"TUN",
+"CYP"
+],
+[
+1346,
+1,
+3561,
+3511,
+"a",
+0.5,
+3.5,
+"Saili",
+"Eriksson",
+"YUG",
+"SWE"
+],
+[
+1346,
+1,
+4331,
+-31,
+"a",
+0.5,
+3.5,
+"Palaskas",
+"Abdouli",
+"GRE",
+"IRQ"
+],
+[
+1346,
+1,
+4735,
+3559,
+"b",
+4.0,
+0.0,
+"Suvilehto",
+"Rusznyak",
+"FIN",
+"HUN"
+],
+[
+1346,
+1,
+4431,
+3558,
+"a",
+1.0,
+3.0,
+"Gable",
+"Kazakow",
+"USA",
+"URS"
+],
+[
+1346,
+1,
+5363,
+111483,
+"b",
+3.0,
+1.0,
+"Martin",
+"Cieslak",
+"CAN",
+"POL"
+],
+[
+1346,
+1,
+3445,
+4273,
+"b",
+3.0,
+1.0,
+"Engel",
+"Natsagdor",
+"CSR",
+"MGL"
+],
+[
+1346,
+1,
+-32,
+112291,
+"b",
+4.0,
+0.0,
+"Eserdine",
+"Eliezer",
+"LIB",
+"ISR"
+],
+[
+1346,
+1,
+3628,
+3064,
+"b",
+3.0,
+1.0,
+"Ramos",
+"Mohawed",
+"CUB",
+"IRI"
+],
+[
+1346,
+2,
+4271,
+-28,
+"a",
+0.0,
+4.0,
+"Juszeinow",
+"Choi Sang Sup",
+"BUL",
+"KOR"
+],
+[
+1346,
+2,
+4333,
+3043,
+"b",
+4.0,
+0.0,
+"Carbasse",
+"Rost",
+"FRA",
+"GER"
+],
+[
+1346,
+2,
+3564,
+4038,
+"b",
+4.0,
+0.0,
+"Chardonnes",
+"Wada",
+"SUI",
+"JPN"
+],
+[
+1346,
+2,
+3454,
+-29,
+"a",
+0.0,
+4.0,
+"Poaleluni",
+"Tosti",
+"ROM",
+"ITA"
+],
+[
+1346,
+2,
+3931,
+3561,
+"b",
+4.0,
+0.0,
+"Soudani",
+"Saili",
+"TUN",
+"YUG"
+],
+[
+1346,
+2,
+-30,
+3511,
+"b",
+3.0,
+1.0,
+"Rasih",
+"Eriksson",
+"CYP",
+"SWE"
+],
+[
+1346,
+2,
+-31,
+3312,
+"b",
+4.0,
+0.0,
+"Abdouli",
+"Kabanli",
+"IRQ",
+"TUR"
+],
+[
+1346,
+2,
+4735,
+4431,
+"b",
+4.0,
+0.0,
+"Suvilehto",
+"Gable",
+"FIN",
+"USA"
+],
+[
+1346,
+2,
+3559,
+3558,
+"b",
+3.5,
+0.5,
+"Rusznyak",
+"Kazakow",
+"HUN",
+"URS"
+],
+[
+1346,
+2,
+5363,
+3445,
+"b",
+3.0,
+1.0,
+"Martin",
+"Engel",
+"CAN",
+"CSR"
+],
+[
+1346,
+2,
+111483,
+4273,
+"b",
+3.0,
+1.0,
+"Cieslak",
+"Natsagdor",
+"POL",
+"MGL"
+],
+[
+1346,
+2,
+112291,
+3628,
+"b",
+4.0,
+0.0,
+"Eliezer",
+"Ramos",
+"ISR",
+"CUB"
+],
+[
+1346,
+3,
+3043,
+3454,
+"b",
+3.0,
+1.0,
+"Rost",
+"Poaleluni",
+"GER",
+"ROM"
+],
+[
+1346,
+3,
+4038,
+3561,
+"a",
+1.0,
+3.0,
+"Wada",
+"Saili",
+"JPN",
+"YUG"
+],
+[
+1346,
+3,
+3511,
+4331,
+"b",
+4.0,
+0.0,
+"Eriksson",
+"Palaskas",
+"SWE",
+"GRE"
+],
+[
+1346,
+3,
+4432,
+3559,
+"a",
+0.0,
+4.0,
+"Schröder",
+"Rusznyak",
+"GDR",
+"HUN"
+],
+[
+1346,
+3,
+3312,
+4431,
+"b",
+4.0,
+0.0,
+"Kabanli",
+"Gable",
+"TUR",
+"USA"
+],
+[
+1346,
+3,
+3558,
+111483,
+"a",
+0.0,
+4.0,
+"Kazakow",
+"Cieslak",
+"URS",
+"POL"
+],
+[
+1346,
+3,
+3445,
+112291,
+"a",
+1.0,
+3.0,
+"Engel",
+"Eliezer",
+"CSR",
+"ISR"
+],
+[
+1346,
+3,
+4273,
+3628,
+null,
+2.0,
+2.0,
+"Natsagdor",
+"Ramos",
+"MGL",
+"CUB"
+],
+[
+1346,
+4,
+3064,
+3043,
+"a",
+0.0,
+4.0,
+"Mohawed",
+"Rost",
+"IRI",
+"GER"
+],
+[
+1346,
+4,
+4271,
+3454,
+"a",
+0.0,
+4.0,
+"Juszeinow",
+"Poaleluni",
+"BUL",
+"ROM"
+],
+[
+1346,
+4,
+4038,
+4331,
+"a",
+0.0,
+4.0,
+"Wada",
+"Palaskas",
+"JPN",
+"GRE"
+],
+[
+1346,
+4,
+4431,
+3445,
+"a",
+0.0,
+4.0,
+"Gable",
+"Engel",
+"USA",
+"CSR"
+],
+[
+1346,
+4,
+3558,
+4273,
+"a",
+0.0,
+4.0,
+"Kazakow",
+"Natsagdor",
+"URS",
+"MGL"
+],
+[
+1346,
+5,
+3064,
+3454,
+"a",
+0.0,
+4.0,
+"Mohawed",
+"Poaleluni",
+"IRI",
+"ROM"
+],
+[
+1346,
+5,
+4038,
+4431,
+"b",
+4.0,
+0.0,
+"Wada",
+"Gable",
+"JPN",
+"USA"
+],
+[
+1350,
+1,
+3977,
+4612,
+"b",
+4.0,
+0.0,
+"Zingg",
+"Vernik",
+"SUI",
+"ARG"
+],
+[
+1350,
+1,
+3227,
+3226,
+null,
+2.5,
+2.5,
+"Kristoff",
+"Diugocz",
+"USA",
+"POL"
+],
+[
+1350,
+1,
+3480,
+3533,
+"a",
+1.0,
+3.0,
+"Todorow",
+"Bachmann",
+"BUL",
+"GDR"
+],
+[
+1350,
+1,
+3682,
+3322,
+"a",
+0.0,
+4.0,
+"Baianmunki",
+"Anvari",
+"MGL",
+"IRI"
+],
+[
+1350,
+1,
+-33,
+4123,
+"b",
+4.0,
+0.0,
+"Aschuri",
+"Yada",
+"ISR",
+"JPN"
+],
+[
+1350,
+1,
+3049,
+-34,
+"a",
+0.0,
+4.0,
+"Csatari",
+"Khalid",
+"HUN",
+"IRQ"
+],
+[
+1350,
+1,
+3710,
+3223,
+"b",
+4.0,
+0.0,
+"Panait",
+"Lomidze",
+"ROM",
+"URS"
+],
+[
+1350,
+2,
+4612,
+3228,
+"b",
+4.0,
+0.0,
+"Vernik",
+"Yilmaz",
+"ARG",
+"TUR"
+],
+[
+1350,
+2,
+3227,
+3480,
+"b",
+3.0,
+1.0,
+"Kristoff",
+"Todorow",
+"USA",
+"BUL"
+],
+[
+1350,
+2,
+3226,
+3533,
+"b",
+3.0,
+1.0,
+"Diugocz",
+"Bachmann",
+"POL",
+"GDR"
+],
+[
+1350,
+2,
+3682,
+-33,
+"a",
+0.0,
+4.0,
+"Baianmunki",
+"Aschuri",
+"MGL",
+"ISR"
+],
+[
+1350,
+2,
+3322,
+4123,
+"b",
+3.0,
+1.0,
+"Anvari",
+"Yada",
+"IRI",
+"JPN"
+],
+[
+1350,
+2,
+3049,
+3710,
+"a",
+0.0,
+4.0,
+"Csatari",
+"Panait",
+"HUN",
+"ROM"
+],
+[
+1350,
+2,
+-34,
+3223,
+"b",
+4.0,
+0.0,
+"Khalid",
+"Lomidze",
+"IRQ",
+"URS"
+],
+[
+1350,
+3,
+3228,
+3227,
+null,
+4.0,
+4.0,
+"Yilmaz",
+"Kristoff",
+"TUR",
+"USA"
+],
+[
+1350,
+3,
+3226,
+3480,
+"b",
+4.0,
+0.0,
+"Diugocz",
+"Todorow",
+"POL",
+"BUL"
+],
+[
+1350,
+3,
+3533,
+3682,
+"b",
+4.0,
+0.0,
+"Bachmann",
+"Baianmunki",
+"GDR",
+"MGL"
+],
+[
+1350,
+3,
+4123,
+3049,
+"b",
+4.0,
+0.0,
+"Yada",
+"Csatari",
+"JPN",
+"HUN"
+],
+[
+1350,
+4,
+3228,
+3480,
+"b",
+3.0,
+1.0,
+"Yilmaz",
+"Todorow",
+"TUR",
+"BUL"
+],
+[
+1350,
+4,
+3682,
+4123,
+"a",
+0.0,
+4.0,
+"Baianmunki",
+"Yada",
+"MGL",
+"JPN"
+],
+[
+1350,
+5,
+3480,
+3682,
+null,
+2.0,
+2.0,
+"Todorow",
+"Baianmunki",
+"BUL",
+"MGL"
+],
+[
+1350,
+6,
+3223,
+3682,
+null,
+2.0,
+2.0,
+"Lomidze",
+"Baianmunki",
+"URS",
+"MGL"
+],
+[
+1348,
+1,
+-35,
+4338,
+"b",
+4.0,
+0.0,
+"Ruggero",
+"Neumair",
+"ITA",
+"GER"
+],
+[
+1348,
+1,
+112306,
+3529,
+"b",
+4.0,
+0.0,
+"Barraclough",
+"J. Martinetti",
+"GBR",
+"SUI"
+],
+[
+1348,
+1,
+3068,
+3222,
+"a",
+0.0,
+4.0,
+"Sasaki",
+"Demiri",
+"JPN",
+"YUG"
+],
+[
+1348,
+1,
+3890,
+-36,
+"a",
+0.0,
+4.0,
+"Iliew",
+"Afzal",
+"BUL",
+"PAK"
+],
+[
+1348,
+1,
+3998,
+-37,
+"a",
+0.0,
+4.0,
+"Artag",
+"El Mohdat",
+"MGL",
+"LIB"
+],
+[
+1348,
+1,
+-38,
+3333,
+"b",
+4.0,
+0.0,
+"Mahlew",
+"Lara",
+"ISR",
+"CUB"
+],
+[
+1348,
+1,
+4706,
+3769,
+"b",
+3.0,
+1.0,
+"Peterson",
+"Wyrorczyk",
+"USA",
+"POL"
+],
+[
+1348,
+1,
+3892,
+-39,
+"a",
+0.0,
+4.0,
+"Stottmeister",
+"Taberna",
+"GDR",
+"FRA"
+],
+[
+1348,
+1,
+3896,
+-40,
+"a",
+0.0,
+4.0,
+"Gaythaml",
+"Steinberger",
+"CSR",
+"AUT"
+],
+[
+1348,
+1,
+4114,
+3703,
+"a",
+1.0,
+3.0,
+"Hadjilu",
+"Sahin",
+"IRI",
+"TUR"
+],
+[
+1348,
+1,
+4334,
+3938,
+"a",
+0.0,
+4.0,
+"Tediachwili",
+"Niang",
+"URS",
+"SEN"
+],
+[
+1348,
+1,
+3891,
+-41,
+"a",
+0.0,
+4.0,
+"Jorga",
+"Ayaki",
+"ROM",
+"TUN"
+],
+[
+1348,
+1,
+-42,
+4049,
+"b",
+3.0,
+1.0,
+"Abboud",
+"Hryb",
+"IRQ",
+"CAN"
+],
+[
+1348,
+2,
+-35,
+112306,
+"b",
+3.0,
+1.0,
+"Ruggero",
+"Barraclough",
+"ITA",
+"GBR"
+],
+[
+1348,
+2,
+3068,
+3890,
+"a",
+1.0,
+3.0,
+"Sasaki",
+"Iliew",
+"JPN",
+"BUL"
+],
+[
+1348,
+2,
+3222,
+-36,
+"b",
+4.0,
+0.0,
+"Demiri",
+"Afzal",
+"YUG",
+"PAK"
+],
+[
+1348,
+2,
+3998,
+-38,
+"a",
+0.0,
+4.0,
+"Artag",
+"Mahlew",
+"MGL",
+"ISR"
+],
+[
+1348,
+2,
+-37,
+3333,
+"b",
+4.0,
+0.0,
+"El Mohdat",
+"Lara",
+"LIB",
+"CUB"
+],
+[
+1348,
+2,
+3769,
+-39,
+"a",
+0.0,
+4.0,
+"Wyrorczyk",
+"Taberna",
+"POL",
+"FRA"
+],
+[
+1348,
+2,
+3896,
+4114,
+"b",
+4.0,
+0.0,
+"Gaythaml",
+"Hadjilu",
+"CSR",
+"IRI"
+],
+[
+1348,
+2,
+-40,
+3703,
+"b",
+4.0,
+0.0,
+"Steinberger",
+"Sahin",
+"AUT",
+"TUR"
+],
+[
+1348,
+2,
+-41,
+-42,
+"b",
+3.5,
+0.5,
+"Ayaki",
+"Abboud",
+"TUN",
+"IRQ"
+],
+[
+1348,
+3,
+4049,
+4338,
+"b",
+4.0,
+0.0,
+"Hryb",
+"Neumair",
+"CAN",
+"GER"
+],
+[
+1348,
+3,
+112306,
+3068,
+"b",
+4.0,
+0.0,
+"Barraclough",
+"Sasaki",
+"GBR",
+"JPN"
+],
+[
+1348,
+3,
+3529,
+3890,
+"b",
+4.0,
+0.0,
+"J. Martinetti",
+"Iliew",
+"SUI",
+"BUL"
+],
+[
+1348,
+3,
+-36,
+3998,
+null,
+2.0,
+2.0,
+"Afzal",
+"Artag",
+"PAK",
+"MGL"
+],
+[
+1348,
+3,
+3333,
+3769,
+"b",
+3.0,
+1.0,
+"Lara",
+"Wyrorczyk",
+"CUB",
+"POL"
+],
+[
+1348,
+3,
+3892,
+3896,
+"a",
+0.0,
+4.0,
+"Stottmeister",
+"Gaythaml",
+"GDR",
+"CSR"
+],
+[
+1348,
+3,
+4114,
+4334,
+"b",
+4.0,
+0.0,
+"Hadjilu",
+"Tediachwili",
+"IRI",
+"URS"
+],
+[
+1348,
+3,
+3891,
+-42,
+"a",
+0.0,
+4.0,
+"Jorga",
+"Abboud",
+"ROM",
+"IRQ"
+],
+[
+1348,
+4,
+4049,
+3068,
+"b",
+4.0,
+0.0,
+"Hryb",
+"Sasaki",
+"CAN",
+"JPN"
+],
+[
+1348,
+4,
+3998,
+3333,
+"a",
+1.0,
+3.0,
+"Artag",
+"Lara",
+"MGL",
+"CUB"
+],
+[
+1348,
+4,
+3769,
+4334,
+"b",
+4.0,
+0.0,
+"Wyrorczyk",
+"Tediachwili",
+"POL",
+"URS"
+],
+[
+1348,
+5,
+3068,
+3998,
+"a",
+1.0,
+3.0,
+"Sasaki",
+"Artag",
+"JPN",
+"MGL"
+],
+[
+1349,
+1,
+3900,
+-43,
+"a",
+0.0,
+4.0,
+"Valach",
+"Tsherkez",
+"CSR",
+"CYP"
+],
+[
+1349,
+1,
+3482,
+3474,
+"b",
+4.0,
+0.0,
+"Lins",
+"Petrow",
+"AUT",
+"BUL"
+],
+[
+1349,
+1,
+4340,
+-44,
+"a",
+0.0,
+4.0,
+"Kurczewski",
+"Mohawed",
+"POL",
+"LIB"
+],
+[
+1349,
+1,
+3897,
+-45,
+"a",
+0.0,
+4.0,
+"Starchow",
+"Lundaa",
+"URS",
+"MGL"
+],
+[
+1349,
+1,
+3466,
+4120,
+"a",
+0.0,
+4.0,
+"Bajko",
+"Kemitschi",
+"HUN",
+"JPN"
+],
+[
+1349,
+1,
+3902,
+3771,
+"b",
+3.0,
+1.0,
+"Grangier",
+"E. Martinetti",
+"FRA",
+"SUI"
+],
+[
+1349,
+1,
+3614,
+4434,
+"b",
+3.5,
+0.5,
+"Gürsoy",
+"Sarahie",
+"TUR",
+"IRI"
+],
+[
+1349,
+2,
+4210,
+3900,
+"b",
+3.0,
+1.0,
+"Enache",
+"Valach",
+"ROM",
+"CSR"
+],
+[
+1349,
+2,
+3482,
+4340,
+null,
+2.0,
+2.0,
+"Lins",
+"Kurczewski",
+"AUT",
+"POL"
+],
+[
+1349,
+2,
+3474,
+-44,
+"a",
+0.0,
+4.0,
+"Petrow",
+"Mohawed",
+"BUL",
+"LIB"
+],
+[
+1349,
+2,
+-45,
+4120,
+"b",
+4.0,
+0.0,
+"Lundaa",
+"Kemitschi",
+"MGL",
+"JPN"
+],
+[
+1349,
+2,
+3902,
+3614,
+"a",
+0.5,
+3.5,
+"Grangier",
+"Gürsoy",
+"FRA",
+"TUR"
+],
+[
+1349,
+2,
+3771,
+3135,
+"b",
+3.0,
+1.0,
+"E. Martinetti",
+"Andersson",
+"SUI",
+"SWE"
+],
+[
+1349,
+3,
+4210,
+3474,
+"b",
+4.0,
+0.0,
+"Enache",
+"Petrow",
+"ROM",
+"BUL"
+],
+[
+1349,
+3,
+3900,
+4340,
+"b",
+4.0,
+0.0,
+"Valach",
+"Kurczewski",
+"CSR",
+"POL"
+],
+[
+1349,
+3,
+3897,
+4120,
+"b",
+4.0,
+0.0,
+"Starchow",
+"Kemitschi",
+"URS",
+"JPN"
+],
+[
+1349,
+3,
+3771,
+4433,
+"b",
+4.0,
+0.0,
+"E. Martinetti",
+"Hellickson",
+"SUI",
+"USA"
+],
+[
+1349,
+3,
+4434,
+3135,
+"a",
+1.0,
+3.0,
+"Sarahie",
+"Andersson",
+"IRI",
+"SWE"
+],
+[
+1349,
+4,
+3900,
+3474,
+"b",
+4.0,
+0.0,
+"Valach",
+"Petrow",
+"CSR",
+"BUL"
+],
+[
+1349,
+4,
+4120,
+4433,
+"b",
+3.0,
+1.0,
+"Kemitschi",
+"Hellickson",
+"JPN",
+"USA"
+],
+[
+1349,
+5,
+3474,
+4434,
+"a",
+0.0,
+4.0,
+"Petrow",
+"Sarahie",
+"BUL",
+"IRI"
+],
+[
+1349,
+6,
+3474,
+4340,
+"a",
+1.0,
+3.0,
+"Petrow",
+"Kurczewski",
+"BUL",
+"POL"
+],
+[
+1351,
+1,
+-46,
+3908,
+"b",
+4.0,
+0.0,
+"Pureusuren",
+"Burik",
+"MGL",
+"CSR"
+],
+[
+1351,
+1,
+4348,
+3898,
+"b",
+4.0,
+0.0,
+"Zivkowski",
+"Marothy",
+"YUG",
+"HUN"
+],
+[
+1351,
+1,
+4021,
+3948,
+"a",
+0.0,
+4.0,
+"Burke",
+"Charbi",
+"USA",
+"TUN"
+],
+[
+1351,
+1,
+4436,
+112366,
+"a",
+0.0,
+4.0,
+"Yildirim",
+"Tsuruta",
+"TUR",
+"JPN"
+],
+[
+1351,
+2,
+3168,
+3484,
+null,
+2.0,
+2.0,
+"Stingu",
+"Volz",
+"ROM",
+"GER"
+],
+[
+1351,
+2,
+4435,
+-46,
+"a",
+0.0,
+4.0,
+"Makowiecki",
+"Pureusuren",
+"POL",
+"MGL"
+],
+[
+1351,
+2,
+3908,
+4348,
+"a",
+0.0,
+4.0,
+"Burik",
+"Zivkowski",
+"CSR",
+"YUG"
+],
+[
+1351,
+2,
+3898,
+4021,
+null,
+2.0,
+2.0,
+"Marothy",
+"Burke",
+"HUN",
+"USA"
+],
+[
+1351,
+2,
+3948,
+2903,
+"b",
+4.0,
+0.0,
+"Charbi",
+"Medwedew",
+"TUN",
+"URS"
+],
+[
+1351,
+2,
+3285,
+4436,
+"a",
+1.0,
+3.0,
+"Filabi",
+"Yildirim",
+"IRI",
+"TUR"
+],
+[
+1351,
+3,
+3168,
+3534,
+"b",
+3.5,
+0.5,
+"Stingu",
+"Duraliew",
+"ROM",
+"BUL"
+],
+[
+1351,
+3,
+4435,
+3908,
+"a",
+0.0,
+4.0,
+"Makowiecki",
+"Burik",
+"POL",
+"CSR"
+],
+[
+1351,
+3,
+3898,
+2903,
+"b",
+4.0,
+0.0,
+"Marothy",
+"Medwedew",
+"HUN",
+"URS"
+],
+[
+1351,
+3,
+4021,
+3285,
+"b",
+3.0,
+1.0,
+"Burke",
+"Filabi",
+"USA",
+"IRI"
+],
+[
+1351,
+4,
+3168,
+4021,
+"a",
+1.0,
+3.0,
+"Stingu",
+"Burke",
+"ROM",
+"USA"
+],
+[
+1351,
+4,
+3908,
+3285,
+"b",
+4.0,
+0.0,
+"Burik",
+"Filabi",
+"CSR",
+"IRI"
+],
+[
+1351,
+5,
+4435,
+3285,
+"a",
+0.0,
+4.0,
+"Makowiecki",
+"Filabi",
+"POL",
+"IRI"
+],
+[
+1332,
+1,
+-47,
+61442,
+"b",
+4.0,
+0.0,
+"Kalianas",
+"Holmes",
+"CAN",
+"USA"
+],
+[
+1332,
+1,
+5456,
+4411,
+"b",
+4.0,
+0.0,
+"Amar",
+"Sari",
+"ALG",
+"TUR"
+],
+[
+1332,
+1,
+4414,
+-48,
+"a",
+0.0,
+4.0,
+"Seres",
+"Jarosik",
+"HUN",
+"POL"
+],
+[
+1332,
+1,
+3955,
+-49,
+"b",
+3.0,
+1.0,
+"Mlejnek",
+"Matsuda",
+"CSR",
+"JPN"
+],
+[
+1332,
+1,
+-50,
+3954,
+"a",
+1.0,
+3.0,
+"Gibu",
+"Hirvonen",
+"ROM",
+"FIN"
+],
+[
+1332,
+1,
+5245,
+112263,
+"a",
+0.0,
+4.0,
+"Quistelli",
+"Tzabary",
+"ITA",
+"ISR"
+],
+[
+1332,
+2,
+5463,
+-47,
+"a",
+1.0,
+3.0,
+"Feo",
+"Kalianas",
+"ESP",
+"CAN"
+],
+[
+1332,
+2,
+61442,
+4411,
+"b",
+3.5,
+0.5,
+"Holmes",
+"Sari",
+"USA",
+"TUR"
+],
+[
+1332,
+2,
+4007,
+-48,
+"a",
+1.0,
+3.0,
+"Angelow",
+"Jarosik",
+"BUL",
+"POL"
+],
+[
+1332,
+2,
+3955,
+4005,
+"b",
+3.0,
+1.0,
+"Mlejnek",
+"Aliabadi",
+"CSR",
+"IRI"
+],
+[
+1332,
+2,
+-50,
+5245,
+"a",
+1.0,
+3.0,
+"Gibu",
+"Quistelli",
+"ROM",
+"ITA"
+],
+[
+1332,
+2,
+3954,
+4413,
+"b",
+3.0,
+1.0,
+"Hirvonen",
+"Ventas",
+"FIN",
+"GRE"
+],
+[
+1332,
+3,
+4005,
+-50,
+"a",
+0.5,
+3.5,
+"Aliabadi",
+"Gibu",
+"IRI",
+"ROM"
+],
+[
+1332,
+3,
+4278,
+5245,
+"a",
+0.0,
+4.0,
+"Zurkow",
+"Quistelli",
+"URS",
+"ITA"
+],
+[
+1332,
+4,
+4413,
+5463,
+"a",
+0.0,
+4.0,
+"Ventas",
+"Feo",
+"GRE",
+"ESP"
+],
+[
+1332,
+4,
+4278,
+-50,
+"a",
+0.0,
+4.0,
+"Zurkow",
+"Gibu",
+"URS",
+"ROM"
+],
+[
+1332,
+5,
+4413,
+4411,
+"b",
+3.0,
+1.0,
+"Ventas",
+"Sari",
+"GRE",
+"TUR"
+],
+[
+1332,
+2,
+-49,
+4278,
+"b",
+4,
+0,
+"Matsuda",
+"Zurkow",
+"JPN",
+"URS"
+],
+[
+1332,
+3,
+4414,
+-49,
+"a",
+0,
+4,
+"Seres",
+"Matsuda",
+"HUN",
+"JPN"
+],
+[
+1333,
+1,
+-51,
+3957,
+"b",
+4.0,
+0.0,
+"Chaia",
+"Huber",
+"LIB",
+"GER"
+],
+[
+1333,
+1,
+5033,
+-52,
+"a",
+0.0,
+4.0,
+"Houriar",
+"Costales",
+"IRI",
+"ESP"
+],
+[
+1333,
+1,
+4415,
+3914,
+"a",
+0.0,
+4.0,
+"Dönczek",
+"Karmous",
+"HUN",
+"MAR"
+],
+[
+1333,
+1,
+3535,
+3993,
+"a",
+0.5,
+3.5,
+"Zeman",
+"Kestel",
+"CSR",
+"USA"
+],
+[
+1333,
+1,
+5616,
+3781,
+"b",
+3.5,
+0.5,
+"Köb",
+"Michalik",
+"AUT",
+"POL"
+],
+[
+1333,
+1,
+3290,
+4688,
+"b",
+3.0,
+1.0,
+"Marinko",
+"Hirayama",
+"YUG",
+"JPN"
+],
+[
+1333,
+1,
+5099,
+4482,
+"b",
+4.0,
+0.0,
+"Mansour",
+"Spensen",
+"IRQ",
+"DEN"
+],
+[
+1333,
+1,
+3184,
+3352,
+"a",
+1.0,
+3.0,
+"Stoiciu",
+"Bognani",
+"ROM",
+"ITA"
+],
+[
+1333,
+2,
+3959,
+-51,
+"a",
+0.0,
+4.0,
+"Moreau",
+"Chaia",
+"FRA",
+"LIB"
+],
+[
+1333,
+2,
+2804,
+5033,
+"a",
+1.0,
+3.0,
+"Kotchergin",
+"Houriar",
+"URS",
+"IRI"
+],
+[
+1333,
+2,
+-52,
+4415,
+"b",
+4.0,
+0.0,
+"Costales",
+"Dönczek",
+"ESP",
+"HUN"
+],
+[
+1333,
+2,
+3914,
+3535,
+"b",
+4.0,
+0.0,
+"Karmous",
+"Zeman",
+"MAR",
+"CSR"
+],
+[
+1333,
+2,
+3993,
+5616,
+"a",
+0.5,
+3.5,
+"Kestel",
+"Köb",
+"USA",
+"AUT"
+],
+[
+1333,
+2,
+3781,
+3290,
+null,
+2.0,
+2.0,
+"Michalik",
+"Marinko",
+"POL",
+"YUG"
+],
+[
+1333,
+2,
+4301,
+5099,
+"a",
+0.0,
+4.0,
+"Schmidt",
+"Mansour",
+"GDR",
+"IRQ"
+],
+[
+1333,
+2,
+4482,
+3184,
+"b",
+4.0,
+0.0,
+"Spensen",
+"Stoiciu",
+"DEN",
+"ROM"
+],
+[
+1333,
+3,
+3352,
+3959,
+"a",
+1.0,
+3.0,
+"Bognani",
+"Moreau",
+"ITA",
+"FRA"
+],
+[
+1333,
+3,
+5033,
+4415,
+"b",
+4.0,
+0.0,
+"Houriar",
+"Dönczek",
+"IRI",
+"HUN"
+],
+[
+1333,
+3,
+3535,
+3781,
+"b",
+3.5,
+0.5,
+"Zeman",
+"Michalik",
+"CSR",
+"POL"
+],
+[
+1333,
+3,
+3993,
+3290,
+"b",
+4.0,
+0.0,
+"Kestel",
+"Marinko",
+"USA",
+"YUG"
+],
+[
+1333,
+3,
+4688,
+4301,
+null,
+2.0,
+2.0,
+"Hirayama",
+"Schmidt",
+"JPN",
+"GDR"
+],
+[
+1333,
+4,
+3184,
+3959,
+"a",
+0.5,
+3.5,
+"Stoiciu",
+"Moreau",
+"ROM",
+"FRA"
+],
+[
+1333,
+4,
+3535,
+3290,
+"b",
+3.0,
+1.0,
+"Zeman",
+"Marinko",
+"CSR",
+"YUG"
+],
+[
+1333,
+5,
+4301,
+3184,
+"b",
+3.5,
+0.5,
+"Schmidt",
+"Stoiciu",
+"GDR",
+"ROM"
+],
+[
+1333,
+6,
+4415,
+3781,
+null,
+4.0,
+4.0,
+"Dönczek",
+"Michalik",
+"HUN",
+"POL"
+],
+[
+1335,
+1,
+-14,
+3368,
+"b",
+3.5,
+0.5,
+"Brötzner",
+"Agamow",
+"AUT",
+"URS"
+],
+[
+1335,
+1,
+112260,
+-53,
+"a",
+0.5,
+3.5,
+"Jim Hazewinkel",
+"Reda",
+"USA",
+"LIB"
+],
+[
+1335,
+1,
+4281,
+-54,
+"a",
+0.0,
+4.0,
+"Myrkow",
+"Khemou",
+"BUL",
+"ALG"
+],
+[
+1335,
+1,
+3294,
+4416,
+null,
+2.0,
+2.0,
+"Alakoc",
+"Libien",
+"TUR",
+"POL"
+],
+[
+1335,
+1,
+3489,
+-17,
+"a",
+0.0,
+4.0,
+"Henriksen",
+"Mebrouk",
+"DEN",
+"TUN"
+],
+[
+1335,
+1,
+3967,
+3241,
+"a",
+1.0,
+3.0,
+"Schöndorfer",
+"Davidson",
+"GER",
+"NOR"
+],
+[
+1335,
+1,
+3652,
+3189,
+"b",
+3.0,
+1.0,
+"Skiöld",
+"Laakso",
+"SWE",
+"FIN"
+],
+[
+1335,
+1,
+4282,
+4017,
+"a",
+0.0,
+4.0,
+"Wehling",
+"Yadolahi",
+"GDR",
+"IRI"
+],
+[
+1335,
+1,
+3964,
+-55,
+"a",
+0.0,
+4.0,
+"Koletic",
+"Fossati",
+"YUG",
+"FRA"
+],
+[
+1335,
+1,
+112338,
+-56,
+"a",
+0.5,
+3.5,
+"Scuderi",
+"Grausaz",
+"ITA",
+"SUI"
+],
+[
+1335,
+1,
+4417,
+-57,
+"a",
+1.0,
+3.0,
+"Reci",
+"Virtosu",
+"HUN",
+"ROM"
+],
+[
+1335,
+2,
+3295,
+-14,
+"a",
+0.5,
+3.5,
+"Fugimoto",
+"Brötzner",
+"JPN",
+"AUT"
+],
+[
+1335,
+2,
+3368,
+112260,
+null,
+2.0,
+2.0,
+"Agamow",
+"Jim Hazewinkel",
+"URS",
+"USA"
+],
+[
+1335,
+2,
+-53,
+3357,
+"b",
+4.0,
+0.0,
+"Reda",
+"Kaspar",
+"LIB",
+"CSR"
+],
+[
+1335,
+2,
+-54,
+3294,
+"b",
+4.0,
+0.0,
+"Khemou",
+"Alakoc",
+"ALG",
+"TUR"
+],
+[
+1335,
+2,
+4416,
+3489,
+"a",
+0.0,
+4.0,
+"Libien",
+"Henriksen",
+"POL",
+"DEN"
+],
+[
+1335,
+2,
+-17,
+3967,
+"b",
+4.0,
+0.0,
+"Mebrouk",
+"Schöndorfer",
+"TUN",
+"GER"
+],
+[
+1335,
+2,
+3241,
+3652,
+"b",
+4.0,
+0.0,
+"Davidson",
+"Skiöld",
+"NOR",
+"SWE"
+],
+[
+1335,
+2,
+3189,
+4282,
+"b",
+3.0,
+1.0,
+"Laakso",
+"Wehling",
+"FIN",
+"GDR"
+],
+[
+1335,
+2,
+4017,
+3964,
+"b",
+4.0,
+0.0,
+"Yadolahi",
+"Koletic",
+"IRI",
+"YUG"
+],
+[
+1335,
+2,
+-55,
+112338,
+"b",
+3.0,
+1.0,
+"Fossati",
+"Scuderi",
+"FRA",
+"ITA"
+],
+[
+1335,
+2,
+-56,
+4417,
+"b",
+4.0,
+0.0,
+"Grausaz",
+"Reci",
+"SUI",
+"HUN"
+],
+[
+1335,
+3,
+-57,
+3295,
+"b",
+3.5,
+0.5,
+"Virtosu",
+"Fugimoto",
+"ROM",
+"JPN"
+],
+[
+1335,
+3,
+3368,
+3357,
+null,
+2.0,
+2.0,
+"Agamow",
+"Kaspar",
+"URS",
+"CSR"
+],
+[
+1335,
+3,
+112260,
+4281,
+"b",
+3.0,
+1.0,
+"Jim Hazewinkel",
+"Myrkow",
+"USA",
+"BUL"
+],
+[
+1335,
+3,
+3294,
+3489,
+"a",
+0.0,
+4.0,
+"Alakoc",
+"Henriksen",
+"TUR",
+"DEN"
+],
+[
+1335,
+3,
+4416,
+3967,
+"a",
+0.5,
+3.5,
+"Libien",
+"Schöndorfer",
+"POL",
+"GER"
+],
+[
+1335,
+3,
+3652,
+4282,
+null,
+2.0,
+2.0,
+"Skiöld",
+"Wehling",
+"SWE",
+"GDR"
+],
+[
+1335,
+3,
+3964,
+112338,
+"a",
+0.0,
+4.0,
+"Koletic",
+"Scuderi",
+"YUG",
+"ITA"
+],
+[
+1335,
+4,
+3368,
+4281,
+"b",
+4.0,
+0.0,
+"Agamow",
+"Myrkow",
+"URS",
+"BUL"
+],
+[
+1335,
+4,
+112260,
+3357,
+"b",
+3.0,
+1.0,
+"Jim Hazewinkel",
+"Kaspar",
+"USA",
+"CSR"
+],
+[
+1335,
+4,
+3294,
+3967,
+"a",
+1.0,
+3.0,
+"Alakoc",
+"Schöndorfer",
+"TUR",
+"GER"
+],
+[
+1335,
+4,
+4416,
+3652,
+"a",
+0.0,
+4.0,
+"Libien",
+"Skiöld",
+"POL",
+"SWE"
+],
+[
+1335,
+4,
+4282,
+3964,
+"a",
+0.0,
+4.0,
+"Wehling",
+"Koletic",
+"GDR",
+"YUG"
+],
+[
+1335,
+5,
+3295,
+3357,
+"a",
+1.0,
+3.0,
+"Fugimoto",
+"Kaspar",
+"JPN",
+"CSR"
+],
+[
+1335,
+5,
+4281,
+3294,
+"a",
+1.0,
+3.0,
+"Myrkow",
+"Alakoc",
+"BUL",
+"TUR"
+],
+[
+1335,
+5,
+4416,
+4282,
+"a",
+1.0,
+3.0,
+"Libien",
+"Wehling",
+"POL",
+"GDR"
+],
+[
+1335,
+6,
+3295,
+4281,
+null,
+2.0,
+2.0,
+"Fugimoto",
+"Myrkow",
+"JPN",
+"BUL"
+],
+[
+1335,
+7,
+4416,
+3295,
+null,
+2.0,
+2.0,
+"Libien",
+"Fugimoto",
+"POL",
+"JPN"
+],
+[
+1335,
+8,
+4416,
+4281,
+null,
+2.5,
+2.5,
+"Libien",
+"Myrkow",
+"POL",
+"BUL"
+],
+[
+1334,
+1,
+-58,
+3791,
+"b",
+4.0,
+0.0,
+"Khelafi",
+"Neckar",
+"ALG",
+"CSR"
+],
+[
+1334,
+1,
+4013,
+-13,
+"a",
+0.0,
+4.0,
+"Hazewinkel",
+"Ballery",
+"USA",
+"FRA"
+],
+[
+1334,
+1,
+-59,
+3360,
+"b",
+3.5,
+0.5,
+"Krogsgawe",
+"Moschidis",
+"DEN",
+"GRE"
+],
+[
+1334,
+1,
+-61,
+3789,
+"b",
+4.0,
+0.0,
+"Mezri",
+"Covic",
+"TUN",
+"YUG"
+],
+[
+1334,
+1,
+-62,
+3961,
+"b",
+4.0,
+0.0,
+"Atala",
+"Veil",
+"LBA",
+"GER"
+],
+[
+1334,
+1,
+4010,
+4134,
+"a",
+0.5,
+3.5,
+"Alizadeh",
+"Lindholm",
+"IRI",
+"SWE"
+],
+[
+1334,
+2,
+4586,
+-58,
+"a",
+0.0,
+4.0,
+"Maggiolo",
+"Khelafi",
+"ARG",
+"ALG"
+],
+[
+1334,
+2,
+3582,
+3791,
+"a",
+1.0,
+3.0,
+"Kasakow",
+"Neckar",
+"URS",
+"CSR"
+],
+[
+1334,
+2,
+-9,
+4013,
+"b",
+4.0,
+0.0,
+"Müller",
+"Hazewinkel",
+"SUI",
+"USA"
+],
+[
+1334,
+2,
+4711,
+-13,
+"a",
+1.0,
+3.0,
+"Radmacher",
+"Ballery",
+"GDR",
+"FRA"
+],
+[
+1334,
+2,
+-59,
+3788,
+"b",
+4.0,
+0.0,
+"Krogsgawe",
+"Altin",
+"DEN",
+"TUR"
+],
+[
+1334,
+2,
+3292,
+-61,
+"a",
+0.0,
+4.0,
+"Baciu",
+"Mezri",
+"ROM",
+"TUN"
+],
+[
+1334,
+2,
+-60,
+3789,
+"b",
+3.0,
+1.0,
+"Nanao",
+"Covic",
+"JPN",
+"YUG"
+],
+[
+1334,
+2,
+-62,
+4010,
+"b",
+4.0,
+0.0,
+"Atala",
+"Alizadeh",
+"LBA",
+"IRI"
+],
+[
+1334,
+2,
+3961,
+4134,
+"a",
+1.0,
+3.0,
+"Veil",
+"Lindholm",
+"GER",
+"SWE"
+],
+[
+1334,
+3,
+4586,
+3791,
+"b",
+3.0,
+1.0,
+"Maggiolo",
+"Neckar",
+"ARG",
+"CSR"
+],
+[
+1334,
+3,
+3360,
+3788,
+"a",
+1.0,
+3.0,
+"Moschidis",
+"Altin",
+"GRE",
+"TUR"
+],
+[
+1334,
+3,
+-60,
+3961,
+"a",
+0.0,
+4.0,
+"Nanao",
+"Veil",
+"JPN",
+"GER"
+],
+[
+1334,
+4,
+4010,
+3582,
+"b",
+4.0,
+0.0,
+"Alizadeh",
+"Kasakow",
+"IRI",
+"URS"
+],
+[
+1334,
+4,
+3791,
+2886,
+"b",
+4.0,
+0.0,
+"Neckar",
+"Varga",
+"CSR",
+"HUN"
+],
+[
+1334,
+4,
+3360,
+-60,
+"b",
+3.0,
+1.0,
+"Moschidis",
+"Nanao",
+"GRE",
+"JPN"
+],
+[
+1334,
+4,
+3789,
+3961,
+"a",
+0.0,
+4.0,
+"Covic",
+"Veil",
+"YUG",
+"GER"
+],
+[
+1334,
+5,
+4010,
+2886,
+"b",
+4.0,
+0.0,
+"Alizadeh",
+"Varga",
+"IRI",
+"HUN"
+],
+[
+1334,
+5,
+3360,
+3789,
+null,
+2.0,
+2.0,
+"Moschidis",
+"Covic",
+"GRE",
+"YUG"
+],
+[
+1334,
+5,
+3582,
+3537,
+"a",
+1,
+3,
+"Kasakow",
+"Traykow",
+"URS",
+"BUL"
+],
+[
+1334,
+1,
+3292,
+-60,
+null,
+2,
+2,
+"Baciu",
+"Nanao",
+"ROM",
+"JPN"
+],
+[
+1334,
+1,
+-9,
+4711,
+"b",
+4,
+0,
+"Müller",
+"Radmacher",
+"SUI",
+"GDR"
+],
+[
+1336,
+1,
+4234,
+-63,
+"a",
+0.0,
+4.0,
+"Supron",
+"Dada",
+"POL",
+"LIB"
+],
+[
+1336,
+1,
+4285,
+3385,
+"a",
+0.0,
+4.0,
+"Göpfert",
+"Brötzner",
+"GDR",
+"AUT"
+],
+[
+1336,
+1,
+4305,
+-64,
+"a",
+0.0,
+4.0,
+"Apostolow",
+"Beufatit",
+"BUL",
+"ALG"
+],
+[
+1336,
+1,
+-65,
+3508,
+"b",
+4.0,
+0.0,
+"Weisbaum",
+"Weirum",
+"SUI",
+"DEN"
+],
+[
+1336,
+1,
+3586,
+3369,
+"a",
+1.0,
+3.0,
+"Damjanovic",
+"Popescu",
+"YUG",
+"ROM"
+],
+[
+1336,
+1,
+112349,
+3382,
+"b",
+4.0,
+0.0,
+"Bahamou",
+"Steer",
+"MAR",
+"HUN"
+],
+[
+1336,
+1,
+3146,
+3931,
+"a",
+0.0,
+4.0,
+"Rourowa",
+"Siudani",
+"URS",
+"TUN"
+],
+[
+1336,
+1,
+-66,
+-67,
+"a",
+0.0,
+4.0,
+"Nepustil",
+"Mylleri",
+"CSR",
+"SWE"
+],
+[
+1336,
+1,
+-68,
+112258,
+"b",
+4.0,
+0.0,
+"Romano",
+"Moareb",
+"ESP",
+"IRI"
+],
+[
+1336,
+1,
+-69,
+3539,
+"a",
+1.0,
+3.0,
+"Schöffler",
+"Pehlivan",
+"GER",
+"TUR"
+],
+[
+1336,
+1,
+3843,
+4333,
+"a",
+0.0,
+4.0,
+"Mattila",
+"Carbasse",
+"FIN",
+"FRA"
+],
+[
+1336,
+1,
+-15,
+4284,
+"b",
+4.0,
+0.0,
+"Abdulla",
+"Takashi",
+"IRQ",
+"JPN"
+],
+[
+1336,
+2,
+-63,
+4285,
+"b",
+4.0,
+0.0,
+"Dada",
+"Göpfert",
+"LIB",
+"GDR"
+],
+[
+1336,
+2,
+-64,
+-65,
+"b",
+4.0,
+0.0,
+"Beufatit",
+"Weisbaum",
+"ALG",
+"SUI"
+],
+[
+1336,
+2,
+3369,
+112349,
+"a",
+0.0,
+4.0,
+"Popescu",
+"Bahamou",
+"ROM",
+"MAR"
+],
+[
+1336,
+2,
+3931,
+-66,
+"b",
+4.0,
+0.0,
+"Siudani",
+"Nepustil",
+"TUN",
+"CSR"
+],
+[
+1336,
+2,
+-67,
+-68,
+"a",
+0.0,
+4.0,
+"Mylleri",
+"Romano",
+"SWE",
+"ESP"
+],
+[
+1336,
+2,
+112258,
+-69,
+"b",
+3.5,
+0.5,
+"Moareb",
+"Schöffler",
+"IRI",
+"GER"
+],
+[
+1336,
+2,
+3843,
+-15,
+"a",
+0.0,
+4.0,
+"Mattila",
+"Abdulla",
+"FIN",
+"IRQ"
+],
+[
+1336,
+3,
+-65,
+3586,
+"b",
+4.0,
+0.0,
+"Weisbaum",
+"Damjanovic",
+"SUI",
+"YUG"
+],
+[
+1336,
+3,
+3508,
+3369,
+"b",
+4.0,
+0.0,
+"Weirum",
+"Popescu",
+"DEN",
+"ROM"
+],
+[
+1336,
+3,
+3382,
+-66,
+"a",
+0.0,
+4.0,
+"Steer",
+"Nepustil",
+"HUN",
+"CSR"
+],
+[
+1336,
+3,
+3146,
+-67,
+"a",
+0.0,
+4.0,
+"Rourowa",
+"Mylleri",
+"URS",
+"SWE"
+],
+[
+1336,
+3,
+112258,
+3843,
+"b",
+4.0,
+0.0,
+"Moareb",
+"Mattila",
+"IRI",
+"FIN"
+],
+[
+1336,
+3,
+-69,
+4284,
+"b",
+3.0,
+1.0,
+"Schöffler",
+"Takashi",
+"GER",
+"JPN"
+],
+[
+1336,
+4,
+3369,
+3382,
+null,
+4.0,
+4.0,
+"Popescu",
+"Steer",
+"ROM",
+"HUN"
+],
+[
+1336,
+4,
+3146,
+-66,
+"a",
+0.0,
+4.0,
+"Rourowa",
+"Nepustil",
+"URS",
+"CSR"
+],
+[
+1336,
+4,
+-69,
+3843,
+"b",
+4.0,
+0.0,
+"Schöffler",
+"Mattila",
+"GER",
+"FIN"
+],
+[
+1336,
+6,
+4284,
+4305,
+"b",
+3.0,
+1.0,
+"Takashi",
+"Apostolow",
+"JPN",
+"BUL"
+],
+[
+1336,
+7,
+4305,
+3586,
+null,
+2.5,
+2.5,
+"Apostolow",
+"Damjanovic",
+"BUL",
+"YUG"
+],
+[
+1336,
+2,
+3385,
+4305,
+"b",
+3.5,
+0.5,
+"Brötzner",
+"Apostolow",
+"AUT",
+"BUL"
+],
+[
+1336,
+2,
+4333,
+4284,
+"b",
+3.5,
+0.5,
+"Carbasse",
+"Takashi",
+"FRA",
+"JPN"
+],
+[
+1337,
+1,
+3025,
+5113,
+"a",
+0.0,
+4.0,
+"Tapio",
+"Chanbari",
+"FIN",
+"IRI"
+],
+[
+1337,
+1,
+-70,
+3198,
+"b",
+4.0,
+0.0,
+"Kalid",
+"Adjar",
+"LIB",
+"TUR"
+],
+[
+1337,
+1,
+4418,
+-71,
+"a",
+0.0,
+4.0,
+"Krezesinski",
+"Abdijeli",
+"POL",
+"TUN"
+],
+[
+1337,
+1,
+112356,
+4419,
+"b",
+3.0,
+1.0,
+"Neist",
+"M. Hegedüs",
+"USA",
+"HUN"
+],
+[
+1337,
+1,
+-72,
+-73,
+"b",
+4.0,
+0.0,
+"Brugnolo",
+"Paverd",
+"ITA",
+"NED"
+],
+[
+1337,
+1,
+3194,
+-74,
+"a",
+0.0,
+4.0,
+"Munimura",
+"Alvarez",
+"JPN",
+"ESP"
+],
+[
+1337,
+1,
+3971,
+3844,
+"a",
+1.0,
+3.0,
+"Kecman",
+"Franzen",
+"YUG",
+"SWE"
+],
+[
+1337,
+1,
+3725,
+-75,
+"a",
+0.0,
+4.0,
+"Enache",
+"Spycher",
+"ROM",
+"SUI"
+],
+[
+1337,
+1,
+3594,
+3197,
+"b",
+4.0,
+0.0,
+"Macha",
+"Pohl",
+"CSR",
+"GDR"
+],
+[
+1337,
+2,
+3025,
+-70,
+"a",
+0.0,
+4.0,
+"Tapio",
+"Kalid",
+"FIN",
+"LIB"
+],
+[
+1337,
+2,
+5113,
+3198,
+"b",
+3.0,
+1.0,
+"Chanbari",
+"Adjar",
+"IRI",
+"TUR"
+],
+[
+1337,
+2,
+-71,
+4419,
+"b",
+4.0,
+0.0,
+"Abdijeli",
+"M. Hegedüs",
+"TUN",
+"HUN"
+],
+[
+1337,
+2,
+-72,
+3394,
+"b",
+4.0,
+0.0,
+"Brugnolo",
+"Galaktopoulos",
+"ITA",
+"GRE"
+],
+[
+1337,
+2,
+-73,
+3046,
+"b",
+3.5,
+0.5,
+"Paverd",
+"Robin",
+"NED",
+"FRA"
+],
+[
+1337,
+2,
+3194,
+3971,
+"b",
+4.0,
+0.0,
+"Munimura",
+"Kecman",
+"JPN",
+"YUG"
+],
+[
+1337,
+2,
+-74,
+3844,
+"b",
+4.0,
+0.0,
+"Alvarez",
+"Franzen",
+"ESP",
+"SWE"
+],
+[
+1337,
+2,
+-75,
+3390,
+"b",
+4.0,
+0.0,
+"Spycher",
+"Boutrakow",
+"SUI",
+"BUL"
+],
+[
+1337,
+3,
+3197,
+3025,
+"a",
+1.0,
+3.0,
+"Pohl",
+"Tapio",
+"GDR",
+"FIN"
+],
+[
+1337,
+3,
+4419,
+-73,
+"a",
+0.0,
+4.0,
+"M. Hegedüs",
+"Paverd",
+"HUN",
+"NED"
+],
+[
+1337,
+3,
+3844,
+3972,
+"b",
+4.0,
+0.0,
+"Franzen",
+"Schröter",
+"SWE",
+"GER"
+],
+[
+1337,
+3,
+3725,
+3298,
+"b",
+4.0,
+0.0,
+"Enache",
+"Igumienow",
+"ROM",
+"URS"
+],
+[
+1337,
+5,
+4419,
+3971,
+"b",
+3.0,
+1.0,
+"M. Hegedüs",
+"Kecman",
+"HUN",
+"YUG"
+],
+[
+1338,
+1,
+4693,
+-76,
+"a",
+0.5,
+3.5,
+"Yanota",
+"Chames",
+"CSR",
+"LIB"
+],
+[
+1338,
+1,
+3729,
+3819,
+"b",
+3.0,
+1.0,
+"Vlad",
+"Ostrowski",
+"ROM",
+"POL"
+],
+[
+1338,
+1,
+4420,
+-77,
+"a",
+0.0,
+4.0,
+"C. Hegedüs",
+"Djamal",
+"HUN",
+"IRI"
+],
+[
+1338,
+1,
+4288,
+4422,
+"b",
+4.0,
+0.0,
+"Hiraki",
+"Yamur",
+"JPN",
+"TUR"
+],
+[
+1338,
+1,
+-41,
+4207,
+"b",
+3.5,
+0.5,
+"Ayari",
+"Jost",
+"TUN",
+"SUI"
+],
+[
+1338,
+1,
+4287,
+-78,
+"a",
+0.0,
+4.0,
+"Robinson",
+"Bello",
+"USA",
+"ESP"
+],
+[
+1338,
+1,
+3895,
+3938,
+"a",
+0.0,
+4.0,
+"Bouchoule",
+"Ning",
+"FRA",
+"SEN"
+],
+[
+1338,
+1,
+3814,
+-79,
+"a",
+0.0,
+4.0,
+"Petersen",
+"Markon",
+"DEN",
+"CAN"
+],
+[
+1338,
+1,
+-40,
+5663,
+"a",
+0.0,
+4.0,
+"Steinberger",
+"Rooy",
+"AUT",
+"NED"
+],
+[
+1338,
+1,
+4421,
+4694,
+"a",
+0.5,
+3.5,
+"Dimitrow",
+"Hartmann",
+"BUL",
+"GDR"
+],
+[
+1338,
+2,
+4693,
+3729,
+null,
+2.0,
+2.0,
+"Yanota",
+"Vlad",
+"CSR",
+"ROM"
+],
+[
+1338,
+2,
+-76,
+3819,
+"b",
+4.0,
+0.0,
+"Chames",
+"Ostrowski",
+"LIB",
+"POL"
+],
+[
+1338,
+2,
+-77,
+4422,
+"b",
+4.0,
+0.0,
+"Djamal",
+"Yamur",
+"IRI",
+"TUR"
+],
+[
+1338,
+2,
+-41,
+4287,
+"b",
+4.0,
+0.0,
+"Ayari",
+"Robinson",
+"TUN",
+"USA"
+],
+[
+1338,
+2,
+4207,
+-78,
+"a",
+0.0,
+4.0,
+"Jost",
+"Bello",
+"SUI",
+"ESP"
+],
+[
+1338,
+2,
+3938,
+3131,
+"b",
+4.0,
+0.0,
+"Ning",
+"Kärström",
+"SEN",
+"SWE"
+],
+[
+1338,
+2,
+3814,
+3030,
+"b",
+4.0,
+0.0,
+"Petersen",
+"Punkari",
+"DEN",
+"FIN"
+],
+[
+1338,
+2,
+-79,
+3199,
+"b",
+4.0,
+0.0,
+"Markon",
+"Nenadic",
+"CAN",
+"YUG"
+],
+[
+1338,
+2,
+-40,
+4421,
+"b",
+4.0,
+0.0,
+"Steinberger",
+"Dimitrow",
+"AUT",
+"BUL"
+],
+[
+1338,
+2,
+4694,
+3028,
+"a",
+0.0,
+4.0,
+"Hartmann",
+"Barlie",
+"GDR",
+"NOR"
+],
+[
+1338,
+3,
+4693,
+3819,
+"b",
+4.0,
+0.0,
+"Yanota",
+"Ostrowski",
+"CSR",
+"POL"
+],
+[
+1338,
+3,
+3729,
+4420,
+"b",
+4.0,
+0.0,
+"Vlad",
+"C. Hegedüs",
+"ROM",
+"HUN"
+],
+[
+1338,
+3,
+4422,
+4207,
+"a",
+0.0,
+4.0,
+"Yamur",
+"Jost",
+"TUR",
+"SUI"
+],
+[
+1338,
+3,
+4287,
+3895,
+"a",
+1.0,
+3.0,
+"Robinson",
+"Bouchoule",
+"USA",
+"FRA"
+],
+[
+1338,
+3,
+-40,
+4694,
+"b",
+3.5,
+0.5,
+"Steinberger",
+"Hartmann",
+"AUT",
+"GDR"
+],
+[
+1338,
+4,
+4286,
+3819,
+null,
+2.5,
+2.5,
+"Nazarenko",
+"Ostrowski",
+"URS",
+"POL"
+],
+[
+1338,
+4,
+4207,
+4287,
+"b",
+3.5,
+0.5,
+"Jost",
+"Robinson",
+"SUI",
+"USA"
+],
+[
+1338,
+5,
+4422,
+4287,
+"a",
+1.0,
+3.0,
+"Yamur",
+"Robinson",
+"TUR",
+"USA"
+],
+[
+1339,
+1,
+4209,
+3482,
+"a",
+1.0,
+3.0,
+"Uclü",
+"Lins",
+"TUR",
+"AUT"
+],
+[
+1339,
+1,
+4424,
+-80,
+"a",
+0.0,
+4.0,
+"Bajko",
+"Müller",
+"HUN",
+"CSR"
+],
+[
+1339,
+1,
+3598,
+-81,
+"a",
+0.0,
+4.0,
+"Kowalewski",
+"Ksroni",
+"GER",
+"ITA"
+],
+[
+1339,
+1,
+4290,
+-82,
+"a",
+0.0,
+4.0,
+"Rezantsew",
+"Mermoud",
+"URS",
+"SUI"
+],
+[
+1339,
+1,
+3224,
+3400,
+"a",
+1.0,
+3.0,
+"Baughman",
+"Kops",
+"USA",
+"NED"
+],
+[
+1339,
+2,
+5122,
+4209,
+"b",
+4.0,
+0.0,
+"Moshtaghi",
+"Uclü",
+"IRI",
+"TUR"
+],
+[
+1339,
+2,
+3243,
+4424,
+"b",
+4.0,
+0.0,
+"Svensson",
+"Bajko",
+"SWE",
+"HUN"
+],
+[
+1339,
+2,
+-80,
+3598,
+null,
+2.5,
+2.5,
+"Müller",
+"Kowalewski",
+"CSR",
+"GER"
+],
+[
+1339,
+2,
+-81,
+2642,
+"b",
+4.0,
+0.0,
+"Ksroni",
+"Metz",
+"ITA",
+"GDR"
+],
+[
+1339,
+2,
+-82,
+3224,
+"b",
+4.0,
+0.0,
+"Mermoud",
+"Baughman",
+"SUI",
+"USA"
+],
+[
+1339,
+2,
+3400,
+3234,
+"b",
+4.0,
+0.0,
+"Kops",
+"Overby",
+"NED",
+"NOR"
+],
+[
+1339,
+3,
+4290,
+3224,
+"a",
+0.0,
+4.0,
+"Rezantsew",
+"Baughman",
+"URS",
+"USA"
+],
+[
+1339,
+4,
+3234,
+4209,
+"b",
+3.0,
+1.0,
+"Overby",
+"Uclü",
+"NOR",
+"TUR"
+],
+[
+1339,
+4,
+2642,
+3224,
+"a",
+0.0,
+4.0,
+"Metz",
+"Baughman",
+"GDR",
+"USA"
+],
+[
+1339,
+5,
+3669,
+3416,
+null,
+4.0,
+4.0,
+"Negut",
+"Corak",
+"ROM",
+"YUG"
+],
+[
+1340,
+1,
+-33,
+-83,
+"b",
+4.0,
+0.0,
+"Aschry",
+"Yamaguchi",
+"ISR",
+"JPN"
+],
+[
+1340,
+1,
+3417,
+3599,
+"b",
+3.0,
+1.0,
+"Klinge",
+"Merkulow",
+"GDR",
+"URS"
+],
+[
+1340,
+1,
+3032,
+3179,
+"a",
+0.0,
+4.0,
+"P. Svensson",
+"Malmberg",
+"SWE",
+"FIN"
+],
+[
+1340,
+1,
+6039,
+-34,
+"a",
+0.0,
+4.0,
+"Bchara",
+"Halid",
+"LIB",
+"IRQ"
+],
+[
+1340,
+1,
+3228,
+3977,
+"b",
+3.0,
+1.0,
+"Ylmaz",
+"Zingg",
+"TUR",
+"SUI"
+],
+[
+1340,
+1,
+3112,
+-84,
+"a",
+0.0,
+4.0,
+"Tzutzic",
+"Goudarzi",
+"YUG",
+"IRI"
+],
+[
+1340,
+2,
+2982,
+-33,
+"a",
+0.0,
+4.0,
+"Martinescu",
+"Aschry",
+"ROM",
+"ISR"
+],
+[
+1340,
+2,
+3154,
+-83,
+"a",
+0.0,
+4.0,
+"Kiss",
+"Yamaguchi",
+"HUN",
+"JPN"
+],
+[
+1340,
+2,
+3417,
+3032,
+"b",
+4.0,
+0.0,
+"Klinge",
+"P. Svensson",
+"GDR",
+"SWE"
+],
+[
+1340,
+2,
+3599,
+3179,
+"a",
+0.0,
+4.0,
+"Merkulow",
+"Malmberg",
+"URS",
+"FIN"
+],
+[
+1340,
+2,
+4310,
+6039,
+"a",
+0.0,
+4.0,
+"Kolew",
+"Bchara",
+"BUL",
+"LIB"
+],
+[
+1340,
+2,
+3542,
+-34,
+"a",
+0.0,
+4.0,
+"H. Orlowski",
+"Halid",
+"POL",
+"IRQ"
+],
+[
+1340,
+2,
+3228,
+3112,
+null,
+2.5,
+2.5,
+"Ylmaz",
+"Tzutzic",
+"TUR",
+"YUG"
+],
+[
+1340,
+2,
+3977,
+-84,
+"b",
+3.0,
+1.0,
+"Zingg",
+"Goudarzi",
+"SUI",
+"IRI"
+],
+[
+1340,
+3,
+2982,
+-83,
+"a",
+0.0,
+4.0,
+"Martinescu",
+"Yamaguchi",
+"ROM",
+"JPN"
+],
+[
+1340,
+3,
+3154,
+3599,
+null,
+2.0,
+2.0,
+"Kiss",
+"Merkulow",
+"HUN",
+"URS"
+],
+[
+1340,
+3,
+3977,
+3112,
+"b",
+4.0,
+0.0,
+"Zingg",
+"Tzutzic",
+"SUI",
+"YUG"
+],
+[
+1340,
+4,
+-84,
+2982,
+"b",
+4.0,
+0.0,
+"Goudarzi",
+"Martinescu",
+"IRI",
+"ROM"
+],
+[
+1340,
+4,
+3154,
+3032,
+"b",
+4.0,
+0.0,
+"Kiss",
+"P. Svensson",
+"HUN",
+"SWE"
+],
+[
+1340,
+4,
+4310,
+3112,
+"a",
+0.0,
+4.0,
+"Kolew",
+"Tzutzic",
+"BUL",
+"YUG"
+],
+[
+1341,
+1,
+112366,
+3948,
+"b",
+4.0,
+0.0,
+"Tsuruta",
+"Garbi",
+"JPN",
+"TUN"
+],
+[
+1341,
+1,
+3049,
+-85,
+"a",
+1.0,
+3.0,
+"Czatari",
+"Labjon",
+"HUN",
+"GDR"
+],
+[
+1341,
+1,
+2508,
+3421,
+"b",
+3.0,
+1.0,
+"Marcucci",
+"Wajda",
+"ITA",
+"POL"
+],
+[
+1341,
+1,
+-86,
+3155,
+"b",
+4.0,
+0.0,
+"Noushad",
+"Kment",
+"IRI",
+"CSR"
+],
+[
+1341,
+2,
+-85,
+2983,
+"b",
+4.0,
+0.0,
+"Labjon",
+"Rochine",
+"GDR",
+"URS"
+],
+[
+1341,
+2,
+3743,
+2508,
+"a",
+0.0,
+4.0,
+"Dolipschi",
+"Marcucci",
+"ROM",
+"ITA"
+],
+[
+1341,
+2,
+3421,
+-86,
+"a",
+0.0,
+4.0,
+"Wajda",
+"Noushad",
+"POL",
+"IRI"
+]
+],
+"enrich": [
+[
+268613,
+"round 2",
+1.0,
+3.0
+],
+[
+268615,
+"round 2",
+1.0,
+3.0
+],
+[
+268614,
+"round 3",
+3.0,
+1.0
+],
+[
+268612,
+"round 4",
+1.0,
+3.0
+],
+[
+268616,
+"round 5",
+2.0,
+2.0
+],
+[
+268620,
+"round 1",
+1.0,
+3.0
+],
+[
+268623,
+"round 1",
+0.0,
+4.0
+],
+[
+268622,
+"round 2",
+0.0,
+4.0
+],
+[
+268624,
+"round 4",
+0.0,
+4.0
+],
+[
+268621,
+"round 5",
+1.0,
+3.0
+],
+[
+268619,
+"round 6",
+0.0,
+4.0
+],
+[
+268618,
+"round 7",
+2.0,
+2.0
+],
+[
+268617,
+"round 7",
+3.0,
+1.0
+],
+[
+268634,
+"round 1",
+2.0,
+2.0
+],
+[
+268627,
+"round 1",
+0.0,
+4.0
+],
+[
+268631,
+"round 2",
+0.0,
+4.0
+],
+[
+268639,
+"round 3",
+0.0,
+4.0
+],
+[
+268635,
+"round 3",
+0.0,
+4.0
+],
+[
+268630,
+"round 3",
+1.0,
+3.0
+],
+[
+268626,
+"round 3",
+2.0,
+2.0
+],
+[
+268638,
+"round 4",
+1.0,
+3.0
+],
+[
+268625,
+"round 4",
+2.0,
+2.0
+],
+[
+268637,
+"round 5",
+0.5,
+3.5
+],
+[
+268629,
+"round 5",
+3.0,
+1.0
+],
+[
+268628,
+"round 5",
+3.0,
+1.0
+],
+[
+268636,
+"round 6",
+3.0,
+1.0
+],
+[
+268633,
+"round 6",
+1.0,
+3.0
+],
+[
+268632,
+"round 7",
+3.5,
+0.5
+],
+[
+268640,
+"round 3",
+1.0,
+3.0
+],
+[
+268641,
+"round 4",
+0.0,
+4.0
+],
+[
+268664,
+"round 1",
+1.0,
+3.0
+],
+[
+268658,
+"round 1",
+0.0,
+4.0
+],
+[
+268660,
+"round 2",
+4.0,
+0.0
+],
+[
+268653,
+"round 2",
+3.0,
+1.0
+],
+[
+268659,
+"round 2",
+3.0,
+1.0
+],
+[
+268662,
+"round 2",
+0.0,
+4.0
+],
+[
+268661,
+"round 3",
+1.0,
+3.0
+],
+[
+268652,
+"round 3",
+4.0,
+0.0
+],
+[
+268663,
+"round 4",
+3.0,
+1.0
+],
+[
+268654,
+"round 4",
+3.0,
+1.0
+],
+[
+268655,
+"round 5",
+0.0,
+4.0
+],
+[
+268657,
+"round 5",
+0.0,
+4.0
+],
+[
+268656,
+"round 3",
+3,
+1
+],
+[
+268649,
+"round 1",
+0.0,
+4.0
+],
+[
+268645,
+"round 1",
+4.0,
+0.0
+],
+[
+268651,
+"round 2",
+3.0,
+1.0
+],
+[
+268644,
+"round 3",
+2.0,
+2.0
+],
+[
+268647,
+"round 4",
+3.0,
+1.0
+],
+[
+268648,
+"round 5",
+4.0,
+0.0
+],
+[
+268646,
+"round 5",
+0.0,
+4.0
+],
+[
+268643,
+"round 6",
+3.0,
+1.0
+],
+[
+268650,
+"round 6",
+4.0,
+0.0
+],
+[
+268692,
+"round 2",
+4.0,
+0.0
+],
+[
+268693,
+"round 3",
+1.0,
+3.0
+],
+[
+268690,
+"round 4",
+0.0,
+4.0
+],
+[
+268688,
+"round 5",
+4.0,
+0.0
+],
+[
+268689,
+"round 6",
+3.0,
+1.0
+],
+[
+268691,
+"round 1",
+1,
+3
+],
+[
+268670,
+"round 1",
+0.0,
+4.0
+],
+[
+268671,
+"round 2",
+4.0,
+0.0
+],
+[
+268679,
+"round 2",
+0.0,
+4.0
+],
+[
+268669,
+"round 2",
+4.0,
+0.0
+],
+[
+268676,
+"round 2",
+0.0,
+4.0
+],
+[
+268667,
+"round 3",
+1.0,
+3.0
+],
+[
+268673,
+"round 4",
+1.0,
+3.0
+],
+[
+268668,
+"round 4",
+4.0,
+0.0
+],
+[
+268677,
+"round 5",
+1.0,
+3.0
+],
+[
+268672,
+"round 5",
+3.0,
+1.0
+],
+[
+268675,
+"round 6",
+3.0,
+1.0
+],
+[
+268665,
+"round 6",
+3.0,
+1.0
+],
+[
+268666,
+"round 7",
+3.5,
+0.5
+],
+[
+268674,
+"round 7",
+4.0,
+0.0
+],
+[
+268678,
+"round 8",
+3.0,
+1.0
+],
+[
+268681,
+"round 2",
+3.0,
+1.0
+],
+[
+268687,
+"round 2",
+1.0,
+3.0
+],
+[
+268682,
+"round 3",
+0.0,
+4.0
+],
+[
+268684,
+"round 4",
+4.0,
+0.0
+],
+[
+268683,
+"round 4",
+3.0,
+1.0
+],
+[
+268686,
+"round 5",
+1.0,
+3.0
+],
+[
+268698,
+"round 1",
+4.0,
+0.0
+],
+[
+268694,
+"round 1",
+1.0,
+3.0
+],
+[
+268699,
+"round 1",
+1.0,
+3.0
+],
+[
+268702,
+"round 2",
+1.0,
+3.0
+],
+[
+268701,
+"round 3",
+4.0,
+0.0
+],
+[
+268700,
+"round 4",
+0.0,
+4.0
+],
+[
+268697,
+"round 4",
+0.0,
+4.0
+],
+[
+268695,
+"round 5",
+2.0,
+2.0
+],
+[
+268696,
+"round 6",
+0.0,
+4.0
+],
+[
+268461,
+"round 1",
+3.0,
+1.0
+],
+[
+268465,
+"round 1",
+3.0,
+1.0
+],
+[
+268471,
+"round 1",
+1.0,
+3.0
+],
+[
+268462,
+"round 2",
+0.0,
+4.0
+],
+[
+268472,
+"round 3",
+0.0,
+4.0
+],
+[
+268463,
+"round 3",
+0.0,
+4.0
+],
+[
+268466,
+"round 3",
+1.0,
+3.0
+],
+[
+268470,
+"round 4",
+1.0,
+3.0
+],
+[
+268460,
+"round 4",
+4.0,
+0.0
+],
+[
+268468,
+"round 4",
+2.0,
+2.0
+],
+[
+268467,
+"round 5",
+1.0,
+3.0
+],
+[
+268469,
+"round 6",
+2.0,
+2.0
+],
+[
+268476,
+"round 1",
+1.0,
+3.0
+],
+[
+268479,
+"round 1",
+0.5,
+3.5
+],
+[
+268484,
+"round 2",
+0.0,
+4.0
+],
+[
+268481,
+"round 2",
+1.0,
+3.0
+],
+[
+268474,
+"round 3",
+1.0,
+3.0
+],
+[
+268480,
+"round 3",
+0.0,
+4.0
+],
+[
+268482,
+"round 4",
+2.0,
+2.0
+],
+[
+268475,
+"round 4",
+1.0,
+3.0
+],
+[
+268478,
+"round 4",
+2.5,
+2.5
+],
+[
+268483,
+"round 5",
+4.0,
+0.0
+],
+[
+268473,
+"round 5",
+4.0,
+0.0
+],
+[
+268477,
+"round 6",
+3.0,
+1.0
+],
+[
+268501,
+"round 1",
+0.0,
+4.0
+],
+[
+268504,
+"round 2",
+0.0,
+4.0
+],
+[
+268500,
+"round 4",
+0.0,
+4.0
+],
+[
+268505,
+"round 5",
+0.0,
+4.0
+],
+[
+268502,
+"round 6",
+4.0,
+0.0
+],
+[
+268503,
+"round 7",
+0.0,
+4.0
+],
+[
+268497,
+"round 1",
+0.5,
+3.5
+],
+[
+268487,
+"round 2",
+0.0,
+4.0
+],
+[
+268496,
+"round 2",
+0.0,
+4.0
+],
+[
+268493,
+"round 2",
+1.0,
+3.0
+],
+[
+268486,
+"round 3",
+1.0,
+3.0
+],
+[
+268495,
+"round 3",
+0.0,
+4.0
+],
+[
+268499,
+"round 3",
+1.0,
+3.0
+],
+[
+268494,
+"round 4",
+1.0,
+3.0
+],
+[
+268492,
+"round 4",
+0.0,
+4.0
+],
+[
+268489,
+"round 6",
+3.0,
+1.0
+],
+[
+268488,
+"round 6",
+1.0,
+3.0
+],
+[
+268491,
+"round 5",
+0,
+4
+],
+[
+268485,
+"round 1",
+4,
+0
+],
+[
+268516,
+"round 2",
+0.0,
+4.0
+],
+[
+268508,
+"round 2",
+4.0,
+0.0
+],
+[
+268519,
+"round 3",
+0.0,
+4.0
+],
+[
+268515,
+"round 3",
+3.0,
+1.0
+],
+[
+268514,
+"round 4",
+2.0,
+2.0
+],
+[
+268511,
+"round 4",
+2.0,
+2.0
+],
+[
+268513,
+"round 5",
+3.0,
+1.0
+],
+[
+268518,
+"round 5",
+2.0,
+2.0
+],
+[
+268507,
+"round 5",
+4.0,
+0.0
+],
+[
+268512,
+"round 6",
+4.0,
+0.0
+],
+[
+268509,
+"round 7",
+0.0,
+4.0
+],
+[
+268521,
+"round 1",
+2.5,
+2.5
+],
+[
+268532,
+"round 1",
+3.0,
+1.0
+],
+[
+268528,
+"round 1",
+1.0,
+3.0
+],
+[
+268539,
+"round 2",
+0.5,
+3.5
+],
+[
+268527,
+"round 2",
+0.0,
+4.0
+],
+[
+268526,
+"round 3",
+3.0,
+1.0
+],
+[
+268523,
+"round 3",
+4.0,
+0.0
+],
+[
+268522,
+"round 3",
+3.0,
+1.0
+],
+[
+268525,
+"round 4",
+4.0,
+0.0
+],
+[
+268520,
+"round 4",
+4.0,
+0.0
+],
+[
+268537,
+"round 4",
+1.0,
+3.0
+],
+[
+268538,
+"round 4",
+1.0,
+3.0
+],
+[
+268524,
+"round 5",
+4.0,
+0.0
+],
+[
+268534,
+"round 5",
+1.0,
+3.0
+],
+[
+268536,
+"round 5",
+0.0,
+4.0
+],
+[
+268531,
+"round 6",
+0.5,
+3.5
+],
+[
+268533,
+"round 6",
+4.0,
+0.0
+],
+[
+268530,
+"round 6",
+1.0,
+3.0
+],
+[
+268535,
+"round 6",
+3.0,
+1.0
+],
+[
+268529,
+"round 6",
+2.0,
+2.0
+],
+[
+268545,
+"round 1",
+3.0,
+1.0
+],
+[
+268542,
+"round 1",
+3.0,
+1.0
+],
+[
+268540,
+"round 1",
+3.0,
+1.0
+],
+[
+268557,
+"round 2",
+4.0,
+0.0
+],
+[
+268550,
+"round 2",
+3.0,
+1.0
+],
+[
+268555,
+"round 2",
+0.0,
+4.0
+],
+[
+268548,
+"round 3",
+4.0,
+0.0
+],
+[
+268541,
+"round 3",
+4.0,
+0.0
+],
+[
+268546,
+"round 3",
+3.0,
+1.0
+],
+[
+268559,
+"round 4",
+0.0,
+4.0
+],
+[
+268547,
+"round 4",
+1.0,
+3.0
+],
+[
+268544,
+"round 4",
+2.5,
+2.5
+],
+[
+268554,
+"round 5",
+1.0,
+3.0
+],
+[
+268549,
+"round 5",
+4.0,
+0.0
+],
+[
+268560,
+"round 5",
+1.0,
+3.0
+],
+[
+268543,
+"round 5",
+3.0,
+1.0
+],
+[
+268553,
+"round 6",
+1.0,
+3.0
+],
+[
+268556,
+"round 6",
+4.0,
+0.0
+],
+[
+268558,
+"round 7",
+0.0,
+4.0
+],
+[
+268552,
+"round 7",
+1.0,
+3.0
+],
+[
+268551,
+"round 7",
+4.0,
+0.0
+],
+[
+268576,
+"round 1",
+4.0,
+0.0
+],
+[
+268569,
+"round 1",
+3.5,
+0.5
+],
+[
+268561,
+"round 1",
+0.0,
+4.0
+],
+[
+268567,
+"round 1",
+4.0,
+0.0
+],
+[
+268573,
+"round 2",
+4.0,
+0.0
+],
+[
+268571,
+"round 2",
+0.5,
+3.5
+],
+[
+268566,
+"round 2",
+4.0,
+0.0
+],
+[
+268575,
+"round 3",
+0.0,
+4.0
+],
+[
+268577,
+"round 3",
+4.0,
+0.0
+],
+[
+268572,
+"round 3",
+3.0,
+1.0
+],
+[
+268562,
+"round 3",
+1.0,
+3.0
+],
+[
+268574,
+"round 4",
+3.0,
+1.0
+],
+[
+268570,
+"round 4",
+0.0,
+4.0
+],
+[
+268579,
+"round 4",
+0.5,
+3.5
+],
+[
+268568,
+"round 5",
+4.0,
+0.0
+],
+[
+268565,
+"round 5",
+1.0,
+3.0
+],
+[
+268578,
+"round 6",
+1.0,
+3.0
+],
+[
+268563,
+"round 6",
+3.0,
+1.0
+],
+[
+268564,
+"round 6",
+3.0,
+1.0
+],
+[
+268581,
+"round 1",
+1.0,
+3.0
+],
+[
+268590,
+"round 1",
+0.0,
+4.0
+],
+[
+268593,
+"round 1",
+4.0,
+0.0
+],
+[
+268591,
+"round 1",
+3.0,
+1.0
+],
+[
+268589,
+"round 2",
+0.0,
+4.0
+],
+[
+268595,
+"round 2",
+1.0,
+3.0
+],
+[
+268584,
+"round 3",
+0.0,
+4.0
+],
+[
+268594,
+"round 3",
+1.0,
+3.0
+],
+[
+268587,
+"round 3",
+4.0,
+0.0
+],
+[
+268588,
+"round 4",
+4.0,
+0.0
+],
+[
+268592,
+"round 4",
+3.0,
+1.0
+],
+[
+268582,
+"round 5",
+0.0,
+4.0
+],
+[
+268586,
+"round 5",
+0.0,
+4.0
+],
+[
+268583,
+"round 6",
+3.0,
+1.0
+],
+[
+268585,
+"round 6",
+1.0,
+3.0
+],
+[
+268580,
+"round 6",
+1.0,
+3.0
+],
+[
+268608,
+"round 1",
+3.5,
+0.5
+],
+[
+268600,
+"round 1",
+2.5,
+2.5
+],
+[
+268607,
+"round 2",
+4.0,
+0.0
+],
+[
+268609,
+"round 2",
+0.0,
+4.0
+],
+[
+268602,
+"round 2",
+0.0,
+4.0
+],
+[
+268604,
+"round 3",
+0.0,
+4.0
+],
+[
+268611,
+"round 3",
+0.0,
+4.0
+],
+[
+268598,
+"round 3",
+0.0,
+4.0
+],
+[
+268601,
+"round 3",
+2.5,
+2.5
+],
+[
+268603,
+"round 4",
+1.0,
+3.0
+],
+[
+268596,
+"round 4",
+0.0,
+4.0
+],
+[
+268606,
+"round 5",
+4.0,
+0.0
+],
+[
+268597,
+"round 5",
+0.0,
+4.0
+],
+[
+268605,
+"round 6",
+4.0,
+0.0
+],
+[
+268599,
+"round 6",
+2.5,
+2.5
+]
+],
+"why": {
+"FS|48|Gonzales": [
+"rajta van a súlycsoport listáján, név: D",
+4426
+],
+"FS|48|Baygin": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3851
+],
+"FS|48|Latak": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4313
+],
+"FS|48|Cordero": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4575
+],
+"FS|48|Jayadi": [
+"azonos helyezés, ország és hasonló név a listán",
+3990
+],
+"FS|48|Tzabari": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+112263
+],
+"FS|48|Micek": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3854
+],
+"FS|48|Jamsram": [
+"mérkőzés: ellenfél és győztes egyezik",
+3992
+],
+"FS|48|Arapou": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4697
+],
+"FS|48|Dimitriew": [
+"rajta van a súlycsoport listáján, név: E",
+3849
+],
+"FS|48|Stivilla": [
+"nincs hasonló nevű",
+-1
+],
+"FS|48|Möbius": [
+"mérkőzés: ellenfél és győztes egyezik",
+3852
+],
+"FS|48|Umeda": [
+"rajta van a súlycsoport listáján, név: D",
+3991
+],
+"FS|48|Pank Chang Ryong": [
+"bizonytalan jelölt: külön rekord",
+-2
+],
+"FS|48|Nikolow": [
+"rajta van a súlycsoport listáján, név: D",
+3850
+],
+"FS|48|Mansour": [
+"kézi döntés",
+116018
+],
+"FS|52|Ali Hadi": [
+"csak gyenge hasonlóság",
+-3
+],
+"FS|52|Darlew": [
+"mérkőzés: ellenfél és győztes egyezik",
+4167
+],
+"FS|52|Gaudinot": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3426
+],
+"FS|52|Köb": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+5616
+],
+"FS|52|Chorbani": [
+"rajta van a súlycsoport listáján, név: C",
+3522
+],
+"FS|52|Pak Sung Gul": [
+"bizonytalan jelölt: külön rekord",
+-4
+],
+"FS|52|Alonso": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4354
+],
+"FS|52|Kudelski": [
+"kézi döntés",
+4316
+],
+"FS|52|Ganbat": [
+"rajta van a súlycsoport listáján, név: D",
+4263
+],
+"FS|52|Bertie": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4583
+],
+"FS|52|Klimcak": [
+"hasonló név csak más országból",
+-5
+],
+"FS|52|Ali Riza": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3862
+],
+"FS|52|Sabatini": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3864
+],
+"FS|52|Erdös": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3546
+],
+"FS|52|Nasrulaew": [
+"kézi döntés",
+3860
+],
+"FS|52|Kraft": [
+"csak gyenge hasonlóság",
+-6
+],
+"FS|52|Hadzionidis": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4160
+],
+"FS|52|Hilden": [
+"mérkőzés: ellenfél és győztes egyezik",
+5666
+],
+"FS|52|Bock": [
+"mérkőzés: ellenfél és győztes egyezik",
+3863
+],
+"FS|52|Baew": [
+"rajta van a súlycsoport listáján, név: D",
+3208
+],
+"FS|52|Achour": [
+"hasonló név csak más országból",
+-7
+],
+"FS|52|Alon Horvard": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+6199
+],
+"FS|52|Kato": [
+"rajta van a súlycsoport listáján, név: D",
+4090
+],
+"FS|52|Ciarnau": [
+"rajta van a súlycsoport listáján, név: D",
+3861
+],
+"FS|57|E. Müller": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+5230
+],
+"FS|57|Choi Seung Gil": [
+"csak gyenge hasonlóság",
+-8
+],
+"FS|57|B. Müller": [
+"bizonytalan jelölt: külön rekord",
+-9
+],
+"FS|57|Yanagida": [
+"rajta van a súlycsoport listáján, név: D",
+4095
+],
+"FS|57|Ramos": [
+"mérkőzés: ellenfél és győztes egyezik",
+4356
+],
+"FS|57|Amirik": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+6197
+],
+"FS|57|Djahangier": [
+"bizonytalan jelölt: külön rekord",
+-10
+],
+"FS|57|Hack": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3753
+],
+"FS|57|Karaman": [
+"kézi döntés",
+4317
+],
+"FS|57|Damnianidis": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3867
+],
+"FS|57|Behm": [
+"rajta van a súlycsoport listáján, név: D",
+3673
+],
+"FS|57|Chertkow": [
+"azonos helyezés, ország és hasonló név a listán",
+4428
+],
+"FS|57|Edouardo": [
+"mérkőzés: ellenfél és győztes egyezik",
+4586
+],
+"FS|57|Sajar": [
+"bizonytalan jelölt: külön rekord",
+-11
+],
+"FS|57|Klinga": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3869
+],
+"FS|57|Mayer": [
+"mérkőzés: ellenfél és győztes egyezik",
+3750
+],
+"FS|57|Nouredine": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3919
+],
+"FS|57|Zedzicki": [
+"rajta van a súlycsoport listáján, név: D",
+3553
+],
+"FS|57|Patrikow": [
+"mérkőzés: ellenfél és győztes egyezik",
+3432
+],
+"FS|57|Timko": [
+"mérkőzés: ellenfél és győztes egyezik",
+3754
+],
+"FS|57|Sembroni": [
+"csak gyenge hasonlóság",
+-12
+],
+"FS|57|Dumitru": [
+"rajta van a súlycsoport listáján, név: D",
+3745
+],
+"FS|57|Khoilogdor": [
+"rajta van a súlycsoport listáján, név: E",
+4427
+],
+"FS|57|Ballery": [
+"bizonytalan jelölt: külön rekord",
+-13
+],
+"FS|62|F. Ramos": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3329
+],
+"FS|62|Brötzner": [
+"bizonytalan jelölt: külön rekord",
+-14
+],
+"FS|62|Davis": [
+"rajta van a súlycsoport listáján, név: D",
+4429
+],
+"FS|62|Seving": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3307
+],
+"FS|62|Colantoni": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3877
+],
+"FS|62|Tuma": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4320
+],
+"FS|62|Toulotte": [
+"rajta van a súlycsoport listáján, név: D",
+4430
+],
+"FS|62|Abdulah": [
+"csak gyenge hasonlóság",
+-15
+],
+"FS|62|Coman": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3442
+],
+"FS|62|Abe": [
+"rajta van a súlycsoport listáján, név: D",
+4101
+],
+"FS|62|Oidow": [
+"kézi döntés",
+4818
+],
+"FS|62|Todorow": [
+"rajta van a súlycsoport listáján, név: D",
+3441
+],
+"FS|62|Zun Dong Ruil": [
+"nincs hasonló nevű",
+-16
+],
+"FS|62|Mavrouk": [
+"csak gyenge hasonlóság",
+-17
+],
+"FS|62|Nikolow": [
+"bizonytalan jelölt: külön rekord",
+-18
+],
+"FS|62|Weisenberger": [
+"mérkőzés: ellenfél és győztes egyezik",
+4179
+],
+"FS|62|Liimatainen": [
+"kézi döntés",
+3756
+],
+"FS|62|Abdul Bekow": [
+"kézi döntés",
+3871
+],
+"FS|62|Jirmann": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3562
+],
+"FS|62|Godyn": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3527
+],
+"FS|62|Bolger": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3631
+],
+"FS|62|Riad": [
+"hasonló név csak más országból",
+-19
+],
+"FS|62|Abbassi": [
+"rajta van a súlycsoport listáján, név: D",
+3674
+],
+"FS|62|Nanchen": [
+"hasonló név csak más országból",
+-20
+],
+"FS|74|Djelasi": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4568
+],
+"FS|74|Shacklady": [
+"kézi döntés",
+112227
+],
+"FS|74|Uzun": [
+"rajta van a súlycsoport listáján, név: A",
+4332
+],
+"FS|74|Kolton": [
+"csak gyenge hasonlóság",
+-21
+],
+"FS|74|Pajak": [
+"mérkőzés: ellenfél és győztes egyezik",
+3760
+],
+"FS|74|Ambrus": [
+"rajta van a súlycsoport listáján, név: D",
+3767
+],
+"FS|74|Seger": [
+"mérkőzés: ellenfél és győztes egyezik",
+3883
+],
+"FS|74|Symons": [
+"csak gyenge hasonlóság",
+-22
+],
+"FS|74|Rossi": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3595
+],
+"FS|74|Buzas": [
+"kézi döntés",
+3762
+],
+"FS|74|Lebeque": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4362
+],
+"FS|74|Zun Gil Song": [
+"csak kizárt jelölt: kor",
+-23
+],
+"FS|74|Sereeter": [
+"rajta van a súlycsoport listáján, név: D",
+3996
+],
+"FS|74|Farhangdust": [
+"rajta van a súlycsoport listáján, név: D",
+3540
+],
+"FS|74|Robin": [
+"mérkőzés: ellenfél és győztes egyezik",
+3046
+],
+"FS|74|Milhit": [
+"nincs hasonló nevű",
+-24
+],
+"FS|74|Nagano": [
+"mérkőzés: ellenfél és győztes egyezik",
+4823
+],
+"FS|74|Nitschke": [
+"mérkőzés: ellenfél és győztes egyezik",
+3882
+],
+"FS|74|Gusow": [
+"rajta van a súlycsoport listáján, név: D",
+3758
+],
+"FS|74|Völc": [
+"mérkőzés: ellenfél és győztes egyezik",
+3888
+],
+"FS|74|Callego": [
+"csak kizárt jelölt: kor",
+-25
+],
+"FS|74|Kuzmanow": [
+"rajta van a súlycsoport listáján, név: D",
+3696
+],
+"FS|74|Djemil": [
+"hasonló név csak más országból",
+-26
+],
+"FS|74|Gouassi": [
+"nincs hasonló nevű",
+-27
+],
+"FS|68|Juszeinow": [
+"rajta van a súlycsoport listáján, név: D",
+4271
+],
+"FS|68|Carbasse": [
+"mérkőzés: ellenfél és győztes egyezik",
+4333
+],
+"FS|68|Choi Sang Sup": [
+"csak kizárt jelölt: kor",
+-28
+],
+"FS|68|Rost": [
+"kézi döntés",
+3043
+],
+"FS|68|Chardonnes": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3564
+],
+"FS|68|Poaleluni": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3454
+],
+"FS|68|Wada": [
+"rajta van a súlycsoport listáján, név: D",
+4038
+],
+"FS|68|Tosti": [
+"csak gyenge hasonlóság",
+-29
+],
+"FS|68|Soudani": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3931
+],
+"FS|68|Rasih": [
+"csak gyenge hasonlóság",
+-30
+],
+"FS|68|Saili": [
+"kézi döntés",
+3561
+],
+"FS|68|Eriksson": [
+"kézi döntés",
+3511
+],
+"FS|68|Palaskas": [
+"mérkőzés: ellenfél és győztes egyezik",
+4331
+],
+"FS|68|Abdouli": [
+"bizonytalan jelölt: külön rekord",
+-31
+],
+"FS|68|Schröder": [
+"rajta van a súlycsoport listáján, név: D",
+4432
+],
+"FS|68|Kabanli": [
+"mérkőzés: ellenfél és győztes egyezik",
+3312
+],
+"FS|68|Suvilehto": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4735
+],
+"FS|68|Rusznyak": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3559
+],
+"FS|68|Gable": [
+"rajta van a súlycsoport listáján, név: D",
+4431
+],
+"FS|68|Kazakow": [
+"rajta van a súlycsoport listáján, név: D",
+3558
+],
+"FS|68|Martin": [
+"kézi döntés",
+5363
+],
+"FS|68|Cieslak": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+111483
+],
+"FS|68|Engel": [
+"kézi döntés",
+3445
+],
+"FS|68|Natsagdor": [
+"kézi döntés",
+4273
+],
+"FS|68|Eserdine": [
+"nincs hasonló nevű",
+-32
+],
+"FS|68|Eliezer": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+112291
+],
+"FS|68|Ramos": [
+"mérkőzés: ellenfél és győztes egyezik",
+3628
+],
+"FS|68|Mohawed": [
+"azonos helyezés, ország és hasonló név a listán",
+3064
+],
+"FS|100|Zingg": [
+"mérkőzés: ellenfél és győztes egyezik",
+3977
+],
+"FS|100|Vernik": [
+"mérkőzés: ellenfél és győztes egyezik",
+4612
+],
+"FS|100|Hecher": [
+"rajta van a súlycsoport listáján, név: D",
+3980
+],
+"FS|100|Yilmaz": [
+"rajta van a súlycsoport listáján, név: A",
+3228
+],
+"FS|100|Kristoff": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3227
+],
+"FS|100|Diugocz": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3226
+],
+"FS|100|Todorow": [
+"rajta van a súlycsoport listáján, név: A",
+3480
+],
+"FS|100|Bachmann": [
+"kézi döntés",
+3533
+],
+"FS|100|Baianmunki": [
+"kézi döntés",
+3682
+],
+"FS|100|Anvari": [
+"kézi döntés",
+3322
+],
+"FS|100|Aschuri": [
+"bizonytalan jelölt: külön rekord",
+-33
+],
+"FS|100|Yada": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4123
+],
+"FS|100|Csatari": [
+"rajta van a súlycsoport listáján, név: D",
+3049
+],
+"FS|100|Khalid": [
+"bizonytalan jelölt: külön rekord",
+-34
+],
+"FS|100|Panait": [
+"kézi döntés",
+3710
+],
+"FS|100|Lomidze": [
+"rajta van a súlycsoport listáján, név: D",
+3223
+],
+"FS|82|Ruggero": [
+"nincs hasonló nevű",
+-35
+],
+"FS|82|Neumair": [
+"rajta van a súlycsoport listáján, név: D",
+4338
+],
+"FS|82|Barraclough": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+112306
+],
+"FS|82|J. Martinetti": [
+"mérkőzés: ellenfél és győztes egyezik",
+3529
+],
+"FS|82|Sasaki": [
+"rajta van a súlycsoport listáján, név: A",
+3068
+],
+"FS|82|Demiri": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3222
+],
+"FS|82|Iliew": [
+"mérkőzés: ellenfél és győztes egyezik",
+3890
+],
+"FS|82|Afzal": [
+"bizonytalan jelölt: külön rekord",
+-36
+],
+"FS|82|Artag": [
+"rajta van a súlycsoport listáján, név: D",
+3998
+],
+"FS|82|El Mohdat": [
+"hasonló név csak más országból",
+-37
+],
+"FS|82|Mahlew": [
+"csak gyenge hasonlóság",
+-38
+],
+"FS|82|Lara": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3333
+],
+"FS|82|Peterson": [
+"mérkőzés: ellenfél és győztes egyezik",
+4706
+],
+"FS|82|Wyrorczyk": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3769
+],
+"FS|82|Stottmeister": [
+"rajta van a súlycsoport listáján, név: D",
+3892
+],
+"FS|82|Taberna": [
+"nincs hasonló nevű",
+-39
+],
+"FS|82|Gaythaml": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3896
+],
+"FS|82|Steinberger": [
+"csak kizárt jelölt: kor",
+-40
+],
+"FS|82|Hadjilu": [
+"kézi döntés",
+4114
+],
+"FS|82|Sahin": [
+"mérkőzés: ellenfél és győztes egyezik",
+3703
+],
+"FS|82|Tediachwili": [
+"rajta van a súlycsoport listáján, név: D",
+4334
+],
+"FS|82|Niang": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3938
+],
+"FS|82|Elmgren": [
+"mérkőzés: ellenfél és győztes egyezik",
+3464
+],
+"FS|82|Deak": [
+"mérkőzés: ellenfél és győztes egyezik",
+4335
+],
+"FS|82|Jorga": [
+"rajta van a súlycsoport listáján, név: A",
+3891
+],
+"FS|82|Ayaki": [
+"hasonló név csak más országból",
+-41
+],
+"FS|82|Abboud": [
+"csak gyenge hasonlóság",
+-42
+],
+"FS|82|Hryb": [
+"kézi döntés",
+4049
+],
+"FS|90|Valach": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3900
+],
+"FS|90|Tsherkez": [
+"csak gyenge hasonlóság",
+-43
+],
+"FS|90|Lins": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3482
+],
+"FS|90|Petrow": [
+"rajta van a súlycsoport listáján, név: D",
+3474
+],
+"FS|90|Kurczewski": [
+"rajta van a súlycsoport listáján, név: A",
+4340
+],
+"FS|90|Mohawed": [
+"csak gyenge hasonlóság",
+-44
+],
+"FS|90|Starchow": [
+"mérkőzés: ellenfél és győztes egyezik",
+3897
+],
+"FS|90|Lundaa": [
+"nincs hasonló nevű",
+-45
+],
+"FS|90|Bajko": [
+"rajta van a súlycsoport listáján, név: D",
+3466
+],
+"FS|90|Kemitschi": [
+"rajta van a súlycsoport listáján, név: E",
+4120
+],
+"FS|90|Grangier": [
+"mérkőzés: ellenfél és győztes egyezik",
+3902
+],
+"FS|90|E. Martinetti": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3771
+],
+"FS|90|Gürsoy": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3614
+],
+"FS|90|Sarahie": [
+"kézi döntés",
+4434
+],
+"FS|90|Andersson": [
+"kézi döntés",
+3135
+],
+"FS|90|Hellickson": [
+"rajta van a súlycsoport listáján, név: D",
+4433
+],
+"FS|90|Enache": [
+"kézi döntés",
+4210
+],
+"FS|+100|Volz": [
+"mérkőzés: ellenfél és győztes egyezik",
+3484
+],
+"FS|+100|Makowiecki": [
+"rajta van a súlycsoport listáján, név: A",
+4435
+],
+"FS|+100|Pureusuren": [
+"nincs hasonló nevű",
+-46
+],
+"FS|+100|Burik": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3908
+],
+"FS|+100|Zivkowski": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4348
+],
+"FS|+100|Marothy": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3898
+],
+"FS|+100|Burke": [
+"kézi döntés",
+4021
+],
+"FS|+100|Charbi": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3948
+],
+"FS|+100|Medwedew": [
+"azonos helyezés, ország és hasonló név a listán",
+2903
+],
+"FS|+100|Filabi": [
+"rajta van a súlycsoport listáján, név: A",
+3285
+],
+"FS|+100|Yildirim": [
+"rajta van a súlycsoport listáján, név: A",
+4436
+],
+"FS|+100|Tsuruta": [
+"mérkőzés: ellenfél és győztes egyezik",
+112366
+],
+"FS|+100|Germer": [
+"mérkőzés: ellenfél és győztes egyezik",
+3779
+],
+"FS|+100|Duraliew": [
+"rajta van a súlycsoport listáján, név: D",
+3534
+],
+"FS|+100|Stingu": [
+"rajta van a súlycsoport listáján, név: D",
+3168
+],
+"GR|48|Kalianas": [
+"nincs hasonló nevű",
+-47
+],
+"GR|48|Holmes": [
+"mérkőzés: ellenfél és győztes egyezik",
+61442
+],
+"GR|48|Amar": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+5456
+],
+"GR|48|Sari": [
+"rajta van a súlycsoport listáján, név: D",
+4411
+],
+"GR|48|Maas '": [
+"mérkőzés: ellenfél és győztes egyezik",
+3857
+],
+"GR|48|Angelow": [
+"rajta van a súlycsoport listáján, név: D",
+4007
+],
+"GR|48|Seres": [
+"rajta van a súlycsoport listáján, név: D",
+4414
+],
+"GR|48|Jarosik": [
+"csak kizárt jelölt: kor",
+-48
+],
+"GR|48|Mlejnek": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3955
+],
+"GR|48|Matsuda": [
+"csak gyenge hasonlóság",
+-49
+],
+"GR|48|Aliabadi": [
+"mérkőzés: ellenfél és győztes egyezik",
+4005
+],
+"GR|48|Zurkow": [
+"rajta van a súlycsoport listáján, név: E",
+4278
+],
+"GR|48|Gibu": [
+"nincs hasonló nevű",
+-50
+],
+"GR|48|Hirvonen": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3954
+],
+"GR|48|Quii CR - stelli": [
+"kézi döntés",
+5245
+],
+"GR|48|Tzabary": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+112263
+],
+"GR|48|Ventas": [
+"rajta van a súlycsoport listáján, név: D",
+4413
+],
+"GR|48|Drechsel": [
+"rajta van a súlycsoport listáján, név: D",
+4412
+],
+"GR|48|Feo": [
+"mérkőzés: ellenfél és győztes egyezik",
+5463
+],
+"GR|52|Chaia": [
+"csak gyenge hasonlóság",
+-51
+],
+"GR|52|Huber": [
+"rajta van a súlycsoport listáján, név: D",
+3957
+],
+"GR|52|Tabur": [
+"mérkőzés: ellenfél és győztes egyezik",
+5448
+],
+"GR|52|Kotchergin": [
+"rajta van a súlycsoport listáján, név: D",
+2804
+],
+"GR|52|Houriar": [
+"kézi döntés",
+5033
+],
+"GR|52|Costales": [
+"nincs hasonló nevű",
+-52
+],
+"GR|52|Dönczek": [
+"rajta van a súlycsoport listáján, név: E",
+4415
+],
+"GR|52|Karmous": [
+"kézi döntés",
+3914
+],
+"GR|52|Zeman": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3535
+],
+"GR|52|Kestel": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3993
+],
+"GR|52|Köb": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+5616
+],
+"GR|52|Michalik": [
+"rajta van a súlycsoport listáján, név: D",
+3781
+],
+"GR|52|Marinko": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3290
+],
+"GR|52|Hirayama": [
+"mérkőzés: ellenfél és győztes egyezik",
+4688
+],
+"GR|52|Kirow": [
+"rajta van a súlycsoport listáján, név: D",
+3343
+],
+"GR|52|Schmidt": [
+"rajta van a súlycsoport listáján, név: D",
+4301
+],
+"GR|52|Mansour": [
+"kézi döntés",
+5099
+],
+"GR|52|Spensen": [
+"mérkőzés: ellenfél és győztes egyezik",
+4482
+],
+"GR|52|Stoiciu": [
+"rajta van a súlycsoport listáján, név: D",
+3184
+],
+"GR|52|Bognani": [
+"mérkőzés: ellenfél és győztes egyezik",
+3352
+],
+"GR|52|Moreau": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3959
+],
+"GR|62|Brötzner": [
+"bizonytalan jelölt: külön rekord",
+-14
+],
+"GR|62|Agamow": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3368
+],
+"GR|62|Jim Hazewinkel": [
+"név: A, közeli év és súly",
+112260
+],
+"GR|62|Reda": [
+"hasonló név csak más országból",
+-53
+],
+"GR|62|Kaspar": [
+"rajta van a súlycsoport listáján, név: D",
+3357
+],
+"GR|62|Mashjakis": [
+"mérkőzés: ellenfél és győztes egyezik",
+4713
+],
+"GR|62|Myrkow": [
+"rajta van a súlycsoport listáján, név: E",
+4281
+],
+"GR|62|Khemou": [
+"csak gyenge hasonlóság",
+-54
+],
+"GR|62|Alakoc": [
+"rajta van a súlycsoport listáján, név: D",
+3294
+],
+"GR|62|Libien": [
+"rajta van a súlycsoport listáján, név: E",
+4416
+],
+"GR|62|Henriksen": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3489
+],
+"GR|62|Mebrouk": [
+"nincs hasonló nevű",
+-17
+],
+"GR|62|Schöndorfer": [
+"kézi döntés",
+3967
+],
+"GR|62|Davidson": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3241
+],
+"GR|62|Skiöld": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3652
+],
+"GR|62|Laakso": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3189
+],
+"GR|62|Wehling": [
+"rajta van a súlycsoport listáján, név: A",
+4282
+],
+"GR|62|Yadolahi": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4017
+],
+"GR|62|Koletic": [
+"rajta van a súlycsoport listáján, név: D",
+3964
+],
+"GR|62|Fossati": [
+"nincs hasonló nevű",
+-55
+],
+"GR|62|Scuderi": [
+"mérkőzés: ellenfél és győztes egyezik",
+112338
+],
+"GR|62|Grausaz": [
+"csak kizárt jelölt: kor",
+-56
+],
+"GR|62|Reci": [
+"rajta van a súlycsoport listáján, név: D",
+4417
+],
+"GR|62|Virtosu": [
+"nincs hasonló nevű",
+-57
+],
+"GR|62|Fugimoto": [
+"rajta van a súlycsoport listáján, név: C",
+3295
+],
+"GR|57|Maggiolo": [
+"mérkőzés: ellenfél és győztes egyezik",
+4586
+],
+"GR|57|Kasakow": [
+"rajta van a súlycsoport listáján, név: D",
+3582
+],
+"GR|57|Khelafi": [
+"csak gyenge hasonlóság",
+-58
+],
+"GR|57|Neckar": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3791
+],
+"GR|57|Varga": [
+"rajta van a súlycsoport listáján, név: D",
+2886
+],
+"GR|57|Traykow": [
+"rajta van a súlycsoport listáján, név: D",
+3537
+],
+"GR|57|Hack": [
+"mérkőzés: ellenfél és győztes egyezik",
+3753
+],
+"GR|57|Lachikar": [
+"mérkőzés: ellenfél és győztes egyezik",
+6004
+],
+"GR|57|Müller": [
+"csak gyenge hasonlóság",
+-9
+],
+"GR|57|Radmacher": [
+"mérkőzés: ellenfél és győztes egyezik",
+4711
+],
+"GR|57|Hazewinkel": [
+"mérkőzés: ellenfél és győztes egyezik",
+4013
+],
+"GR|57|Ballery": [
+"bizonytalan jelölt: külön rekord",
+-13
+],
+"GR|57|Krogsgawe": [
+"nincs hasonló nevű",
+-59
+],
+"GR|57|Moschidis": [
+"rajta van a súlycsoport listáján, név: D",
+3360
+],
+"GR|57|Altin": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3788
+],
+"GR|57|Lipien": [
+"mérkőzés: ellenfél és győztes egyezik",
+3793
+],
+"GR|57|Baciu": [
+"rajta van a súlycsoport listáján, név: D",
+3292
+],
+"GR|57|Nanao": [
+"csak gyenge hasonlóság",
+-60
+],
+"GR|57|Mezri": [
+"csak gyenge hasonlóság",
+-61
+],
+"GR|57|Covic": [
+"rajta van a súlycsoport listáján, név: D",
+3789
+],
+"GR|57|Atala": [
+"csak gyenge hasonlóság",
+-62
+],
+"GR|57|Veil": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3961
+],
+"GR|57|Alizadeh": [
+"kézi döntés",
+4010
+],
+"GR|57|Lindholm": [
+"kézi döntés",
+4134
+],
+"GR|68|Supron": [
+"rajta van a súlycsoport listáján, név: D",
+4234
+],
+"GR|68|Dada": [
+"hasonló név csak más országból",
+-63
+],
+"GR|68|Göpfert": [
+"rajta van a súlycsoport listáján, név: D",
+4285
+],
+"GR|68|Brötzner": [
+"kézi döntés",
+3385
+],
+"GR|68|Apostolow": [
+"rajta van a súlycsoport listáján, név: A",
+4305
+],
+"GR|68|Beufatit": [
+"csak gyenge hasonlóság",
+-64
+],
+"GR|68|Weisbaum": [
+"nincs hasonló nevű",
+-65
+],
+"GR|68|Weirum": [
+"mérkőzés: ellenfél és győztes egyezik",
+3508
+],
+"GR|68|Damjanovic": [
+"rajta van a súlycsoport listáján, név: D",
+3586
+],
+"GR|68|Popescu": [
+"kézi döntés",
+3369
+],
+"GR|68|Bahamou": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+112349
+],
+"GR|68|Steer": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3382
+],
+"GR|68|Rourowa": [
+"azonos helyezés, ország és hasonló név a listán",
+3146
+],
+"GR|68|Siudani": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3931
+],
+"GR|68|Nepustil": [
+"nincs hasonló nevű",
+-66
+],
+"GR|68|Mylleri": [
+"csak gyenge hasonlóság",
+-67
+],
+"GR|68|Romano": [
+"bizonytalan jelölt: külön rekord",
+-68
+],
+"GR|68|Moareb": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+112258
+],
+"GR|68|Schöffler": [
+"csak gyenge hasonlóság",
+-69
+],
+"GR|68|Pehlivan": [
+"kézi döntés",
+3539
+],
+"GR|68|Mattila": [
+"rajta van a súlycsoport listáján, név: D",
+3843
+],
+"GR|68|Carbasse": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4333
+],
+"GR|68|Abdulla": [
+"csak gyenge hasonlóság",
+-15
+],
+"GR|68|Takashi": [
+"rajta van a súlycsoport listáján, név: A",
+4284
+],
+"GR|68|Alexander": [
+"mérkőzés: ellenfél és győztes egyezik",
+4793
+],
+"GR|74|Tapio": [
+"mérkőzés: ellenfél és győztes egyezik",
+3025
+],
+"GR|74|Chanbari": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+5113
+],
+"GR|74|Kalid": [
+"csak gyenge hasonlóság",
+-70
+],
+"GR|74|Adjar": [
+"mérkőzés: ellenfél és győztes egyezik",
+3198
+],
+"GR|74|Krezesinski": [
+"rajta van a súlycsoport listáján, név: E",
+4418
+],
+"GR|74|Abdijeli": [
+"csak gyenge hasonlóság",
+-71
+],
+"GR|74|Neist": [
+"mérkőzés: ellenfél és győztes egyezik",
+112356
+],
+"GR|74|M. Hegedüs": [
+"rajta van a súlycsoport listáján, név: D",
+4419
+],
+"GR|74|Brugnolo": [
+"nincs hasonló nevű",
+-72
+],
+"GR|74|Paverd": [
+"csak gyenge hasonlóság",
+-73
+],
+"GR|74|Galaktopoulos": [
+"rajta van a súlycsoport listáján, név: A",
+3394
+],
+"GR|74|Robin": [
+"mérkőzés: ellenfél és győztes egyezik",
+3046
+],
+"GR|74|Munimura": [
+"mérkőzés: ellenfél és győztes egyezik",
+3194
+],
+"GR|74|Alvarez": [
+"csak gyenge hasonlóság",
+-74
+],
+"GR|74|Kecman": [
+"rajta van a súlycsoport listáján, név: A",
+3971
+],
+"GR|74|Franzen": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3844
+],
+"GR|74|Schröter": [
+"mérkőzés: ellenfél és győztes egyezik",
+3972
+],
+"GR|74|Berger": [
+"mérkőzés: ellenfél és győztes egyezik",
+3318
+],
+"GR|74|Enache": [
+"kézi döntés",
+3725
+],
+"GR|74|Spycher": [
+"csak gyenge hasonlóság",
+-75
+],
+"GR|74|Igumienow": [
+"rajta van a súlycsoport listáján, név: D",
+3298
+],
+"GR|74|Boutrakow": [
+"rajta van a súlycsoport listáján, név: A",
+3390
+],
+"GR|74|Macha": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3594
+],
+"GR|74|Pohl": [
+"mérkőzés: ellenfél és győztes egyezik",
+3197
+],
+"GR|82|Yanota": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4693
+],
+"GR|82|Chames": [
+"csak gyenge hasonlóság",
+-76
+],
+"GR|82|Vlad": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3729
+],
+"GR|82|Ostrowski": [
+"mérkőzés: ellenfél és győztes egyezik",
+3819
+],
+"GR|82|C. Hegedüs": [
+"rajta van a súlycsoport listáján, név: D",
+4420
+],
+"GR|82|Djamal": [
+"bizonytalan jelölt: külön rekord",
+-77
+],
+"GR|82|Hiraki": [
+"mérkőzés: ellenfél és győztes egyezik",
+4288
+],
+"GR|82|Yamur": [
+"rajta van a súlycsoport listáján, név: E",
+4422
+],
+"GR|82|Ayari": [
+"bizonytalan jelölt: külön rekord",
+-41
+],
+"GR|82|Jost": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+4207
+],
+"GR|82|Robinson": [
+"rajta van a súlycsoport listáján, név: D",
+4287
+],
+"GR|82|Bello": [
+"csak kizárt jelölt: kor",
+-78
+],
+"GR|82|Bouchoule": [
+"mérkőzés: ellenfél és győztes egyezik",
+3895
+],
+"GR|82|Ning": [
+"kézi döntés",
+3938
+],
+"GR|82|Hucker": [
+"mérkőzés: ellenfél és győztes egyezik",
+112361
+],
+"GR|82|Kärström": [
+"mérkőzés: ellenfél és győztes egyezik",
+3131
+],
+"GR|82|Petersen": [
+"mérkőzés: ellenfél és győztes egyezik",
+3814
+],
+"GR|82|Markon": [
+"csak gyenge hasonlóság",
+-79
+],
+"GR|82|Punkari": [
+"mérkőzés: ellenfél és győztes egyezik",
+3030
+],
+"GR|82|Nenadic": [
+"rajta van a súlycsoport listáján, név: D",
+3199
+],
+"GR|82|Steinberger": [
+"csak kizárt jelölt: kor",
+-40
+],
+"GR|82|Rooy": [
+"mérkőzés: ellenfél és győztes egyezik",
+5663
+],
+"GR|82|Dimitrow": [
+"rajta van a súlycsoport listáján, név: A",
+4421
+],
+"GR|82|Hartmann": [
+"mérkőzés: ellenfél és győztes egyezik",
+4694
+],
+"GR|82|Nazarenko": [
+"rajta van a súlycsoport listáján, név: D",
+4286
+],
+"GR|82|Barlie": [
+"mérkőzés: ellenfél és győztes egyezik",
+3028
+],
+"GR|90|Uclü": [
+"mérkőzés: ellenfél és győztes egyezik",
+4209
+],
+"GR|90|Lins": [
+"mérkőzés: ellenfél és győztes egyezik",
+3482
+],
+"GR|90|Nikolow": [
+"rajta van a súlycsoport listáján, név: A",
+4423
+],
+"GR|90|Grangier": [
+"mérkőzés: ellenfél és győztes egyezik",
+3902
+],
+"GR|90|Corak": [
+"rajta van a súlycsoport listáján, név: D",
+3416
+],
+"GR|90|Svensson": [
+"mérkőzés: ellenfél és győztes egyezik",
+3243
+],
+"GR|90|Bajko": [
+"kézi döntés",
+4424
+],
+"GR|90|Müller": [
+"csak gyenge hasonlóság",
+-80
+],
+"GR|90|Kowalewski": [
+"mérkőzés: ellenfél és győztes egyezik",
+3598
+],
+"GR|90|Ksroni": [
+"csak gyenge hasonlóság",
+-81
+],
+"GR|90|Metz": [
+"rajta van a súlycsoport listáján, név: D",
+2642
+],
+"GR|90|Kwiecinski": [
+"mérkőzés: ellenfél és győztes egyezik",
+3205
+],
+"GR|90|Rezantsew": [
+"rajta van a súlycsoport listáján, név: D",
+4290
+],
+"GR|90|Mermoud": [
+"nincs hasonló nevű",
+-82
+],
+"GR|90|Baughman": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3224
+],
+"GR|90|Kops": [
+"kézi döntés",
+3400
+],
+"GR|90|Overby": [
+"mérkőzés: ellenfél és győztes egyezik",
+3234
+],
+"GR|90|Negut": [
+"rajta van a súlycsoport listáján, név: D",
+3669
+],
+"GR|90|Moshtaghi": [
+"mérkőzés: ellenfél és győztes egyezik",
+5122
+],
+"GR|100|Martinescu": [
+"rajta van a súlycsoport listáján, név: A",
+2982
+],
+"GR|100|Kiss": [
+"mérkőzés: ellenfél és győztes egyezik",
+3154
+],
+"GR|100|Aschry": [
+"csak gyenge hasonlóság",
+-33
+],
+"GR|100|Yamaguchi": [
+"csak gyenge hasonlóság",
+-83
+],
+"GR|100|Klinge": [
+"kézi döntés",
+3417
+],
+"GR|100|Merkulow": [
+"rajta van a súlycsoport listáján, név: A",
+3599
+],
+"GR|100|P. Svensson": [
+"rajta van a súlycsoport listáján, név: D",
+3032
+],
+"GR|100|Malmberg": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3179
+],
+"GR|100|Hem": [
+"mérkőzés: ellenfél és győztes egyezik",
+3236
+],
+"GR|100|Vernic": [
+"mérkőzés: ellenfél és győztes egyezik",
+4612
+],
+"GR|100|Williams": [
+"mérkőzés: ellenfél és győztes egyezik",
+4291
+],
+"GR|100|L. Hecher": [
+"rajta van a súlycsoport listáján, név: D",
+4425
+],
+"GR|100|Kolew": [
+"rajta van a súlycsoport listáján, név: D",
+4310
+],
+"GR|100|H. Orlowski": [
+"rajta van a súlycsoport listáján, név: E",
+3542
+],
+"GR|100|Bchara": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+6039
+],
+"GR|100|Halid": [
+"csak gyenge hasonlóság",
+-34
+],
+"GR|100|Ylmaz": [
+"mérkőzés: ellenfél és győztes egyezik",
+3228
+],
+"GR|100|Zingg": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3977
+],
+"GR|100|Tzutzic": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+3112
+],
+"GR|100|Goudarzi": [
+"csak gyenge hasonlóság",
+-84
+],
+"GR|+100|Tomow": [
+"rajta van a súlycsoport listáján, név: D",
+3741
+],
+"GR|+100|Topuz": [
+"mérkőzés: ellenfél és győztes egyezik",
+3621
+],
+"GR|+100|Tsuruta": [
+"mérkőzés: ellenfél és győztes egyezik",
+112366
+],
+"GR|+100|Garbi": [
+"mérkőzés: ellenfél és győztes egyezik",
+3948
+],
+"GR|+100|Czatari": [
+"rajta van a súlycsoport listáján, név: D",
+3049
+],
+"GR|+100|Labjon": [
+"csak gyenge hasonlóság",
+-85
+],
+"GR|+100|Rochine": [
+"rajta van a súlycsoport listáján, név: E",
+2983
+],
+"GR|+100|Dolipschi": [
+"rajta van a súlycsoport listáján, név: D",
+3743
+],
+"GR|+100|Marcucci": [
+"csak családnév, egyetlen jelölt azonos országból, közeli évből és súlyból",
+2508
+],
+"GR|+100|Wajda": [
+"rajta van a súlycsoport listáján, név: C",
+3421
+],
+"GR|+100|Noushad": [
+"csak kizárt jelölt: kor",
+-86
+],
+"GR|+100|Kment": [
+"rajta van a súlycsoport listáján, név: D",
+3155
+],
+"GR|+100|Schwarz": [
+"mérkőzés: ellenfél és győztes egyezik",
+3479
+]
+}
+}

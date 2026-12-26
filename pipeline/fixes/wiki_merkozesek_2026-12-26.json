@@ -1,0 +1,16671 @@
+{
+"new": [
+{
+"id": -1,
+"name": "Per Tönnessen",
+"nat": "NOR",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -2,
+"name": "Miguel González",
+"nat": "ESP",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -3,
+"name": "Christos Konstandopoulos",
+"nat": "GRE",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -4,
+"name": "Ignacio del Pino",
+"nat": "ESP",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -5,
+"name": "Mike McCready",
+"nat": "USA",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -6,
+"name": "Masuhara Hanawa",
+"nat": "JPN",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -7,
+"name": "Reid Lamphere",
+"nat": "USA",
+"years": [
+1974,
+1977
+]
+},
+{
+"id": -8,
+"name": "Jan Sahner",
+"nat": "DEN",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -9,
+"name": "Francesco Semerano",
+"nat": "ITA",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -10,
+"name": "Mike Fleming",
+"nat": "USA",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -11,
+"name": "James Howard",
+"nat": "USA",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -12,
+"name": "Michio Nishiyiro",
+"nat": "JPN",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -13,
+"name": "Leonid Putischin",
+"nat": "ISR",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -14,
+"name": "Ali Deghani",
+"nat": "IRI",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -15,
+"name": "Ap van Houten",
+"nat": "NED",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -16,
+"name": "Danagsuren Khadbatar",
+"nat": "MGL",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -17,
+"name": "Mike Barry",
+"nat": "CAN",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -18,
+"name": "Joseph Dell’Aquila",
+"nat": "CAN",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -19,
+"name": "Sanja Batsuk",
+"nat": "MGL",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -20,
+"name": "Kim Ui Kon",
+"nat": "PRK",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -21,
+"name": "Michal Artaviviliju",
+"nat": "ISR",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -22,
+"name": "Jacques Bourdouch",
+"nat": "BEL",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -23,
+"name": "Sevket Algar",
+"nat": "TUR",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -24,
+"name": "Myagaraw",
+"nat": "MGL",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -25,
+"name": "Yasukasu Fujimoto",
+"nat": "JPN",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -26,
+"name": "Pete Simons",
+"nat": "USA",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -27,
+"name": "Edy Weber",
+"nat": "SUI",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -28,
+"name": "Daniel Frometa",
+"nat": "CAN",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -29,
+"name": "Joszef Konczak",
+"nat": "POL",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -30,
+"name": "Christo Sawa",
+"nat": "BUL",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -31,
+"name": "Atushi Iazawa",
+"nat": "JPN",
+"years": [
+1978,
+1981
+]
+},
+{
+"id": -32,
+"name": "Vicente Gonzalez",
+"nat": "MEX",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -33,
+"name": "Esdon Leandro",
+"nat": "BRA",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -34,
+"name": "Mohammad Torawi",
+"nat": "IRI",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -35,
+"name": "Bang Dae-Deo",
+"nat": "",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -36,
+"name": "Carlos Martins",
+"nat": "BRA",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -37,
+"name": "Mohammed Bazmavar",
+"nat": "IRI",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -38,
+"name": "George Apostolon",
+"nat": "CAN",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -39,
+"name": "Jaques Eysackers",
+"nat": "BEL",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -40,
+"name": "Paulo Carvalho",
+"nat": "BRA",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -41,
+"name": "Stephen Danian",
+"nat": "CAN",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -42,
+"name": "Bob Gibbons",
+"nat": "CAN",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -43,
+"name": "Dae Da-Bong",
+"nat": "",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -44,
+"name": "Chorlo Bajanmönch",
+"nat": "MGL",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -45,
+"name": "Alfons Olelman",
+"nat": "",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -46,
+"name": "Yong Jong-mo",
+"nat": "",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -47,
+"name": "Danilo Perez",
+"nat": "GUA",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -48,
+"name": "Eduard Mordehew",
+"nat": "ISR",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -49,
+"name": "Nicolas Ortiz",
+"nat": "GUA",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -50,
+"name": "Enochi Hiroma",
+"nat": "JPN",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -51,
+"name": "Marcos Mellan",
+"nat": "CUB",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -52,
+"name": "Kim Hun Him",
+"nat": "PRK",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -53,
+"name": "James Dushen",
+"nat": "USA",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -54,
+"name": "Henry Geller",
+"nat": "USA",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -55,
+"name": "Pablo Alchapar",
+"nat": "ESP",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -56,
+"name": "Ratko Raipac",
+"nat": "CAN",
+"years": [
+1970,
+1973
+]
+},
+{
+"id": -57,
+"name": "Khiou Kha",
+"nat": "PRK",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -58,
+"name": "Tseren Lhajav",
+"nat": "MGL",
+"years": [
+1973,
+1975
+]
+},
+{
+"id": -59,
+"name": "Juan Gonzalez",
+"nat": "ESP",
+"years": [
+1973,
+1974
+]
+},
+{
+"id": -60,
+"name": "Carlos Curbelo",
+"nat": "ESP",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -61,
+"name": "Abdul Rahim Ali Tannehill",
+"nat": "USA",
+"years": [
+1970,
+1973
+]
+},
+{
+"id": -62,
+"name": "Fahri Yenigün",
+"nat": "TUR",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -63,
+"name": "Felipe Gonzalez",
+"nat": "ESP",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -65,
+"name": "Tevfik Aydeniz",
+"nat": "TUR",
+"years": [
+1973,
+1974
+]
+},
+{
+"id": -66,
+"name": "Ino",
+"nat": "JPN",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -67,
+"name": "Henri Vaknin",
+"nat": "ISR",
+"years": [
+1973,
+1975
+]
+},
+{
+"id": -68,
+"name": "Philipp Frey",
+"nat": "USA",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -69,
+"name": "M. Bat-Amgalan",
+"nat": "MGL",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -70,
+"name": "Mack McCrady",
+"nat": "USA",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -71,
+"name": "K. Mustafa",
+"nat": "ALG",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -72,
+"name": "Jemran Monhochir",
+"nat": "MGL",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -73,
+"name": "Michael Berry",
+"nat": "AUS",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -74,
+"name": "R. Kono",
+"nat": "JPN",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -75,
+"name": "Guy Zink",
+"nat": "USA",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -76,
+"name": "A. Moheidian",
+"nat": "ALG",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -77,
+"name": "Pavel Ehrlich",
+"nat": "CSR",
+"years": [
+1975,
+1976
+]
+},
+{
+"id": -78,
+"name": "Otschiryn Tserendagwa",
+"nat": "MGL",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -79,
+"name": "Dusko Vukow",
+"nat": "YUG",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -80,
+"name": "Enrique Montellano",
+"nat": "MEX",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -81,
+"name": "Rogelio Leonos",
+"nat": "MEX",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -82,
+"name": "Petrone Androne",
+"nat": "ROM",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -83,
+"name": "Yasao Kosimoto",
+"nat": "JPN",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -84,
+"name": "Johann Kiss",
+"nat": "AUT",
+"years": [
+1972,
+1976
+]
+},
+{
+"id": -85,
+"name": "Lutz Eichelmann",
+"nat": "GDR",
+"years": [
+1976,
+1976
+]
+},
+{
+"id": -86,
+"name": "Kenan Noukli",
+"nat": "YUG",
+"years": [
+1976,
+1976
+]
+},
+{
+"id": -87,
+"name": "Klaus-Peter Kossow",
+"nat": "GDR",
+"years": [
+1976,
+1976
+]
+},
+{
+"id": -90,
+"name": "Alois Van Leempul",
+"nat": "BEL",
+"years": [
+1976,
+1976
+]
+},
+{
+"id": -91,
+"name": "John Gurski",
+"nat": "POL",
+"years": [
+1976,
+1976
+]
+},
+{
+"id": -92,
+"name": "Ludwig Romanowski",
+"nat": "POL",
+"years": [
+1976,
+1976
+]
+},
+{
+"id": -93,
+"name": "Arno Bem",
+"nat": "CSR",
+"years": [
+1976,
+1976
+]
+},
+{
+"id": -94,
+"name": "Im Mon Ko",
+"nat": "PRK",
+"years": [
+1979,
+1979
+]
+},
+{
+"id": -95,
+"name": "Gabe Ruz",
+"nat": "MEX",
+"years": [
+1979,
+1979
+]
+},
+{
+"id": -96,
+"name": "Ju Jin-park",
+"nat": "KOR",
+"years": [
+1979,
+1979
+]
+},
+{
+"id": -97,
+"name": "Said Sekerne",
+"nat": "MAR",
+"years": [
+1979,
+1979
+]
+},
+{
+"id": -98,
+"name": "Yashi Fujimori",
+"nat": "JPN",
+"years": [
+1979,
+1979
+]
+},
+{
+"id": -99,
+"name": "Dan Kun-Park",
+"nat": "",
+"years": [
+1979,
+1979
+]
+},
+{
+"id": -100,
+"name": "Florea Auram",
+"nat": "ROM",
+"years": [
+1979,
+1979
+]
+},
+{
+"id": -101,
+"name": "John Achterwood",
+"nat": "USA",
+"years": [
+1979,
+1979
+]
+},
+{
+"id": -102,
+"name": "Dugarsürengiin Ojuunbold",
+"nat": "",
+"years": [
+1979,
+1981
+]
+},
+{
+"id": -103,
+"name": "José Tofino",
+"nat": "COL",
+"years": [
+1979,
+1979
+]
+},
+{
+"id": -104,
+"name": "Ki Ju Bae",
+"nat": "PRK",
+"years": [
+1979,
+1979
+]
+},
+{
+"id": -105,
+"name": "Wilfredo Leiva",
+"nat": "USA",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -106,
+"name": "Alolo Ortelli",
+"nat": "ITA",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -108,
+"name": "Valentin Dimitrow",
+"nat": "BUL",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -109,
+"name": "Yarugi Schagajew",
+"nat": "",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -110,
+"name": "Masaji Ado",
+"nat": "JPN",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -111,
+"name": "Ilja Rostowzew",
+"nat": "URS",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -112,
+"name": "Josef Raczak",
+"nat": "POL",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -113,
+"name": "Greg Simon",
+"nat": "AUS",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -114,
+"name": "Asghar Mohammadian",
+"nat": "IRI",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -115,
+"name": "Den Walker",
+"nat": "GBR",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -116,
+"name": "Max Mongeon",
+"nat": "",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -117,
+"name": "Keynan Manesh",
+"nat": "IRI",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -118,
+"name": "Reza Talaghani",
+"nat": "IRI",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -119,
+"name": "Vucko Dantscho",
+"nat": "YUG",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -120,
+"name": "Lee Tung Kum",
+"nat": "PRK",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -121,
+"name": "Roman Ratajczak",
+"nat": "POL",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -122,
+"name": "Sanassar Howhannisjan",
+"nat": "",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -123,
+"name": "Sendelario Lazaro",
+"nat": "CUB",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -124,
+"name": "Bamavi Seip",
+"nat": "YUG",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -125,
+"name": "Spiro Greece",
+"nat": "CYP",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -127,
+"name": "Eftadjar Kodakbash",
+"nat": "IRI",
+"years": [
+1981,
+1981
+]
+},
+{
+"id": -128,
+"name": "Bogdan Bartkowiak",
+"nat": "POL",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -129,
+"name": "Ion Herman",
+"nat": "ROM",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -130,
+"name": "Winer",
+"nat": "USA",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -131,
+"name": "Manfred Schneider",
+"nat": "GDR",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -132,
+"name": "L. Ehlers",
+"nat": "RSA",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -133,
+"name": "Johann Meilhammer",
+"nat": "GER",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -134,
+"name": "Angelo Foschino",
+"nat": "ITA",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -135,
+"name": "Berthold Bitterling",
+"nat": "GDR",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -136,
+"name": "Merrill Solowin",
+"nat": "USA",
+"years": [
+1962,
+1963
+]
+},
+{
+"id": -137,
+"name": "Dennis Fitzgerald",
+"nat": "USA",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -138,
+"name": "Robert Salles",
+"nat": "FRA",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -139,
+"name": "Karamfil Modew",
+"nat": "BUL",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -140,
+"name": "Yukihari Akiyama",
+"nat": "JPN",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -141,
+"name": "Paavo Laukkanen",
+"nat": "FIN",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -142,
+"name": "Abdeljalil Fachuri",
+"nat": "IRI",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -143,
+"name": "Siegfried Neufang",
+"nat": "GDR",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -144,
+"name": "Rudolf Krenger",
+"nat": "SUI",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -145,
+"name": "Fethi Mete",
+"nat": "TUR",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -146,
+"name": "Jorma Turunen",
+"nat": "FIN",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -147,
+"name": "Aziz Keyani",
+"nat": "IRI",
+"years": [
+1962,
+1963
+]
+},
+{
+"id": -148,
+"name": "Naggar",
+"nat": "SYR",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -149,
+"name": "Jurgiel",
+"nat": "POL",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -150,
+"name": "Yoshinari Morita",
+"nat": "JPN",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -151,
+"name": "Alexander Geanta",
+"nat": "ROM",
+"years": [
+1962,
+1963
+]
+},
+{
+"id": -152,
+"name": "Pak Tai-Hyun",
+"nat": "KOR",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -153,
+"name": "Bojan Rangelow",
+"nat": "YUG",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -154,
+"name": "Alwyn Visser",
+"nat": "RSA",
+"years": [
+1962,
+1970
+]
+},
+{
+"id": -155,
+"name": "Werner Tschimmel",
+"nat": "GDR",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -156,
+"name": "Kim Ki-Sun",
+"nat": "PRK",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -157,
+"name": "Josef Kolár",
+"nat": "CSR",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -158,
+"name": "Egil Hansen",
+"nat": "NOR",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -159,
+"name": "J. Martens",
+"nat": "RSA",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -160,
+"name": "Ernst Zesiger",
+"nat": "SUI",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -161,
+"name": "Jarimir Harencik",
+"nat": "CSR",
+"years": [
+1963,
+1963
+]
+},
+{
+"id": -162,
+"name": "David Briers",
+"nat": "RSA",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -163,
+"name": "Petrus Fourie",
+"nat": "RSA",
+"years": [
+1966,
+1970
+]
+},
+{
+"id": -164,
+"name": "Suleyman Akbayir",
+"nat": "TUR",
+"years": [
+1970,
+1972
+]
+},
+{
+"id": -165,
+"name": "John Stanley",
+"nat": "NZL",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -166,
+"name": "David Götzer",
+"nat": "RSA",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -167,
+"name": "Minami Haruya",
+"nat": "JPN",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -168,
+"name": "Abdel Yunis El Abedi",
+"nat": "LIB",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -169,
+"name": "Keith Breeze",
+"nat": "NZL",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -170,
+"name": "Edwin O’Neill",
+"nat": "RSA",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -171,
+"name": "Art Freschette",
+"nat": "CAN",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -172,
+"name": "Ahmed Beshir",
+"nat": "LIB",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -173,
+"name": "Ron Lappagae",
+"nat": "CAN",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -174,
+"name": "Jim Gouws",
+"nat": "",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -175,
+"name": "Shu Hun-Kyo",
+"nat": "",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -176,
+"name": "Ernie Fulton",
+"nat": "CAN",
+"years": [
+1969,
+1970
+]
+},
+{
+"id": -177,
+"name": "Christian Piot",
+"nat": "SUI",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -180,
+"name": "Hasan Ibrahim",
+"nat": "LIB",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -181,
+"name": "Robert Orta",
+"nat": "USA",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -182,
+"name": "Jim Gouros",
+"nat": "RSA",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -183,
+"name": "Haci Soyer",
+"nat": "TUR",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -184,
+"name": "Richard Mihal",
+"nat": "USA",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -185,
+"name": "Niamsuren Purevsuren",
+"nat": "MGL",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -186,
+"name": "Ron Astrella",
+"nat": "NZL",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -187,
+"name": "Chang Ho San",
+"nat": "PRK",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -188,
+"name": "Manuel Exposito",
+"nat": "ESP",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -189,
+"name": "Henri Trachsel",
+"nat": "SUI",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -190,
+"name": "Bernd Müller",
+"nat": "GDR",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -191,
+"name": "Piro Kokolari",
+"nat": "ALB",
+"years": [
+1972,
+1974
+]
+},
+{
+"id": -192,
+"name": "Xhelil Cibaka",
+"nat": "ALB",
+"years": [
+1972,
+1973
+]
+},
+{
+"id": -193,
+"name": "Winfrid Kaprol",
+"nat": "GDR",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -194,
+"name": "Daniel Nicolet",
+"nat": "SUI",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -195,
+"name": "Christian Pict",
+"nat": "SUI",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -196,
+"name": "Angel Balanco",
+"nat": "ESP",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -197,
+"name": "Tundiak Kemaz",
+"nat": "CYP",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -198,
+"name": "Reinhard Mehlhorn",
+"nat": "",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -202,
+"name": "Stefan Gjenerali",
+"nat": "ALB",
+"years": [
+1972,
+1974
+]
+},
+{
+"id": -203,
+"name": "Hans Hirschbrunner",
+"nat": "SUI",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -204,
+"name": "Tome Kocev",
+"nat": "YUG",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -205,
+"name": "Kurt Gansserich",
+"nat": "GER",
+"years": [
+1972,
+1975
+]
+},
+{
+"id": -206,
+"name": "Naim Pepa",
+"nat": "ALB",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -208,
+"name": "Agim Deva",
+"nat": "ALB",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -209,
+"name": "Jan Sebetovsky",
+"nat": "CSR",
+"years": [
+1972,
+1972
+]
+},
+{
+"id": -210,
+"name": "Jan Lachoda",
+"nat": "POL",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -211,
+"name": "Danny Verstraeten",
+"nat": "BEL",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -212,
+"name": "Martin Svaty",
+"nat": "CSR",
+"years": [
+1973,
+1975
+]
+},
+{
+"id": -213,
+"name": "Boris Damjanow",
+"nat": "BUL",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -214,
+"name": "Wladyslaus Pakusziewics",
+"nat": "POL",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -216,
+"name": "Jean-Claude Miehle",
+"nat": "FRA",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -217,
+"name": "Theodorus Lammers",
+"nat": "NED",
+"years": [
+1974,
+1975
+]
+},
+{
+"id": -218,
+"name": "Armado Sanches",
+"nat": "ESP",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -219,
+"name": "Georgios Pahtss",
+"nat": "",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -220,
+"name": "Dietmar Jeglic",
+"nat": "AUT",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -221,
+"name": "Paul-Andre Jordan",
+"nat": "SUI",
+"years": [
+1975,
+1975
+]
+},
+{
+"id": -222,
+"name": "Pavle Jovanov",
+"nat": "YUG",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -223,
+"name": "Josef Wojciechowski",
+"nat": "POL",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -224,
+"name": "Roni Dobordschenidze",
+"nat": "URS",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -225,
+"name": "Enrique Fernández",
+"nat": "ESP",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -226,
+"name": "Slobodan Djordjevic",
+"nat": "YUG",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -227,
+"name": "Karl-Heinz Gerdsmeier",
+"nat": "GER",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -228,
+"name": "Viktor Meier",
+"nat": "SUI",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -229,
+"name": "Joel Bozouet",
+"nat": "FRA",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -231,
+"name": "Aleksandar Varga",
+"nat": "YUG",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -232,
+"name": "Kazimierz Kos",
+"nat": "POL",
+"years": [
+1973,
+1974
+]
+},
+{
+"id": -233,
+"name": "Zezefsan",
+"nat": "IRI",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -234,
+"name": "Stephen Peniroglu",
+"nat": "AUS",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -235,
+"name": "Onishi Kozo",
+"nat": "JPN",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -236,
+"name": "Lasong Snoracks",
+"nat": "CUB",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -237,
+"name": "Bojew",
+"nat": "",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -238,
+"name": "Suphi Sogana",
+"nat": "TUR",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -239,
+"name": "Ali Gehatpoor",
+"nat": "IRI",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -240,
+"name": "Joe Nigos",
+"nat": "USA",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -241,
+"name": "Bill Galer",
+"nat": "USA",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -242,
+"name": "Rashem Ghombari",
+"nat": "IRI",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -243,
+"name": "Josef Müller",
+"nat": "SUI",
+"years": [
+1974,
+1974
+]
+},
+{
+"id": -244,
+"name": "Konstantinopoulos",
+"nat": "GRE",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -245,
+"name": "Cluzeland",
+"nat": "FRA",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -246,
+"name": "Hakrama",
+"nat": "ALB",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -247,
+"name": "Odegaard",
+"nat": "NOR",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -248,
+"name": "Parichnides",
+"nat": "GRE",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -249,
+"name": "Berberi",
+"nat": "ALB",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -250,
+"name": "Lame",
+"nat": "ALB",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -251,
+"name": "Jiri Kacirek",
+"nat": "CSR",
+"years": [
+1978,
+1979
+]
+},
+{
+"id": -252,
+"name": "Gonzalez",
+"nat": "ESP",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -253,
+"name": "Kadri",
+"nat": "ALB",
+"years": [
+1978,
+1978
+]
+},
+{
+"id": -255,
+"name": "Jaime Pereira",
+"nat": "ESP",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -256,
+"name": "Stanotow Dontschew",
+"nat": "BUL",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -257,
+"name": "Jiri Smekal",
+"nat": "CSR",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -258,
+"name": "Olgut Reyfet",
+"nat": "CYP",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -259,
+"name": "Giorgios Kostandopoulos",
+"nat": "",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -260,
+"name": "Jose Maria Lopez",
+"nat": "ESP",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -261,
+"name": "José Blanco",
+"nat": "ESP",
+"years": [
+1977,
+1977
+]
+},
+{
+"id": -262,
+"name": "D. Gleeson",
+"nat": "IRL",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -263,
+"name": "Jiri Loukota",
+"nat": "CSR",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -264,
+"name": "Ake Axelsson",
+"nat": "SWE",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -265,
+"name": "C. Otto",
+"nat": "RSA",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -266,
+"name": "Jan Adamszek",
+"nat": "POL",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -267,
+"name": "M. Ruch",
+"nat": "SUI",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -268,
+"name": "Ilmari Maunala",
+"nat": "FIN",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -269,
+"name": "Miodrag Čitaković",
+"nat": "YUG",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -270,
+"name": "B. Green",
+"nat": "CAN",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -271,
+"name": "Michel Deloor",
+"nat": "FRA",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -272,
+"name": "Pinter",
+"nat": "HUN",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -273,
+"name": "Ahmad Razaee",
+"nat": "IRI",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -274,
+"name": "Roberto De Polli",
+"nat": "ITA",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -275,
+"name": "Ibrahim Hanny",
+"nat": "LIB",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -276,
+"name": "Ahmed Koshoi",
+"nat": "IRI",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -277,
+"name": "Yacoub Abousalloum",
+"nat": "LIB",
+"years": [
+1962,
+1966
+]
+},
+{
+"id": -278,
+"name": "Tatsumi Hayama",
+"nat": "JPN",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -279,
+"name": "Ibrahim Awariki",
+"nat": "LIB",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -280,
+"name": "Joseph Feeney",
+"nat": "IRL",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -281,
+"name": "A. Abdallah",
+"nat": "FRA",
+"years": [
+1965,
+1965
+]
+},
+{
+"id": -282,
+"name": "Ilie Ciorcilă",
+"nat": "ROM",
+"years": [
+1967,
+1967
+]
+},
+{
+"id": -283,
+"name": "Sigfried Handrock",
+"nat": "GDR",
+"years": [
+1967,
+1967
+]
+},
+{
+"id": -284,
+"name": "Oka Tadekatsu",
+"nat": "JPN",
+"years": [
+1967,
+1967
+]
+},
+{
+"id": -285,
+"name": "Hattori",
+"nat": "JPN",
+"years": [
+1967,
+1967
+]
+},
+{
+"id": -286,
+"name": "Roborito Bollyo",
+"nat": "MEX",
+"years": [
+1967,
+1967
+]
+},
+{
+"id": -287,
+"name": "Grzyb",
+"nat": "POL",
+"years": [
+1967,
+1967
+]
+},
+{
+"id": -288,
+"name": "Klaus Kasel",
+"nat": "GDR",
+"years": [
+1967,
+1967
+]
+},
+{
+"id": -289,
+"name": "Eino Ikola",
+"nat": "FIN",
+"years": [
+1967,
+1967
+]
+},
+{
+"id": -290,
+"name": "Hari Ram Singh",
+"nat": "",
+"years": [
+1967,
+1967
+]
+},
+{
+"id": -291,
+"name": "Nobouki Takeda",
+"nat": "JPN",
+"years": [
+1967,
+1967
+]
+},
+{
+"id": -292,
+"name": "Rafael Sopana",
+"nat": "ESP",
+"years": [
+1967,
+1967
+]
+},
+{
+"id": -293,
+"name": "Florea Chitu",
+"nat": "ROM",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -294,
+"name": "Rudolf Menzi",
+"nat": "SUI",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -295,
+"name": "Miroslav Dolgowics",
+"nat": "POL",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -296,
+"name": "Toimi Schoberg",
+"nat": "SWE",
+"years": [
+1970,
+1970
+]
+},
+{
+"id": -297,
+"name": "Tibor Sereghely",
+"nat": "",
+"years": [
+1979,
+1979
+]
+},
+{
+"id": -298,
+"name": "Frits Ruyter",
+"nat": "NED",
+"years": [
+1979,
+1979
+]
+},
+{
+"id": -301,
+"name": "William Farrell",
+"nat": "USA",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -302,
+"name": "Pieter Roux",
+"nat": "RSA",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -303,
+"name": "Harry Pylkänen",
+"nat": "CAN",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -304,
+"name": "Kurt Fedier",
+"nat": "SUI",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -305,
+"name": "Fritz Boger",
+"nat": "GER",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -306,
+"name": "Frederik Mattehus",
+"nat": "RSA",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -307,
+"name": "Esko Ojanperä",
+"nat": "FIN",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -308,
+"name": "George Momberg",
+"nat": "CAN",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -309,
+"name": "Avri Keyani",
+"nat": "IRI",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -310,
+"name": "Ahmet Nahle",
+"nat": "LIB",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -311,
+"name": "Nadreas Egli",
+"nat": "SUI",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -312,
+"name": "Jorge Mendoza",
+"nat": "GUA",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -313,
+"name": "Lee Grubbs",
+"nat": "USA",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -314,
+"name": "Kjeld Madsen",
+"nat": "DEN",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -315,
+"name": "Akeo Nojima",
+"nat": "JPN",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -316,
+"name": "Imam-Ali Habibi",
+"nat": "",
+"years": [
+1962,
+1962
+]
+},
+{
+"id": -318,
+"name": "Willy Aschwanden",
+"nat": "SUI",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -319,
+"name": "Nikolai Minchew",
+"nat": "BUL",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -320,
+"name": "Noricim Spahiu",
+"nat": "ALB",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -321,
+"name": "Aleksandar Jordanow",
+"nat": "YUG",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -323,
+"name": "Duncan",
+"nat": "GBR",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -324,
+"name": "Imant Klintson",
+"nat": "URS",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -325,
+"name": "Christos Kaponis",
+"nat": "GRE",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -326,
+"name": "Aark Curi",
+"nat": "ALB",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -327,
+"name": "Ioannis Tsafaras",
+"nat": "GRE",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -328,
+"name": "Johannes von de Paverde",
+"nat": "NED",
+"years": [
+1973,
+1973
+]
+},
+{
+"id": -329,
+"name": "C. Vandenberg",
+"nat": "RSA",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -330,
+"name": "A. Zuwaski",
+"nat": "ARG",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -331,
+"name": "Seo",
+"nat": "JPN",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -332,
+"name": "Viljoen",
+"nat": "RSA",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -333,
+"name": "Noburo Aihara",
+"nat": "JPN",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -334,
+"name": "Charles Coffee",
+"nat": "USA",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -335,
+"name": "D. Jordan",
+"nat": "RSA",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -336,
+"name": "Camille Godel",
+"nat": "SUI",
+"years": [
+1959,
+1966
+]
+},
+{
+"id": -337,
+"name": "Tadeusz Bednarek",
+"nat": "POL",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -338,
+"name": "Yrjö Leppänen",
+"nat": "FIN",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -339,
+"name": "Dimitar Kerezow",
+"nat": "BUL",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -340,
+"name": "John Krause",
+"nat": "RSA",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -341,
+"name": "Chasen Jafari",
+"nat": "IRI",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -342,
+"name": "Teruo Fuji",
+"nat": "JPN",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -343,
+"name": "M. Ackermann",
+"nat": "RSA",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -344,
+"name": "Mohamed Marsouk",
+"nat": "EGY",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -345,
+"name": "Yoshito Ito",
+"nat": "JPN",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -346,
+"name": "Mohamed Fayaz",
+"nat": "IRI",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -347,
+"name": "Gets Johannes Viljoen",
+"nat": "NED",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -348,
+"name": "Peter Lockyer",
+"nat": "CAN",
+"years": [
+1966,
+1966
+]
+},
+{
+"id": -350,
+"name": "Mohammad Arabi",
+"nat": "IRI",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -351,
+"name": "Jaan Roots",
+"nat": "URS",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -352,
+"name": "J. Frost",
+"nat": "NZL",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -353,
+"name": "Kim Koong-Rak",
+"nat": "PRK",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -354,
+"name": "Allan Sundström",
+"nat": "",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -355,
+"name": "Toshiyuki Sawauchi",
+"nat": "JPN",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -356,
+"name": "R. Nola",
+"nat": "NZL",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -357,
+"name": "B. Courtney",
+"nat": "NZL",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -358,
+"name": "Gelendon",
+"nat": "",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -359,
+"name": "Lee Jung-Sik",
+"nat": "",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -360,
+"name": "Beauponnat",
+"nat": "FRA",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -361,
+"name": "Surat Singh",
+"nat": "IND",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -362,
+"name": "Firdaus Rahman",
+"nat": "IRQ",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -363,
+"name": "Kim Chang-Hwang",
+"nat": "KOR",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -364,
+"name": "Oh Jei-Young",
+"nat": "PRK",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -365,
+"name": "Buck Samarai",
+"nat": "AUS",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -366,
+"name": "Abbas Golmakhani",
+"nat": "IRI",
+"years": [
+1961,
+1961
+]
+},
+{
+"id": -367,
+"name": "Pasqual Palombo",
+"nat": "ARG",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -368,
+"name": "Leoncie Aguleira",
+"nat": "ECU",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -369,
+"name": "Hiroyoshi Fujigawa",
+"nat": "JPN",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -370,
+"name": "Karl Staric",
+"nat": "CAN",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -371,
+"name": "Philipp Wells",
+"nat": "USA",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -372,
+"name": "Carlos Torres",
+"nat": "ARG",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -373,
+"name": "Akhbar Yodolaki",
+"nat": "IRI",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -374,
+"name": "Carlos Rojas",
+"nat": "ARG",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -375,
+"name": "Elione Francone",
+"nat": "ARG",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -376,
+"name": "Arthur Chavez",
+"nat": "USA",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -377,
+"name": "Larry Spears",
+"nat": "CAN",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -378,
+"name": "Yasu Genekasu",
+"nat": "JPN",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -379,
+"name": "Gerald Bennet",
+"nat": "CAN",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -380,
+"name": "Bill Jensen",
+"nat": "CAN",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -381,
+"name": "Larry Spean",
+"nat": "USA",
+"years": [
+1969,
+1969
+]
+},
+{
+"id": -382,
+"name": "János Solyom",
+"nat": "HUN",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -383,
+"name": "Kolu Kolew",
+"nat": "BUL",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -384,
+"name": "Ferenc Fülöp",
+"nat": "HUN",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -385,
+"name": "Hendrik De Nijs",
+"nat": "NED",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -386,
+"name": "Karl Ditter",
+"nat": "GER",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -387,
+"name": "Bohumil Kurz",
+"nat": "CSR",
+"years": [
+1950,
+1955
+]
+},
+{
+"id": -388,
+"name": "Nikolaos Simantaris",
+"nat": "GRE",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -389,
+"name": "Helmut Höhenberger",
+"nat": "GER",
+"years": [
+1953,
+1955
+]
+},
+{
+"id": -390,
+"name": "Jan Majewics",
+"nat": "",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -391,
+"name": "Otto Schmittner",
+"nat": "GER",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -392,
+"name": "Kleisinger",
+"nat": "AUT",
+"years": [
+1953,
+1955
+]
+},
+{
+"id": -393,
+"name": "Splitek",
+"nat": "CSR",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -394,
+"name": "Alexander Ruszi",
+"nat": "ROM",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -395,
+"name": "Hans Eriksen",
+"nat": "NOR",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -396,
+"name": "Lubomir Brussew",
+"nat": "BUL",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -397,
+"name": "Georgios Georgoulis",
+"nat": "",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -398,
+"name": "Kjell-Steen Nielsen",
+"nat": "NOR",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -399,
+"name": "Gerhard Alflen",
+"nat": "NED",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -400,
+"name": "Hendrik Alflen",
+"nat": "NED",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -401,
+"name": "Anton Groselj",
+"nat": "YUG",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -402,
+"name": "Mojtabavi",
+"nat": "IRI",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -403,
+"name": "Reinhold Bettschen",
+"nat": "SUI",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -404,
+"name": "Lazăr Bujor",
+"nat": "ROM",
+"years": [
+1955,
+1958
+]
+},
+{
+"id": -405,
+"name": "Anastasios Moissidis",
+"nat": "GRE",
+"years": [
+1953,
+1955
+]
+},
+{
+"id": -406,
+"name": "Burhan Pandül",
+"nat": "TUR",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -407,
+"name": "Hans Both",
+"nat": "SAA",
+"years": [
+1955,
+1955
+]
+},
+{
+"id": -408,
+"name": "Willy Nielsen",
+"nat": "DEN",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -409,
+"name": "Jan Hořnak",
+"nat": "CSR",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -410,
+"name": "Niculae Baciu",
+"nat": "ROM",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -411,
+"name": "Klaus Kropka",
+"nat": "GDR",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -412,
+"name": "Johann Marte",
+"nat": "AUT",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -413,
+"name": "Zsibrita",
+"nat": "HUN",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -414,
+"name": "Evangelos Frankiadakis",
+"nat": "GRE",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -415,
+"name": "Boleslaw Sidorowics",
+"nat": "POL",
+"years": [
+1957,
+1959
+]
+},
+{
+"id": -416,
+"name": "Karel Šimsek",
+"nat": "CSR",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -417,
+"name": "Witner",
+"nat": "NED",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -418,
+"name": "Czeslaw Walicht",
+"nat": "POL",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -419,
+"name": "Velkow",
+"nat": "BUL",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -420,
+"name": "Kjell Johansson",
+"nat": "SWE",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -421,
+"name": "Micula",
+"nat": "POL",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -422,
+"name": "Poul Andersen",
+"nat": "DEN",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -423,
+"name": "Necati Morgül",
+"nat": "TUR",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -424,
+"name": "Ruchert",
+"nat": "SUI",
+"years": [
+1958,
+1958
+]
+},
+{
+"id": -425,
+"name": "Anton Valteiner",
+"nat": "AUT",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -426,
+"name": "Karel Souček",
+"nat": "CSR",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -427,
+"name": "Vasile Onoiu",
+"nat": "ROM",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -428,
+"name": "Hugo Heuser",
+"nat": "GER",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -429,
+"name": "Josip Bajer",
+"nat": "YUG",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -430,
+"name": "Petter Nordlund",
+"nat": "",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -431,
+"name": "Guido Copat",
+"nat": "SUI",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -432,
+"name": "Willi Mayer",
+"nat": "GER",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -433,
+"name": "Anton König",
+"nat": "SAA",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -434,
+"name": "Artzi",
+"nat": "ISR",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -435,
+"name": "Gunnar Henningsen",
+"nat": "DEN",
+"years": [
+1950,
+1953
+]
+},
+{
+"id": -436,
+"name": "Hendrik Stoltz",
+"nat": "NED",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -437,
+"name": "Josef Schuster",
+"nat": "AUT",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -438,
+"name": "László Soltész",
+"nat": "HUN",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -439,
+"name": "Ruevan Benker",
+"nat": "ISR",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -441,
+"name": "Karl-Heinz Bauer",
+"nat": "SAA",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -442,
+"name": "Bonfil",
+"nat": "ISR",
+"years": [
+1953,
+1953
+]
+},
+{
+"id": -443,
+"name": "Zlatarow",
+"nat": "BUL",
+"years": [
+1985,
+1985
+]
+},
+{
+"id": -444,
+"name": "Sefit Aydin",
+"nat": "TUR",
+"years": [
+1985,
+1985
+]
+},
+{
+"id": -445,
+"name": "Kadirogullari",
+"nat": "TUR",
+"years": [
+1985,
+1985
+]
+},
+{
+"id": -446,
+"name": "Kefalas",
+"nat": "GRE",
+"years": [
+1985,
+1985
+]
+},
+{
+"id": -447,
+"name": "Rolleczeck",
+"nat": "GDR",
+"years": [
+1985,
+1985
+]
+},
+{
+"id": -448,
+"name": "Guiterrez",
+"nat": "ESP",
+"years": [
+1985,
+1985
+]
+},
+{
+"id": -449,
+"name": "Dimitrios Raptakis",
+"nat": "GRE",
+"years": [
+1959,
+1959
+]
+},
+{
+"id": -450,
+"name": "Lucjan Stepczyński",
+"nat": "POL",
+"years": [
+1959,
+1959
+]
+},
+{
+"id": -451,
+"name": "Alberto Castellini",
+"nat": "ITA",
+"years": [
+1959,
+1959
+]
+},
+{
+"id": -453,
+"name": "Tawfik Baha",
+"nat": "IRQ",
+"years": [
+1959,
+1959
+]
+},
+{
+"id": -454,
+"name": "Jaggi",
+"nat": "SUI",
+"years": [
+1959,
+1959
+]
+},
+{
+"id": -455,
+"name": "Rahmi",
+"nat": "IRQ",
+"years": [
+1959,
+1959
+]
+},
+{
+"id": -456,
+"name": "Mustapha Kurt",
+"nat": "TUR",
+"years": [
+1959,
+1959
+]
+},
+{
+"id": -457,
+"name": "N. Itoh",
+"nat": "JPN",
+"years": [
+1954,
+1954
+]
+},
+{
+"id": -458,
+"name": "Hollander",
+"nat": "NZL",
+"years": [
+1954,
+1954
+]
+},
+{
+"id": -459,
+"name": "László Völgyi",
+"nat": "HUN",
+"years": [
+1954,
+1954
+]
+},
+{
+"id": -460,
+"name": "Gonzalo Esquidero",
+"nat": "",
+"years": [
+1954,
+1954
+]
+},
+{
+"id": -461,
+"name": "Lajos Radics",
+"nat": "HUN",
+"years": [
+1954,
+1954
+]
+},
+{
+"id": -462,
+"name": "Gerhard Füglein",
+"nat": "GER",
+"years": [
+1954,
+1954
+]
+},
+{
+"id": -463,
+"name": "J. Monaghan",
+"nat": "NZL",
+"years": [
+1954,
+1954
+]
+},
+{
+"id": -464,
+"name": "Alois Krešnar",
+"nat": "CSR",
+"years": [
+1950,
+1950
+]
+},
+{
+"id": -465,
+"name": "Eugen Kronewetter",
+"nat": "CSR",
+"years": [
+1950,
+1950
+]
+},
+{
+"id": -466,
+"name": "Malaghasan",
+"nat": "IRI",
+"years": [
+1950,
+1950
+]
+},
+{
+"id": -467,
+"name": "Sidoni",
+"nat": "LIB",
+"years": [
+1950,
+1950
+]
+},
+{
+"id": -468,
+"name": "Marko Monastirksi",
+"nat": "YUG",
+"years": [
+1950,
+1950
+]
+},
+{
+"id": -469,
+"name": "Michel Davidovici",
+"nat": "FRA",
+"years": [
+1950,
+1950
+]
+},
+{
+"id": -470,
+"name": "Jovan Gomba",
+"nat": "YUG",
+"years": [
+1950,
+1950
+]
+},
+{
+"id": -471,
+"name": "József Hullay",
+"nat": "HUN",
+"years": [
+1950,
+1950
+]
+},
+{
+"id": -472,
+"name": "Alojz Moguljak",
+"nat": "YUG",
+"years": [
+1950,
+1950
+]
+},
+{
+"id": -473,
+"name": "Eduard Genton",
+"nat": "SUI",
+"years": [
+1950,
+1950
+]
+},
+{
+"id": -474,
+"name": "Ali Saadate",
+"nat": "IRI",
+"years": [
+1950,
+1950
+]
+},
+{
+"id": -476,
+"name": "Julius Pintea",
+"nat": "ROM",
+"years": [
+1957,
+1957
+]
+},
+{
+"id": -477,
+"name": "Alois Tusch",
+"nat": "AUT",
+"years": [
+1957,
+1957
+]
+},
+{
+"id": -478,
+"name": "Dzendow",
+"nat": "BUL",
+"years": [
+1957,
+1957
+]
+},
+{
+"id": -479,
+"name": "Boleslaw Klein",
+"nat": "POL",
+"years": [
+1957,
+1957
+]
+},
+{
+"id": -480,
+"name": "Erich Kunz",
+"nat": "SUI",
+"years": [
+1957,
+1957
+]
+},
+{
+"id": -481,
+"name": "Franz Swoboda",
+"nat": "GER",
+"years": [
+1957,
+1957
+]
+},
+{
+"id": -482,
+"name": "Hossain Shaighi",
+"nat": "IRI",
+"years": [
+1957,
+1957
+]
+},
+{
+"id": -483,
+"name": "Fred Isenschmid",
+"nat": "SUI",
+"years": [
+1957,
+1957
+]
+},
+{
+"id": -484,
+"name": "Robert Petersen",
+"nat": "DEN",
+"years": [
+1951,
+1951
+]
+},
+{
+"id": -485,
+"name": "Daniel Gillieron",
+"nat": "SUI",
+"years": [
+1951,
+1951
+]
+},
+{
+"id": -486,
+"name": "Thorvolt Christiansen",
+"nat": "DEN",
+"years": [
+1930,
+1930
+]
+},
+{
+"id": -487,
+"name": "Rierer",
+"nat": "SUI",
+"years": [
+1987,
+1987
+]
+},
+{
+"id": -488,
+"name": "Foyt",
+"nat": "",
+"years": [
+1990,
+1990
+]
+},
+{
+"id": -489,
+"name": "Bayrakhtari",
+"nat": "TUR",
+"years": [
+1990,
+1990
+]
+},
+{
+"id": -490,
+"name": "Ioannis Kaltsidis",
+"nat": "GRE",
+"years": [
+1993,
+1993
+]
+},
+{
+"id": -491,
+"name": "Michael Zdetovetsky",
+"nat": "LAT",
+"years": [
+1993,
+1993
+]
+},
+{
+"id": -492,
+"name": "Iwan Balow",
+"nat": "BUL",
+"years": [
+1982,
+1982
+]
+},
+{
+"id": -493,
+"name": "Al Dong",
+"nat": "CHN",
+"years": [
+1982,
+1982
+]
+},
+{
+"id": -494,
+"name": "Kanuguine",
+"nat": "URS",
+"years": [
+1983,
+1983
+]
+},
+{
+"id": -495,
+"name": "Rodik Bavatdinow",
+"nat": "KAZ",
+"years": [
+1993,
+1993
+]
+}
+],
+"bouts": [
+[
+2099,
+4719,
+-1,
+"a",
+"Andrzej Skrzydlewski",
+"Per Tönnessen",
+[
+"Andrzej Skrzydlewski"
+],
+"nincs hasonló nevű"
+],
+[
+2081,
+5176,
+5682,
+"a",
+"Anatoli Beloglasov",
+"Gombyn Chischigbaatar",
+[
+"Anatoli Alexejewitsch Beloglasow"
+],
+"név: A, közeli év és súly"
+],
+[
+2084,
+4814,
+-2,
+"a",
+"Eduard Giray",
+"Miguel González",
+[
+"Eduard Giray"
+],
+"hasonló név csak más országból"
+],
+[
+2084,
+4814,
+5183,
+"a",
+"Eduard Giray",
+"Franco Piroddu",
+[
+"Eduard Giray"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2098,
+4783,
+5811,
+"a",
+"Frank Andersson",
+"Wiktor Awdessjew",
+[
+"Frank Andersson"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2096,
+5832,
+-3,
+"a",
+"Ferenc Kocsis",
+"Christos Konstandopoulos",
+[
+"Ferenc Kocsis (Ringer)"
+],
+"csak gyenge hasonlóság"
+],
+[
+2095,
+4236,
+-4,
+"a",
+"Erich Klaus",
+"Ignacio del Pino",
+[
+"Erich Klaus (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+2093,
+5034,
+5865,
+"a",
+"Farhat Mustafin",
+"Daniel Fröschl",
+[
+"Farchat Achatowitsch Mustafin"
+],
+"név: A, közeli év és súly"
+],
+[
+2089,
+4772,
+5984,
+"a",
+"Harald Buettner",
+"Hollogin Baianmunkh",
+[
+"Harald Büttner"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+2089,
+4772,
+-5,
+"a",
+"Harald Buettner",
+"Mike McCready",
+[
+"Harald Büttner"
+],
+"nincs hasonló nevű"
+],
+[
+2082,
+5836,
+4833,
+"a",
+"Hartmut Reich",
+"Ghadir Nakodchi",
+[
+"Hartmut Reich"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+2092,
+4788,
+5760,
+"a",
+"Haralambos Holidis",
+"Ronny Sidge",
+[
+"Haralambos Holidis"
+],
+"név: A, közeli év és súly"
+],
+[
+2092,
+4788,
+4739,
+"b",
+"Haralambos Holidis",
+"Nicu Gângă",
+[
+"Haralambos Holidis"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+2097,
+5809,
+-6,
+"a",
+"Ion Draica",
+"Masuhara Hanawa",
+[
+"Ion Draica"
+],
+"nincs hasonló nevű"
+],
+[
+2094,
+4690,
+-7,
+"a",
+"Ion Paun",
+"Reid Lamphere",
+[
+"Ion Păun"
+],
+"nincs hasonló nevű"
+],
+[
+2094,
+3832,
+-8,
+"a",
+"Ilpo Saeppaelae",
+"Jan Sahner",
+[
+"Ilpo Seppälä"
+],
+"nincs hasonló nevű"
+],
+[
+2094,
+3832,
+7026,
+"a",
+"Ilpo Saeppaelae",
+"Doug Yeats",
+[
+"Ilpo Seppälä"
+],
+"név: A, közeli év és súly"
+],
+[
+2097,
+5990,
+-9,
+"a",
+"Jan Dolgowicz",
+"Francesco Semerano",
+[
+"Jan Dolgowicz"
+],
+"nincs hasonló nevű"
+],
+[
+2093,
+4225,
+4776,
+"a",
+"Ivan Frgic",
+"Benni Ljungbeck",
+[
+"Ivan Frgić"
+],
+"név: A, közeli év és súly"
+],
+[
+2092,
+5700,
+5760,
+"a",
+"Kamil Fatkulin",
+"Ronny Sidge",
+[
+"Kamil Fatkulin"
+],
+"név: A, közeli év és súly"
+],
+[
+2092,
+5700,
+-10,
+"a",
+"Kamil Fatkulin",
+"Mike Fleming",
+[
+"Kamil Fatkulin"
+],
+"nincs hasonló nevű"
+],
+[
+2092,
+5700,
+4739,
+"b",
+"Kamil Fatkulin",
+"Nicu Gângă",
+[
+"Kamil Fatkulin"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+2091,
+5296,
+-11,
+"a",
+"Juergen Kleer",
+"James Howard",
+[
+"Jürgen Kleer"
+],
+"csak gyenge hasonlóság"
+],
+[
+2092,
+4219,
+-10,
+"a",
+"Lajos Racz",
+"Mike Fleming",
+[
+"Lajos Rácz (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+2095,
+3652,
+5415,
+"a",
+"Lars-Erik Skioeld",
+"Patrick Marsh",
+[
+"Lars-Erik Skiöld"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2094,
+4680,
+-12,
+"a",
+"Lars Malmqvist",
+"Michio Nishiyiro",
+[
+"Lars Malmkvist"
+],
+"nincs hasonló nevű"
+],
+[
+2094,
+4680,
+-13,
+"a",
+"Lars Malmqvist",
+"Leonid Putischin",
+[
+"Lars Malmkvist"
+],
+"nincs hasonló nevű"
+],
+[
+2097,
+4244,
+-9,
+"a",
+"Momir Petkovic",
+"Francesco Semerano",
+[
+"Momir Petković"
+],
+"nincs hasonló nevű"
+],
+[
+2084,
+5003,
+4502,
+"a",
+"Micho Dukov",
+"Yang Jung-mo. Südkorea",
+[
+"Micho Dukow"
+],
+"név: B, közeli év és súly"
+],
+[
+2094,
+4302,
+-8,
+"a",
+"Nelson Davidyan",
+"Jan Sahner",
+[
+"Nelson Dawidjan"
+],
+"nincs hasonló nevű"
+],
+[
+2094,
+4302,
+8227,
+"a",
+"Nelson Davidyan",
+"Mohammed Barna",
+[
+"Nelson Dawidjan"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2085,
+4837,
+-14,
+"a",
+"Pavel Pinegin",
+"Ali Deghani",
+[
+"Pawel Pawlowitsch Pinigin"
+],
+"csak gyenge hasonlóság"
+],
+[
+2098,
+4987,
+5811,
+"a",
+"Petre Dicu",
+"Wiktor Awdessjew",
+[
+"Petre Dicu"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2093,
+4786,
+-15,
+"a",
+"Ryszard Swierad",
+"Ap van Houten",
+[
+"Ryszard Świerad"
+],
+"csak gyenge hasonlóság"
+],
+[
+2090,
+4053,
+-16,
+"a",
+"Soslan Andiev",
+"Danagsuren Khadbatar",
+[
+"Soslan Petrowitsch Andijew"
+],
+"nincs hasonló nevű"
+],
+[
+2088,
+5959,
+4198,
+"a",
+"Uwe Neupert",
+"Lutwiew",
+[
+"Uwe Neupert"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2089,
+5982,
+6183,
+"a",
+"Vasile Puscasu",
+"Yoshioka Yatsu",
+[
+"Vasile Pușcașu"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2097,
+5659,
+-6,
+"a",
+"Vladimir Tcheboksarov",
+"Maruharu Hanawa",
+[
+"Wladimir Wassiljewitsch Tscheboksarow"
+],
+"nincs hasonló nevű"
+],
+[
+2083,
+5971,
+-17,
+"a",
+"Viktor Alexeev",
+"Mike Barry",
+[
+"Wiktor Petrowitsch Alexejew"
+],
+"csak kizárt jelölt: kor"
+],
+[
+2083,
+5971,
+6077,
+"a",
+"Viktor Alexeev",
+"Fevzi Gökdoğan",
+[
+"Wiktor Petrowitsch Alexejew"
+],
+"név: A, közeli év és súly"
+],
+[
+2084,
+4813,
+4502,
+"a",
+"Vladimir Yumin",
+"Yang Jung-mo",
+[
+"Wladimir Sergejewitsch Jumin"
+],
+"név: A, közeli év és súly"
+],
+[
+2084,
+4813,
+-18,
+"a",
+"Vladimir Yumin",
+"Joseph Dell’Aquila",
+[
+"Wladimir Sergejewitsch Jumin"
+],
+"nincs hasonló nevű"
+],
+[
+2084,
+4813,
+112276,
+"a",
+"Vladimir Yumin",
+"Megdiin Choilogdordsch",
+[
+"Wladimir Sergejewitsch Jumin"
+],
+"név: A, közeli év és súly"
+],
+[
+2082,
+4810,
+6131,
+"a",
+"Yuji Takada",
+"Itzhak Aboudi",
+[
+"Yūji Takada"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2082,
+4810,
+-19,
+"a",
+"Yuji Takada",
+"Sanja Batsuk",
+[
+"Yūji Takada"
+],
+"nincs hasonló nevű"
+],
+[
+2082,
+4893,
+-20,
+"a",
+"Wladyslaw Stecyk",
+"Kim Ui Kon",
+[
+"Władysław Stecyk"
+],
+"csak gyenge hasonlóság"
+],
+[
+2082,
+4893,
+4833,
+"a",
+"Wladyslaw Stecyk",
+"Ghadir Nakodchi",
+[
+"Władysław Stecyk"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+2095,
+5148,
+-21,
+"a",
+"Stefan Rusu",
+"Michal Artaviviliju",
+[
+"Ștefan Rusu"
+],
+"hasonló név csak más országból"
+],
+[
+2082,
+5776,
+-19,
+"a",
+"Alexander Ivanov",
+"Sanja Batsuk",
+[
+"Alexander Nikolajewitsch Iwanow (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+2098,
+4420,
+5886,
+"a",
+"Dr. Csaba Hegedues",
+"Götze",
+[
+"Csaba Hegedűs"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+2086,
+5650,
+-22,
+"a",
+"Fred Hempel",
+"Jacques Bourdouch",
+[
+"Fred Hempel"
+],
+"nincs hasonló nevű"
+],
+[
+2094,
+5307,
+-7,
+"a",
+"Thomaso Passarelli",
+"Reid Lamphere",
+[
+"Thomas Passarelli"
+],
+"nincs hasonló nevű"
+],
+[
+2248,
+3883,
+4198,
+"b",
+"Adolf Seger",
+"Schukri Ljutwiew",
+[
+"Adolf Seger"
+],
+"név: A, közeli év és súly"
+],
+[
+2247,
+5956,
+-23,
+"a",
+"Alexander Nanev",
+"Sevket Algar",
+[
+"Alexandar Nanew"
+],
+"nincs hasonló nevű"
+],
+[
+2252,
+4849,
+5986,
+"a",
+"Alexej Shumakov",
+"Todor Gontschew",
+[
+"Alexei Wassiljewitsch Schumakow"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+2256,
+4234,
+5409,
+"a",
+"Andrzej Supron",
+"Stupp",
+[
+"Andrzej Supron"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2243,
+5176,
+-24,
+"a",
+"Anatoli Beloglasov",
+"Myagaraw",
+[
+"Anatoli Alexejewitsch Beloglasow"
+],
+"csak gyenge hasonlóság"
+],
+[
+2260,
+5433,
+-25,
+"a",
+"Brad Rheingans",
+"Yasukasu Fujimoto",
+[
+"Brad Rheingans"
+],
+"csak gyenge hasonlóság"
+],
+[
+2252,
+5293,
+5986,
+"b",
+"Dietmar Hinz",
+"Todor Gontschew",
+[
+"Dietmar Hinz"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+2259,
+4783,
+-26,
+"a",
+"Frank Andersson",
+"Pete Simons",
+[
+"Frank Andersson"
+],
+"hasonló név csak más országból"
+],
+[
+2259,
+4783,
+5811,
+"a",
+"Frank Andersson",
+"Wiktor Awdessjew",
+[
+"Frank Andersson"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+2257,
+5832,
+-27,
+"a",
+"Ferenc Kocsis",
+"Edy Weber",
+[
+"Ferenc Kocsis (Ringer)"
+],
+"hasonló név csak más országból"
+],
+[
+2257,
+5832,
+6807,
+"a",
+"Ferenc Kocsis",
+"Kasap",
+[
+"Ferenc Kocsis (Ringer)"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2257,
+5832,
+5422,
+"a",
+"Ferenc Kocsis",
+"Adalberto Barban",
+[
+"Ferenc Kocsis (Ringer)"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2256,
+4236,
+5989,
+"a",
+"Erich Klaus",
+"Károly Gaál",
+[
+"Erich Klaus (Ringer)"
+],
+"név: A, közeli év és súly"
+],
+[
+2258,
+5809,
+-28,
+"a",
+"Ion Draica",
+"Daniel Frometa",
+[
+"Ion Draica"
+],
+"nincs hasonló nevű"
+],
+[
+2244,
+6278,
+-29,
+"a",
+"Hideaki Tomiyama",
+"Joszef Konczak",
+[
+"Hideaki Tomiyama"
+],
+"nincs hasonló nevű"
+],
+[
+2258,
+5990,
+-30,
+"a",
+"Jan Dolgowicz",
+"Christo Sawa",
+[
+"Jan Dolgowicz"
+],
+"csak gyenge hasonlóság"
+],
+[
+2258,
+5990,
+-31,
+"a",
+"Jan Dolgowicz",
+"Atushi Iazawa",
+[
+"Jan Dolgowicz"
+],
+"nincs hasonló nevű"
+],
+[
+2246,
+4895,
+5442,
+"a",
+"Ivan Jankov",
+"Abdullah Hazi-Ahmat",
+[
+"Iwan Jankow"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2257,
+5156,
+-32,
+"a",
+"Janko Shopov",
+"Vicente Gonzalez",
+[
+"Janko Schopow"
+],
+"hasonló név csak más országból"
+],
+[
+2248,
+5239,
+5750,
+"a",
+"Istvan Kovacs",
+"Tibor Sereghely",
+[
+"István Kovács (Ringer)"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2248,
+4706,
+-33,
+"a",
+"John Allan Peterson",
+"Esdon Leandro",
+[
+"John Peterson (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+2254,
+3793,
+-34,
+"a",
+"Jozef Lipien",
+"Mohammad Torawi",
+[
+"Józef Lipień"
+],
+"csak gyenge hasonlóság"
+],
+[
+2250,
+4334,
+4209,
+"a",
+"Levan Tediashvili",
+"Güclü",
+[
+"Lewan Tediaschwili"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+2250,
+4334,
+5983,
+"a",
+"Levan Tediashvili",
+"Solimani",
+[
+"Lewan Tediaschwili"
+],
+"egynevű: azonos súly, közeli év, azonos ország, 1–2 betű eltérés"
+],
+[
+2253,
+4219,
+-35,
+"a",
+"Lajos Racz",
+"Bang Dae-Deo",
+[
+"Lajos Rácz (Ringer)"
+],
+"csak gyenge hasonlóság"
+],
+[
+2253,
+4219,
+4739,
+"b",
+"Lajos Racz",
+"Nicu Gângă",
+[
+"Lajos Rácz (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+2255,
+4680,
+-36,
+"a",
+"Lars Malmqvist",
+"Carlos Martins",
+[
+"Lars Malmkvist"
+],
+"csak gyenge hasonlóság"
+],
+[
+2248,
+5384,
+-37,
+"a",
+"Magomed Arazilov",
+"Mohammed Bazmavar",
+[
+"Magomedchan Suleimanowitsch Arazilow"
+],
+"csak gyenge hasonlóság"
+],
+[
+2247,
+5601,
+5339,
+"a",
+"Martin Knosp",
+"Daniel Poza",
+[
+"Martin Knosp"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2247,
+5601,
+-27,
+"a",
+"Martin Knosp",
+"Edy Weber",
+[
+"Martin Knosp"
+],
+"hasonló név csak más országból"
+],
+[
+2258,
+4244,
+-30,
+"a",
+"Momir Petkovic",
+"Christo Sawa",
+[
+"Momir Petković"
+],
+"csak gyenge hasonlóság"
+],
+[
+2254,
+5621,
+-38,
+"a",
+"Pasquale Passarelli",
+"George Apostolon",
+[
+"Pasquale Passarelli"
+],
+"nincs hasonló nevű"
+],
+[
+2254,
+5621,
+-39,
+"a",
+"Pasquale Passarelli",
+"Jaques Eysackers",
+[
+"Pasquale Passarelli"
+],
+"nincs hasonló nevű"
+],
+[
+2249,
+4338,
+-40,
+"a",
+"Peter Neumair",
+"Paulo Carvalho",
+[
+"Peter Neumair"
+],
+"csak kizárt jelölt: kor"
+],
+[
+2249,
+4338,
+-41,
+"a",
+"Peter Neumair",
+"Stephen Danian",
+[
+"Peter Neumair"
+],
+"nincs hasonló nevű"
+],
+[
+2260,
+5027,
+-25,
+"a",
+"Refik Memisevic",
+"Yasukasu Fujimori",
+[
+"Refik Memišević"
+],
+"nincs hasonló nevű"
+],
+[
+2259,
+4987,
+4420,
+"a",
+"Petre Dicu",
+"Csaba Hegedűs",
+[
+"Petre Dicu"
+],
+"név: A, közeli év és súly"
+],
+[
+2251,
+4942,
+-42,
+"a",
+"Roland Gehrke",
+"Bob Gibbons",
+[
+"Roland Gehrke"
+],
+"nincs hasonló nevű"
+],
+[
+2253,
+5138,
+-43,
+"a",
+"Rolf Krauss",
+"Dae Da-Bong",
+[
+"Rolf Krauß"
+],
+"nincs hasonló nevű"
+],
+[
+2252,
+6322,
+5781,
+"b",
+"Roman Kierpacz",
+"Yoshiteru Horiwaki",
+[
+"Roman Kierpacz"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2259,
+4423,
+5811,
+"a",
+"Stoyan Nikolov Ivanov",
+"Wiktor Awdessjew",
+[
+"Stojan Nikolow"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+2249,
+5959,
+4199,
+"a",
+"Uwe Neupert",
+"Molnár",
+[
+"Uwe Neupert"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+2250,
+5982,
+-44,
+"a",
+"Vasile Puscasu",
+"Chorlo Bajanmönch",
+[
+"Vasile Pușcașu"
+],
+"nincs hasonló nevű"
+],
+[
+2245,
+4813,
+-45,
+"a",
+"Vladimir Yumin",
+"Alfons Olelman",
+[
+"Wladimir Sergejewitsch Jumin"
+],
+"nincs hasonló nevű"
+],
+[
+2245,
+4813,
+-46,
+"a",
+"Vladimir Yumin",
+"Yong Jong-mo",
+[
+"Wladimir Sergejewitsch Jumin"
+],
+"nincs hasonló nevű"
+],
+[
+2254,
+4776,
+-47,
+"a",
+"Benni Ljungbeck",
+"Danilo Perez",
+[
+"Benni Ljungbeck"
+],
+"csak kizárt jelölt: kor"
+],
+[
+2245,
+4814,
+-48,
+"a",
+"Eduard Giray",
+"Eduard Mordehew",
+[
+"Eduard Giray"
+],
+"nincs hasonló nevű"
+],
+[
+2256,
+6808,
+4237,
+"b",
+"Erol Mutlu",
+"Nikolai Donow",
+[
+"Erol Mutlu"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+2243,
+5720,
+-49,
+"a",
+"Jim Haines",
+"Nicolas Ortiz",
+[
+"James Haines"
+],
+"hasonló név csak más országból"
+],
+[
+2258,
+5392,
+-30,
+"b",
+"Jarmo Oevermark",
+"Christo Sawa",
+[
+"Jarmo Övermark"
+],
+"csak gyenge hasonlóság"
+],
+[
+2258,
+3177,
+-31,
+"a",
+"Leif Andersson",
+"Atushi Iazawa",
+[
+"Leif Andersson (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+2257,
+4141,
+5635,
+"a",
+"Mikko Kustaa Huhtala",
+"Georg Brötzner",
+[
+"Mikko Huhtala"
+],
+"név: A, közeli év és súly"
+],
+[
+2256,
+5391,
+5409,
+"b",
+"Tapio Sipilae",
+"Howard Stupp",
+[
+"Tapio Sipilä"
+],
+"név: A, közeli év és súly"
+],
+[
+2253,
+6046,
+-50,
+"a",
+"Vachtang Blagidze",
+"Enochi Hiroma",
+[
+"Wachtang Blagidse"
+],
+"nincs hasonló nevű"
+],
+[
+2253,
+6046,
+-51,
+"a",
+"Vachtang Blagidze",
+"Marcos Mellan",
+[
+"Wachtang Blagidse"
+],
+"nincs hasonló nevű"
+],
+[
+2253,
+6046,
+4739,
+"a",
+"Vachtang Blagidze",
+"Nicu Gângă",
+[
+"Wachtang Blagidse"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+1537,
+3883,
+5367,
+"a",
+"Adolf Seger",
+"Panwar",
+[
+"Adolf Seger"
+],
+"egynevű: azonos súly, közeli év, azonos ország, 1–2 betű eltérés"
+],
+[
+1531,
+3741,
+4081,
+"a",
+"Alexander Tomov",
+"Schota Morschiladze",
+[
+"Alexandar Tomow (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+1533,
+3862,
+-52,
+"a",
+"Ali Riza Alan",
+"Kim Hun Him",
+[
+"Ali Rıza Alan"
+],
+"csak gyenge hasonlóság"
+],
+[
+1530,
+4719,
+-53,
+"a",
+"Andrzej Skrzydlewski",
+"James Dushen",
+[
+"Andrzej Skrzydlewski"
+],
+"csak gyenge hasonlóság"
+],
+[
+1533,
+4698,
+-54,
+"a",
+"Arsen Allakhverdiev",
+"Henry Geller",
+[
+"Arsen Schachlamasowitsch Alachwerdijew"
+],
+"nincs hasonló nevű"
+],
+[
+1533,
+4698,
+-52,
+"a",
+"Arsen Allakhverdiev",
+"Kim Hun Him",
+[
+"Arsen Schachlamasowitsch Alachwerdijew"
+],
+"csak gyenge hasonlóság"
+],
+[
+1524,
+3537,
+-55,
+"a",
+"Khristo Traikov",
+"Pablo Alchapar",
+[
+"Christo Traikow"
+],
+"nincs hasonló nevű"
+],
+[
+1524,
+3537,
+-56,
+"a",
+"Khristo Traikov",
+"Ratko Raipac",
+[
+"Christo Traikow"
+],
+"nincs hasonló nevű"
+],
+[
+1534,
+3673,
+-57,
+"a",
+"Donald Behm",
+"Khiou Kha",
+[
+"Donald Behm"
+],
+"csak gyenge hasonlóság"
+],
+[
+1534,
+3673,
+112276,
+"b",
+"Donald Behm",
+"Megdiin Choilogdordsch",
+[
+"Donald Behm"
+],
+"név: A, közeli év és súly"
+],
+[
+1534,
+3673,
+4163,
+"b",
+"Donald Behm",
+"Sahin Bak",
+[
+"Donald Behm"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1534,
+4814,
+4163,
+"a",
+"Eduard Giray",
+"Sahin Bak",
+[
+"Eduard Giray"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1530,
+3154,
+-53,
+"a",
+"Ferenc Kiss",
+"James Dushen",
+[
+"Ferenc Kiss (Ringer)"
+],
+"csak gyenge hasonlóság"
+],
+[
+1522,
+4414,
+-58,
+"a",
+"Ferenc Seres",
+"Tseren Lhajav",
+[
+"Ferenc Seres"
+],
+"nincs hasonló nevű"
+],
+[
+1522,
+4788,
+-59,
+"a",
+"Haralambos Holidis",
+"Juan Gonzalez",
+[
+"Haralambos Holidis"
+],
+"csak gyenge hasonlóság"
+],
+[
+1540,
+4342,
+-53,
+"a",
+"Ivan Yarygin",
+"James Dushen",
+[
+"Iwan Sergejewitsch Jarygin"
+],
+"csak gyenge hasonlóság"
+],
+[
+1527,
+3175,
+-60,
+"a",
+"Jan Karlsson",
+"Carlos Curbelo",
+[
+"Jan Karlsson (Ringer)"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1527,
+3175,
+-61,
+"a",
+"Jan Karlsson",
+"Abdul Rahim Ali Tannehill",
+[
+"Jan Karlsson (Ringer)"
+],
+"hasonló név csak más országból"
+],
+[
+1527,
+3175,
+4737,
+null,
+"Jan Karlsson",
+"Heikki Juhmala",
+[
+"Jan Karlsson (Ringer)"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1537,
+3175,
+116395,
+"a",
+"Jan Karlsson",
+"Kolton",
+[
+"Jan Karlsson (Ringer)"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+1537,
+3175,
+-62,
+"a",
+"Jan Karlsson",
+"Fahri Yenigün",
+[
+"Jan Karlsson (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+1538,
+4519,
+-63,
+"a",
+"Ismail Abilov",
+"Felipe Gonzalez",
+[
+"Ismail Abilow"
+],
+"hasonló név csak más országból"
+],
+[
+1527,
+4692,
+5081,
+"a",
+"Ivan Kolev",
+"Kung Yong-sik",
+[
+"Iwan Kolew (Ringer)"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1540,
+3049,
+-53,
+"a",
+"József Csatári",
+"James Dushen",
+[
+"József Csatári"
+],
+"csak gyenge hasonlóság"
+],
+[
+1524,
+3793,
+-56,
+"a",
+"Jozef Lipien",
+"Ratko Rapaic",
+[
+"Józef Lipień"
+],
+"nincs hasonló nevű"
+],
+[
+1524,
+3793,
+5104,
+"a",
+"Jozef Lipien",
+"Hosain Toranion",
+[
+"Józef Lipień"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1527,
+4285,
+-61,
+"a",
+"Klaus-Peter Goepfert",
+"A. Tannehill",
+[
+"Klaus-Peter Göpfert"
+],
+"csak gyenge hasonlóság"
+],
+[
+1527,
+4285,
+-65,
+"a",
+"Klaus-Peter Goepfert",
+"Tevfik Aydeniz",
+[
+"Klaus-Peter Göpfert"
+],
+"csak gyenge hasonlóság"
+],
+[
+1539,
+4334,
+3699,
+"a",
+"Levan Tediashvili",
+"Bülbül",
+[
+"Lewan Tediaschwili"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+1539,
+4334,
+-66,
+"a",
+"Levan Tediashvili",
+"Ino",
+[
+"Lewan Tediaschwili"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1526,
+3652,
+-67,
+"a",
+"Lars-Erik Skioeld",
+"Henri Vaknin",
+[
+"Lars-Erik Skiöld"
+],
+"nincs hasonló nevű"
+],
+[
+1526,
+3967,
+-68,
+"a",
+"Manfred Schoendorfer",
+"Frey",
+[
+"Manfred Schöndorfer"
+],
+"csak gyenge hasonlóság"
+],
+[
+1537,
+4705,
+-69,
+"a",
+"Mansoor Barzegar",
+"M. Bat-Amgalan",
+[
+"Mansour Barzegar"
+],
+"csak gyenge hasonlóság"
+],
+[
+1530,
+2982,
+4874,
+"a",
+"Nicolae Martinescu",
+"Virtanen",
+[
+"Nicolae Martinescu"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+1531,
+3155,
+-70,
+"a",
+"Petr Kment",
+"Mack McCrady",
+[
+"Petr Kment"
+],
+"nincs hasonló nevű"
+],
+[
+1524,
+3582,
+-71,
+"a",
+"Roustam Kasakov",
+"K. Mustafa",
+[
+"Rustem Abdullajewitsch Kasakow"
+],
+"csak gyenge hasonlóság"
+],
+[
+1524,
+3582,
+3017,
+"a",
+"Roustam Kasakov",
+"Risto Björlin",
+[
+"Rustem Abdullajewitsch Kasakow"
+],
+"név: A, közeli év és súly"
+],
+[
+1537,
+4458,
+-62,
+"a",
+"Rouslan Ashuraliev",
+"Fahri Yenigün",
+[
+"Ruslan Nuralijewitsch Aschuralijew"
+],
+"nincs hasonló nevű"
+],
+[
+1537,
+4458,
+-69,
+"a",
+"Rouslan Ashuraliev",
+"M. Bat-Amgalan",
+[
+"Ruslan Nuralijewitsch Aschuralijew"
+],
+"csak gyenge hasonlóság"
+],
+[
+1523,
+4709,
+-72,
+"a",
+"Vitali Konstantinov",
+"Jemran Monhochir",
+[
+"Witali Wiktorowitsch Konstantinow"
+],
+"nincs hasonló nevű"
+],
+[
+1523,
+4709,
+4739,
+"a",
+"Vitali Konstantinov",
+"Nicu Gângă",
+[
+"Witali Wiktorowitsch Konstantinow"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+1534,
+4813,
+-73,
+"a",
+"Vladimir Yumin",
+"Michael Berry",
+[
+"Wladimir Sergejewitsch Jumin"
+],
+"hasonló név csak más országból"
+],
+[
+1534,
+4813,
+4160,
+"a",
+"Vladimir Yumin",
+"Georgios Chatziioannidis",
+[
+"Wladimir Sergejewitsch Jumin"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+1522,
+4278,
+-74,
+"a",
+"Vladimir Zubkov",
+"R. Kono",
+[
+"Wladimir Anatoljewitsch Subkow"
+],
+"csak gyenge hasonlóság"
+],
+[
+1533,
+4810,
+-75,
+"a",
+"Yuji Takada",
+"Guy Zink",
+[
+"Yūji Takada"
+],
+"nincs hasonló nevű"
+],
+[
+1526,
+4234,
+-68,
+"b",
+"Andrzej Supron",
+"Philipp Frey",
+[
+"Andrzej Supron"
+],
+"nincs hasonló nevű"
+],
+[
+1522,
+4905,
+-58,
+"a",
+"Constantin Alexandru",
+"Tseren Lhajav",
+[
+"Constantin Alexandru"
+],
+"nincs hasonló nevű"
+],
+[
+1528,
+4738,
+4859,
+"b",
+"Keijo Manni",
+"Olteanu Staicu",
+[
+"Keijo Manni"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1522,
+5447,
+-76,
+"a",
+"Salih Bora",
+"A. Moheidian",
+[
+"Salih Bora"
+],
+"nincs hasonló nevű"
+],
+[
+1812,
+3883,
+5248,
+"a",
+"Adolf Seger",
+"Apostolos Mersiakaris",
+[
+"Adolf Seger"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1824,
+4719,
+6038,
+"a",
+"Andrzej Skrzydlewski",
+"Karlo Danji",
+[
+"Andrzej Skrzydlewski"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1824,
+4719,
+4803,
+"a",
+"Andrzej Skrzydlewski",
+"Akiyama",
+[
+"Andrzej Skrzydlewski"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+1820,
+4234,
+3586,
+"a",
+"Andrzej Supron",
+"Damjanovic",
+[
+"Andrzej Supron"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+1820,
+4234,
+-77,
+"a",
+"Andrzej Supron",
+"Pavel Ehrlich",
+[
+"Andrzej Supron"
+],
+"nincs hasonló nevű"
+],
+[
+1818,
+5034,
+7304,
+"a",
+"Farhat Mustafin",
+"Seichi Osanei",
+[
+"Farchat Achatowitsch Mustafin"
+],
+"név: A, közeli év és súly"
+],
+[
+1816,
+3713,
+5031,
+"a",
+"Gheorghe Berceanu",
+"Aleksander Zajączkowski",
+[
+"Gheorghe Berceanu"
+],
+"név: A, közeli év és súly"
+],
+[
+1814,
+4772,
+3682,
+"b",
+"Harald Buettner",
+"Hollogin Baianmunkh",
+[
+"Harald Büttner"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+1813,
+3892,
+-78,
+"a",
+"Horst Stottmeister",
+"Otschiryn Tserendagwa",
+[
+"Horst Stottmeister"
+],
+"nincs hasonló nevű"
+],
+[
+1819,
+4690,
+-79,
+"a",
+"Ion Paun",
+"Dusko Vukow",
+[
+"Ion Păun"
+],
+"nincs hasonló nevű"
+],
+[
+1812,
+4519,
+112398,
+"a",
+"Ismail Abilov",
+"Maurice Allen",
+[
+"Ismail Abilow"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1821,
+5156,
+5312,
+"a",
+"Janko Shopov",
+"Hans-Joachim Klötzing",
+[
+"Janko Schopow"
+],
+"név: A, közeli év és súly"
+],
+[
+1824,
+4752,
+6038,
+"a",
+"Jozsef Farkas",
+"Karlo Danji",
+[
+"József Farkas"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1813,
+4334,
+4199,
+"a",
+"Levan Tediashvili",
+"Géza Molnár",
+[
+"Lewan Tediaschwili"
+],
+"név: A, közeli év és súly"
+],
+[
+1817,
+4219,
+-80,
+"a",
+"Lajos Racz",
+"Enrique Montellano",
+[
+"Lajos Rácz (Ringer)"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1811,
+4705,
+-81,
+"a",
+"Mansoor Barzegar",
+"Rogelio Leonos",
+[
+"Mansour Barzegar"
+],
+"nincs hasonló nevű"
+],
+[
+1820,
+4137,
+5309,
+"a",
+"Markku Yli-Isotalo",
+"Hans Brötzner",
+[
+"Markku Yli-Isotalo"
+],
+"név: A, közeli év és súly"
+],
+[
+1824,
+2982,
+5040,
+"a",
+"Nicolae Martinescu",
+"Chara",
+[
+"Nicolae Martinescu"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+1813,
+4338,
+-78,
+"a",
+"Peter Neumair",
+"Otschiryn Tserendagwa",
+[
+"Peter Neumair"
+],
+"nincs hasonló nevű"
+],
+[
+1818,
+3653,
+4625,
+"a",
+"Pertti Olavi Ukkola",
+"Dan Mallow",
+[
+"Pertti Ukkola"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1810,
+4837,
+-82,
+"a",
+"Pavel Pinegin",
+"Petrone Androne",
+[
+"Pawel Pawlowitsch Pinigin"
+],
+"nincs hasonló nevű"
+],
+[
+1820,
+4691,
+-67,
+"a",
+"Schamil Chisamutdinow",
+"Henri Vaknin",
+[
+"Schamil Schamschatdinowitsch Chissamutdinow"
+],
+"nincs hasonló nevű"
+],
+[
+1823,
+4423,
+-83,
+"a",
+"Stoyan Nikolov Ivanov",
+"Yasao Kosimoto",
+[
+"Stojan Nikolow"
+],
+"nincs hasonló nevű"
+],
+[
+1819,
+5307,
+-79,
+"a",
+"Thomaso Passarelli",
+"Dusko Vukow",
+[
+"Thomas Passarelli"
+],
+"nincs hasonló nevű"
+],
+[
+1821,
+3594,
+-84,
+"a",
+"Viteslav Macha",
+"Johann Kiss",
+[
+"Vítězslav Mácha"
+],
+"hasonló név csak más országból"
+],
+[
+1821,
+3594,
+5312,
+"a",
+"Viteslav Macha",
+"Hans-Joachim Klötzing",
+[
+"Vítězslav Mácha"
+],
+"név: A, közeli év és súly"
+],
+[
+1808,
+4813,
+5128,
+"a",
+"Vladimir Yumin",
+"Hans-Dieter Brüchert",
+[
+"Wladimir Sergejewitsch Jumin"
+],
+"név: A, közeli év és súly"
+],
+[
+1816,
+4278,
+-58,
+"a",
+"Vladimir Zubkov",
+"Tseren Lhajev",
+[
+"Wladimir Anatoljewitsch Subkow"
+],
+"nincs hasonló nevű"
+],
+[
+1812,
+4900,
+5082,
+"a",
+"Benno Paulitz",
+"Tserendash",
+[
+"Benno Paulitz"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+1810,
+4819,
+-82,
+"a",
+"Lloyd Weldon Keaser",
+"Petrone Androne",
+[
+"Lloyd Keaser"
+],
+"nincs hasonló nevű"
+],
+[
+1809,
+4324,
+4502,
+"b",
+"Vehbi Akdag",
+"Yang Jung Mo",
+[
+"Vehbi Akdağ"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+2008,
+4719,
+3662,
+"a",
+"Andrzej Skrzydlewski",
+"Studsgaard",
+[
+"Andrzej Skrzydlewski"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+2008,
+4719,
+5027,
+"a",
+"Andrzej Skrzydlewski",
+"Refik Memišević",
+[
+"Andrzej Skrzydlewski"
+],
+"név: A, közeli év és súly"
+],
+[
+2011,
+4698,
+6079,
+"a",
+"Arsen Allakhverdiev",
+"Wieslaw Kończak",
+[
+"Arsen Schachlamasowitsch Alachwerdijew"
+],
+"név: A, közeli év és súly"
+],
+[
+2015,
+5200,
+5275,
+"a",
+"Dan Karabin",
+"Stanislaw Welowski",
+[
+"Dan Karabín"
+],
+"név: A, közeli év és súly"
+],
+[
+2013,
+4814,
+3832,
+"a",
+"Eduard Giray",
+"Ilpo Seppälä",
+[
+"Eduard Giray"
+],
+"név: A, közeli év és súly"
+],
+[
+2013,
+4814,
+-85,
+"b",
+"Eduard Giray",
+"Lutz Eichelmann",
+[
+"Eduard Giray"
+],
+"nincs hasonló nevű"
+],
+[
+2012,
+5128,
+-86,
+"a",
+"Hans-Dieter Bruechert",
+"Kenan Noukli",
+[
+"Hans-Dieter Brüchert"
+],
+"nincs hasonló nevű"
+],
+[
+2001,
+4788,
+4739,
+"a",
+"Haralambos Holidis",
+"Nicu Gângă",
+[
+"Haralambos Holidis"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+2005,
+5156,
+-84,
+"a",
+"Janko Shopov",
+"Johann Kiss",
+[
+"Janko Schopow"
+],
+"hasonló név csak más országból"
+],
+[
+2005,
+5156,
+-87,
+"a",
+"Janko Shopov",
+"Klaus-Peter Kossow",
+[
+"Janko Schopow"
+],
+"csak gyenge hasonlóság"
+],
+[
+2008,
+4752,
+5027,
+"a",
+"Jozsef Farkas",
+"Refik Memišević",
+[
+"József Farkas"
+],
+"név: A, közeli év és súly"
+],
+[
+2017,
+4334,
+5501,
+"a",
+"Levan Tediashvili",
+"Astolla",
+[
+"Lewan Tediaschwili"
+],
+"egynevű: azonos súly, közeli év, azonos ország, 1–2 betű eltérés"
+],
+[
+2017,
+4334,
+4199,
+"a",
+"Levan Tediashvili",
+"Géza Molnár",
+[
+"Lewan Tediaschwili"
+],
+"név: A, közeli év és súly"
+],
+[
+2001,
+4219,
+4739,
+"a",
+"Lajos Racz",
+"Nicu Gângă",
+[
+"Lajos Rácz (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+2001,
+4219,
+5830,
+"a",
+"Lajos Racz",
+"Ladislav Kokošvar",
+[
+"Lajos Rácz (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+2004,
+3652,
+5309,
+"a",
+"Lars-Erik Skioeld",
+"Hans Brötzner",
+[
+"Lars-Erik Skiöld"
+],
+"név: A, közeli év és súly"
+],
+[
+2004,
+3967,
+-77,
+"a",
+"Manfred Schoendorfer",
+"Ehrlich",
+[
+"Manfred Schöndorfer"
+],
+"hasonló név csak más országból"
+],
+[
+2012,
+3869,
+-86,
+"a",
+"Laszlo Klinga",
+"Kenan Noukhi",
+[
+"László Klinga"
+],
+"nincs hasonló nevű"
+],
+[
+2011,
+3850,
+6079,
+"a",
+"Ognjan Nikolov",
+"Wieslaw Kończak",
+[
+"Ognjan Nikolow"
+],
+"név: A, közeli év és súly"
+],
+[
+2001,
+3343,
+-90,
+"a",
+"Petar Kirov",
+"Alois Van Leempul",
+[
+"Petar Kirow"
+],
+"nincs hasonló nevű"
+],
+[
+2007,
+4987,
+7746,
+"a",
+"Petre Dicu",
+"Giuseppe Vitucci",
+[
+"Petre Dicu"
+],
+"név: A, közeli év és súly"
+],
+[
+2004,
+4691,
+-77,
+"a",
+"Schamil Chisamutdinow",
+"Pavel Ehrlich",
+[
+"Schamil Schamschatdinowitsch Chissamutdinow"
+],
+"nincs hasonló nevű"
+],
+[
+2016,
+4883,
+-91,
+"a",
+"Viktor Novoshilov",
+"John Gurski",
+[
+"Wiktor Wladimirowitsch Nowoschilow"
+],
+"nincs hasonló nevű"
+],
+[
+2012,
+4813,
+5647,
+"a",
+"Vladimir Yumin",
+"Kazim Yildirim",
+[
+"Wladimir Sergejewitsch Jumin"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+2012,
+4813,
+4160,
+"a",
+"Vladimir Yumin",
+"Georgios Chatziioannidis",
+[
+"Wladimir Sergejewitsch Jumin"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+2004,
+5148,
+-92,
+"a",
+"Stefan Rusu",
+"Ludwig Romanowski",
+[
+"Ștefan Rusu"
+],
+"nincs hasonló nevű"
+],
+[
+2016,
+4900,
+-93,
+"a",
+"Benno Paulitz",
+"Arno Bem",
+[
+"Benno Paulitz"
+],
+"hasonló név csak más országból"
+],
+[
+2002,
+4680,
+3017,
+"a",
+"Lars Malmqvist",
+"Risto Björlin",
+[
+"Lars Malmkvist"
+],
+"név: A, közeli év és súly"
+],
+[
+2484,
+3741,
+3516,
+"a",
+"Alexander Tomov",
+"Gundersen",
+[
+"Alexandar Tomow (Ringer)"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2470,
+5956,
+-94,
+"a",
+"Alexander Nanev",
+"Im Mon Ko",
+[
+"Alexandar Nanew"
+],
+"hasonló név csak más országból"
+],
+[
+2469,
+5195,
+-95,
+"a",
+"Eberhard Probst",
+"Gabe Ruz",
+[
+"Eberhard Probst"
+],
+"csak gyenge hasonlóság"
+],
+[
+2469,
+5195,
+4835,
+"b",
+"Eberhard Probst",
+"Akira Miyakawa",
+[
+"Eberhard Probst"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+2482,
+4783,
+5120,
+"a",
+"Frank Andersson",
+"Yoshihiro Fujito",
+[
+"Frank Andersson"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2479,
+4236,
+5409,
+"a",
+"Erich Klaus",
+"Howard Stupp",
+[
+"Erich Klaus (Ringer)"
+],
+"név: A, közeli év és súly"
+],
+[
+2478,
+5034,
+7306,
+"a",
+"Farhat Mustafin",
+"Takajasu Fujita",
+[
+"Farchat Achatowitsch Mustafin"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2475,
+4414,
+-96,
+"a",
+"Ferenc Seres",
+"Ju Jin-park",
+[
+"Ferenc Seres"
+],
+"csak gyenge hasonlóság"
+],
+[
+2481,
+4857,
+-31,
+"a",
+"Gennadi Korban",
+"Atusi Iazawa",
+[
+"Gennadi Wladimirowitsch Korban"
+],
+"nincs hasonló nevű"
+],
+[
+2466,
+5836,
+5682,
+"a",
+"Hartmut Reich",
+"Gombyn Chischigbaatar",
+[
+"Hartmut Reich"
+],
+"név: A, közeli év és súly"
+],
+[
+2467,
+6278,
+4167,
+"a",
+"Hideaki Tomiyama",
+"Risto Darkow",
+[
+"Hideaki Tomiyama"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2478,
+4225,
+5070,
+"a",
+"Ivan Frgic",
+"Mohammad Torawi",
+[
+"Ivan Frgić"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2478,
+4225,
+6512,
+"a",
+"Ivan Frgic",
+"Stefan Werisan",
+[
+"Ivan Frgić"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2478,
+6442,
+7026,
+"a",
+"Istvan Toth",
+"Douglas Kats",
+[
+"István Tóth (Ringer)"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2480,
+5156,
+4418,
+"a",
+"Janko Shopov",
+"Stanislaus Krzezinski",
+[
+"Janko Schopow"
+],
+"név: A, közeli év és súly"
+],
+[
+2476,
+4219,
+4739,
+"a",
+"Lajos Racz",
+"Nicu Gângă",
+[
+"Lajos Rácz (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+2478,
+4680,
+-97,
+"a",
+"Lars Malmqvist",
+"Said Sekerne",
+[
+"Lars Malmkvist"
+],
+"nincs hasonló nevű"
+],
+[
+2470,
+5601,
+6208,
+"a",
+"Martin Knosp",
+"Remi Myron",
+[
+"Martin Knosp"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2483,
+4801,
+-98,
+"a",
+"Nikolai Balboshin",
+"Yashi Fujimori",
+[
+"Nikolai Fjodorowitsch Balboschin"
+],
+"nincs hasonló nevű"
+],
+[
+2477,
+5621,
+-99,
+"a",
+"Pasquale Passarelli",
+"Dan Kun-Park",
+[
+"Pasquale Passarelli"
+],
+"nincs hasonló nevű"
+],
+[
+2477,
+5621,
+-100,
+"a",
+"Pasquale Passarelli",
+"Florea Auram",
+[
+"Pasquale Passarelli"
+],
+"nincs hasonló nevű"
+],
+[
+2483,
+5027,
+6820,
+"a",
+"Refik Memisevic",
+"Pikilidis",
+[
+"Refik Memišević"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2474,
+4942,
+-101,
+"a",
+"Roland Gehrke",
+"John Achterwood",
+[
+"Roland Gehrke"
+],
+"hasonló név csak más országból"
+],
+[
+2474,
+4942,
+4204,
+"b",
+"Roland Gehrke",
+"Chassimikow",
+[
+"Roland Gehrke"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+2467,
+5180,
+-102,
+"a",
+"Sergey Beloglasov",
+"Dugarsürengiin Ojuunbold",
+[
+"Sergei Alexejewitsch Beloglasow"
+],
+"csak kizárt jelölt: kor"
+],
+[
+2477,
+6325,
+5760,
+"a",
+"Shamil Serikov",
+"Ronny Sidge",
+[
+"Schamil Kerimowitsch Serikow"
+],
+"név: A, közeli év és súly"
+],
+[
+2478,
+4713,
+7026,
+"a",
+"Stylianos Mygiakis",
+"Douglas Kats",
+[
+"Stylianos Migiakis"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2472,
+5959,
+-103,
+"a",
+"Uwe Neupert",
+"José Tofino",
+[
+"Uwe Neupert"
+],
+"csak kizárt jelölt: kor"
+],
+[
+2473,
+5982,
+6183,
+"a",
+"Vasile Puscasu",
+"Yatsu",
+[
+"Vasile Pușcașu"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2466,
+4810,
+6982,
+"a",
+"Yuji Takada",
+"Jorge Alvera",
+[
+"Yūji Takada"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2466,
+4893,
+5682,
+"a",
+"Wladyslaw Stecyk",
+"Gombyn Chischigbaatar",
+[
+"Władysław Stecyk"
+],
+"név: A, közeli év és súly"
+],
+[
+2478,
+5307,
+6512,
+"b",
+"Thomaso Passarelli",
+"Stefan Werisan",
+[
+"Thomas Passarelli"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2480,
+3594,
+5422,
+"a",
+"Viteslav Macha",
+"Idalberto Barba",
+[
+"Vítězslav Mácha"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2479,
+5148,
+-104,
+"a",
+"Stefan Rusu",
+"Ki Ju Bae",
+[
+"Ștefan Rusu"
+],
+"hasonló név csak más országból"
+],
+[
+2479,
+5148,
+7306,
+"a",
+"Stefan Rusu",
+"Takajasu Fujita",
+[
+"Ștefan Rusu"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2987,
+6999,
+7721,
+"a",
+"Andrew Rein",
+"Rene Nayer",
+[
+"Andrew Rein"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2987,
+6999,
+8063,
+"a",
+"Andrew Rein",
+"Makakuru Kaminura",
+[
+"Andrew Rein"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2994,
+7300,
+-105,
+"a",
+"Atsuji Miyahara",
+"Wilfredo Leiva",
+[
+"Atsuji Miyahara"
+],
+"nincs hasonló nevű"
+],
+[
+2989,
+5977,
+-106,
+"a",
+"Christopher Lundy Campbell",
+"Alolo Ortelli",
+[
+"Christopher Campbell (Ringer)"
+],
+"csak gyenge hasonlóság"
+],
+[
+2989,
+6357,
+7179,
+"a",
+"Efraim Kamberov",
+"Konstantin Marasescu",
+[
+"Efraim Kamberow"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2999,
+4857,
+-31,
+"a",
+"Gennadi Korban",
+"Atusi Iazawa",
+[
+"Gennadi Wladimirowitsch Korban"
+],
+"nincs hasonló nevű"
+],
+[
+2984,
+5836,
+-108,
+"a",
+"Hartmut Reich",
+"Valentin Dimitrow",
+[
+"Hartmut Reich"
+],
+"csak gyenge hasonlóság"
+],
+[
+2984,
+5836,
+8889,
+"a",
+"Hartmut Reich",
+"An Sung-Mium",
+[
+"Hartmut Reich"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2984,
+5836,
+-109,
+"a",
+"Hartmut Reich",
+"Yarugi Schagajew",
+[
+"Hartmut Reich"
+],
+"nincs hasonló nevű"
+],
+[
+2991,
+5754,
+-110,
+"a",
+"Ilja Mate",
+"Masaji Ado",
+[
+"Illja Mate"
+],
+"nincs hasonló nevű"
+],
+[
+2985,
+6278,
+6988,
+"a",
+"Hideaki Tomiyama",
+"Sean Berry",
+[
+"Hideaki Tomiyama"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2995,
+3832,
+-111,
+"a",
+"Ilpo Saeppaelae",
+"Ilja Rostowzew",
+[
+"Ilpo Seppälä"
+],
+"nincs hasonló nevű"
+],
+[
+2999,
+5990,
+5037,
+"a",
+"Jan Dolgowicz",
+"Tomas",
+[
+"Jan Dolgowicz"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+2996,
+6442,
+6804,
+"a",
+"Istvan Toth",
+"Esat Mefin",
+[
+"István Tóth (Ringer)"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2984,
+8219,
+-108,
+"a",
+"Joe Gonzalez",
+"Valentin Dimitrow",
+[
+"Joe Gonzales"
+],
+"csak gyenge hasonlóság"
+],
+[
+2984,
+8219,
+5900,
+"a",
+"Joe Gonzalez",
+"Mohammed Babagli",
+[
+"Joe Gonzales"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+2995,
+5656,
+-112,
+"a",
+"Josef Krysta",
+"Josef Raczak",
+[
+"Josef Krysta"
+],
+"hasonló név csak más országból"
+],
+[
+2987,
+6347,
+6176,
+"a",
+"Kamen Penev",
+"Joe Dell'Acquila",
+[
+"Kamen Penew"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2987,
+6347,
+-113,
+"a",
+"Kamen Penev",
+"Greg Simon",
+[
+"Kamen Penew"
+],
+"csak gyenge hasonlóság"
+],
+[
+2994,
+5296,
+-114,
+"a",
+"Juergen Kleer",
+"Asghar Mohammadian",
+[
+"Jürgen Kleer"
+],
+"csak gyenge hasonlóság"
+],
+[
+2988,
+6320,
+9582,
+"a",
+"Leroy Jr. Kemp",
+"Jiri Holoubek",
+[
+"Leroy Kemp"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2988,
+5601,
+-115,
+"a",
+"Martin Knosp",
+"Den Walker",
+[
+"Martin Knosp"
+],
+"nincs hasonló nevű"
+],
+[
+2988,
+5601,
+-116,
+"a",
+"Martin Knosp",
+"Max Mongeon",
+[
+"Martin Knosp"
+],
+"nincs hasonló nevű"
+],
+[
+2995,
+5621,
+-111,
+"a",
+"Pasquale Passarelli",
+"Ilja Rostowzew",
+[
+"Pasquale Passarelli"
+],
+"nincs hasonló nevű"
+],
+[
+2995,
+5621,
+5760,
+"a",
+"Pasquale Passarelli",
+"Ronny Sidge",
+[
+"Pasquale Passarelli"
+],
+"név: A, közeli év és súly"
+],
+[
+2996,
+3653,
+-117,
+"a",
+"Pertti Olavi Ukkola",
+"Keynan Manesh",
+[
+"Pertti Ukkola"
+],
+"nincs hasonló nevű"
+],
+[
+2988,
+5387,
+7762,
+"a",
+"Pekka Rauhala",
+"Nisan Taya",
+[
+"Pekka Rauhala"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2991,
+4942,
+-118,
+"a",
+"Roland Gehrke",
+"Reza Talaghani",
+[
+"Roland Gehrke"
+],
+"nincs hasonló nevű"
+],
+[
+2991,
+4942,
+-119,
+"a",
+"Roland Gehrke",
+"Vucko Dantscho",
+[
+"Roland Gehrke"
+],
+"nincs hasonló nevű"
+],
+[
+2991,
+4942,
+5755,
+"a",
+"Roland Gehrke",
+"Busse",
+[
+"Roland Gehrke"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+2986,
+6859,
+6764,
+"a",
+"Simeon Shterev",
+"Richard Szelmowski",
+[
+"Simeon Schterew (Ringer)"
+],
+"név: A, közeli év és súly"
+],
+[
+2986,
+6859,
+-120,
+"a",
+"Simeon Shterev",
+"Lee Tung Kum",
+[
+"Simeon Schterew (Ringer)"
+],
+"hasonló név csak más országból"
+],
+[
+2984,
+6836,
+-121,
+"a",
+"Toshio Asakura",
+"Roman Ratajczak",
+[
+"Toshio Asakura"
+],
+"csak kizárt jelölt: kor"
+],
+[
+2990,
+5959,
+-122,
+"b",
+"Uwe Neupert",
+"Sanassar Howhannisjan",
+[
+"Uwe Neupert"
+],
+"nincs hasonló nevű"
+],
+[
+2988,
+6354,
+7497,
+"a",
+"Valentin Raitchev",
+"Krysztof Wojtowiek",
+[
+"Walentin Rajtschew"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2988,
+6354,
+-123,
+"a",
+"Valentin Raitchev",
+"Sendelario Lazaro",
+[
+"Walentin Rajtschew"
+],
+"nincs hasonló nevű"
+],
+[
+2986,
+5971,
+-124,
+"a",
+"Viktor Alexeev",
+"Bamavi Seip",
+[
+"Wiktor Petrowitsch Alexejew"
+],
+"nincs hasonló nevű"
+],
+[
+2986,
+5971,
+-125,
+"a",
+"Viktor Alexeev",
+"Spiro Greece",
+[
+"Wiktor Petrowitsch Alexejew"
+],
+"csak kizárt jelölt: kor"
+],
+[
+2986,
+5971,
+-102,
+"a",
+"Viktor Alexeev",
+"Dugarsürengiin Ojuunbold",
+[
+"Wiktor Petrowitsch Alexejew"
+],
+"csak kizárt jelölt: kor"
+],
+[
+2986,
+5971,
+8220,
+"a",
+"Viktor Alexeev",
+"Kokichi Soguno",
+[
+"Wiktor Petrowitsch Alexejew"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+2997,
+5148,
+5989,
+"a",
+"Stefan Rusu",
+"Károly Gaál",
+[
+"Ștefan Rusu"
+],
+"név: A, közeli év és súly"
+],
+[
+2989,
+6215,
+8312,
+"a",
+"Guenter Bussarello",
+"Kally Adogo",
+[
+"Günter Busarello"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2989,
+6215,
+-127,
+"a",
+"Guenter Bussarello",
+"Eftadjar Kodakbash",
+[
+"Günter Busarello"
+],
+"nincs hasonló nevű"
+],
+[
+829,
+3069,
+-128,
+"a",
+"Ahmet Ayik",
+"Bogdan Bartkowiak",
+[
+"Ahmet Ayık"
+],
+"nincs hasonló nevű"
+],
+[
+831,
+3000,
+-129,
+"a",
+"Alexander Ivanizki",
+"Herman",
+[
+"Alexander Wladimirowitsch Iwanizki"
+],
+"csak gyenge hasonlóság"
+],
+[
+830,
+2903,
+-130,
+"a",
+"Alexander Medved",
+"Winer",
+[
+"Alexander Wassiljewitsch Medwed"
+],
+"csak gyenge hasonlóság"
+],
+[
+824,
+2708,
+-131,
+"a",
+"Ali Aliev",
+"Manfred Schneider",
+[
+"Ali Surkanajewitsch Alijew"
+],
+"csak gyenge hasonlóság"
+],
+[
+824,
+2708,
+-132,
+"a",
+"Ali Aliev",
+"L. Ehlers",
+[
+"Ali Surkanajewitsch Alijew"
+],
+"csak gyenge hasonlóság"
+],
+[
+820,
+2976,
+2079,
+"a",
+"Anatoli Kolessov",
+"Hans-Jürgen Hirschbühl",
+[
+"Anatoli Iwanowitsch Kolessow (Ringer)"
+],
+"valószínű: hiányos egyezés"
+],
+[
+822,
+2981,
+3035,
+"a",
+"Boyan Radev",
+"Egil Knudsen",
+[
+"Bojan Radew"
+],
+"valószínű: hiányos egyezés"
+],
+[
+822,
+2981,
+-133,
+"a",
+"Boyan Radev",
+"Johann Meilhammer",
+[
+"Bojan Radew"
+],
+"nincs hasonló nevű"
+],
+[
+821,
+2489,
+-134,
+"a",
+"Branislav Simic",
+"Angelo Foschino",
+[
+"Branislav Simić"
+],
+"nincs hasonló nevű"
+],
+[
+821,
+2489,
+3224,
+"a",
+"Branislav Simic",
+"Wayne Baugham",
+[
+"Branislav Simić"
+],
+"név: A, közeli év és súly"
+],
+[
+816,
+2185,
+-135,
+"a",
+"Borivoje Vukov",
+"Berthold Bitterling",
+[
+"Borivoje Vukov"
+],
+"nincs hasonló nevű"
+],
+[
+831,
+2825,
+-136,
+"a",
+"Bohumil Kubat",
+"Merrill Solowin",
+[
+"Bohumil Kubát"
+],
+"nincs hasonló nevű"
+],
+[
+831,
+2825,
+-129,
+"a",
+"Bohumil Kubat",
+"Ion Herman",
+[
+"Bohumil Kubát"
+],
+"hasonló név csak más országból"
+],
+[
+820,
+2877,
+-137,
+"a",
+"Bertil Nystroem",
+"Dennis Fitzgerald",
+[
+"Bertil Nyström (Ringer)"
+],
+"hasonló név csak más országból"
+],
+[
+820,
+2488,
+112133,
+"a",
+"Dimitar Dobrev",
+"Kazama",
+[
+"Dimitar Dobrew"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+817,
+3039,
+-138,
+"a",
+"Eckhard Thorun",
+"Robert Salles",
+[
+"Eckhard Thorun"
+],
+"csak gyenge hasonlóság"
+],
+[
+819,
+3044,
+-139,
+"a",
+"Eckhard Schulz",
+"Karamfil Modew",
+[
+"Eckhard Schulz"
+],
+"nincs hasonló nevű"
+],
+[
+819,
+3044,
+-140,
+"a",
+"Eckhard Schulz",
+"Yukihari Akiyama",
+[
+"Eckhard Schulz"
+],
+"nincs hasonló nevű"
+],
+[
+818,
+3040,
+3041,
+"a",
+"Gennadi Sapunov",
+"Yoshizumi Iwamoto",
+[
+"Gennadi Andrejewitsch Sapunow"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+818,
+3040,
+-141,
+"a",
+"Gennadi Sapunov",
+"Paavo Laukkanen",
+[
+"Gennadi Andrejewitsch Sapunow"
+],
+"nincs hasonló nevű"
+],
+[
+821,
+2353,
+2486,
+"a",
+"Gyoergy Gurics",
+"Horst Heß",
+[
+"György Gurics"
+],
+"név: A, közeli év és súly"
+],
+[
+821,
+2353,
+-142,
+"a",
+"Gyoergy Gurics",
+"Abdeljalil Fachuri",
+[
+"György Gurics"
+],
+"nincs hasonló nevű"
+],
+[
+821,
+2646,
+2648,
+"a",
+"Gheorghe Popovici",
+"Maurice Jaquel",
+[
+"Gheorghe Popovici (Ringer)"
+],
+"név: A, közeli év és súly"
+],
+[
+821,
+2646,
+-143,
+"a",
+"Gheorghe Popovici",
+"Siegfried Neufang",
+[
+"Gheorghe Popovici (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+816,
+2287,
+-144,
+"a",
+"Ignazio Fabra",
+"Rudolf Krenger",
+[
+"Ignazio Fabra"
+],
+"nincs hasonló nevű"
+],
+[
+817,
+2886,
+-145,
+"a",
+"Janos Varga",
+"Fethi Mete",
+[
+"János Varga"
+],
+"nincs hasonló nevű"
+],
+[
+817,
+2886,
+-146,
+"a",
+"Janos Varga",
+"Jorma Turunen",
+[
+"János Varga"
+],
+"csak kizárt jelölt: kor"
+],
+[
+831,
+2652,
+-147,
+"a",
+"Janos Reznak",
+"Aziz Keyani",
+[
+"János Reznák"
+],
+"csak kizárt jelölt: kor"
+],
+[
+819,
+3043,
+-148,
+"a",
+"Klaus-Juergen Rost",
+"Naggar",
+[
+"Klaus Rost (Ringer)"
+],
+"csak gyenge hasonlóság"
+],
+[
+819,
+3043,
+-149,
+"a",
+"Klaus-Juergen Rost",
+"Jurgiel",
+[
+"Klaus Rost (Ringer)"
+],
+"a listán több név is illik"
+],
+[
+817,
+2968,
+112034,
+"a",
+"Koji Sakurama",
+"Stipe Dora",
+[
+"Kōji Sakurama"
+],
+"valószínű: hiányos egyezés"
+],
+[
+831,
+2650,
+-147,
+"a",
+"Ljutwi Dshiber Akhmedov",
+"Aziz Keyani",
+[
+"Ljutwi Dschiber Achmedow"
+],
+"csak kizárt jelölt: kor"
+],
+[
+817,
+2629,
+-138,
+"a",
+"Oleg Karavaev",
+"Robert Salles",
+[
+"Oleg Nikolajewitsch Karawajew"
+],
+"csak gyenge hasonlóság"
+],
+[
+822,
+3032,
+3235,
+"a",
+"Per Oskar Svensson",
+"Aimo Mäenpää",
+[
+"Per Svensson"
+],
+"név: A, közeli év és súly"
+],
+[
+823,
+2651,
+3116,
+"a",
+"Ragnar Svensson",
+"Borislav Pavićević",
+[
+"Ragnar Svensson"
+],
+"név: A, közeli év és súly"
+],
+[
+823,
+2651,
+-150,
+"a",
+"Ragnar Svensson",
+"Yoshinari Morita",
+[
+"Ragnar Svensson"
+],
+"nincs hasonló nevű"
+],
+[
+826,
+2991,
+-151,
+"a",
+"Ronald Finley",
+"Alexander Geanta",
+[
+"Ronald Finley"
+],
+"nincs hasonló nevű"
+],
+[
+827,
+3062,
+-152,
+"a",
+"Zarbeg Beriashvili",
+"Pak Tai-Hyun",
+[
+"Sarbeg Beriaschwili"
+],
+"csak gyenge hasonlóság"
+],
+[
+827,
+3062,
+-153,
+"a",
+"Zarbeg Beriashvili",
+"Bojan Rangelow",
+[
+"Sarbeg Beriaschwili"
+],
+"nincs hasonló nevű"
+],
+[
+829,
+2900,
+2714,
+null,
+"Russell Camillieri",
+"Géza Hollósi",
+[
+"Russell Camilleri"
+],
+"név: A, közeli év és súly"
+],
+[
+816,
+2966,
+3017,
+"a",
+"Sergej Rybalko",
+"Risto Björlin",
+[
+"Sergei Rybalko"
+],
+"név: A, közeli év és súly"
+],
+[
+831,
+2498,
+-154,
+"a",
+"Wilfried Dietrich",
+"Alwyn Visser",
+[
+"Wilfried Dietrich"
+],
+"csak kizárt jelölt: kor"
+],
+[
+823,
+2498,
+-155,
+"a",
+"Wilfried Dietrich",
+"Werner Tschimmel",
+[
+"Wilfried Dietrich"
+],
+"hasonló név csak más országból"
+],
+[
+828,
+2583,
+-156,
+"a",
+"Ismail Ogan",
+"Kim Ki-Sun",
+[
+"İsmail Ogan"
+],
+"csak gyenge hasonlóság"
+],
+[
+816,
+2362,
+-157,
+"a",
+"Ahmet Bilek",
+"Josef Kolár",
+[
+"Ahmet Bilek"
+],
+"csak gyenge hasonlóság"
+],
+[
+817,
+3145,
+-158,
+"a",
+"Fritz Stange",
+"Egil Hansen",
+[
+"Fritz Stange"
+],
+"hasonló név csak más országból"
+],
+[
+817,
+3145,
+-145,
+"a",
+"Fritz Stange",
+"Fathi Mete",
+[
+"Fritz Stange"
+],
+"hasonló név csak más országból"
+],
+[
+828,
+3065,
+-159,
+"a",
+"Guliko Sagaradze",
+"J. Martens",
+[
+"Guliko Sagaradse"
+],
+"nincs hasonló nevű"
+],
+[
+821,
+2821,
+-160,
+"a",
+"Kraliu Bimbalov",
+"Ernst Zesiger",
+[
+"Krali Bimbalow"
+],
+"nincs hasonló nevű"
+],
+[
+829,
+2674,
+2714,
+"a",
+"Prodan Gardshev",
+"Géza Hollósi",
+[
+"Prodan Gardschew"
+],
+"név: A, közeli év és súly"
+],
+[
+822,
+2645,
+3112,
+"a",
+"Rostom Abachidze",
+"Petar Cucis",
+[
+"Rostom Abaschidse"
+],
+"név: A, közeli év és súly"
+],
+[
+822,
+2645,
+-161,
+"a",
+"Rostom Abachidze",
+"Jarimir Harencik",
+[
+"Rostom Abaschidse"
+],
+"nincs hasonló nevű"
+],
+[
+821,
+2881,
+3031,
+"a",
+"Stig Persson",
+"Arne Gjerlöv",
+[
+"Stig Persson"
+],
+"név: A, közeli év és súly"
+],
+[
+1257,
+3883,
+-162,
+"a",
+"Adolf Seger",
+"David Briers",
+[
+"Adolf Seger"
+],
+"csak gyenge hasonlóság"
+],
+[
+1256,
+3064,
+-163,
+"a",
+"Abdullah Ardabili Movahed",
+"Petrus Fourie",
+[
+"Abdollah Movahed"
+],
+"nincs hasonló nevű"
+],
+[
+1261,
+2903,
+2935,
+"a",
+"Alexander Medved",
+"Mane",
+[
+"Alexander Wassiljewitsch Medwed"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+1269,
+3205,
+-164,
+"a",
+"Czeslaw Kwiecinski",
+"Suleyman Akbayir",
+[
+"Czesław Kwieciński"
+],
+"nincs hasonló nevű"
+],
+[
+1264,
+3537,
+3652,
+"a",
+"Khristo Traikov",
+"Lars-Erik Skiöld",
+[
+"Christo Traikow"
+],
+"név: A, közeli év és súly"
+],
+[
+1267,
+3046,
+-165,
+"a",
+"Daniel Robin",
+"John Stanley",
+[
+"Daniel Robin"
+],
+"hasonló név csak más országból"
+],
+[
+1254,
+3673,
+4317,
+"a",
+"Donald Behm",
+"Hassan Karaman",
+[
+"Donald Behm"
+],
+"név: A, közeli év és súly"
+],
+[
+1264,
+4013,
+112276,
+"a",
+"David Hazewinkel",
+"Megdiin Choilogdordsch",
+[
+"David Hazewinkel"
+],
+"név: A, közeli év és súly"
+],
+[
+1264,
+4013,
+-56,
+"a",
+"David Hazewinkel",
+"Ratko Raipac",
+[
+"David Hazewinkel"
+],
+"nincs hasonló nevű"
+],
+[
+1259,
+3897,
+-166,
+"a",
+"Gennadi Strakhov",
+"David Götzer",
+[
+"Gennadi Nikolajewitsch Strachow"
+],
+"nincs hasonló nevű"
+],
+[
+1262,
+3713,
+-167,
+"a",
+"Gheorghe Berceanu",
+"Minami Haruya",
+[
+"Gheorghe Berceanu"
+],
+"nincs hasonló nevű"
+],
+[
+1258,
+3892,
+3769,
+"a",
+"Horst Stottmeister",
+"Jan Wypiórczyk",
+[
+"Horst Stottmeister"
+],
+"név: A, közeli év és súly"
+],
+[
+1264,
+3292,
+3666,
+"a",
+"Ion Baciu",
+"Kaya Özcan",
+[
+"Ion Baciu"
+],
+"név: A, közeli év és súly"
+],
+[
+1256,
+4271,
+-168,
+"a",
+"Ismail Juseinov",
+"Abdel Yunis El Abedi",
+[
+"Ismail Juszeinow"
+],
+"nincs hasonló nevű"
+],
+[
+1256,
+4271,
+4360,
+"a",
+"Ismail Juseinov",
+"Segundo Olmeda",
+[
+"Ismail Juszeinow"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1256,
+4271,
+-163,
+"a",
+"Ismail Juseinov",
+"Petrus Fourie",
+[
+"Ismail Juszeinow"
+],
+"nincs hasonló nevű"
+],
+[
+1254,
+3432,
+-169,
+"a",
+"Yancho Patrikov",
+"Keith Breeze",
+[
+"Jancho Patrikow"
+],
+"hasonló név csak más országból"
+],
+[
+1254,
+3432,
+-170,
+"a",
+"Yancho Patrikov",
+"Edwin O’Neill",
+[
+"Jancho Patrikow"
+],
+"nincs hasonló nevű"
+],
+[
+1271,
+3049,
+-171,
+"a",
+"József Csatári",
+"Art Freschette",
+[
+"József Csatári"
+],
+"nincs hasonló nevű"
+],
+[
+1264,
+2886,
+-172,
+"a",
+"Janos Varga",
+"Ahmed Beshir",
+[
+"János Varga"
+],
+"hasonló név csak más országból"
+],
+[
+1264,
+2886,
+112276,
+"a",
+"Janos Varga",
+"Megdiin Choilogdordsch",
+[
+"János Varga"
+],
+"név: A, közeli év és súly"
+],
+[
+1269,
+3416,
+3224,
+"a",
+"Josip Corak",
+"Wayne Baugham",
+[
+"Josip Čorak"
+],
+"név: A, közeli év és súly"
+],
+[
+1269,
+3416,
+-173,
+"a",
+"Josip Corak",
+"Ron Lappagae",
+[
+"Josip Čorak"
+],
+"nincs hasonló nevű"
+],
+[
+1258,
+3462,
+3769,
+"a",
+"Youri Shakhmuradov",
+"Jan Wypiórczyk",
+[
+"Juri Schachmuradow"
+],
+"név: A, közeli év és súly"
+],
+[
+1258,
+3462,
+-174,
+"a",
+"Youri Shakhmuradov",
+"Jim Gouws",
+[
+"Juri Schachmuradow"
+],
+"nincs hasonló nevű"
+],
+[
+1266,
+4285,
+-175,
+"a",
+"Klaus-Peter Goepfert",
+"Shu Hun-Kyo",
+[
+"Klaus-Peter Göpfert"
+],
+"csak gyenge hasonlóság"
+],
+[
+1260,
+3227,
+-176,
+"a",
+"Larry Kristoff",
+"Ernie Fulton",
+[
+"Larry Kristoff"
+],
+"nincs hasonló nevű"
+],
+[
+1260,
+3227,
+3322,
+null,
+"Larry Kristoff",
+"Anvari",
+[
+"Larry Kristoff"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+1269,
+3405,
+-173,
+"a",
+"Laszlo Sillai",
+"Ron Lappage",
+[
+"László Sillai"
+],
+"nincs hasonló nevű"
+],
+[
+1269,
+3405,
+3224,
+"a",
+"Laszlo Sillai",
+"Wayne Baugham",
+[
+"László Sillai"
+],
+"név: A, közeli év és súly"
+],
+[
+1254,
+3869,
+-169,
+"a",
+"Laszlo Klinga",
+"Keith Breeze",
+[
+"László Klinga"
+],
+"hasonló név csak más országból"
+],
+[
+1254,
+3869,
+-177,
+"a",
+"Laszlo Klinga",
+"Christian Piot",
+[
+"László Klinga"
+],
+"nincs hasonló nevű"
+],
+[
+1252,
+3850,
+4373,
+"a",
+"Ognjan Nikolov",
+"Ken Shand",
+[
+"Ognjan Nikolow"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1261,
+3779,
+-154,
+"a",
+"Peter Germer",
+"Alwyn Visser",
+[
+"Peter Germer"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1263,
+3343,
+-180,
+"a",
+"Petar Kirov",
+"Hasan Ibrahim",
+[
+"Petar Kirow"
+],
+"csak gyenge hasonlóság"
+],
+[
+1267,
+3394,
+-165,
+"a",
+"Petros Galaktopoulos",
+"John Stanley",
+[
+"Petros Galaktopoulos"
+],
+"hasonló név csak más országból"
+],
+[
+1252,
+3849,
+-181,
+"a",
+"Roman Dmitriev",
+"Robert Orta",
+[
+"Roman Michailowitsch Dmitrijew"
+],
+"hasonló név csak más országból"
+],
+[
+1266,
+3586,
+-61,
+"a",
+"Sreten Damjanovic",
+"Abdul Tahim Ali Tannehill",
+[
+"Sreten Damjanović"
+],
+"hasonló név csak más országból"
+],
+[
+1266,
+3586,
+4062,
+null,
+"Sreten Damjanovic",
+"Stefan Krastew",
+[
+"Sreten Damjanović"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1258,
+3891,
+-182,
+"a",
+"Vasile Iorga",
+"Jim Gouros",
+[
+"Vasile Iorga"
+],
+"nincs hasonló nevű"
+],
+[
+1258,
+3891,
+4385,
+"a",
+"Vasile Iorga",
+"David Aspen",
+[
+"Vasile Iorga"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1258,
+3891,
+-183,
+"a",
+"Vasile Iorga",
+"Haci Soyer",
+[
+"Vasile Iorga"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1269,
+4290,
+-164,
+"a",
+"Valeri Resanzev",
+"Suleyman Akbayi",
+[
+"Waleri Grigorjewitsch Resanzew"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1267,
+3298,
+-184,
+"a",
+"Wiktor Igumenow",
+"Richard Mihal",
+[
+"Wiktor Michailowitsch Igumenow"
+],
+"csak gyenge hasonlóság"
+],
+[
+1254,
+3553,
+4317,
+"a",
+"Zbigniew Zedzicki",
+"Hasan Karaman",
+[
+"Zbigniew Żedzicki"
+],
+"név: A, közeli év és súly"
+],
+[
+1261,
+3621,
+-185,
+"a",
+"Oemer Topuz",
+"Niamsuren Purevsuren",
+[
+"Ömer Topuz"
+],
+"nincs hasonló nevű"
+],
+[
+1254,
+2708,
+4317,
+"b",
+"Ali Aliev",
+"Hassan Karaman",
+[
+"Ali Surkanajewitsch Alijew"
+],
+"név: A, közeli év és súly"
+],
+[
+1264,
+3017,
+-186,
+"a",
+"Risto Uolevi Bjoerlin",
+"Ron Astrella",
+[
+"Risto Björlin"
+],
+"nincs hasonló nevű"
+],
+[
+1264,
+3017,
+3666,
+"a",
+"Risto Uolevi Bjoerlin",
+"Kaya Özcan",
+[
+"Risto Björlin"
+],
+"név: A, közeli év és súly"
+],
+[
+1256,
+4324,
+-187,
+"a",
+"Vehbi Akdag",
+"Chang Ho San",
+[
+"Vehbi Akdağ"
+],
+"csak gyenge hasonlóság"
+],
+[
+1263,
+3340,
+4010,
+null,
+"Vladimir Bakulin",
+"Ferooz Arlouzadeh",
+[
+"Wladimir Nikolajewitsch Bakulin"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1477,
+3883,
+3767,
+"a",
+"Adolf Seger",
+"Ludovic",
+[
+"Adolf Seger"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+1481,
+2903,
+3228,
+"a",
+"Alexander Medved",
+"Yilmaz",
+[
+"Alexander Wassiljewitsch Medwed"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+1470,
+4719,
+-188,
+"a",
+"Andrzej Skrzydlewski",
+"Manuel Exposito",
+[
+"Andrzej Skrzydlewski"
+],
+"nincs hasonló nevű"
+],
+[
+1477,
+3046,
+-189,
+"a",
+"Daniel Robin",
+"Henri Trachsel",
+[
+"Daniel Robin"
+],
+"nincs hasonló nevű"
+],
+[
+1467,
+3046,
+3971,
+"a",
+"Daniel Robin",
+"Kecman",
+[
+"Daniel Robin"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+1467,
+3046,
+-190,
+"a",
+"Daniel Robin",
+"Bernd Müller",
+[
+"Daniel Robin"
+],
+"hasonló név csak más országból"
+],
+[
+1470,
+4696,
+-191,
+"a",
+"Fredi Albrecht",
+"Piro Kokolari",
+[
+"Fredi Albrecht"
+],
+"nincs hasonló nevű"
+],
+[
+1462,
+3713,
+4279,
+"a",
+"Gheorghe Berceanu",
+"Bernard Szczepański",
+[
+"Gheorghe Berceanu"
+],
+"név: A, közeli év és súly"
+],
+[
+1462,
+3713,
+-192,
+"a",
+"Gheorghe Berceanu",
+"Xhelil Cibaka",
+[
+"Gheorghe Berceanu"
+],
+"nincs hasonló nevű"
+],
+[
+1462,
+3713,
+-193,
+"a",
+"Gheorghe Berceanu",
+"Winfrid Kaprol",
+[
+"Gheorghe Berceanu"
+],
+"nincs hasonló nevű"
+],
+[
+1475,
+4725,
+-194,
+"a",
+"Helmut Strumpf",
+"Daniel Nicolet",
+[
+"Helmut Strumpf"
+],
+"nincs hasonló nevű"
+],
+[
+1465,
+4690,
+-195,
+"a",
+"Ion Paun",
+"Christian Pict",
+[
+"Ion Păun"
+],
+"nincs hasonló nevű"
+],
+[
+1480,
+4342,
+3180,
+"a",
+"Ivan Yarygin",
+"Leif Norström",
+[
+"Iwan Sergejewitsch Jarygin"
+],
+"név: A, közeli év és súly"
+],
+[
+1467,
+3175,
+-196,
+"a",
+"Jan Karlsson",
+"Angel Balanco",
+[
+"Jan Karlsson (Ringer)"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1474,
+3309,
+-197,
+"a",
+"Ivan Shavov",
+"Tundiak Kemaz",
+[
+"Iwan Schawow"
+],
+"nincs hasonló nevű"
+],
+[
+1474,
+3309,
+3666,
+"a",
+"Ivan Shavov",
+"Kaya Özcan",
+[
+"Iwan Schawow"
+],
+"név: A, közeli év és súly"
+],
+[
+1474,
+3869,
+-198,
+null,
+"Laszlo Klinga",
+"Reinhard Mehlhorn",
+[
+"László Klinga"
+],
+"nincs hasonló nevű"
+],
+[
+1468,
+3199,
+-202,
+"a",
+"Milan Nenadic",
+"Stefan Gjenerali",
+[
+"Milan Nenadić"
+],
+"hasonló név csak más országból"
+],
+[
+1470,
+2982,
+-203,
+"a",
+"Nicolae Martinescu",
+"Hans Hirschbrunner",
+[
+"Nicolae Martinescu"
+],
+"csak gyenge hasonlóság"
+],
+[
+1470,
+3544,
+3180,
+"a",
+"Nikolai Yakovenko",
+"Leif Nordstöm",
+[
+"Nikolai Iwanowitsch Jakowenko"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1469,
+3669,
+-164,
+"a",
+"Niculae Negut",
+"Suleyman Akbayir",
+[
+"Nicolae Neguț"
+],
+"nincs hasonló nevű"
+],
+[
+1472,
+3850,
+3854,
+"a",
+"Ognjan Nikolov",
+"Marcel Miček",
+[
+"Ognjan Nikolow"
+],
+"név: A, közeli év és súly"
+],
+[
+1478,
+4338,
+3769,
+"a",
+"Peter Neumair",
+"Jan Wypiórczyk",
+[
+"Peter Neumair"
+],
+"név: A, közeli év és súly"
+],
+[
+1478,
+4338,
+-204,
+"a",
+"Peter Neumair",
+"Tome Kocev",
+[
+"Peter Neumair"
+],
+"nincs hasonló nevű"
+],
+[
+1481,
+3534,
+3228,
+"a",
+"Osman Duraliev",
+"Ylmaz",
+[
+"Osman Duraliew"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+1467,
+3394,
+-205,
+"a",
+"Petros Galaktopoulos",
+"Kurt Gansserich",
+[
+"Petros Galaktopoulos"
+],
+"nincs hasonló nevű"
+],
+[
+1467,
+3394,
+-84,
+"a",
+"Petros Galaktopoulos",
+"Johann Kiss",
+[
+"Petros Galaktopoulos"
+],
+"hasonló név csak más országból"
+],
+[
+1465,
+4713,
+-206,
+"a",
+"Stylianos Mygiakis",
+"Naim Pepa",
+[
+"Stylianos Migiakis"
+],
+"nincs hasonló nevű"
+],
+[
+1467,
+4418,
+-196,
+"a",
+"Stanislaw Krzesinski",
+"Angel Blanco",
+[
+"Stanisław Krzesiński"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1478,
+4463,
+3769,
+"a",
+"Vasili Sjulschin",
+"Jan Wypiórczyk",
+[
+"Wassil Sjulschyn"
+],
+"név: A, közeli év és súly"
+],
+[
+1462,
+4278,
+-193,
+"a",
+"Vladimir Zubkov",
+"Winfrid Kaprol",
+[
+"Wladimir Anatoljewitsch Subkow"
+],
+"nincs hasonló nevű"
+],
+[
+1474,
+3553,
+4171,
+"a",
+"Zbigniew Zedzicki",
+"Peter Schädler",
+[
+"Zbigniew Żedzicki"
+],
+"név: A, közeli év és súly"
+],
+[
+1470,
+3235,
+3180,
+"a",
+"Aimo Maeenpaeae",
+"Leif Nordström",
+[
+"Aimo Mäenpää"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1470,
+5133,
+3180,
+"b",
+"Heinz Eichelbaum",
+"Leif Norström",
+[
+"Heinz Eichelbaum"
+],
+"név: A, közeli év és súly"
+],
+[
+1464,
+3793,
+-208,
+"a",
+"Jozef Lipien",
+"Agim Deva",
+[
+"Józef Lipień"
+],
+"nincs hasonló nevű"
+],
+[
+1469,
+3817,
+-209,
+"a",
+"Omar Bliadze",
+"Jan Sebetovsky",
+[
+"Omar Bliadse"
+],
+"nincs hasonló nevű"
+],
+[
+1464,
+3017,
+-208,
+"a",
+"Risto Uolevi Bjoerlin",
+"Agina Deva",
+[
+"Risto Björlin"
+],
+"nincs hasonló nevű"
+],
+[
+1884,
+3883,
+-210,
+"a",
+"Adolf Seger",
+"Jan Lachoda",
+[
+"Adolf Seger"
+],
+"nincs hasonló nevű"
+],
+[
+1893,
+4234,
+5035,
+"a",
+"Andrzej Supron",
+"Nemeth",
+[
+"Andrzej Supron"
+],
+"egynevű: azonos súly, közeli év, ország a forrásban nincs, 1–2 betű eltérés"
+],
+[
+1891,
+4412,
+-211,
+"a",
+"Bernd Drechsel",
+"Danny Verstraeten",
+[
+"Bernd Drechsel"
+],
+"nincs hasonló nevű"
+],
+[
+1891,
+4412,
+6004,
+"a",
+"Bernd Drechsel",
+"Ali Ladhkar",
+[
+"Bernd Drechsel"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1884,
+5200,
+-210,
+"a",
+"Dan Karabin",
+"Jan Lachoda",
+[
+"Dan Karabín"
+],
+"nincs hasonló nevű"
+],
+[
+1889,
+5293,
+-212,
+"a",
+"Dietmar Hinz",
+"Martin Svaty",
+[
+"Dietmar Hinz"
+],
+"hasonló név csak más országból"
+],
+[
+1891,
+5034,
+-213,
+"a",
+"Farhat Mustafin",
+"Boris Damjanow",
+[
+"Farchat Achatowitsch Mustafin"
+],
+"nincs hasonló nevű"
+],
+[
+1891,
+5034,
+3017,
+"a",
+"Farhat Mustafin",
+"Risto Björlin",
+[
+"Farchat Achatowitsch Mustafin"
+],
+"név: A, közeli év és súly"
+],
+[
+1886,
+3892,
+3699,
+"a",
+"Horst Stottmeister",
+"Bülbül",
+[
+"Horst Stottmeister"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+1891,
+4225,
+-214,
+"a",
+"Ivan Frgic",
+"Wladyslaus Pakusziewics",
+[
+"Ivan Frgić"
+],
+"nincs hasonló nevű"
+],
+[
+1894,
+3175,
+-84,
+"a",
+"Jan Karlsson",
+"Johann Kiss",
+[
+"Jan Karlsson (Ringer)"
+],
+"hasonló név csak más országból"
+],
+[
+1894,
+3175,
+-205,
+"a",
+"Jan Karlsson",
+"Kurt Gansserich",
+[
+"Jan Karlsson (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+1891,
+5656,
+-211,
+"a",
+"Josef Krysta",
+"Danny Verstraeten",
+[
+"Josef Krysta"
+],
+"nincs hasonló nevű"
+],
+[
+1894,
+4285,
+112353,
+"a",
+"Klaus-Peter Goepfert",
+"Mehmet Tütür",
+[
+"Klaus-Peter Göpfert"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1893,
+3652,
+-216,
+"a",
+"Lars-Erik Skioeld",
+"Jean-Claude Miehle",
+[
+"Lars-Erik Skiöld"
+],
+"nincs hasonló nevű"
+],
+[
+1891,
+4680,
+-217,
+"a",
+"Lars Malmqvist",
+"Theodorus Lammers",
+[
+"Lars Malmkvist"
+],
+"nincs hasonló nevű"
+],
+[
+1881,
+3869,
+-218,
+"a",
+"Laszlo Klinga",
+"Armado Sanches",
+[
+"László Klinga"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1889,
+4864,
+-212,
+"a",
+"Pavel Khristov",
+"Martin Svaty",
+[
+"Pawel Christow"
+],
+"hasonló név csak más országból"
+],
+[
+1885,
+3891,
+-219,
+"a",
+"Vasile Iorga",
+"Georgios Pahtss",
+[
+"Vasile Iorga"
+],
+"nincs hasonló nevű"
+],
+[
+1895,
+5659,
+-220,
+"a",
+"Vladimir Tcheboksarov",
+"Dietmar Jeglic",
+[
+"Wladimir Wassiljewitsch Tscheboksarow"
+],
+"csak gyenge hasonlóság"
+],
+[
+1881,
+3553,
+5477,
+"a",
+"Zbigniew Zedzicki",
+"Orazio Fichero",
+[
+"Zbigniew Żedzicki"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1881,
+3553,
+-218,
+"a",
+"Zbigniew Zedzicki",
+"Armado Sanchez",
+[
+"Zbigniew Żedzicki"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1892,
+4690,
+-221,
+"a",
+"Ion Paun",
+"Paul-Andre Jordan",
+[
+"Ion Păun"
+],
+"csak gyenge hasonlóság"
+],
+[
+1894,
+4418,
+112353,
+"b",
+"Stanislaw Krzesinski",
+"Mehmet Türüt",
+[
+"Stanisław Krzesiński"
+],
+"név: A, közeli év és súly"
+],
+[
+1734,
+3741,
+4081,
+"b",
+"Alexander Tomov",
+"Schota Morschiladze",
+[
+"Alexandar Tomow (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+1729,
+4234,
+3382,
+"a",
+"Andrzej Supron",
+"Steer",
+[
+"Andrzej Supron"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+1717,
+5230,
+-222,
+"a",
+"Emil Mueller",
+"Pavle Jovanov",
+[
+"Emil Müller (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+1717,
+5230,
+4894,
+null,
+"Emil Mueller",
+"Roig Dobordschenidse",
+[
+"Emil Müller (Ringer)"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1727,
+5034,
+-223,
+"a",
+"Farhat Mustafin",
+"Josef Wojciechowski",
+[
+"Farchat Achatowitsch Mustafin"
+],
+"nincs hasonló nevű"
+],
+[
+1717,
+5128,
+-224,
+"a",
+"Hans-Dieter Bruechert",
+"Roni Dobordschenidze",
+[
+"Hans-Dieter Brüchert"
+],
+"nincs hasonló nevű"
+],
+[
+1727,
+4225,
+-225,
+"a",
+"Ivan Frgic",
+"Enrique Fernández",
+[
+"Ivan Frgić"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1729,
+3967,
+116440,
+"a",
+"Manfred Schoendorfer",
+"Nepustil",
+[
+"Manfred Schöndorfer"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+1726,
+3343,
+-226,
+"a",
+"Petar Kirov",
+"Slobodan Djordjevic",
+[
+"Petar Kirow"
+],
+"csak gyenge hasonlóság"
+],
+[
+1726,
+3343,
+4739,
+"a",
+"Petar Kirov",
+"Nicu Gângă",
+[
+"Petar Kirow"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+1734,
+4258,
+-227,
+"a",
+"Roman Codreanu",
+"Karl-Heinz Gerdsmeier",
+[
+"Roman Codreanu"
+],
+"csak gyenge hasonlóság"
+],
+[
+1726,
+5138,
+4739,
+"b",
+"Rolf Krauss",
+"Nicu Gângă",
+[
+"Rolf Krauß"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+1719,
+5011,
+-228,
+"a",
+"Resit Karabacak",
+"Viktor Meier",
+[
+"Reşit Karabacak"
+],
+"nincs hasonló nevű"
+],
+[
+1729,
+4691,
+-229,
+"a",
+"Schamil Chisamutdinow",
+"Joel Bozouet",
+[
+"Schamil Schamschatdinowitsch Chissamutdinow"
+],
+"nincs hasonló nevű"
+],
+[
+1729,
+4691,
+-228,
+"a",
+"Schamil Chisamutdinow",
+"Viktor Meier",
+[
+"Schamil Schamschatdinowitsch Chissamutdinow"
+],
+"nincs hasonló nevű"
+],
+[
+1732,
+4423,
+4672,
+"a",
+"Stoyan Nikolov Ivanov",
+"Ibrahim Kumes",
+[
+"Stojan Nikolow"
+],
+"név: A, közeli év és súly"
+],
+[
+1730,
+3594,
+-65,
+"a",
+"Viteslav Macha",
+"Tevfik Aydeniz",
+[
+"Vítězslav Mácha"
+],
+"csak gyenge hasonlóság"
+],
+[
+1731,
+3972,
+4859,
+"a",
+"Werner Schroeter",
+"Olteanu Staicu",
+[
+"Werner Schröter (Politiker)"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1716,
+4893,
+-59,
+"a",
+"Wladyslaw Stecyk",
+"Juan Gonzalez",
+[
+"Władysław Stecyk"
+],
+"csak gyenge hasonlóság"
+],
+[
+1734,
+3621,
+-227,
+"a",
+"Oemer Topuz",
+"Karl-Heinz Gerdsmeier",
+[
+"Ömer Topuz"
+],
+"csak gyenge hasonlóság"
+],
+[
+1727,
+3957,
+-217,
+"a",
+"Fritz Huber",
+"Theodorus Lammers",
+[
+"Fritz Huber (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+1731,
+4244,
+4859,
+"b",
+"Momir Petkovic",
+"Olteanu Staicu",
+[
+"Momir Petković"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1727,
+3017,
+-217,
+"a",
+"Risto Uolevi Bjoerlin",
+"Theodorus Lammers",
+[
+"Risto Björlin"
+],
+"nincs hasonló nevű"
+],
+[
+1725,
+5447,
+5031,
+"a",
+"Salih Bora",
+"Aleksander Zajączkowski",
+[
+"Salih Bora"
+],
+"név: A, közeli év és súly"
+],
+[
+1728,
+4713,
+-231,
+"a",
+"Stylianos Mygiakis",
+"Aleksandar Varga",
+[
+"Stylianos Migiakis"
+],
+"hasonló név csak más országból"
+],
+[
+1728,
+4713,
+3966,
+"a",
+"Stylianos Mygiakis",
+"Harry Van Laughedem",
+[
+"Stylianos Migiakis"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1690,
+3883,
+-232,
+"a",
+"Adolf Seger",
+"Kazimierz Kos",
+[
+"Adolf Seger"
+],
+"csak gyenge hasonlóság"
+],
+[
+1664,
+3741,
+4081,
+"a",
+"Alexander Tomov",
+"Schota Morschiladze",
+[
+"Alexandar Tomow (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+1686,
+3862,
+6079,
+"a",
+"Ali Riza Alan",
+"Wieslaw Kończak",
+[
+"Ali Rıza Alan"
+],
+"név: A, közeli év és súly"
+],
+[
+1659,
+4234,
+3967,
+"a",
+"Andrzej Supron",
+"Schöndorfer",
+[
+"Andrzej Supron"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+1661,
+4286,
+-202,
+"a",
+"Anatoli Nazarenko",
+"Stefan Ghenerali",
+[
+"Anatoli Iwanowitsch Nasarenko"
+],
+"hasonló név csak más országból"
+],
+[
+1691,
+4900,
+-233,
+"a",
+"Benno Paulitz",
+"Zezefsan",
+[
+"Benno Paulitz"
+],
+"nincs hasonló nevű"
+],
+[
+1688,
+4814,
+4795,
+"a",
+"Eduard Giray",
+"Mourad Boudjame",
+[
+"Eduard Giray"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1688,
+4814,
+-234,
+"a",
+"Eduard Giray",
+"Stephen Peniroglu",
+[
+"Eduard Giray"
+],
+"nincs hasonló nevű"
+],
+[
+1655,
+4414,
+-235,
+"a",
+"Ferenc Seres",
+"Onishi Kozo",
+[
+"Ferenc Seres"
+],
+"nincs hasonló nevű"
+],
+[
+1693,
+4772,
+3228,
+"a",
+"Harald Buettner",
+"Giyasettin",
+[
+"Harald Büttner"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+1693,
+4772,
+5985,
+"a",
+"Harald Buettner",
+"John Bowlau",
+[
+"Harald Büttner"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1694,
+5133,
+-236,
+"a",
+"Heinz Eichelbaum",
+"Lasong Snoracks",
+[
+"Heinz Eichelbaum"
+],
+"nincs hasonló nevű"
+],
+[
+1694,
+5133,
+-237,
+"b",
+"Heinz Eichelbaum",
+"Bojew",
+[
+"Heinz Eichelbaum"
+],
+"csak gyenge hasonlóság"
+],
+[
+1687,
+5128,
+-238,
+"a",
+"Hans-Dieter Bruechert",
+"Suphi Sogana",
+[
+"Hans-Dieter Brüchert"
+],
+"csak gyenge hasonlóság"
+],
+[
+1657,
+4225,
+5299,
+"a",
+"Ivan Frgic",
+"Patric Schaedler",
+[
+"Ivan Frgić"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1692,
+4519,
+-239,
+"a",
+"Ismail Abilov",
+"Ali Gehatpoor",
+[
+"Ismail Abilow"
+],
+"hasonló név csak más országból"
+],
+[
+1660,
+4285,
+-84,
+"a",
+"Klaus-Peter Goepfert",
+"Johann Kiss",
+[
+"Klaus-Peter Göpfert"
+],
+"hasonló név csak más országból"
+],
+[
+1661,
+3177,
+4419,
+null,
+"Leif Andersson",
+"Hegedűs",
+[
+"Leif Andersson (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+1656,
+4219,
+-212,
+"a",
+"Lajos Racz",
+"Martin Svaty",
+[
+"Lajos Rácz (Ringer)"
+],
+"hasonló név csak más országból"
+],
+[
+1656,
+4219,
+4739,
+"b",
+"Lajos Racz",
+"Nicu Gângă",
+[
+"Lajos Rácz (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+1659,
+3652,
+5309,
+"a",
+"Lars-Erik Skioeld",
+"Hans Brötzner",
+[
+"Lars-Erik Skiöld"
+],
+"név: A, közeli év és súly"
+],
+[
+1694,
+4827,
+5614,
+"a",
+"Ladislau Simon",
+"Daud Ayoob",
+[
+"Ladislau Șimon"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1658,
+4417,
+-7,
+"a",
+"Laszlo Reczi",
+"Reid Lamphere",
+[
+"László Réczi"
+],
+"nincs hasonló nevű"
+],
+[
+1661,
+3199,
+-240,
+"a",
+"Milan Nenadic",
+"Joe Nigos",
+[
+"Milan Nenadić"
+],
+"nincs hasonló nevű"
+],
+[
+1663,
+4801,
+4874,
+"a",
+"Nikolai Balboshin",
+"Virtanen",
+[
+"Nikolai Fjodorowitsch Balboschin"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+1663,
+4801,
+-241,
+"a",
+"Nikolai Balboshin",
+"Bill Galer",
+[
+"Nikolai Fjodorowitsch Balboschin"
+],
+"nincs hasonló nevű"
+],
+[
+1694,
+3779,
+-236,
+"a",
+"Peter Germer",
+"Lasono Snoraks",
+[
+"Peter Germer"
+],
+"nincs hasonló nevű"
+],
+[
+1656,
+3343,
+4739,
+"a",
+"Petar Kirov",
+"Nicu Gângă",
+[
+"Petar Kirow"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+1694,
+4053,
+5614,
+"a",
+"Soslan Andiev",
+"Daud Ayoob",
+[
+"Soslan Petrowitsch Andijew"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1688,
+4324,
+5935,
+"a",
+"Vehbi Akdag",
+"Godrat Poorkarimi",
+[
+"Vehbi Akdağ"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1660,
+3594,
+-242,
+"a",
+"Viteslav Macha",
+"Rashem Ghombari",
+[
+"Vítězslav Mácha"
+],
+"nincs hasonló nevű"
+],
+[
+1662,
+4290,
+-191,
+"a",
+"Valeri Resanzev",
+"Piro Kokolari",
+[
+"Waleri Grigorjewitsch Resanzew"
+],
+"nincs hasonló nevű"
+],
+[
+1691,
+4883,
+4198,
+"a",
+"Viktor Novoshilov",
+"Schukri Ljutwiew",
+[
+"Wiktor Wladimirowitsch Nowoschilow"
+],
+"név: A, közeli év és súly"
+],
+[
+1687,
+4813,
+-225,
+"a",
+"Vladimir Yumin",
+"Enrique Fernandez",
+[
+"Wladimir Sergejewitsch Jumin"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1662,
+3205,
+-243,
+"a",
+"Czeslaw Kwiecinski",
+"Josef Müller",
+[
+"Czesław Kwieciński"
+],
+"csak gyenge hasonlóság"
+],
+[
+2308,
+4234,
+4282,
+"a",
+"Andrzej Supron",
+"Wehling",
+[
+"Andrzej Supron"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2309,
+4235,
+-244,
+"a",
+"Anatoli Bykov",
+"Konstantinopoulos",
+[
+"Anatoli Michailowitsch Bykow"
+],
+"nincs hasonló nevű"
+],
+[
+2311,
+3205,
+4420,
+"a",
+"Czeslaw Kwiecinski",
+"Csaba Hegedüs",
+[
+"Czesław Kwieciński"
+],
+"név: A, közeli év és súly"
+],
+[
+2304,
+4905,
+-245,
+"a",
+"Constantin Alexandru",
+"Cluzeland",
+[
+"Constantin Alexandru"
+],
+"nincs hasonló nevű"
+],
+[
+2304,
+4905,
+-246,
+"a",
+"Constantin Alexandru",
+"Hakrama",
+[
+"Constantin Alexandru"
+],
+"nincs hasonló nevű"
+],
+[
+2304,
+5293,
+-247,
+"a",
+"Dietmar Hinz",
+"Odegaard",
+[
+"Dietmar Hinz"
+],
+"csak kizárt jelölt: kor"
+],
+[
+2311,
+4783,
+4420,
+"a",
+"Frank Andersson",
+"Csaba Hegedűs",
+[
+"Frank Andersson"
+],
+"név: A, közeli év és súly"
+],
+[
+2312,
+5661,
+5860,
+"a",
+"Georgi Raikov-Petkov",
+"Karing",
+[
+"Georgi Rajkow"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2310,
+5809,
+4420,
+"a",
+"Ion Draica",
+"Hegedűs",
+[
+"Ion Draica"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2310,
+5809,
+4684,
+"a",
+"Ion Draica",
+"Mysen",
+[
+"Ion Draica"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+2310,
+5809,
+6094,
+"a",
+"Ion Draica",
+"Christow",
+[
+"Ion Draica"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+2310,
+5990,
+6094,
+"a",
+"Jan Dolgowicz",
+"Christow",
+[
+"Jan Dolgowicz"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+2309,
+5156,
+5635,
+"a",
+"Janko Shopov",
+"Georg Brötzner",
+[
+"Janko Schopow"
+],
+"név: A, közeli év és súly"
+],
+[
+2306,
+5656,
+5390,
+"a",
+"Josef Krysta",
+"Avvid",
+[
+"Josef Krysta"
+],
+"egynevű: azonos súly, közeli év, azonos ország, 1–2 betű eltérés"
+],
+[
+2306,
+3793,
+-248,
+"a",
+"Jozef Lipien",
+"Parichnides",
+[
+"Józef Lipień"
+],
+"nincs hasonló nevű"
+],
+[
+2309,
+5632,
+-249,
+"a",
+"Karl-Heinz Helbing",
+"Berberi",
+[
+"Karl-Heinz Helbing"
+],
+"hasonló név csak más országból"
+],
+[
+2305,
+4219,
+4739,
+"a",
+"Lajos Racz",
+"Nicu Gângă",
+[
+"Lajos Rácz (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+2309,
+4141,
+-244,
+"a",
+"Mikko Kustaa Huhtala",
+"Konstantinopoulos",
+[
+"Mikko Huhtala"
+],
+"nincs hasonló nevű"
+],
+[
+2309,
+4141,
+5633,
+"a",
+"Mikko Kustaa Huhtala",
+"Daniel Emolin",
+[
+"Mikko Huhtala"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2306,
+4224,
+-250,
+"a",
+"Mihai Botila",
+"Lame",
+[
+"Mihai Boțilă"
+],
+"hasonló név csak más országból"
+],
+[
+2312,
+4801,
+4874,
+"a",
+"Nikolai Balboshin",
+"Virtanen",
+[
+"Nikolai Fjodorowitsch Balboschin"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2311,
+4987,
+-251,
+"a",
+"Petre Dicu",
+"Jiri Kacirek",
+[
+"Petre Dicu"
+],
+"nincs hasonló nevű"
+],
+[
+2313,
+4258,
+5250,
+"a",
+"Roman Codreanu",
+"Andrecki",
+[
+"Roman Codreanu"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+2307,
+5307,
+-252,
+"a",
+"Thomaso Passarelli",
+"Gonzalez",
+[
+"Thomas Passarelli"
+],
+"csak gyenge hasonlóság"
+],
+[
+2308,
+5148,
+6234,
+"a",
+"Stefan Rusu",
+"Gennadi Jermilow",
+[
+"Ștefan Rusu"
+],
+"név: A, közeli év és súly"
+],
+[
+2306,
+5621,
+5390,
+"a",
+"Pasquale Passarelli",
+"Aviid",
+[
+"Pasquale Passarelli"
+],
+"egynevű: azonos súly, közeli év, azonos ország, 1–2 betű eltérés"
+],
+[
+2305,
+6046,
+6440,
+"a",
+"Vachtang Blagidze",
+"Rolf Krauß",
+[
+"Wachtang Blagidse"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+2305,
+6046,
+-253,
+"a",
+"Vachtang Blagidze",
+"Kadri",
+[
+"Wachtang Blagidse"
+],
+"hasonló név csak más országból"
+],
+[
+2305,
+6046,
+4739,
+"a",
+"Vachtang Blagidze",
+"Nicu Gângă",
+[
+"Wachtang Blagidse"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+2841,
+4258,
+6537,
+"a",
+"Roman Codreanu",
+"Lapenna",
+[
+"Roman Codreanu"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2831,
+4942,
+4204,
+"b",
+"Roland Gehrke",
+"Chassimikow",
+[
+"Roland Gehrke"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+2137,
+3883,
+-255,
+"a",
+"Adolf Seger",
+"Daima Pereira",
+[
+"Adolf Seger"
+],
+"nincs hasonló nevű"
+],
+[
+2149,
+4719,
+6098,
+"a",
+"Andrzej Skrzydlewski",
+"Schäfer",
+[
+"Andrzej Skrzydlewski"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+2145,
+4234,
+6142,
+"a",
+"Andrzej Supron",
+"Mileter Durovic",
+[
+"Andrzej Supron"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2139,
+5217,
+6085,
+"a",
+"Aslanbek Bisultanov",
+"Walentin Petrow",
+[
+"Aslanbek Germanowitsch Bissultanow"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+2134,
+4725,
+-2,
+"a",
+"Helmut Strumpf",
+"Miguel Gonzalez",
+[
+"Helmut Strumpf"
+],
+"hasonló név csak más országból"
+],
+[
+2144,
+4690,
+-2,
+"a",
+"Ion Paun",
+"Miguel Gonzalez",
+[
+"Ion Păun"
+],
+"hasonló név csak más országból"
+],
+[
+2142,
+5700,
+4739,
+"a",
+"Kamil Fatkulin",
+"Nicu Gângă",
+[
+"Kamil Fatkulin"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+2147,
+3177,
+-255,
+"a",
+"Leif Andersson",
+"Jaime Pereira",
+[
+"Leif Andersson (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+2147,
+3177,
+5887,
+"a",
+"Leif Andersson",
+"Pitschmann",
+[
+"Leif Andersson (Ringer)"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2142,
+4219,
+-256,
+"a",
+"Lajos Racz",
+"Stanotow Dontschew",
+[
+"Lajos Rácz (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+2142,
+4219,
+4739,
+"b",
+"Lajos Racz",
+"Nicu Gângă",
+[
+"Lajos Rácz (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+2144,
+4302,
+-257,
+"a",
+"Nelson Davidyan",
+"Jiri Smekal",
+[
+"Nelson Dawidjan"
+],
+"nincs hasonló nevű"
+],
+[
+2136,
+5955,
+-258,
+"a",
+"Peter Syring",
+"Olgut Reyfet",
+[
+"Peter Syring"
+],
+"nincs hasonló nevű"
+],
+[
+2146,
+4418,
+-259,
+"a",
+"Stanislaw Krzesinski",
+"Giorgios Kostandopoulos",
+[
+"Stanisław Krzesiński"
+],
+"nincs hasonló nevű"
+],
+[
+2146,
+4418,
+5313,
+"a",
+"Stanislaw Krzesinski",
+"Ion Ciobotaru",
+[
+"Stanisław Krzesiński"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+2145,
+5148,
+6142,
+"a",
+"Stefan Rusu",
+"Mileta Durovic",
+[
+"Ștefan Rusu"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2143,
+4412,
+-260,
+"a",
+"Bernd Drechsel",
+"Jose Maria Lopez",
+[
+"Bernd Drechsel"
+],
+"csak gyenge hasonlóság"
+],
+[
+2143,
+4776,
+5865,
+"a",
+"Benni Ljungbeck",
+"Daniel Fröschl",
+[
+"Benni Ljungbeck"
+],
+"név: A, közeli év és súly"
+],
+[
+2148,
+3739,
+-261,
+"a",
+"Darko Nisavic",
+"José Blanco",
+[
+"Darko Nišavić"
+],
+"csak kizárt jelölt: kor"
+],
+[
+2133,
+4892,
+5664,
+"a",
+"Hans Partsch",
+"Jukko Rauhala",
+[
+"Hans Partsch"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2144,
+3832,
+-257,
+"a",
+"Ilpo Saeppaelae",
+"Jiri Smekal",
+[
+"Ilpo Seppälä"
+],
+"nincs hasonló nevű"
+],
+[
+901,
+3064,
+-262,
+"a",
+"Abdullah Ardabili Movahed",
+"D. Gleeson",
+[
+"Abdollah Movahed"
+],
+"nincs hasonló nevű"
+],
+[
+894,
+2976,
+-263,
+"a",
+"Anatoli Kolessov",
+"Jiri Loukota",
+[
+"Anatoli Iwanowitsch Kolessow (Ringer)"
+],
+"csak kizárt jelölt: kor"
+],
+[
+898,
+3208,
+-264,
+"a",
+"Bayu Baev",
+"Ake Axelsson",
+[
+"Baju Baew"
+],
+"csak gyenge hasonlóság"
+],
+[
+896,
+2981,
+3414,
+"a",
+"Boyan Radev",
+"Gürbüz Lü",
+[
+"Bojan Radew"
+],
+"név: A, közeli év és súly"
+],
+[
+896,
+3205,
+3987,
+"a",
+"Czeslaw Kwiecinski",
+"Veiko Koivumäki",
+[
+"Czesław Kwieciński"
+],
+"név: A, közeli év és súly"
+],
+[
+901,
+2658,
+-265,
+"a",
+"Eniu Valchev-Dimov",
+"C. Otto",
+[
+"Enjo Waltschew"
+],
+"nincs hasonló nevű"
+],
+[
+893,
+3025,
+-266,
+"a",
+"Eero Tapio",
+"Jan Adamszek",
+[
+"Eero Tapio"
+],
+"nincs hasonló nevű"
+],
+[
+891,
+3145,
+2969,
+"a",
+"Fritz Stange",
+"Amari Egadse",
+[
+"Fritz Stange"
+],
+"név: A, közeli év és súly"
+],
+[
+893,
+3040,
+-266,
+"a",
+"Gennadi Sapunov",
+"Jan Adamaszek",
+[
+"Gennadi Andrejewitsch Sapunow"
+],
+"nincs hasonló nevű"
+],
+[
+891,
+2805,
+-267,
+"a",
+"Ion Cernea",
+"M. Ruch",
+[
+"Ion Cernea"
+],
+"hasonló név csak más országból"
+],
+[
+899,
+2378,
+-268,
+"a",
+"Hueseyin Akbas",
+"Ilmari Maunala",
+[
+"Hüseyin Akbaş"
+],
+"nincs hasonló nevű"
+],
+[
+897,
+2826,
+-269,
+"a",
+"Istvan Kozma",
+"Miodrag Čitaković",
+[
+"István Kozma"
+],
+"nincs hasonló nevű"
+],
+[
+899,
+3214,
+-270,
+"a",
+"Karl Dodrimont",
+"B. Green",
+[
+"Karl Dodrimont"
+],
+"csak gyenge hasonlóság"
+],
+[
+891,
+2968,
+-271,
+"a",
+"Koji Sakurama",
+"Michel Deloor",
+[
+"Kōji Sakurama"
+],
+"csak kizárt jelölt: kor"
+],
+[
+895,
+2642,
+3302,
+"a",
+"Lothar Metz",
+"Wieser",
+[
+"Lothar Metz (Ringer)"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+895,
+2642,
+-272,
+"a",
+"Lothar Metz",
+"Pinter",
+[
+"Lothar Metz (Ringer)"
+],
+"csak kizárt jelölt: kor"
+],
+[
+901,
+2783,
+-262,
+"a",
+"Mahmut Atalay",
+"D. Gleeson",
+[
+"Mahmut Atalay"
+],
+"nincs hasonló nevű"
+],
+[
+905,
+2650,
+-273,
+"a",
+"Ljutwi Dshiber Akhmedov",
+"Ahmad Razaee",
+[
+"Ljutwi Dschiber Achmedow"
+],
+"csak gyenge hasonlóság"
+],
+[
+892,
+3189,
+-274,
+"a",
+"Martti Laakso",
+"Roberto De Polli",
+[
+"Martti Laakso"
+],
+"nincs hasonló nevű"
+],
+[
+892,
+3189,
+-275,
+"a",
+"Martti Laakso",
+"Ibrahim Hanny",
+[
+"Martti Laakso"
+],
+"csak gyenge hasonlóság"
+],
+[
+894,
+3199,
+-263,
+"a",
+"Milan Nenadic",
+"Jiři Loukota",
+[
+"Milan Nenadić"
+],
+"csak kizárt jelölt: kor"
+],
+[
+894,
+3199,
+3031,
+null,
+"Milan Nenadic",
+"Arne Gjerlöv",
+[
+"Milan Nenadić"
+],
+"név: A, közeli év és súly"
+],
+[
+896,
+2982,
+3414,
+"a",
+"Nicolae Martinescu",
+"Gürbüz Lü",
+[
+"Nicolae Martinescu"
+],
+"név: A, közeli év és súly"
+],
+[
+896,
+3032,
+3987,
+"a",
+"Per Oskar Svensson",
+"Veikko Koivumäki",
+[
+"Per Svensson"
+],
+"név: A, közeli év és súly"
+],
+[
+890,
+2967,
+-276,
+"a",
+"Rolf Lacour",
+"Ahmed Koshoi",
+[
+"Rolf Lacour"
+],
+"hasonló név csak más országból"
+],
+[
+895,
+3201,
+-277,
+"a",
+"Rimantes Bagdonas",
+"Yacoub Abousalloum",
+[
+"Rimantas Bagdonas"
+],
+"nincs hasonló nevű"
+],
+[
+901,
+3062,
+3494,
+"a",
+"Zarbeg Beriashvili",
+"Raymond Lougheed",
+[
+"Sarbeg Beriaschwili"
+],
+"valószínű: hiányos egyezés"
+],
+[
+895,
+2881,
+-278,
+"a",
+"Stig Persson",
+"Tatsumi Hayama",
+[
+"Stig Persson"
+],
+"nincs hasonló nevű"
+],
+[
+895,
+2881,
+2879,
+null,
+"Stig Persson",
+"Jiří Kormaník",
+[
+"Stig Persson"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+894,
+3198,
+-279,
+"a",
+"Sirri Acar",
+"Ibrahim Awariki",
+[
+"Sırrı Acar"
+],
+"csak gyenge hasonlóság"
+],
+[
+902,
+3065,
+-280,
+"a",
+"Guliko Sagaradze",
+"Joseph Feeney",
+[
+"Guliko Sagaradse"
+],
+"nincs hasonló nevű"
+],
+[
+890,
+2287,
+3341,
+"a",
+"Ignazio Fabra",
+"Reino Salimäki",
+[
+"Ignazio Fabra"
+],
+"név: A, közeli év és súly"
+],
+[
+890,
+2287,
+-281,
+"a",
+"Ignazio Fabra",
+"A. Abdallah",
+[
+"Ignazio Fabra"
+],
+"csak gyenge hasonlóság"
+],
+[
+997,
+3064,
+-282,
+"a",
+"Abdullah Ardabili Movahed",
+"Ilie Ciorcilă",
+[
+"Abdollah Movahed"
+],
+"nincs hasonló nevű"
+],
+[
+999,
+2901,
+2714,
+"a",
+"Boris Michailowitsch Gurewitsch",
+"Géza Hollósi",
+[
+"Boris Michailowitsch Gurewitsch"
+],
+"név: A, közeli év és súly"
+],
+[
+999,
+2901,
+-283,
+"a",
+"Boris Michailowitsch Gurewitsch",
+"Sigfried Handrock",
+[
+"Boris Michailowitsch Gurewitsch"
+],
+"nincs hasonló nevű"
+],
+[
+1005,
+3025,
+-284,
+"a",
+"Eero Tapio",
+"Oka Tadekatsu",
+[
+"Eero Tapio"
+],
+"nincs hasonló nevű"
+],
+[
+1008,
+3154,
+-285,
+"a",
+"Ferenc Kiss",
+"Hattori",
+[
+"Ferenc Kiss (Ringer)"
+],
+"csak gyenge hasonlóság"
+],
+[
+996,
+3525,
+-286,
+"a",
+"Juergen Luczak",
+"Roborito Bollyo",
+[
+"Hans-Jürgen Luczak"
+],
+"nincs hasonló nevű"
+],
+[
+995,
+3432,
+4102,
+"a",
+"Yancho Patrikov",
+"Kim Moon-ki",
+[
+"Jancho Patrikow"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1003,
+2886,
+-287,
+"a",
+"Janos Varga",
+"Grzyb",
+[
+"János Varga"
+],
+"nincs hasonló nevű"
+],
+[
+998,
+2783,
+-288,
+"a",
+"Mahmut Atalay",
+"Klaus Kasel",
+[
+"Mahmut Atalay"
+],
+"nincs hasonló nevű"
+],
+[
+998,
+2783,
+3678,
+"a",
+"Mahmut Atalay",
+"Pürewiin Dagwasüren",
+[
+"Mahmut Atalay"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1007,
+3405,
+2879,
+"a",
+"Laszlo Sillai",
+"Jiři Kormaník",
+[
+"László Sillai"
+],
+"név: A, közeli év és súly"
+],
+[
+1008,
+2982,
+-285,
+"a",
+"Nicolae Martinescu",
+"Hattori",
+[
+"Nicolae Martinescu"
+],
+"csak gyenge hasonlóság"
+],
+[
+1004,
+3146,
+3370,
+"a",
+"Roman Rurua",
+"Czeslaw Korzén",
+[
+"Roman Rurua"
+],
+"név: A, közeli év és súly"
+],
+[
+1006,
+3198,
+-289,
+"a",
+"Sirri Acar",
+"Eino Ikola",
+[
+"Sırrı Acar"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1006,
+3298,
+2977,
+"a",
+"Wiktor Igumenow",
+"Bjarne Ansbøl",
+[
+"Wiktor Michailowitsch Igumenow"
+],
+"név: A, közeli év és súly"
+],
+[
+998,
+3065,
+-288,
+"a",
+"Guliko Sagaradze",
+"Klaus Kasel",
+[
+"Guliko Sagaradse"
+],
+"nincs hasonló nevű"
+],
+[
+998,
+3065,
+3678,
+"a",
+"Guliko Sagaradze",
+"Pürewiin Dagwasüren",
+[
+"Guliko Sagaradse"
+],
+"valószínű: hiányos egyezés"
+],
+[
+998,
+3466,
+-290,
+"b",
+"Karoly Bajko",
+"Hari Ram Singh",
+[
+"Károly Bajkó"
+],
+"csak gyenge hasonlóság"
+],
+[
+1007,
+2642,
+2879,
+"a",
+"Lothar Metz",
+"Jiří Kormaník",
+[
+"Lothar Metz (Ringer)"
+],
+"név: A, közeli év és súly"
+],
+[
+1006,
+3199,
+-291,
+"a",
+"Milan Nenadic",
+"Nobouki Takeda",
+[
+"Milan Nenadić"
+],
+"csak kizárt jelölt: kor"
+],
+[
+999,
+2674,
+-283,
+"a",
+"Prodan Gardshev",
+"Siegfried Handrock",
+[
+"Prodan Gardschew"
+],
+"nincs hasonló nevű"
+],
+[
+999,
+2674,
+2714,
+null,
+"Prodan Gardshev",
+"Géza Hollósi",
+[
+"Prodan Gardschew"
+],
+"név: A, közeli év és súly"
+],
+[
+1003,
+3017,
+-292,
+"a",
+"Risto Uolevi Bjoerlin",
+"Rafael Sopana",
+[
+"Risto Björlin"
+],
+"hasonló név csak más országból"
+],
+[
+1000,
+3223,
+3049,
+"a",
+"Shota Lomidze",
+"Jozsef Csatari",
+[
+"Schota Lomidse"
+],
+"név: A, közeli év és súly"
+],
+[
+1281,
+3741,
+-293,
+"a",
+"Alexander Tomov",
+"Florea Chitu",
+[
+"Alexandar Tomow (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+1279,
+3205,
+4352,
+"a",
+"Czeslaw Kwiecinski",
+"Teuvo Sälila",
+[
+"Czesław Kwieciński"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1278,
+3131,
+-294,
+"a",
+"Jan Karstroem",
+"Rudolf Menzi",
+[
+"Jan Kårström"
+],
+"nincs hasonló nevű"
+],
+[
+1276,
+3967,
+116440,
+"a",
+"Manfred Schoendorfer",
+"Nepustil",
+[
+"Manfred Schöndorfer"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+1278,
+3199,
+-294,
+"a",
+"Milan Nenadic",
+"Rudolf Menzi",
+[
+"Milan Nenadić"
+],
+"nincs hasonló nevű"
+],
+[
+1276,
+3586,
+-295,
+"a",
+"Sreten Damjanovic",
+"Miroslav Dolgowics",
+[
+"Sreten Damjanović"
+],
+"nincs hasonló nevű"
+],
+[
+1277,
+3298,
+-296,
+"a",
+"Wiktor Igumenow",
+"Toimi Schoberg",
+[
+"Wiktor Michailowitsch Igumenow"
+],
+"nincs hasonló nevű"
+],
+[
+1277,
+3197,
+3594,
+"a",
+"Klaus-Juergen Pohl",
+"Macha",
+[
+"Klaus Pohl (Ringer)"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+1277,
+3972,
+3727,
+"a",
+"Werner Schroeter",
+"Cumali Balcikanli",
+[
+"Werner Schröter (Politiker)"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2608,
+4814,
+5949,
+"a",
+"Eduard Giray",
+"Seydullah Absaidow",
+[
+"Eduard Giray"
+],
+"név: A, közeli év és súly"
+],
+[
+2622,
+4783,
+-251,
+"a",
+"Frank Andersson",
+"Jiri Kacirek",
+[
+"Frank Andersson"
+],
+"nincs hasonló nevű"
+],
+[
+2620,
+5832,
+6807,
+"a",
+"Ferenc Kocsis",
+"Kasap",
+[
+"Ferenc Kocsis (Ringer)"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2621,
+5809,
+4684,
+"a",
+"Ion Draica",
+"Mysen",
+[
+"Ion Draica"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+2613,
+5754,
+5496,
+"a",
+"Ilja Mate",
+"Ayhan Taşkın",
+[
+"Illja Mate"
+],
+"név: A, közeli év és súly"
+],
+[
+2621,
+5990,
+4419,
+"a",
+"Jan Dolgowicz",
+"Hegedűs",
+[
+"Jan Dolgowicz"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+2621,
+5990,
+5157,
+"a",
+"Jan Dolgowicz",
+"Taimuraz Abchazawa",
+[
+"Jan Dolgowicz"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+2611,
+5239,
+-297,
+"a",
+"Istvan Kovacs",
+"Tibor Sereghely",
+[
+"István Kovács (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+2621,
+3177,
+6105,
+"a",
+"Leif Andersson",
+"Jägersgaard",
+[
+"Leif Andersson (Ringer)"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+2621,
+3177,
+-298,
+"a",
+"Leif Andersson",
+"Frits Ruyter",
+[
+"Leif Andersson (Ringer)"
+],
+"csak kizárt jelölt: kor"
+],
+[
+2610,
+5601,
+6355,
+"a",
+"Martin Knosp",
+"Sahin Dogu",
+[
+"Martin Knosp"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2608,
+5003,
+6418,
+"a",
+"Micho Dukov",
+"Saif Baramy",
+[
+"Micho Dukow"
+],
+"név: A, közeli év és súly"
+],
+[
+2608,
+5003,
+4160,
+"a",
+"Micho Dukov",
+"Georgios Chatziioannidis",
+[
+"Micho Dukow"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+2623,
+5027,
+6533,
+"a",
+"Refik Memisevic",
+"Remo Piccardelli",
+[
+"Refik Memišević"
+],
+"valószínű: hiányos egyezés"
+],
+[
+2622,
+4916,
+-251,
+"a",
+"Pedro Pawlidis",
+"Jiri Kacirek",
+[
+"Petro Pawlidis"
+],
+"nincs hasonló nevű"
+],
+[
+2624,
+4258,
+5043,
+"b",
+"Roman Codreanu",
+"Tomanek",
+[
+"Roman Codreanu"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+2623,
+6967,
+7615,
+"a",
+"Tamas Gaspar",
+"Oldřich Dvořák",
+[
+"Tamás Gáspár"
+],
+"név: A, közeli év és súly"
+],
+[
+2613,
+5982,
+5496,
+"a",
+"Vasile Puscasu",
+"Ayhan Taşkın",
+[
+"Vasile Pușcașu"
+],
+"név: A, közeli év és súly"
+],
+[
+2623,
+6841,
+7615,
+"a",
+"Vasile Andrei",
+"Oldřich Dvořák",
+[
+"Vasile Andrei"
+],
+"név: A, közeli év és súly"
+],
+[
+2619,
+5148,
+3652,
+"a",
+"Stefan Rusu",
+"Lars-Erik Skiöld",
+[
+"Ștefan Rusu"
+],
+"név: A, közeli év és súly"
+],
+[
+2619,
+5148,
+5989,
+"a",
+"Stefan Rusu",
+"Károly Gaál",
+[
+"Ștefan Rusu"
+],
+"név: A, közeli év és súly"
+],
+[
+799,
+3000,
+-136,
+"a",
+"Alexander Ivanizki",
+"Solowin",
+[
+"Alexander Wladimirowitsch Iwanizki"
+],
+"csak kizárt jelölt: kor"
+],
+[
+799,
+3000,
+-154,
+"a",
+"Alexander Ivanizki",
+"Visser",
+[
+"Alexander Wladimirowitsch Iwanizki"
+],
+"hasonló név csak más országból"
+],
+[
+797,
+2901,
+-301,
+"a",
+"Boris Michailowitsch Gurewitsch",
+"William Farrell",
+[
+"Boris Michailowitsch Gurewitsch"
+],
+"nincs hasonló nevű"
+],
+[
+797,
+2901,
+2714,
+"a",
+"Boris Michailowitsch Gurewitsch",
+"Géza Hollósi",
+[
+"Boris Michailowitsch Gurewitsch"
+],
+"név: A, közeli év és súly"
+],
+[
+797,
+2901,
+2674,
+"a",
+"Boris Michailowitsch Gurewitsch",
+"Prodan Gardschew",
+[
+"Boris Michailowitsch Gurewitsch"
+],
+"név: A, közeli év és súly"
+],
+[
+793,
+2231,
+-302,
+"a",
+"Edvin Vesterby",
+"Pieter Roux",
+[
+"Edvin Vesterby"
+],
+"csak kizárt jelölt: kor"
+],
+[
+793,
+2231,
+-303,
+"a",
+"Edvin Vesterby",
+"Harry Pylkänen",
+[
+"Edvin Vesterby"
+],
+"hasonló név csak más országból"
+],
+[
+795,
+2658,
+-304,
+"a",
+"Eniu Valchev-Dimov",
+"Kurt Fedier",
+[
+"Enjo Waltschew"
+],
+"nincs hasonló nevű"
+],
+[
+795,
+2658,
+-305,
+"a",
+"Eniu Valchev-Dimov",
+"Fritz Boger",
+[
+"Enjo Waltschew"
+],
+"hasonló név csak más országból"
+],
+[
+795,
+2658,
+2993,
+null,
+"Eniu Valchev-Dimov",
+"Robert Dschaganadse",
+[
+"Enjo Waltschew"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+794,
+2990,
+-151,
+"a",
+"Ewald Tauer",
+"Alexander Geanta",
+[
+"Ewald Tauer"
+],
+"nincs hasonló nevű"
+],
+[
+794,
+2990,
+-306,
+"b",
+"Ewald Tauer",
+"Frederik Mattehus",
+[
+"Ewald Tauer"
+],
+"nincs hasonló nevű"
+],
+[
+798,
+2240,
+-307,
+"a",
+"Gholamreza Takhti",
+"Esko Ojanperä",
+[
+"Gholamreza Takhti"
+],
+"nincs hasonló nevű"
+],
+[
+789,
+2646,
+-277,
+"a",
+"Gheorghe Popovici",
+"Yacoub Abousalloum",
+[
+"Gheorghe Popovici (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+799,
+2496,
+-308,
+"a",
+"Hamit Kaplan",
+"George Momberg",
+[
+"Hamit Kaplan"
+],
+"nincs hasonló nevű"
+],
+[
+799,
+2496,
+-309,
+"a",
+"Hamit Kaplan",
+"Avri Keyani",
+[
+"Hamit Kaplan"
+],
+"nincs hasonló nevű"
+],
+[
+791,
+2496,
+-154,
+"a",
+"Hamit Kaplan",
+"Alwyn Visser",
+[
+"Hamit Kaplan"
+],
+"csak kizárt jelölt: kor"
+],
+[
+797,
+2586,
+-301,
+"a",
+"Hassan Guengoer",
+"William Farrell",
+[
+"Hasan Güngör"
+],
+"nincs hasonló nevű"
+],
+[
+785,
+2805,
+2888,
+"a",
+"Ion Cernea",
+"Carmen Molina",
+[
+"Ion Cernea"
+],
+"valószínű: hiányos egyezés"
+],
+[
+784,
+2287,
+-310,
+"a",
+"Ignazio Fabra",
+"Ahmet Nahle",
+[
+"Ignazio Fabra"
+],
+"nincs hasonló nevű"
+],
+[
+793,
+2886,
+-311,
+"a",
+"Janos Varga",
+"Nadreas Egli",
+[
+"János Varga"
+],
+"nincs hasonló nevű"
+],
+[
+785,
+2886,
+-312,
+"a",
+"Janos Varga",
+"Jorge Mendoza",
+[
+"János Varga"
+],
+"nincs hasonló nevű"
+],
+[
+799,
+2652,
+-136,
+"a",
+"Janos Reznak",
+"Merrell Solowin",
+[
+"János Reznák"
+],
+"nincs hasonló nevű"
+],
+[
+786,
+2531,
+-313,
+"a",
+"Konstantin Vyrupaev",
+"Lee Grubbs",
+[
+"Konstantin Grigorjewitsch Wyrupajew"
+],
+"csak kizárt jelölt: kor"
+],
+[
+787,
+2637,
+-314,
+"a",
+"Kazim Ayvaz",
+"Kjeld Madsen",
+[
+"Kâzım Ayvaz"
+],
+"csak gyenge hasonlóság"
+],
+[
+784,
+2968,
+-310,
+"a",
+"Koji Sakurama",
+"Ahmed Nahle",
+[
+"Kōji Sakurama"
+],
+"hasonló név csak más országból"
+],
+[
+789,
+2374,
+-277,
+"a",
+"Kurt Rusterholz",
+"Yacoub Abousalloum",
+[
+"Kurt Rusterholz"
+],
+"nincs hasonló nevű"
+],
+[
+799,
+2650,
+-154,
+"a",
+"Ljutwi Dshiber Akhmedov",
+"Alwyn Visser",
+[
+"Ljutwi Dschiber Achmedow"
+],
+"csak kizárt jelölt: kor"
+],
+[
+799,
+2650,
+-308,
+"a",
+"Ljutwi Dshiber Akhmedov",
+"George Momberg",
+[
+"Ljutwi Dschiber Achmedow"
+],
+"nincs hasonló nevű"
+],
+[
+790,
+2487,
+-307,
+"a",
+"Rune Jansson",
+"Esko Ojanperä",
+[
+"Rune Jansson"
+],
+"nincs hasonló nevű"
+],
+[
+784,
+2966,
+111955,
+"a",
+"Sergej Rybalko",
+"Bengt Frändfors",
+[
+"Sergei Rybalko"
+],
+"valószínű: hiányos egyezés"
+],
+[
+791,
+2498,
+-315,
+"a",
+"Wilfried Dietrich",
+"Akeo Nojima",
+[
+"Wilfried Dietrich"
+],
+"nincs hasonló nevű"
+],
+[
+799,
+2498,
+-147,
+"a",
+"Wilfried Dietrich",
+"Aziz Keyani",
+[
+"Wilfried Dietrich"
+],
+"csak kizárt jelölt: kor"
+],
+[
+785,
+2969,
+-312,
+"a",
+"Amari Egadze",
+"Jorge Mendoza",
+[
+"Amari Egadse"
+],
+"nincs hasonló nevű"
+],
+[
+795,
+2783,
+2581,
+"a",
+"Mahmut Atalay",
+"Jan Kuczyński",
+[
+"Mahmut Atalay"
+],
+"név: A, közeli év és súly"
+],
+[
+790,
+2645,
+-307,
+"a",
+"Rostom Abachidze",
+"Esko Ojanperä",
+[
+"Rostom Abaschidse"
+],
+"nincs hasonló nevű"
+],
+[
+796,
+2583,
+-316,
+"b",
+"Ismail Ogan",
+"Imam-Ali Habibi",
+[
+"İsmail Ogan"
+],
+"csak gyenge hasonlóság"
+],
+[
+1598,
+3883,
+-232,
+"a",
+"Adolf Seger",
+"Kazimierz Kos",
+[
+"Adolf Seger"
+],
+"csak gyenge hasonlóság"
+],
+[
+1598,
+3883,
+4839,
+"a",
+"Adolf Seger",
+"Christo Stantschew",
+[
+"Adolf Seger"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+1594,
+3862,
+-318,
+"a",
+"Ali Riza Alan",
+"Willy Aschwanden",
+[
+"Ali Rıza Alan"
+],
+"nincs hasonló nevű"
+],
+[
+1594,
+4698,
+-319,
+"a",
+"Arsen Allakhverdiev",
+"Nikolai Minchew",
+[
+"Arsen Schachlamasowitsch Alachwerdijew"
+],
+"csak gyenge hasonlóság"
+],
+[
+1564,
+3537,
+-320,
+"a",
+"Khristo Traikov",
+"Noricim Spahiu",
+[
+"Christo Traikow"
+],
+"nincs hasonló nevű"
+],
+[
+1562,
+4414,
+-192,
+"a",
+"Ferenc Seres",
+"Xhelil Cibaku",
+[
+"Ferenc Seres"
+],
+"nincs hasonló nevű"
+],
+[
+1596,
+4725,
+-321,
+"a",
+"Helmut Strumpf",
+"Aleksandar Jordanow",
+[
+"Helmut Strumpf"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1564,
+4225,
+5246,
+"a",
+"Ivan Frgic",
+"János Szönyi",
+[
+"Ivan Frgić"
+],
+"név: A, közeli év és súly"
+],
+[
+1567,
+4692,
+-328,
+"a",
+"Ivan Kolev",
+"Johannes van de Poverd",
+[
+"Iwan Kolew (Ringer)"
+],
+"csak gyenge hasonlóság"
+],
+[
+1601,
+3049,
+-323,
+"a",
+"József Csatári",
+"Duncan",
+[
+"József Csatári"
+],
+"hasonló név csak más országból"
+],
+[
+1601,
+3049,
+3780,
+"a",
+"József Csatári",
+"Jutzeler",
+[
+"József Csatári"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+1564,
+3793,
+-320,
+"a",
+"Jozef Lipien",
+"Noricim Spahiu",
+[
+"Józef Lipień"
+],
+"nincs hasonló nevű"
+],
+[
+1567,
+4285,
+-324,
+"a",
+"Klaus-Peter Goepfert",
+"Imant Klintson",
+[
+"Klaus-Peter Göpfert"
+],
+"nincs hasonló nevű"
+],
+[
+1567,
+4285,
+-325,
+"a",
+"Klaus-Peter Goepfert",
+"Christos Kaponis",
+[
+"Klaus-Peter Göpfert"
+],
+"nincs hasonló nevű"
+],
+[
+1567,
+4285,
+-60,
+"a",
+"Klaus-Peter Goepfert",
+"Carlos Curbelo",
+[
+"Klaus-Peter Göpfert"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1568,
+3177,
+-202,
+"a",
+"Leif Andersson",
+"Stefan Gjenerali",
+[
+"Leif Andersson (Ringer)"
+],
+"hasonló név csak más országból"
+],
+[
+1570,
+2982,
+-326,
+"a",
+"Nicolae Martinescu",
+"Aark Curi",
+[
+"Nicolae Martinescu"
+],
+"nincs hasonló nevű"
+],
+[
+1565,
+4302,
+-327,
+"a",
+"Nelson Davidyan",
+"Ioannis Tsafaras",
+[
+"Nelson Dawidjan"
+],
+"csak gyenge hasonlóság"
+],
+[
+1564,
+3653,
+5246,
+"b",
+"Pertti Olavi Ukkola",
+"Janos Szönyi",
+[
+"Pertti Ukkola"
+],
+"név: A, közeli év és súly"
+],
+[
+1562,
+4864,
+-192,
+"a",
+"Pavel Khristov",
+"Xhelil Cibaku",
+[
+"Pawel Christow"
+],
+"nincs hasonló nevű"
+],
+[
+1562,
+4786,
+-212,
+"a",
+"Ryszard Swierad",
+"Martin Svaty",
+[
+"Ryszard Świerad"
+],
+"hasonló név csak más országból"
+],
+[
+1566,
+3586,
+3967,
+"a",
+"Sreten Damjanovic",
+"Manfred Schöndorfer",
+[
+"Sreten Damjanović"
+],
+"név: A, közeli év és súly"
+],
+[
+1567,
+4418,
+5113,
+"a",
+"Stanislaw Krzesinski",
+"Hashem Ghanbari",
+[
+"Stanisław Krzesiński"
+],
+"név: A, közeli év és súly"
+],
+[
+1567,
+4418,
+5081,
+null,
+"Stanislaw Krzesinski",
+"Kung Young-shik",
+[
+"Stanisław Krzesiński"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1567,
+3594,
+-328,
+"a",
+"Viteslav Macha",
+"Johannes von de Paverde",
+[
+"Vítězslav Mácha"
+],
+"csak gyenge hasonlóság"
+],
+[
+1567,
+3594,
+-324,
+"a",
+"Viteslav Macha",
+"Imant Klintson",
+[
+"Vítězslav Mácha"
+],
+"nincs hasonló nevű"
+],
+[
+1569,
+4290,
+4424,
+"a",
+"Valeri Resanzev",
+"Perczi",
+[
+"Waleri Grigorjewitsch Resanzew"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+1597,
+4432,
+-60,
+"a",
+"Udo Schroeder",
+"Carlos Curbelo",
+[
+"Udo Schröder"
+],
+"csak kizárt jelölt: kor"
+],
+[
+941,
+3064,
+-329,
+"a",
+"Abdullah Ardabili Movahed",
+"C. Vandenberg",
+[
+"Abdollah Movahed"
+],
+"nincs hasonló nevű"
+],
+[
+941,
+3064,
+-330,
+"a",
+"Abdullah Ardabili Movahed",
+"A. Zuwaski",
+[
+"Abdollah Movahed"
+],
+"nincs hasonló nevű"
+],
+[
+945,
+3000,
+-331,
+"a",
+"Alexander Ivanizki",
+"Seo",
+[
+"Alexander Wladimirowitsch Iwanizki"
+],
+"csak gyenge hasonlóság"
+],
+[
+944,
+2903,
+-332,
+"a",
+"Alexander Medved",
+"Viljoen",
+[
+"Alexander Wassiljewitsch Medwed"
+],
+"csak gyenge hasonlóság"
+],
+[
+939,
+2708,
+3629,
+"a",
+"Ali Aliev",
+"G. Nixion",
+[
+"Ali Surkanajewitsch Alijew"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+936,
+2981,
+-333,
+"a",
+"Boyan Radev",
+"Noburo Aihara",
+[
+"Bojan Radew"
+],
+"nincs hasonló nevű"
+],
+[
+931,
+2864,
+-334,
+"a",
+"Bernard Knitter",
+"Charles Coffee",
+[
+"Bernard Knitter"
+],
+"nincs hasonló nevű"
+],
+[
+931,
+2864,
+3017,
+"b",
+"Bernard Knitter",
+"Risto Björlin",
+[
+"Bernard Knitter"
+],
+"név: A, közeli év és súly"
+],
+[
+934,
+2877,
+-335,
+"a",
+"Bertil Nystroem",
+"D. Jordan",
+[
+"Bertil Nyström (Ringer)"
+],
+"csak gyenge hasonlóság"
+],
+[
+931,
+3145,
+3017,
+"a",
+"Fritz Stange",
+"Risto Björlin",
+[
+"Fritz Stange"
+],
+"név: A, közeli év és súly"
+],
+[
+933,
+3040,
+112828,
+"a",
+"Gennadi Sapunov",
+"Fareid Mohmoud el Sheribim",
+[
+"Gennadi Andrejewitsch Sapunow"
+],
+"valószínű: hiányos egyezés"
+],
+[
+931,
+3292,
+3017,
+"a",
+"Ion Baciu",
+"Risto Björlin",
+[
+"Ion Baciu"
+],
+"név: A, közeli év és súly"
+],
+[
+937,
+2826,
+3117,
+"a",
+"Istvan Kozma",
+"Aksu",
+[
+"István Kozma"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+939,
+3309,
+-336,
+"a",
+"Ivan Shavov",
+"Camille Godel",
+[
+"Iwan Schawow"
+],
+"csak gyenge hasonlóság"
+],
+[
+939,
+3309,
+-337,
+"a",
+"Ivan Shavov",
+"Tadeusz Bednarek",
+[
+"Iwan Schawow"
+],
+"nincs hasonló nevű"
+],
+[
+939,
+3309,
+3523,
+"a",
+"Ivan Shavov",
+"Badsaryn Süchbaatar",
+[
+"Iwan Schawow"
+],
+"valószínű: hiányos egyezés"
+],
+[
+939,
+3214,
+-338,
+"a",
+"Karl Dodrimont",
+"Yrjö Leppänen",
+[
+"Karl Dodrimont"
+],
+"nincs hasonló nevű"
+],
+[
+931,
+2968,
+-339,
+"a",
+"Koji Sakurama",
+"Dimitar Kerezow",
+[
+"Kōji Sakurama"
+],
+"csak kizárt jelölt: más súly ugyanott"
+],
+[
+938,
+3305,
+-340,
+"a",
+"Mehmet Esenceli",
+"John Krause",
+[
+"Mehmet Esenceli"
+],
+"nincs hasonló nevű"
+],
+[
+938,
+3305,
+-341,
+null,
+"Mehmet Esenceli",
+"Chasen Jafari",
+[
+"Mehmet Esenceli"
+],
+"hasonló név csak más országból"
+],
+[
+936,
+2982,
+-277,
+"a",
+"Nicolae Martinescu",
+"Yacoub Abdoussalloum",
+[
+"Nicolae Martinescu"
+],
+"nincs hasonló nevű"
+],
+[
+936,
+2982,
+3204,
+"b",
+"Nicolae Martinescu",
+"Anisomow",
+[
+"Nicolae Martinescu"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+936,
+3032,
+3414,
+"a",
+"Per Oskar Svensson",
+"Gürbüz Lü",
+[
+"Per Svensson"
+],
+"név: A, közeli év és súly"
+],
+[
+934,
+3300,
+-342,
+"a",
+"Peter Nettekoven",
+"Teruo Fuji",
+[
+"Peter Nettekoven (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+938,
+2571,
+3427,
+"a",
+"Paul Neff",
+"Timo Hankomäki",
+[
+"Paul Neff (Ringer)"
+],
+"név: A, közeli év és súly"
+],
+[
+938,
+2571,
+-340,
+"a",
+"Paul Neff",
+"John Krause",
+[
+"Paul Neff (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+938,
+2571,
+-341,
+null,
+"Paul Neff",
+"Chasen Jafari",
+[
+"Paul Neff (Ringer)"
+],
+"hasonló név csak más országból"
+],
+[
+935,
+3203,
+-343,
+"a",
+"Petar Krumov",
+"M. Ackermann",
+[
+"Petar Krumow"
+],
+"nincs hasonló nevű"
+],
+[
+938,
+3304,
+-341,
+"a",
+"Richard Joseph Sanders",
+"Chasen Jafari",
+[
+"Richard Sanders"
+],
+"hasonló név csak más országból"
+],
+[
+932,
+3146,
+-163,
+"a",
+"Roman Rurua",
+"Petrus Fourie",
+[
+"Roman Rurua"
+],
+"nincs hasonló nevű"
+],
+[
+932,
+3146,
+-344,
+"a",
+"Roman Rurua",
+"Mohamed Marsouk",
+[
+"Roman Rurua"
+],
+"csak gyenge hasonlóság"
+],
+[
+932,
+2991,
+-163,
+"a",
+"Ronald Finley",
+"Petrus Fourie",
+[
+"Ronald Finley"
+],
+"nincs hasonló nevű"
+],
+[
+932,
+2991,
+-344,
+null,
+"Ronald Finley",
+"Mohammed Marsouk",
+[
+"Ronald Finley"
+],
+"csak gyenge hasonlóság"
+],
+[
+944,
+2999,
+-345,
+"a",
+"Said Mustafov",
+"Yoshito Ito",
+[
+"Said Mustafow"
+],
+"csak gyenge hasonlóság"
+],
+[
+934,
+3298,
+-346,
+"a",
+"Wiktor Igumenow",
+"Mohamed Fayaz",
+[
+"Wiktor Michailowitsch Igumenow"
+],
+"hasonló név csak más országból"
+],
+[
+936,
+3235,
+-277,
+"a",
+"Aimo Maeenpaeae",
+"Yacoub Abousalloum",
+[
+"Aimo Mäenpää"
+],
+"nincs hasonló nevű"
+],
+[
+936,
+3235,
+-347,
+"a",
+"Aimo Maeenpaeae",
+"Gets Johannes Viljoen",
+[
+"Aimo Mäenpää"
+],
+"nincs hasonló nevű"
+],
+[
+943,
+2674,
+-348,
+"a",
+"Prodan Gardshev",
+"Peter Lockyer",
+[
+"Prodan Gardschew"
+],
+"hasonló név csak más országból"
+],
+[
+943,
+2674,
+2714,
+null,
+"Prodan Gardshev",
+"Géza Hollósi",
+[
+"Prodan Gardschew"
+],
+"név: A, közeli év és súly"
+],
+[
+934,
+2900,
+-346,
+"b",
+"Russell Camillieri",
+"Mohammad Fayaz",
+[
+"Russell Camilleri"
+],
+"csak gyenge hasonlóság"
+],
+[
+935,
+2881,
+-343,
+"a",
+"Stig Persson",
+"M. Ackermann",
+[
+"Stig Persson"
+],
+"nincs hasonló nevű"
+],
+[
+759,
+2903,
+-365,
+"a",
+"Alexander Medved",
+"Samarai",
+[
+"Alexander Wassiljewitsch Medwed"
+],
+"csak gyenge hasonlóság"
+],
+[
+748,
+2874,
+-350,
+"a",
+"Alfred Tischendorf",
+"Mohammad Arabi",
+[
+"Alfred Tischendorf"
+],
+"csak gyenge hasonlóság"
+],
+[
+748,
+2874,
+-351,
+"a",
+"Alfred Tischendorf",
+"Jaan Roots",
+[
+"Alfred Tischendorf"
+],
+"hasonló név csak más országból"
+],
+[
+756,
+2874,
+-352,
+"a",
+"Alfred Tischendorf",
+"J. Frost",
+[
+"Alfred Tischendorf"
+],
+"nincs hasonló nevű"
+],
+[
+752,
+2708,
+-353,
+"a",
+"Ali Aliev",
+"Kim Koong-Rak",
+[
+"Ali Surkanajewitsch Alijew"
+],
+"csak gyenge hasonlóság"
+],
+[
+747,
+2812,
+-354,
+"a",
+"Branislav Martinovic",
+"Allan Sundström",
+[
+"Branislav Martinović"
+],
+"nincs hasonló nevű"
+],
+[
+747,
+2812,
+-355,
+"a",
+"Branislav Martinovic",
+"Toshiyuki Sawauchi",
+[
+"Branislav Martinović"
+],
+"nincs hasonló nevű"
+],
+[
+747,
+2812,
+2811,
+"b",
+"Branislav Martinovic",
+"Awtandil Koridse",
+[
+"Branislav Martinović"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+758,
+2240,
+-356,
+"a",
+"Gholamreza Takhti",
+"R. Nola",
+[
+"Gholamreza Takhti"
+],
+"csak kizárt jelölt: kor"
+],
+[
+748,
+2816,
+-351,
+null,
+"Guenter Maritschnigg",
+"Jaan Roots",
+[
+"Günther Maritschnigg"
+],
+"hasonló név csak más országból"
+],
+[
+757,
+2798,
+-357,
+"a",
+"Hans Yngve Antonsson",
+"B. Courtney",
+[
+"Hans Antonsson"
+],
+"csak gyenge hasonlóság"
+],
+[
+758,
+2647,
+-356,
+"a",
+"Herbert Albrecht",
+"R. Nola",
+[
+"Herbert Albrecht (Ringer)"
+],
+"csak kizárt jelölt: kor"
+],
+[
+753,
+2378,
+-358,
+"a",
+"Hueseyin Akbas",
+"Gelendon",
+[
+"Hüseyin Akbaş"
+],
+"nincs hasonló nevű"
+],
+[
+753,
+2378,
+-359,
+"a",
+"Hueseyin Akbas",
+"Lee Jung-Sik",
+[
+"Hüseyin Akbaş"
+],
+"csak kizárt jelölt: kor"
+],
+[
+753,
+2886,
+-358,
+"a",
+"Janos Varga",
+"Gelendon",
+[
+"János Varga"
+],
+"nincs hasonló nevű"
+],
+[
+753,
+2886,
+-359,
+"a",
+"Janos Varga",
+"Lee Jung-sik",
+[
+"János Varga"
+],
+"csak kizárt jelölt: kor"
+],
+[
+755,
+2892,
+-360,
+"a",
+"Mohammad Ali Sanatkaran",
+"Beauponnat",
+[
+"Mohammad-Ali Sanatkaran"
+],
+"nincs hasonló nevű"
+],
+[
+752,
+2571,
+2910,
+"a",
+"Paul Neff",
+"Traya",
+[
+"Paul Neff (Ringer)"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+748,
+2638,
+-350,
+"a",
+"Valeriu Bularca",
+"Mohammad Arabi",
+[
+"Valeriu Bularca"
+],
+"csak gyenge hasonlóság"
+],
+[
+748,
+2638,
+-351,
+null,
+"Valeriu Bularca",
+"Jaan Roots",
+[
+"Valeriu Bularca"
+],
+"csak gyenge hasonlóság"
+],
+[
+754,
+2793,
+-361,
+"a",
+"Vladimir Rubashvili",
+"Surat Singh",
+[
+"Wladimir Grigorjewitsch Rubaschwili"
+],
+"csak gyenge hasonlóság"
+],
+[
+755,
+2667,
+-360,
+"a",
+"Vladimir Sinyavski",
+"Beauponnat",
+[
+"Wolodymyr Synjawskyj"
+],
+"nincs hasonló nevű"
+],
+[
+755,
+2667,
+-362,
+"a",
+"Vladimir Sinyavski",
+"Firdaus Rahman",
+[
+"Wolodymyr Synjawskyj"
+],
+"hasonló név csak más országból"
+],
+[
+756,
+2396,
+-363,
+"a",
+"Yutaka Kaneko",
+"Kim Chang-Hwang",
+[
+"Yutaka Kaneko"
+],
+"csak gyenge hasonlóság"
+],
+[
+757,
+2583,
+-364,
+"a",
+"Ismail Ogan",
+"Oh Jei-Young",
+[
+"İsmail Ogan"
+],
+"nincs hasonló nevű"
+],
+[
+751,
+2649,
+-365,
+"a",
+"Ivan Bogdan",
+"Buck Samarai",
+[
+"Iwan Bohdan"
+],
+"csak gyenge hasonlóság"
+],
+[
+749,
+2724,
+-366,
+"b",
+"Rene Schiermeyer",
+"Abbas Golmakhani",
+[
+"René Schiermeyer"
+],
+"csak gyenge hasonlóság"
+],
+[
+749,
+2900,
+2714,
+"b",
+"Russell Camillieri",
+"Géza Hollósi",
+[
+"Russell Camilleri"
+],
+"név: A, közeli év és súly"
+],
+[
+1140,
+3779,
+115965,
+"a",
+"Peter Germer",
+"Topór",
+[
+"Peter Germer"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+1177,
+3883,
+-367,
+"a",
+"Adolf Seger",
+"Pasqual Palombo",
+[
+"Adolf Seger"
+],
+"nincs hasonló nevű"
+],
+[
+1176,
+3064,
+-368,
+"a",
+"Abdullah Ardabili Movahed",
+"Leoncie Aguleira",
+[
+"Abdollah Movahed"
+],
+"nincs hasonló nevű"
+],
+[
+1189,
+3596,
+-369,
+"a",
+"Alexander Jurkewitsch",
+"Hiroyoshi Fujigawa",
+[
+"Alexander Michailowitsch Jurkewitsch"
+],
+"nincs hasonló nevű"
+],
+[
+1179,
+2901,
+-369,
+"a",
+"Boris Michailowitsch Gurewitsch",
+"Hiroyoshi Fujigawa",
+[
+"Boris Michailowitsch Gurewitsch"
+],
+"nincs hasonló nevű"
+],
+[
+1174,
+3673,
+3523,
+"a",
+"Donald Behm",
+"Badsaryn Süchbaatar",
+[
+"Donald Behm"
+],
+"valószínű: hiányos egyezés"
+],
+[
+1174,
+3673,
+-370,
+"a",
+"Donald Behm",
+"Karl Staric",
+[
+"Donald Behm"
+],
+"nincs hasonló nevű"
+],
+[
+1187,
+3025,
+3297,
+"a",
+"Eero Tapio",
+"Dragomir Raitschew",
+[
+"Eero Tapio"
+],
+"név: A, közeli év és súly"
+],
+[
+1188,
+3131,
+-371,
+"a",
+"Jan Karstroem",
+"Philipp Wells",
+[
+"Jan Kårström"
+],
+"csak gyenge hasonlóság"
+],
+[
+1185,
+3189,
+-372,
+"a",
+"Martti Laakso",
+"Carlos Torres",
+[
+"Martti Laakso"
+],
+"hasonló név csak más országból"
+],
+[
+1185,
+3189,
+-373,
+"a",
+"Martti Laakso",
+"Akhbar Yodolaki",
+[
+"Martti Laakso"
+],
+"nincs hasonló nevű"
+],
+[
+1188,
+3199,
+-374,
+"a",
+"Milan Nenadic",
+"Carlos Rojas",
+[
+"Milan Nenadić"
+],
+"csak gyenge hasonlóság"
+],
+[
+1190,
+3544,
+-176,
+"a",
+"Nikolai Yakovenko",
+"Ernie Fulton",
+[
+"Nikolai Iwanowitsch Jakowenko"
+],
+"nincs hasonló nevű"
+],
+[
+1189,
+3669,
+-375,
+"a",
+"Niculae Negut",
+"Elione Francone",
+[
+"Nicolae Neguț"
+],
+"csak gyenge hasonlóság"
+],
+[
+1184,
+2571,
+-370,
+"a",
+"Paul Neff",
+"Karl Staric",
+[
+"Paul Neff (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+1183,
+3343,
+-376,
+"a",
+"Petar Kirov",
+"Arthur Chavez",
+[
+"Petar Kirow"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1188,
+3203,
+-377,
+"a",
+"Petar Krumov",
+"Larry Spears",
+[
+"Petar Krumow"
+],
+"nincs hasonló nevű"
+],
+[
+1173,
+3304,
+-378,
+"a",
+"Richard Joseph Sanders",
+"Yasu Genekasu",
+[
+"Richard Sanders"
+],
+"csak kizárt jelölt: kor"
+],
+[
+1187,
+3972,
+-379,
+"a",
+"Werner Schroeter",
+"Gerald Bennet",
+[
+"Werner Schröter (Politiker)"
+],
+"nincs hasonló nevű"
+],
+[
+1177,
+3677,
+-379,
+"a",
+"Wayne Turner Wells",
+"Gerald Bonnet",
+[
+"Wayne Wells"
+],
+"nincs hasonló nevű"
+],
+[
+1175,
+3449,
+-380,
+"a",
+"Werner Hettich",
+"Bill Jensen",
+[
+"Werner Hettich"
+],
+"hasonló név csak más országból"
+],
+[
+1188,
+3817,
+-381,
+"a",
+"Omar Bliadze",
+"Larry Spean",
+[
+"Omar Bliadse"
+],
+"nincs hasonló nevű"
+],
+[
+1185,
+3449,
+-372,
+"a",
+"Werner Hettich",
+"Carlos Torres",
+[
+"Werner Hettich"
+],
+"hasonló név csak más országból"
+],
+[
+395,
+1752,
+1754,
+"a",
+"Paul Daetwyler",
+"Dzymala",
+[
+"Paul Dätwyler"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+597,
+2493,
+-382,
+"a",
+"Adelmo Bulgarelli",
+"János Solyom",
+[
+"Adelmo Bulgarelli"
+],
+"csak kizárt jelölt: kor"
+],
+[
+598,
+2495,
+-383,
+"a",
+"Alexander Masur",
+"Kolu Kolew",
+[
+"Alexander Grigorjewitsch Masur"
+],
+"csak gyenge hasonlóság"
+],
+[
+598,
+2047,
+2109,
+"a",
+"Bertil Antonsson",
+"Johannes Arts",
+[
+"Bertil Antonsson"
+],
+"név: A, közeli év és súly"
+],
+[
+598,
+2047,
+-384,
+"a",
+"Bertil Antonsson",
+"Ferenc Fülöp",
+[
+"Bertil Antonsson"
+],
+"nincs hasonló nevű"
+],
+[
+596,
+2489,
+-385,
+"a",
+"Branislav Simic",
+"Hendrik De Nijs",
+[
+"Branislav Simić"
+],
+"nincs hasonló nevű"
+],
+[
+596,
+2488,
+-385,
+"a",
+"Dimitar Dobrev",
+"Hendrik De Nijs",
+[
+"Dimitar Dobrew"
+],
+"nincs hasonló nevű"
+],
+[
+592,
+2231,
+-386,
+"a",
+"Edvin Vesterby",
+"Karl Ditter",
+[
+"Edvin Vesterby"
+],
+"csak kizárt jelölt: kor"
+],
+[
+593,
+2476,
+-387,
+"a",
+"Francisco Horvath",
+"Bohumil Kurz",
+[
+"Francisc Horvath"
+],
+"nincs hasonló nevű"
+],
+[
+593,
+2476,
+-388,
+"a",
+"Francisco Horvath",
+"Nikolaos Simantaris",
+[
+"Francisc Horvath"
+],
+"csak kizárt jelölt: kor"
+],
+[
+593,
+2476,
+-389,
+"a",
+"Francisco Horvath",
+"Helmut Höhenberger",
+[
+"Francisc Horvath"
+],
+"nincs hasonló nevű"
+],
+[
+596,
+2372,
+-390,
+"a",
+"Giwi Kartosija",
+"Jan Majewics",
+[
+"Giwi Kartosia"
+],
+"nincs hasonló nevű"
+],
+[
+594,
+2121,
+2323,
+"a",
+"Gustav Freij",
+"Cuc",
+[
+"Gustav Freij"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+594,
+2477,
+-391,
+"a",
+"Grigori Garmanik",
+"Otto Schmittner",
+[
+"Grigori Alexandrowitsch Gamarnik"
+],
+"nincs hasonló nevű"
+],
+[
+598,
+2496,
+-383,
+"a",
+"Hamit Kaplan",
+"Kolu Kolew",
+[
+"Hamit Kaplan"
+],
+"csak gyenge hasonlóság"
+],
+[
+596,
+2486,
+-392,
+"a",
+"Horst Hess",
+"Kleisinger",
+[
+"Horst Heß"
+],
+"nincs hasonló nevű"
+],
+[
+596,
+2486,
+-393,
+"a",
+"Horst Hess",
+"Splitek",
+[
+"Horst Heß"
+],
+"nincs hasonló nevű"
+],
+[
+591,
+2378,
+-394,
+"a",
+"Hueseyin Akbas",
+"Alexander Ruszi",
+[
+"Hüseyin Akbaş"
+],
+"nincs hasonló nevű"
+],
+[
+591,
+2287,
+-395,
+"a",
+"Ignazio Fabra",
+"Hans Eriksen",
+[
+"Ignazio Fabra"
+],
+"csak gyenge hasonlóság"
+],
+[
+591,
+2287,
+-396,
+"a",
+"Ignazio Fabra",
+"Lubomir Brussew",
+[
+"Ignazio Fabra"
+],
+"nincs hasonló nevű"
+],
+[
+598,
+2050,
+-384,
+"a",
+"Josef Ruzicka",
+"Ferenc Fülöp",
+[
+"Josef Růžička"
+],
+"nincs hasonló nevű"
+],
+[
+598,
+2050,
+-397,
+"a",
+"Josef Ruzicka",
+"Georgios Georgoulis",
+[
+"Josef Růžička"
+],
+"nincs hasonló nevű"
+],
+[
+592,
+2058,
+-398,
+"a",
+"Pietro Lombardi",
+"Kjell-Steen Nielsen",
+[
+"Pietro Lombardi (Ringer)"
+],
+"hasonló név csak más országból"
+],
+[
+592,
+2058,
+-399,
+"a",
+"Pietro Lombardi",
+"Gerhard Alflen",
+[
+"Pietro Lombardi (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+593,
+2296,
+-400,
+"a",
+"Umberto Trippa",
+"Hendrik Alflen",
+[
+"Umberto Trippa"
+],
+"nincs hasonló nevű"
+],
+[
+597,
+2491,
+-382,
+"a",
+"Veikko Lahti",
+"Janos Solyom",
+[
+"Veikko Lahti"
+],
+"csak kizárt jelölt: kor"
+],
+[
+597,
+2490,
+-401,
+"a",
+"Valentin Nikolaev",
+"Anton Groselj",
+[
+"Walentin Wladimirowitsch Nikolajew"
+],
+"nincs hasonló nevű"
+],
+[
+592,
+2470,
+-402,
+"a",
+"Wladimir Staschkewitsch",
+"Mojtabavi",
+[
+"Wladimir Petrowitsch Staschkewitsch"
+],
+"csak gyenge hasonlóság"
+],
+[
+592,
+2470,
+-386,
+"a",
+"Wladimir Staschkewitsch",
+"Karl Ditter",
+[
+"Wladimir Petrowitsch Staschkewitsch"
+],
+"csak kizárt jelölt: kor"
+],
+[
+595,
+2480,
+-403,
+"a",
+"Vladimir Maneev",
+"Reinhold Bettschen",
+[
+"Wladimir Petrowitsch Manejew"
+],
+"nincs hasonló nevű"
+],
+[
+596,
+2258,
+-393,
+"a",
+"Ismet Atli",
+"Splitek",
+[
+"İsmet Atlı"
+],
+"nincs hasonló nevű"
+],
+[
+596,
+2258,
+-404,
+"a",
+"Ismet Atli",
+"Lazăr Bujor",
+[
+"İsmet Atlı"
+],
+"csak gyenge hasonlóság"
+],
+[
+594,
+2370,
+-405,
+"a",
+"Kyoesti Emil Lehtonen",
+"Anastasios Moissidis",
+[
+"Kyösti Lehtonen"
+],
+"csak gyenge hasonlóság"
+],
+[
+594,
+2319,
+-406,
+"a",
+"Mikulas Athanasow",
+"Burhan Pandül",
+[
+"Mikuláš Athanasov"
+],
+"nincs hasonló nevű"
+],
+[
+594,
+2319,
+-407,
+"a",
+"Mikulas Athanasow",
+"Hans Both",
+[
+"Mikuláš Athanasov"
+],
+"nincs hasonló nevű"
+],
+[
+647,
+2185,
+-408,
+"a",
+"Borivoje Vukov",
+"Willy Nielsen",
+[
+"Borivoje Vukov"
+],
+"csak gyenge hasonlóság"
+],
+[
+647,
+2185,
+-409,
+"a",
+"Borivoje Vukov",
+"Jan Hořnak",
+[
+"Borivoje Vukov"
+],
+"nincs hasonló nevű"
+],
+[
+652,
+2488,
+-410,
+"a",
+"Dimitar Dobrev",
+"Niculae Baciu",
+[
+"Dimitar Dobrew"
+],
+"csak gyenge hasonlóság"
+],
+[
+647,
+2363,
+2529,
+"b",
+"Dumitru Pirvulescu",
+"Dursun Ali Eğribaş",
+[
+"Dumitru Pârvulescu"
+],
+"név: A, közeli év és súly"
+],
+[
+649,
+2633,
+-411,
+"a",
+"Franz Schmitt",
+"Klaus Kropka",
+[
+"Franz Schmitt (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+649,
+2633,
+-412,
+"a",
+"Franz Schmitt",
+"Johann Marte",
+[
+"Franz Schmitt (Ringer)"
+],
+"csak gyenge hasonlóság"
+],
+[
+652,
+2372,
+-410,
+"a",
+"Giwi Kartosija",
+"Niculae Baciu",
+[
+"Giwi Kartosia"
+],
+"csak gyenge hasonlóság"
+],
+[
+651,
+2477,
+111946,
+"a",
+"Grigori Garmanik",
+"Siegfried Schäfer",
+[
+"Grigori Alexandrowitsch Gamarnik"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+651,
+2477,
+-413,
+"a",
+"Grigori Garmanik",
+"Zsibrita",
+[
+"Grigori Alexandrowitsch Gamarnik"
+],
+"nincs hasonló nevű"
+],
+[
+653,
+2646,
+-414,
+"a",
+"Gheorghe Popovici",
+"Evangelos Frankiadakis",
+[
+"Gheorghe Popovici (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+653,
+2646,
+-415,
+"a",
+"Gheorghe Popovici",
+"Boleslaw Sidorowics",
+[
+"Gheorghe Popovici (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+654,
+2496,
+-416,
+"a",
+"Hamit Kaplan",
+"Karel Šimsek",
+[
+"Hamit Kaplan"
+],
+"nincs hasonló nevű"
+],
+[
+652,
+2486,
+-417,
+"a",
+"Horst Hess",
+"Witner",
+[
+"Horst Heß"
+],
+"csak gyenge hasonlóság"
+],
+[
+654,
+2652,
+-404,
+"a",
+"Janos Reznak",
+"Lazar Bujor",
+[
+"János Reznák"
+],
+"csak gyenge hasonlóság"
+],
+[
+652,
+2642,
+-417,
+"a",
+"Lothar Metz",
+"Witner",
+[
+"Lothar Metz (Ringer)"
+],
+"csak gyenge hasonlóság"
+],
+[
+654,
+2650,
+-418,
+"a",
+"Ljutwi Dshiber Akhmedov",
+"Czeslaw Walicht",
+[
+"Ljutwi Dschiber Achmedow"
+],
+"nincs hasonló nevű"
+],
+[
+647,
+2228,
+-419,
+"a",
+"Maurice Mewis",
+"Velkow",
+[
+"Maurice Mewis"
+],
+"csak kizárt jelölt: kor"
+],
+[
+647,
+2228,
+2529,
+null,
+"Maurice Mewis",
+"Dursun Ali Eğribaş",
+[
+"Maurice Mewis"
+],
+"név: A, közeli év és súly"
+],
+[
+649,
+2474,
+-420,
+"a",
+"Muezahir Sille",
+"Kjell Johansson",
+[
+"Müzahir Sille"
+],
+"csak kizárt jelölt: kor"
+],
+[
+649,
+2474,
+-421,
+"a",
+"Muezahir Sille",
+"Micula",
+[
+"Müzahir Sille"
+],
+"csak kizárt jelölt: kor"
+],
+[
+648,
+2629,
+-422,
+"a",
+"Oleg Karavaev",
+"Poul Andersen",
+[
+"Oleg Nikolajewitsch Karawajew"
+],
+"hasonló név csak más országból"
+],
+[
+654,
+2651,
+-418,
+"a",
+"Ragnar Svensson",
+"Czesław Walicht",
+[
+"Ragnar Svensson"
+],
+"nincs hasonló nevű"
+],
+[
+654,
+2651,
+2497,
+null,
+"Ragnar Svensson",
+"Ladislav Bakšaj",
+[
+"Ragnar Svensson"
+],
+"név: A, közeli év és súly"
+],
+[
+653,
+2541,
+-423,
+"a",
+"Petko Sirakov Atanasov",
+"Necati Morgül",
+[
+"Petko Sirakow"
+],
+"nincs hasonló nevű"
+],
+[
+653,
+2541,
+-414,
+"a",
+"Petko Sirakov Atanasov",
+"Evangelos Frankiadakis",
+[
+"Petko Sirakow"
+],
+"nincs hasonló nevű"
+],
+[
+653,
+2487,
+-423,
+"a",
+"Rune Jansson",
+"Necati Morgul",
+[
+"Rune Jansson"
+],
+"nincs hasonló nevű"
+],
+[
+651,
+2638,
+3404,
+"a",
+"Valeriu Bularca",
+"Werner Hoppe",
+[
+"Valeriu Bularca"
+],
+"név: A, közeli év és súly"
+],
+[
+651,
+2638,
+2977,
+"a",
+"Valeriu Bularca",
+"Bjarne Ansbøl",
+[
+"Valeriu Bularca"
+],
+"név: A, közeli év és súly"
+],
+[
+649,
+2470,
+-424,
+"a",
+"Wladimir Staschkewitsch",
+"Ruchert",
+[
+"Wladimir Petrowitsch Staschkewitsch"
+],
+"csak gyenge hasonlóság"
+],
+[
+654,
+2649,
+-404,
+"a",
+"Ivan Bogdan",
+"Lazăr Bujor",
+[
+"Iwan Bohdan"
+],
+"csak gyenge hasonlóság"
+],
+[
+653,
+2645,
+-415,
+"a",
+"Rostom Abachidze",
+"Boleslaw Sidorowics",
+[
+"Rostom Abaschidse"
+],
+"nincs hasonló nevű"
+],
+[
+356,
+1571,
+1678,
+"a",
+"Marcello Nizzola",
+"Adolphe Lambert",
+[
+"Marcello Nizzola"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+552,
+2362,
+-425,
+"a",
+"Ahmet Bilek",
+"Anton Valteiner",
+[
+"Ahmet Bilek"
+],
+"nincs hasonló nevű"
+],
+[
+557,
+2039,
+-426,
+"a",
+"Axel Groenberg",
+"Karel Souček",
+[
+"Axel Grönberg"
+],
+"csak kizárt jelölt: kor"
+],
+[
+557,
+2039,
+-427,
+"a",
+"Axel Groenberg",
+"Vasile Onoiu",
+[
+"Axel Grönberg"
+],
+"nincs hasonló nevű"
+],
+[
+553,
+2311,
+-428,
+"a",
+"Artjom Terjan",
+"Hugo Heuser",
+[
+"Artjom Sarkissowitsch Terjan"
+],
+"nincs hasonló nevű"
+],
+[
+559,
+2047,
+-429,
+"a",
+"Bertil Antonsson",
+"Josip Bajer",
+[
+"Bertil Antonsson"
+],
+"csak gyenge hasonlóság"
+],
+[
+554,
+2367,
+-430,
+"a",
+"Elie Naasan",
+"Petter Nordlund",
+[
+"Elie Naasan"
+],
+"csak kizárt jelölt: kor"
+],
+[
+554,
+2367,
+-431,
+"a",
+"Elie Naasan",
+"Guido Copat",
+[
+"Elie Naasan"
+],
+"nincs hasonló nevű"
+],
+[
+554,
+2367,
+2314,
+"a",
+"Elie Naasan",
+"Imre Polyák",
+[
+"Elie Naasan"
+],
+"név: A, közeli év és súly"
+],
+[
+557,
+2372,
+-427,
+"a",
+"Giwi Kartosija",
+"Vasile Onoiu",
+[
+"Giwi Kartosia"
+],
+"nincs hasonló nevű"
+],
+[
+555,
+2121,
+-432,
+"a",
+"Gustav Freij",
+"Willi Mayer",
+[
+"Gustav Freij"
+],
+"csak gyenge hasonlóság"
+],
+[
+552,
+2229,
+-425,
+"a",
+"Heinrich Weber",
+"Valteiner",
+[
+"Heinrich Weber (Ringer, 1923)"
+],
+"nincs hasonló nevű"
+],
+[
+554,
+2313,
+-433,
+"a",
+"Yakov Punkin",
+"Anton König",
+[
+"Jakow Grigorjewitsch Punkin"
+],
+"nincs hasonló nevű"
+],
+[
+559,
+1949,
+-429,
+"a",
+"Johannes Kotkas",
+"Josip Bajer",
+[
+"Johannes Kotkas"
+],
+"csak gyenge hasonlóság"
+],
+[
+558,
+2374,
+-434,
+"a",
+"Kurt Rusterholz",
+"Artzi",
+[
+"Kurt Rusterholz"
+],
+"csak kizárt jelölt: kor"
+],
+[
+558,
+2374,
+2587,
+"a",
+"Kurt Rusterholz",
+"Kurt Soukop",
+[
+"Kurt Rusterholz"
+],
+"név: A, közeli év és súly"
+],
+[
+556,
+2086,
+-435,
+"a",
+"Miklos Szilvasy",
+"Gunnar Henningsen",
+[
+"Miklós Szilvásy"
+],
+"nincs hasonló nevű"
+],
+[
+554,
+2021,
+-389,
+"a",
+"Olle Anderberg",
+"Helmut Höhenberger",
+[
+"Olle Anderberg"
+],
+"nincs hasonló nevű"
+],
+[
+556,
+2177,
+-436,
+"a",
+"Per Berlin",
+"Hendrik Stoltz",
+[
+"Per Berlin"
+],
+"nincs hasonló nevű"
+],
+[
+556,
+2177,
+111841,
+"a",
+"Per Berlin",
+"Béla Cucic",
+[
+"Per Berlin"
+],
+"valószínű: hiányos egyezés"
+],
+[
+559,
+2132,
+-437,
+"a",
+"Taisto Ilmari Kangasniemi",
+"Josef Schuster",
+[
+"Taisto Kangasniemi"
+],
+"csak gyenge hasonlóság"
+],
+[
+559,
+2132,
+-438,
+"a",
+"Taisto Ilmari Kangasniemi",
+"László Soltész",
+[
+"Taisto Kangasniemi"
+],
+"csak kizárt jelölt: kor"
+],
+[
+554,
+2296,
+-439,
+"a",
+"Umberto Trippa",
+"Ruevan Benker",
+[
+"Umberto Trippa"
+],
+"nincs hasonló nevű"
+],
+[
+554,
+2296,
+-430,
+"a",
+"Umberto Trippa",
+"Petter Nordlund",
+[
+"Umberto Trippa"
+],
+"csak kizárt jelölt: kor"
+],
+[
+554,
+2296,
+2314,
+"a",
+"Umberto Trippa",
+"Imre Polyák",
+[
+"Umberto Trippa"
+],
+"név: A, közeli év és súly"
+],
+[
+553,
+2310,
+-441,
+"a",
+"Zakaria Chihab",
+"Karl-Heinz Bauer",
+[
+"Zakaria Chihab"
+],
+"csak gyenge hasonlóság"
+],
+[
+557,
+2258,
+-392,
+"a",
+"Ismet Atli",
+"Kleisinger",
+[
+"İsmet Atlı"
+],
+"nincs hasonló nevű"
+],
+[
+557,
+2373,
+-442,
+"a",
+"Hans Sterr",
+"Bonfil",
+[
+"Johann Sterr"
+],
+"nincs hasonló nevű"
+],
+[
+557,
+2373,
+-392,
+"a",
+"Hans Sterr",
+"Kleisinger",
+[
+"Johann Sterr"
+],
+"nincs hasonló nevű"
+],
+[
+556,
+2037,
+-405,
+"a",
+"René Chesneau",
+"Anastasios Moissidis",
+[
+"René Chesneau"
+],
+"csak gyenge hasonlóság"
+],
+[
+4188,
+6527,
+-443,
+"a",
+"Andrzej Malina",
+"Zlatarow",
+[
+"Andrzej Malina"
+],
+"hasonló név csak más országból"
+],
+[
+4181,
+7352,
+-444,
+"a",
+"Bernd Scherer",
+"Sefit Aydin",
+[
+"Bernd Scherer"
+],
+"nincs hasonló nevű"
+],
+[
+4180,
+10400,
+-445,
+"a",
+"David Gobedishvili",
+"Kadirogullari",
+[
+"Dawit Gobedschischwili"
+],
+"nincs hasonló nevű"
+],
+[
+4174,
+6195,
+6656,
+"a",
+"Guenther Laier",
+"Sneijders",
+[
+"Günter Laier"
+],
+"egynevű: azonos súly, közeli év, azonos ország, 1–2 betű eltérés"
+],
+[
+4188,
+7613,
+-446,
+"a",
+"Igor Kanygin",
+"Kefalas",
+[
+"Igor Wladimirowitsch Kanygin"
+],
+"hasonló név csak más országból"
+],
+[
+4177,
+9059,
+5749,
+"a",
+"Jozef Lohyna",
+"Fodorea",
+[
+"Jozef Lohyňa"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+4174,
+7487,
+8198,
+"a",
+"Lutz Remus",
+"Kalaigidis",
+[
+"Lutz Remus"
+],
+"egynevű: azonos súly, közeli év, azonos ország, 1–2 betű eltérés"
+],
+[
+4176,
+5601,
+8202,
+"a",
+"Martin Knosp",
+"Domaschin",
+[
+"Martin Knosp"
+],
+"egynevű: azonos súly, közeli év, azonos ország, 1–2 betű eltérés"
+],
+[
+4186,
+9085,
+9241,
+"a",
+"Michail Mamiashvili",
+"Taskiran",
+[
+"Michail Gerasijewitsch Mamiaschwili"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+4186,
+9085,
+6807,
+"a",
+"Michail Mamiashvili",
+"Kasap",
+[
+"Michail Gerasijewitsch Mamiaschwili"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+4177,
+9365,
+7181,
+"a",
+"Reiner Trik",
+"Dermigakis",
+[
+"Reiner Trik"
+],
+"egynevű: azonos súly, közeli év, azonos ország, 1–2 betű eltérés"
+],
+[
+4186,
+6099,
+9241,
+"a",
+"Roger Tallroth",
+"Taskiran",
+[
+"Roger Tallroth"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+4175,
+6859,
+10956,
+"a",
+"Simeon Shterev",
+"Cendea",
+[
+"Simeon Schterew (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+4187,
+8588,
+-447,
+"a",
+"Tibor Komaromi",
+"Rolleczeck",
+[
+"Tibor Komáromi"
+],
+"nincs hasonló nevű"
+],
+[
+4175,
+8485,
+-448,
+"a",
+"Arsen Fadzayev",
+"Guiterrez",
+[
+"Arsen Suleimanowitsch Fadsajew"
+],
+"hasonló név csak más országból"
+],
+[
+4175,
+8485,
+6651,
+"a",
+"Arsen Fadzayev",
+"Rolf Schüler",
+[
+"Arsen Suleimanowitsch Fadsajew"
+],
+"valószínű: hiányos egyezés"
+],
+[
+4175,
+5664,
+11022,
+"b",
+"Jukka Matti Rauhala",
+"R. Neyer",
+[
+"Jukka Rauhala"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+4177,
+7176,
+8615,
+"a",
+"Necmi Gencalp",
+"Korpas",
+[
+"Necmi Gençalp"
+],
+"egynevű: azonos súly, közeli év, azonos ország, 1–2 betű eltérés"
+],
+[
+672,
+2708,
+-449,
+"a",
+"Ali Aliev",
+"Dimitrios Raptakis",
+[
+"Ali Surkanajewitsch Alijew"
+],
+"nincs hasonló nevű"
+],
+[
+678,
+2715,
+-450,
+null,
+"Dieter Rauhbach",
+"Lucjan Stepczyński",
+[
+"Dieter Rauchbach"
+],
+"nincs hasonló nevű"
+],
+[
+675,
+2658,
+2579,
+null,
+"Eniu Valchev-Dimov",
+"Hayrullah Sahin",
+[
+"Enjo Waltschew"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+678,
+2240,
+-450,
+"a",
+"Gholamreza Takhti",
+"Lucjak Stepczyński",
+[
+"Gholamreza Takhti"
+],
+"nincs hasonló nevű"
+],
+[
+673,
+2378,
+-451,
+"a",
+"Hueseyin Akbas",
+"Alberto Castellini",
+[
+"Hüseyin Akbaş"
+],
+"nincs hasonló nevű"
+],
+[
+679,
+2650,
+2716,
+null,
+"Ljutwi Dshiber Akhmedov",
+"Sawkus Dscharasow",
+[
+"Ljutwi Dschiber Achmedow"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+672,
+2543,
+-336,
+"a",
+"Mohammad-Ali Khojastepoor",
+"Camille Godel",
+[
+"Mohammad Ali Khojastepour"
+],
+"csak gyenge hasonlóság"
+],
+[
+672,
+2543,
+-449,
+"a",
+"Mohammad-Ali Khojastepoor",
+"Dimitrios Raptakis",
+[
+"Mohammad Ali Khojastepour"
+],
+"nincs hasonló nevű"
+],
+[
+678,
+2541,
+-453,
+"a",
+"Petko Sirakov Atanasov",
+"Tawfik Baha",
+[
+"Petko Sirakow"
+],
+"csak gyenge hasonlóság"
+],
+[
+675,
+2667,
+-454,
+"a",
+"Vladimir Sinyavski",
+"Jaggi",
+[
+"Wolodymyr Synjawskyj"
+],
+"csak kizárt jelölt: kor"
+],
+[
+675,
+2667,
+2579,
+"a",
+"Vladimir Sinyavski",
+"Hayrullah Sahin",
+[
+"Wolodymyr Synjawskyj"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+677,
+2559,
+-455,
+"a",
+"Georgi Shirtladze",
+"Rahmi",
+[
+"Giorgi Schirtladse"
+],
+"csak gyenge hasonlóság"
+],
+[
+677,
+2559,
+-415,
+"a",
+"Georgi Shirtladze",
+"Boleslaw Sidorowics",
+[
+"Giorgi Schirtladse"
+],
+"nincs hasonló nevű"
+],
+[
+677,
+2674,
+-456,
+"a",
+"Prodan Gardshev",
+"Mustapha Kurt",
+[
+"Prodan Gardschew"
+],
+"hasonló név csak más országból"
+],
+[
+566,
+2357,
+-457,
+"a",
+"August Englas",
+"N. Itoh",
+[
+"August Englas"
+],
+"nincs hasonló nevű"
+],
+[
+566,
+2240,
+-458,
+"a",
+"Gholamreza Takhti",
+"Hollander",
+[
+"Gholamreza Takhti"
+],
+"csak kizárt jelölt: kor"
+],
+[
+560,
+2227,
+-459,
+"a",
+"Mahmoud Mollaghassemi",
+"László Völgyi",
+[
+"Mahmoud Mollaghasemi"
+],
+"csak kizárt jelölt: kor"
+],
+[
+564,
+2395,
+-460,
+"a",
+"Mohammad-Ali Fardin",
+"Gonzalo Esquidero",
+[
+"Mohammad Ali Fardin"
+],
+"nincs hasonló nevű"
+],
+[
+561,
+2382,
+2384,
+"a",
+"Mustafa Dagistanli",
+"W. Gigijadse",
+[
+"Mustafa Dağıstanlı"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+564,
+2177,
+-461,
+"a",
+"Per Berlin",
+"Lajos Radics",
+[
+"Per Berlin"
+],
+"csak gyenge hasonlóság"
+],
+[
+562,
+2386,
+-462,
+"a",
+"Shozo Sasahara",
+"Gerhard Füglein",
+[
+"Shōzō Sasahara"
+],
+"nincs hasonló nevű"
+],
+[
+566,
+2181,
+-457,
+"a",
+"Viking Palm",
+"N. Ito",
+[
+"Viking Palm"
+],
+"nincs hasonló nevű"
+],
+[
+564,
+2396,
+-461,
+"a",
+"Yutaka Kaneko",
+"Lajos Radics",
+[
+"Yutaka Kaneko"
+],
+"csak gyenge hasonlóság"
+],
+[
+564,
+2037,
+-463,
+"a",
+"René Chesneau",
+"J. Monaghan",
+[
+"René Chesneau"
+],
+"nincs hasonló nevű"
+],
+[
+564,
+2394,
+-463,
+"a",
+"Vachtang Balawadze",
+"J. Monaghan",
+[
+"Wachtang Balawadse"
+],
+"nincs hasonló nevű"
+],
+[
+487,
+2152,
+-464,
+"b",
+"Adil Candemir",
+"Alois Krešnar",
+[
+"Adil Candemir"
+],
+"nincs hasonló nevű"
+],
+[
+480,
+2162,
+-465,
+"a",
+"Ali Yuecel",
+"Eugen Kronewetter",
+[
+"Ali Yücel"
+],
+"nincs hasonló nevű"
+],
+[
+487,
+2047,
+-464,
+"a",
+"Bertil Antonsson",
+"Alois Kešnar",
+[
+"Bertil Antonsson"
+],
+"nincs hasonló nevű"
+],
+[
+480,
+2185,
+-466,
+"a",
+"Borivoje Vukov",
+"Malaghasan",
+[
+"Borivoje Vukov"
+],
+"nincs hasonló nevű"
+],
+[
+480,
+2185,
+-467,
+"b",
+"Borivoje Vukov",
+"Sidoni",
+[
+"Borivoje Vukov"
+],
+"nincs hasonló nevű"
+],
+[
+480,
+2164,
+-465,
+"a",
+"Bengt Johansson",
+"Eugen Kronewetter",
+[
+"Bengt Johansson (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+484,
+1985,
+2077,
+"a",
+"Celal Atik",
+"Ladislaw Mihalík",
+[
+"Celal Atik"
+],
+"név: A, közeli év és súly"
+],
+[
+484,
+1985,
+111841,
+"a",
+"Celal Atik",
+"Bela Cudzi",
+[
+"Celal Atik"
+],
+"valószínű: hiányos egyezés"
+],
+[
+483,
+2186,
+-468,
+"a",
+"Jozsef Gal",
+"Marko Monastirksi",
+[
+"József Gál"
+],
+"nincs hasonló nevű"
+],
+[
+486,
+2126,
+-469,
+"a",
+"Karl-Erik Nilsson",
+"Michel Davidovici",
+[
+"Karl-Erik Nilsson (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+486,
+2044,
+-470,
+"a",
+"Muharrem Candas",
+"Jovan Gomba",
+[
+"Muharrem Candaş"
+],
+"nincs hasonló nevű"
+],
+[
+482,
+2021,
+-471,
+"a",
+"Olle Anderberg",
+"József Hullay",
+[
+"Olle Anderberg"
+],
+"csak gyenge hasonlóság"
+],
+[
+481,
+2058,
+-472,
+"a",
+"Pietro Lombardi",
+"Alojz Moguljak",
+[
+"Pietro Lombardi (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+481,
+2058,
+-473,
+"a",
+"Pietro Lombardi",
+"Eduard Genton",
+[
+"Pietro Lombardi (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+482,
+2120,
+-474,
+"a",
+"Safi Taha",
+"Ali Saadate",
+[
+"Safi Taha"
+],
+"csak gyenge hasonlóság"
+],
+[
+484,
+2086,
+-435,
+"a",
+"Miklos Szilvasy",
+"Gunnar Henningsen",
+[
+"Miklós Szilvásy"
+],
+"nincs hasonló nevű"
+],
+[
+482,
+2235,
+-387,
+"b",
+"Roger Bielle",
+"Bohumil Kurz",
+[
+"Roger Bielle"
+],
+"nincs hasonló nevű"
+],
+[
+634,
+2553,
+-476,
+"a",
+"Alimbeg Bestaev",
+"Julius Pintea",
+[
+"Alimbeg Borissowitsch Bestajew"
+],
+"nincs hasonló nevű"
+],
+[
+634,
+2553,
+2579,
+null,
+"Alimbeg Bestaev",
+"Hayrullah Sahin",
+[
+"Alimbeg Borissowitsch Bestajew"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+632,
+2378,
+-477,
+"a",
+"Hueseyin Akbas",
+"Alois Tusch",
+[
+"Hüseyin Akbaş"
+],
+"nincs hasonló nevű"
+],
+[
+631,
+2379,
+-478,
+"a",
+"Mirian Zalkalamanidze",
+"Dzendow",
+[
+"Mirian Zalkalamanidse"
+],
+"nincs hasonló nevű"
+],
+[
+631,
+2379,
+-479,
+"a",
+"Mirian Zalkalamanidze",
+"Boleslaw Klein",
+[
+"Mirian Zalkalamanidse"
+],
+"nincs hasonló nevű"
+],
+[
+635,
+2395,
+-480,
+"a",
+"Mohammad-Ali Fardin",
+"Erich Kunz",
+[
+"Mohammad Ali Fardin"
+],
+"nincs hasonló nevű"
+],
+[
+633,
+2382,
+-481,
+"a",
+"Mustafa Dagistanli",
+"Franz Swoboda",
+[
+"Mustafa Dağıstanlı"
+],
+"nincs hasonló nevű"
+],
+[
+636,
+2557,
+-415,
+"a",
+"Nikola Stantchev",
+"Boleslaw Sidorowics",
+[
+"Nikola Stantschew"
+],
+"nincs hasonló nevű"
+],
+[
+631,
+2571,
+-482,
+null,
+"Paul Neff",
+"Hossain Shaighi",
+[
+"Paul Neff (Ringer)"
+],
+"nincs hasonló nevű"
+],
+[
+635,
+2583,
+2671,
+"a",
+"Ismail Ogan",
+"Miroslaw Zewczyk",
+[
+"İsmail Ogan"
+],
+"valószínű: hiányos egyezés"
+],
+[
+636,
+2559,
+-483,
+"a",
+"Georgi Shirtladze",
+"Fred Isenschmid",
+[
+"Giorgi Schirtladse"
+],
+"nincs hasonló nevű"
+],
+[
+429,
+1692,
+1822,
+"a",
+"Fritz Schaefer",
+"Edgar Puusepp",
+[
+"Fritz Schäfer (Ringer)"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+432,
+1841,
+1245,
+"a",
+"Gyula Bobis",
+"Hjalmar Nyström",
+[
+"Gyula Bóbis"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+432,
+1949,
+1245,
+"a",
+"Johannes Kotkas",
+"Hjalmar Nyström",
+[
+"Johannes Kotkas"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+427,
+1169,
+1761,
+"a",
+"Kustaa Pihlajamaeki",
+"Kundziņš",
+[
+"Kustaa Pihlajamäki"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+504,
+2162,
+-484,
+"a",
+"Ali Yuecel",
+"Robert Petersen",
+[
+"Ali Yücel"
+],
+"csak gyenge hasonlóság"
+],
+[
+504,
+2010,
+-484,
+"a",
+"Lennart Vilho Viitala",
+"Robert Petersen",
+[
+"Lennart Viitala"
+],
+"csak gyenge hasonlóság"
+],
+[
+507,
+2237,
+-485,
+"a",
+"Ibrahim Zengin",
+"Daniel Gillieron",
+[
+"İbrahim Zengin"
+],
+"nincs hasonló nevű"
+],
+[
+280,
+1169,
+1536,
+"a",
+"Kustaa Pihlajamaeki",
+"Christiansen",
+[
+"Kustaa Pihlajamäki"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+280,
+1248,
+-486,
+"a",
+"Sven Martinsen",
+"Thorvolt Christiansen",
+[
+"Svend Martinsen"
+],
+"nincs hasonló nevű"
+],
+[
+283,
+1312,
+415,
+"a",
+"Vaeinoe Anselmi Kokkinen",
+"Beránek",
+[
+"Väinö Kokkinen"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+410,
+1608,
+1948,
+"a",
+"Axel Cadier",
+"Tomas Gwóźdź",
+[
+"Axel Cadier"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+410,
+1835,
+1948,
+"a",
+"Werner Seelenbinder",
+"Tomasz Gwóźdź",
+[
+"Werner Seelenbinder"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+222,
+1092,
+1256,
+"a",
+"Armand Magyar",
+"Carlo Ponto",
+[
+"Armand Magyar"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+225,
+1313,
+1365,
+"a",
+"Mario Gruppioni",
+"Jan Galuszka",
+[
+"Mario Gruppioni"
+],
+"név: A, közeli év és súly"
+],
+[
+225,
+1313,
+1542,
+"a",
+"Mario Gruppioni",
+"Karl Kullisaar",
+[
+"Mario Gruppioni"
+],
+"név: A, közeli év és súly"
+],
+[
+226,
+1316,
+1321,
+"a",
+"Robert Rupp",
+"Vandenabelle",
+[
+"Robert Rupp"
+],
+"rajta van a súlycsoport listáján, név: A"
+],
+[
+192,
+278,
+1103,
+"a",
+"Oedoen Radvany",
+"Carlo Weinand",
+[
+"Ödön Radvány"
+],
+"rajta van a súlycsoport listáján, név: E"
+],
+[
+6298,
+7789,
+10376,
+"a",
+"Lars Roenningen",
+"Masanori Ohashi",
+[
+"Lars Rønningen"
+],
+"név: A, közeli év és súly"
+],
+[
+6298,
+7789,
+10063,
+"b",
+"Lars Roenningen",
+"Wilber Sánchez",
+[
+"Lars Rønningen"
+],
+"név: A, közeli év és súly"
+],
+[
+6305,
+11178,
+11177,
+"a",
+"Maik Bullmann",
+"Olijnyk",
+[
+"Maik Bullmann"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+6305,
+11178,
+8588,
+"a",
+"Maik Bullmann",
+"Komáromi",
+[
+"Maik Bullmann"
+],
+"rajta van a súlycsoport listáján, név: D"
+],
+[
+6300,
+10043,
+11257,
+"a",
+"Rifat Yildiz",
+"Rachid Ghilmanow",
+[
+"Rıfat Yıldız"
+],
+"valószínű: hiányos egyezés"
+],
+[
+6300,
+10043,
+12170,
+"a",
+"Rifat Yildiz",
+"Tibor Tahanics",
+[
+"Rıfat Yıldız"
+],
+"valószínű: hiányos egyezés"
+],
+[
+5678,
+9431,
+10048,
+"a",
+"Roger Gries",
+"Dušan Masár",
+[
+"Roger Gries"
+],
+"név: A, közeli év és súly"
+],
+[
+5672,
+10043,
+11998,
+"a",
+"Rifat Yildiz",
+"Andrzej Macinniuk",
+[
+"Rıfat Yıldız"
+],
+"valószínű: hiányos egyezés"
+],
+[
+4732,
+9412,
+7820,
+"a",
+"Claudio Passarelli",
+"Umberto Dibiasi",
+[
+"Claudio Passarelli"
+],
+"valószínű: hiányos egyezés"
+],
+[
+4738,
+7472,
+9216,
+"a",
+"Reiner Heugabel",
+"Yodjal",
+[
+"Reiner Heugabel"
+],
+"egynevű: azonos súly, közeli év, azonos ország, 1–2 betű eltérés"
+],
+[
+4734,
+8672,
+7239,
+"a",
+"Roger Goessner",
+"Jari Salomäki",
+[
+"Roger Gössner"
+],
+"név: A, közeli év és súly"
+],
+[
+4744,
+9365,
+-487,
+"a",
+"Reiner Trik",
+"Rierer",
+[
+"Reiner Trik"
+],
+"csak családnév, egyetlen jelölt"
+],
+[
+4275,
+9365,
+7176,
+"a",
+"Reiner Trik",
+"Necmi Gençalp",
+[
+"Reiner Trik"
+],
+"név: A, közeli év és súly"
+],
+[
+5530,
+11178,
+-488,
+"a",
+"Maik Bullmann",
+"Foyt",
+[
+"Maik Bullmann"
+],
+"nincs hasonló nevű"
+],
+[
+5530,
+11178,
+13198,
+"a",
+"Maik Bullmann",
+"Ivošević",
+[
+"Maik Bullmann"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+5525,
+10043,
+-489,
+"a",
+"Rifat Yildiz",
+"Bayrakhtari",
+[
+"Rıfat Yıldız"
+],
+"nincs hasonló nevű"
+],
+[
+5007,
+9435,
+10960,
+"a",
+"Gerhard Himmel",
+"Kotte",
+[
+"Gerhard Himmel"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+5000,
+7735,
+11748,
+"a",
+"Markus Scherer",
+"Öztürk",
+[
+"Markus Scherer"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+6746,
+9431,
+-490,
+"a",
+"Roger Gries",
+"Ioannis Kaltsidis",
+[
+"Roger Gries"
+],
+"csak gyenge hasonlóság"
+],
+[
+6746,
+9431,
+11180,
+"b",
+"Roger Gries",
+"Tengis Teodoradse",
+[
+"Roger Gries"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+6738,
+15396,
+11102,
+"a",
+"Zafar Guliev",
+"Andrzej Głąb",
+[
+"Safar Safar ogly Gulijew"
+],
+"név: A, közeli év és súly"
+],
+[
+6738,
+15396,
+-491,
+"a",
+"Zafar Guliev",
+"Michael Zdetovetsky",
+[
+"Safar Safar ogly Gulijew"
+],
+"hasonló név csak más országból"
+],
+[
+6744,
+12282,
+16091,
+"a",
+"Thomas Zander",
+"Christo Lozanow",
+[
+"Thomas Zander (Ringer)"
+],
+"valószínű: hiányos egyezés"
+],
+[
+5369,
+8683,
+6820,
+"a",
+"Andreas Steinbach",
+"Pikilidis",
+[
+"Andreas Steinbach"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+4044,
+5632,
+10714,
+"a",
+"Karl-Heinz Helbing",
+"Oliver",
+[
+"Karl-Heinz Helbing"
+],
+"valószínű: csak családnév, egyetlen jelölt"
+],
+[
+3951,
+9365,
+6671,
+"a",
+"Reiner Trik",
+"Ilomäki",
+[
+"Reiner Trik"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+3951,
+9365,
+7585,
+"a",
+"Reiner Trik",
+"Serge Marcel",
+[
+"Reiner Trik"
+],
+"rajta van a súlycsoport listáján, név: C"
+],
+[
+3198,
+5632,
+6101,
+"a",
+"Karl-Heinz Helbing",
+"Jouko Salomäki",
+[
+"Karl-Heinz Helbing"
+],
+"név: A, közeli év és súly"
+],
+[
+3195,
+5138,
+-492,
+"b",
+"Rolf Krauss",
+"Iwan Balow",
+[
+"Rolf Krauß"
+],
+"csak gyenge hasonlóság"
+],
+[
+3200,
+6153,
+-493,
+"b",
+"Uwe Sachs",
+"Al Dong",
+[
+"Uwe Sachs"
+],
+"csak kizárt jelölt: kor"
+],
+[
+3616,
+7735,
+8347,
+"a",
+"Markus Scherer",
+"Bürk",
+[
+"Markus Scherer"
+],
+"egynevű: azonos súly, közeli év, azonos ország, 1–2 betű eltérés"
+],
+[
+3621,
+5632,
+-494,
+"b",
+"Karl-Heinz Helbing",
+"Kanuguine",
+[
+"Karl-Heinz Helbing"
+],
+"nincs hasonló nevű"
+],
+[
+3623,
+6153,
+8381,
+"b",
+"Uwe Sachs",
+"Dabrowski",
+[
+"Uwe Sachs"
+],
+"valószínű: egyetlen pontos névegyezés közeli évből és súlyból"
+],
+[
+6477,
+7472,
+-495,
+"a",
+"Reiner Heugabel",
+"Rodik Bavatdinow",
+[
+"Reiner Heugabel"
+],
+"nincs hasonló nevű"
+]
+]
+}
