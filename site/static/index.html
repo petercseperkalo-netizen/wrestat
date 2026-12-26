@@ -714,10 +714,11 @@ const SHEETS={
   const sel=ws.includes(s.w)?s.w:ws[0];
   let h=`<p class="mute small">${esc([v[6],v[7]].filter(Boolean).join(", "))} · ${esc(v[1])} · ${esc(t.lvl[v[4]])} · ${esc(t.style[v[2]])} · ${esc(ageLbl(v))}</p>${unoffNote(v)?`<p class="note">${esc(unoffNote(v))}</p>`:""}<h3 class="shh">${esc(t.podTitle)}</h3>`;
   h+=ws.map(w=>{const rr=RES[y][s.eid+"|"+w].r;const g=n=>rr.filter(x=>x[0]===n).map(x=>`${nice(typeof x[1]==="number"?nameOf(x[1]):x[1])} (${x[2]||""})`).join(", ");
-   return `<button class="wrow ${w===sel?"sel":""}" data-sel="${esc(w)}" aria-pressed="${w===sel}"><span class="wk">${esc(fmtW(w,1))}</span><span class="pd"><span><span class="md g" style="min-width:20px;height:20px;padding:0 5px;font-size:11px">1</span> ${esc(g(1))}</span><span class="mute small">2. ${esc(g(2))} · 3. ${esc(g(3))}</span></span><span aria-hidden="true">${w===sel?"●":"›"}</span></button>`}).join("");
+   return `<button class="wrow ${w===sel?"sel":""}" data-sel="${esc(w)}" aria-pressed="${w===sel}"><span class="wk">${esc(fmtW(w,1))}</span><span class="pd">${rr.length?`<span><span class="md g" style="min-width:20px;height:20px;padding:0 5px;font-size:11px">1</span> ${esc(g(1))}</span><span class="mute small">${[2,3].filter(n=>g(n)).map(n=>`${n}. ${esc(g(n))}`).join(" · ")}</span>`:`<span class="mute small">${L==="hu"?"Nincs ismert helyezés, csak mérkőzések":"No known placements, bouts only"}</span>`}</span><span aria-hidden="true">${w===sel?"●":"›"}</span></button>`}).join("");
   if(!sel)return h;const d=RES[y][s.eid+"|"+sel];
   if(s.w&&!s._sc){s._sc=1;setTimeout(()=>{const fr=document.querySelector(".sheet:last-child #fullres");if(fr)fr.scrollIntoView({behavior:"auto",block:"start"})},60)}
   h+=`<h3 class="shh" id="fullres">${esc(t.fullList)} · ${esc(fmtW(sel))}</h3>`;
+  if(!d.r.length)h+=`<p class="note">${L==="hu"?"A forrás nem közölt helyezést, és a mérkőzésekből sem állapítható meg egyértelmű sorrend (hármas holtverseny vagy hiányzó mérkőzés).":"The source gave no placements, and the bouts do not settle a clear order (three-way tie or missing bouts)."}</p>`;
   h+=d.r.map(x=>`<div class="rowbtn" style="cursor:default"><span>${x[0]!=null&&x[0]<=3?`<span class="md ${"gsb"[x[0]-1]}">${x[0]}</span>`:`<b>${x[0]??"–"}.</b>`}</span><span>${pname(x[1])} ${natTag(x[2])}</span><span></span></div>`).join("");
   const bs=d.b.slice().sort((a,b)=>rord(a[0])-rord(b[0]));
   if(bs.length){h+=`<h3 class="shh">${esc(t.bAll)} (${bs.length})</h3>${d.p?`<p class="note">${L==="hu"?"Részleges mérkőzéslista: a Wikipédia versenyző-életrajzaiból származik, nem megerősített. A többi mérkőzés nem ismert, és a forduló vagy a pontszám is sokszor hiányzik.":"Partial list of bouts, taken from athlete biographies on Wikipedia, unconfirmed. The other bouts are not known, and the round or the score is often missing."}</p>`:""}`;let cur="";for(const b of bs){if(b[0]!==cur){cur=b[0];h+=`<div class="round">${esc(rlbl(cur))}</div>`}h+=rboutRow(b)}}
@@ -777,7 +778,7 @@ function scMid(ap,bp,ty,cp,per){ty=wtl(ty);if(ap==null&&per){const ps=per.split(
  return `<span class="sc">${sc||(ty?`<span style="font-size:15px">${esc(ty)}</span>`:"–")}${(sc&&ty)||cpt?`<span class="sub mute small" style="display:block;font-weight:400">${esc([sc?ty:"",cpt].filter(Boolean).join(" · "))}</span>`:""}</span>`}
 function rboutRow(b){const aw=b[5]==="a",bw=b[5]==="b";return `<div class="bout"><span style="font-weight:${aw?700:400}">${aw?"✓ ":""}${pname(b[1])} ${natTag(b[2])}</span>${scMid(b[6],b[7],b[8],b[9],b[10])}<span class="r" style="font-weight:${bw?700:400}">${natTag(b[4])} ${pname(b[3])}${bw?" ✓":""}</span></div>`}
 const RES={},RESL={};
-const VER="20261226-1730";
+const VER="20261226-1830";
 const BBS={},BBL={},BCACHE=new Map();function loadBB(st){if(BBL[st])return;BBL[st]=1;fetch("res/bb_"+st+".json?v="+VER).then(r=>r.json()).then(j=>{BBS[st]=j;const sy=scrollY;rerender();scrollTo(0,sy)}).catch(()=>{BBL[st]=0})}
 function liveBout(e){const k=[e.style,e.list,e.y0,e.y1].join("|");if(BCACHE.has(k))return BCACHE.get(k);const J=BBS[e.style];if(!J)return null;
  const SN={GR:"Greco-Roman",FS:"Freestyle",WW:"Female wrestling"}[e.style],ev=id=>J.E[id]||["","","",0];
