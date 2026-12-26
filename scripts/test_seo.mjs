@@ -22,4 +22,5 @@ for (const f of fs.readdirSync(D + "/sitemaps")) for (const [, u] of fs.readFile
 }
 let mv = 0; // átirányítások: a cél létező adatlap, és nem irányít tovább
 for (const f of fs.readdirSync(D + "/_seo/a")) { const j = rd("_seo/a/" + f); for (const o in j.M || {}) { const [t, nm] = j.M[o], k = shard("a", Math.floor(t / S.ATHLETE_SHARD)); assert(!j.A[o] && k.A[t]?.n === nm && !k.M?.[t], "hibás átirányítás: " + o); mv++ } }
+for (const f of fs.readdirSync(D + "/_seo/e")) { const j = rd("_seo/e/" + f); for (const o in j.M || {}) { const [t, e] = j.M[o], k = shard("e", Math.floor(t / S.EVENT_SHARD)); assert(k.V[t] && !j.V[o] && !k.M?.[t], "hibás átirányítás (verseny): " + o); assert.deepStrictEqual(k.V[t].e, e); mv++ } }
 console.log(`SEO-ellenőrzés rendben: ${n} cím, ${mv} átirányítás`);

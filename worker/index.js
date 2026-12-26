@@ -121,6 +121,8 @@ async function seoPage(req, env, url) {
       const to = kind === "a" && !page && j.M?.[id]; // beolvasztott rekord: a megmaradó versenyző adatlapjára
       if (to) return Response.redirect(new URL(S.athletePath(lang, to[0], to[1]) + url.search, url).href, 301);
       if (kind === "e" && j.V[id]) page = S.eventPage(lang, id, j.V[id], j.N);
+      const ev = kind === "e" && !page && j.M?.[id]; // kétszer szereplő verseny: a megmaradó verseny oldalára
+      if (ev) return Response.redirect(new URL(S.eventPath(lang, ev[0], ev[1]) + url.search, url).href, 301);
     }
   }
   if (page && url.pathname !== page.path) return Response.redirect(new URL(page.path + url.search, url).href, 301);
