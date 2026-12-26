@@ -1,0 +1,19153 @@
+{
+"siblings": [
+{
+"q": 69317,
+"i": 84049,
+"name": "Stefan Naydenov Stefanov",
+"own": null,
+"keep": 0
+},
+{
+"q": 8317,
+"i": 64097,
+"name": "Mohamed Moustafa Ahmed",
+"own": null,
+"keep": 0
+},
+{
+"q": 8317,
+"i": 64068,
+"name": "Mohamed Sayed Ahmed",
+"own": null,
+"keep": 0
+},
+{
+"q": 8317,
+"i": 50941,
+"name": "Mohamed Said Ahmed",
+"own": null,
+"keep": 0
+},
+{
+"q": 8317,
+"i": 27243,
+"name": "Mohamed Ibrahim Ahmed",
+"own": null,
+"keep": 0
+},
+{
+"q": 8317,
+"i": 23565,
+"name": "Mohamed Abdou Ahmed",
+"own": null,
+"keep": 0
+},
+{
+"q": 8317,
+"i": 40861,
+"name": "Mohamed Seddiq Ahmed",
+"own": null,
+"keep": 0
+},
+{
+"q": 8317,
+"i": 85776,
+"name": "Mohamed Amr Galal Taha Ahmed",
+"own": null,
+"keep": 0
+},
+{
+"q": 37455,
+"i": 76811,
+"name": "Ahmed Sadek Abdelfattah Mohamed",
+"own": null,
+"keep": 0
+},
+{
+"q": 37455,
+"i": 84848,
+"name": "Ahmed Gamal El Said Mohamed Mohamed",
+"own": null,
+"keep": 0
+},
+{
+"q": 11214,
+"i": 11214,
+"name": "Dimitrios Psomas",
+"own": [
+4323
+],
+"keep": 1,
+"sib": 68179
+},
+{
+"q": 14163,
+"i": 14163,
+"name": "Il Chol Kim",
+"own": [
+5536
+],
+"keep": 0,
+"sib": 11528
+},
+{
+"q": 14163,
+"i": 24976,
+"name": "Il Kwang Kim",
+"own": null,
+"keep": 0
+},
+{
+"q": 30139,
+"i": 79655,
+"name": "Georgi Petrov Ivanov",
+"own": null,
+"keep": 0
+},
+{
+"q": 15964,
+"i": 12539,
+"name": "Jae-Suk Lee",
+"own": null,
+"keep": 0
+},
+{
+"q": 15964,
+"i": 36155,
+"name": "Jae-Sung Lee",
+"own": null,
+"keep": 0
+},
+{
+"q": 15964,
+"i": 15964,
+"name": "Jae-Hee Lee",
+"own": [
+6826,
+7093,
+6246
+],
+"keep": 0,
+"sib": 12280
+},
+{
+"q": 49574,
+"i": 79555,
+"name": "Ahmed Tamer Ahmed Abdelhalim Ahmed",
+"own": null,
+"keep": 0
+},
+{
+"q": 49574,
+"i": 64073,
+"name": "Ahmed Emad Ahmed",
+"own": null,
+"keep": 0
+},
+{
+"q": 49574,
+"i": 87246,
+"name": "Ahmed Adel Mahmoud Youssef Ahmed",
+"own": null,
+"keep": 0
+},
+{
+"q": 19864,
+"i": 27091,
+"name": "Mohammad Amin Rezaei",
+"own": null,
+"keep": 0
+},
+{
+"q": 20593,
+"i": 70118,
+"name": "Mohamed Sabry Mohamed",
+"own": null,
+"keep": 0
+},
+{
+"q": 20593,
+"i": 64074,
+"name": "Mohamed Alaa Mohamed",
+"own": null,
+"keep": 0
+},
+{
+"q": 20593,
+"i": 76720,
+"name": "Mohamed Mohamed Ismail Mohamed",
+"own": null,
+"keep": 0
+},
+{
+"q": 20593,
+"i": 78544,
+"name": "Mohamed Ezat Abdelhamed Mohamed",
+"own": null,
+"keep": 0
+},
+{
+"q": 20593,
+"i": 54228,
+"name": "Mohamed Ehab Mohamed",
+"own": null,
+"keep": 0
+},
+{
+"q": 20593,
+"i": 49366,
+"name": "Mohamed Magdy Mohamed",
+"own": null,
+"keep": 0
+},
+{
+"q": 23396,
+"i": 27463,
+"name": "Magomed Ibragimov (III)",
+"own": [
+19363,
+10223
+],
+"keep": 1,
+"sib": 35162
+},
+{
+"q": 23396,
+"i": 79661,
+"name": "Magomed Salimgereevich Ibragimov",
+"own": null,
+"keep": 0
+},
+{
+"q": 24390,
+"i": 24390,
+"name": "Rachid Nabiev",
+"own": [
+9033
+],
+"keep": 1,
+"sib": 49426
+},
+{
+"q": 29124,
+"i": 29124,
+"name": "Maksim Khamtsou",
+"own": [
+10710
+],
+"keep": 6,
+"sib": 76957
+},
+{
+"q": 29398,
+"i": 36390,
+"name": "Mohamed Reda Ali",
+"own": null,
+"keep": 0
+},
+{
+"q": 30156,
+"i": 30156,
+"name": "Anastassios Akritidis",
+"own": [
+11203,
+14277,
+11628,
+12876,
+13807,
+11829,
+12922
+],
+"keep": 1,
+"sib": 57263
+},
+{
+"q": 45829,
+"i": 38437,
+"name": "Thi Quynh Diem Nguyen",
+"own": null,
+"keep": 0
+},
+{
+"q": 45829,
+"i": 45829,
+"name": "Thi Dieu Ninh Nguyen",
+"own": [
+17461
+],
+"keep": 0,
+"sib": 49311
+},
+{
+"q": 45829,
+"i": 31143,
+"name": "Thi Minh Nguyen",
+"own": null,
+"keep": 0
+},
+{
+"q": 45829,
+"i": 30216,
+"name": "Thi Hang Nguyen",
+"own": null,
+"keep": 0
+},
+{
+"q": 45829,
+"i": 34412,
+"name": "Thi Tam Nguyen",
+"own": null,
+"keep": 0
+},
+{
+"q": 45829,
+"i": 83052,
+"name": "Thi Hong Hanh Nguyen",
+"own": null,
+"keep": 0
+},
+{
+"q": 45829,
+"i": 73361,
+"name": "Thi Anh Tuyet Nguyen",
+"own": null,
+"keep": 0
+},
+{
+"q": 45829,
+"i": 55894,
+"name": "Thi Phuong Nguyen",
+"own": null,
+"keep": 0
+},
+{
+"q": 45829,
+"i": 54392,
+"name": "Thi Loan Nguyen",
+"own": null,
+"keep": 0
+},
+{
+"q": 45829,
+"i": 33753,
+"name": "Thi Loc Nguyen",
+"own": null,
+"keep": 0
+},
+{
+"q": 45829,
+"i": 48187,
+"name": "Thi Mai Lan Nguyen",
+"own": null,
+"keep": 0
+},
+{
+"q": 32330,
+"i": 68341,
+"name": "Mostafa Hassan Abdelaal Mohamed",
+"own": null,
+"keep": 0
+},
+{
+"q": 54523,
+"i": 32431,
+"name": "Alexander Monteagudo",
+"own": [
+12113,
+19421
+],
+"keep": 2,
+"sib": 54523
+},
+{
+"q": 34649,
+"i": 34649,
+"name": "Timur Zhumanazarov",
+"own": [
+12882,
+13583
+],
+"keep": 1,
+"sib": 51162
+},
+{
+"q": 35299,
+"i": 35299,
+"name": "Marcel Morbitzer",
+"own": [
+13067
+],
+"keep": 1,
+"sib": 38923
+},
+{
+"q": 37839,
+"i": 37839,
+"name": "Cyril Nugues",
+"own": [
+14075
+],
+"keep": 1,
+"sib": 41998
+},
+{
+"q": 39443,
+"i": 57878,
+"name": "Christopher Javier Reyes Umana",
+"own": [
+26234,
+24134,
+37327
+],
+"keep": 1,
+"sib": 39443
+},
+{
+"q": 39797,
+"i": 39797,
+"name": "Anvar Gazimagomedov",
+"own": [
+21666,
+14677
+],
+"keep": 1,
+"sib": 49346
+},
+{
+"q": 42052,
+"i": 42052,
+"name": "Vladislav Viarbitski",
+"own": [
+15688,
+20201
+],
+"keep": 2,
+"sib": 81612
+},
+{
+"q": 47317,
+"i": 42549,
+"name": "Juan Jose Gonzalez",
+"own": [
+15871
+],
+"keep": 1,
+"sib": 47317
+},
+{
+"q": 42604,
+"i": 42604,
+"name": "Mahmoud Seid Khamis Mohamed",
+"own": [
+15911
+],
+"keep": 0,
+"sib": 52570
+},
+{
+"q": 42604,
+"i": 64047,
+"name": "Mahmoud Ismael Mohamed",
+"own": null,
+"keep": 0
+},
+{
+"q": 46746,
+"i": 46746,
+"name": "Samitha Priyank Ekanayake Mudiyanselage",
+"own": [
+18361,
+25019,
+19108
+],
+"keep": 1,
+"sib": 73859
+},
+{
+"q": 47014,
+"i": 54753,
+"name": "Nursapa Bakbergen",
+"own": [
+22353
+],
+"keep": 1,
+"sib": 47014
+},
+{
+"q": 47328,
+"i": 67783,
+"name": "Jhon Fredi Tigreros Urbano",
+"own": [
+26920,
+35212,
+30567
+],
+"keep": 1,
+"sib": 47328
+},
+{
+"q": 50369,
+"i": 62739,
+"name": "Davaachimeg Enkhamar",
+"own": [
+26616
+],
+"keep": 1,
+"sib": 51777
+},
+{
+"q": 51302,
+"i": 51302,
+"name": "Markus Stechele",
+"own": [
+20509
+],
+"keep": 1,
+"sib": 56381
+},
+{
+"q": 51920,
+"i": 85183,
+"name": "Nikolay Plamenov Ivanov",
+"own": null,
+"keep": 0
+},
+{
+"q": 52387,
+"i": 57667,
+"name": "Amine Nur Armut",
+"own": [
+23933
+],
+"keep": 1,
+"sib": 52387
+},
+{
+"q": 54238,
+"i": 54238,
+"name": "Fathy Mohamed Abderahman",
+"own": [
+21916
+],
+"keep": 1,
+"sib": 67367
+},
+{
+"q": 70423,
+"i": 55289,
+"name": "Ivailo Bonchev Ivanov",
+"own": null,
+"keep": 0
+},
+{
+"q": 55650,
+"i": 55650,
+"name": "Michell Agosto Marrero",
+"own": [
+22897
+],
+"keep": 1,
+"sib": 92691
+},
+{
+"q": 65165,
+"i": 65165,
+"name": "Ozodjon Kuchkorov",
+"own": [
+28531
+],
+"keep": 1,
+"sib": 84880
+},
+{
+"q": 70232,
+"i": 70232,
+"name": "Cassidy Andrelli Perez Dominguez",
+"own": [
+31756
+],
+"keep": 1,
+"sib": 70319
+}
+],
+"give": [
+[
+7026,
+27051,
+51522
+],
+[
+7026,
+27391,
+51522
+],
+[
+13929,
+22066,
+42880
+],
+[
+15872,
+34797,
+41662
+],
+[
+21096,
+40122,
+71531
+],
+[
+28782,
+20271,
+50677
+],
+[
+57348,
+26047,
+35253
+],
+[
+57348,
+31476,
+35253
+],
+[
+57348,
+33066,
+35253
+],
+[
+62717,
+26612,
+101097
+],
+[
+65043,
+31576,
+50193
+],
+[
+65197,
+33304,
+73359
+],
+[
+66280,
+28831,
+40459
+]
+],
+"split": [
+{
+"q": 4281,
+"own": [
+4281,
+77890
+],
+"mv": [
+[
+"move",
+4281,
+1,
+[
+47399
+]
+],
+[
+"relink",
+77890,
+1
+]
+],
+"birth": [
+[
+4281,
+"1946-04-05",
+0
+]
+],
+"why": "a korosztályok 53 évvel nem férnek össze; 56 éves pálya veterán versenyek nélkül; 46 év szünet (1978 és 2024 között); a 1946-es születési évhez 7 indulás nem illik"
+},
+{
+"q": 2126,
+"own": [
+2126,
+null
+],
+"mv": [
+[
+"move",
+2126,
+1,
+[
+219
+]
+]
+],
+"birth": [
+[
+2126,
+"1922-01-04",
+0
+]
+],
+"why": "32 éves pálya veterán versenyek nélkül; 24 év szünet (1924 és 1948 között); a 1922-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 2783,
+"own": [
+2783,
+null
+],
+"mv": [
+[
+"move",
+2783,
+1,
+[
+9275
+]
+]
+],
+"birth": [
+[
+2783,
+"1934-03-30",
+0
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze; 41 éves pálya veterán versenyek nélkül; 32 év szünet (1968 és 2000 között); a 1934-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 2086,
+"own": [
+2086,
+null
+],
+"mv": [
+[
+"move",
+2086,
+1,
+[
+3327
+]
+]
+],
+"birth": [
+[
+2086,
+"1925-12-05",
+0
+]
+],
+"why": "35 éves pálya veterán versenyek nélkül; 26 év szünet (1956 és 1982 között); a 1925-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 13101,
+"own": [
+13101,
+null
+],
+"mv": [
+[
+"move",
+13101,
+1,
+[
+46184,
+46730
+]
+]
+],
+"birth": [
+[
+13101,
+"1968-08-14",
+0
+]
+],
+"why": "a korosztályok 33 évvel nem férnek össze; 37 éves pálya veterán versenyek nélkül; 28 év szünet (1996 és 2024 között); a 1968-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 5148,
+"own": [
+5148,
+19064
+],
+"mv": [
+[
+"move",
+5148,
+1,
+[
+10917,
+12038
+]
+],
+[
+"relink",
+19064,
+1
+],
+[
+"relink",
+111570,
+1
+]
+],
+"birth": [
+[
+5148,
+"1956-02-02",
+0
+]
+],
+"why": "a korosztályok 17 évvel nem férnek össze; 33 éves pálya veterán versenyek nélkül"
+},
+{
+"q": 13063,
+"own": [
+13063,
+14007
+],
+"mv": [
+[
+"move",
+13063,
+1,
+[
+5052
+]
+],
+[
+"relink",
+14007,
+1
+]
+],
+"birth": [
+[
+13063,
+"1919-12-15",
+0
+]
+],
+"why": "a korosztályok 6 évvel nem férnek össze; 42 éves pálya veterán versenyek nélkül; 38 év szünet (1950 és 1988 között); a 1919-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 15741,
+"own": [
+15741,
+85795
+],
+"mv": [
+[
+"move",
+15741,
+1,
+[
+39262
+]
+],
+[
+"relink",
+85795,
+1
+]
+],
+"birth": [
+[
+15741,
+"1976-07-11",
+0
+]
+],
+"why": "a korosztályok 29 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül; 22 év szünet (2004 és 2026 között); a 1976-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 7613,
+"own": [
+7613,
+null
+],
+"mv": [
+[
+"move",
+7613,
+1,
+[
+10978
+]
+]
+],
+"birth": [
+[
+7613,
+"1956-06-06",
+0
+]
+],
+"why": "17 év szünet (1987 és 2004 között)"
+},
+{
+"q": 2805,
+"own": [
+2805,
+37442
+],
+"mv": [
+[
+"move",
+2805,
+1,
+[
+15080
+]
+],
+[
+"relink",
+37442,
+1
+]
+],
+"birth": [
+[
+2805,
+"1936-10-21",
+0
+]
+],
+"why": "a korosztályok 16 évvel nem férnek össze; 52 éves pálya veterán versenyek nélkül; 44 év szünet (1965 és 2009 között); a 1936-es születési évhez 4 indulás nem illik"
+},
+{
+"q": 1339,
+"own": [
+1339,
+null
+],
+"mv": [
+[
+"move",
+1339,
+1,
+[
+943,
+967,
+1015
+]
+],
+[
+"move",
+1545,
+1,
+[
+943,
+967
+]
+]
+],
+"birth": [
+[
+1339,
+"1899-06-17",
+0
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze; 41 éves pálya veterán versenyek nélkül; 34 év szünet (1932 és 1966 között); a 1899-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 5039,
+"own": [
+5039,
+85186
+],
+"mv": [
+[
+"move",
+5039,
+1,
+[
+46949
+]
+],
+[
+"relink",
+85186,
+1
+]
+],
+"birth": [
+[
+5039,
+"1948-06-07",
+0
+]
+],
+"why": "a korosztályok 51 évvel nem férnek össze; 53 éves pálya veterán versenyek nélkül; 49 év szünet (1976 és 2025 között); a 1948-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 2650,
+"own": [
+2650,
+9113
+],
+"mv": [
+[
+"relink",
+9113,
+1
+]
+],
+"birth": [
+[
+2650,
+"1930-04-10",
+0
+]
+],
+"why": "a korosztályok 17 évvel nem férnek össze; 18 év szünet (1965 és 1983 között); a 1930-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 46814,
+"own": [
+46814,
+null
+],
+"mv": [
+[
+"move",
+65327,
+1,
+[
+28633
+]
+]
+],
+"birth": [
+[
+46814,
+"1997-12-12",
+0
+]
+],
+"why": "a 1997-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 6099,
+"own": [
+6099,
+null
+],
+"mv": [
+[
+"move",
+6099,
+1,
+[
+11230
+]
+]
+],
+"birth": [
+[
+6099,
+"1960-08-28",
+0
+]
+],
+"why": "a korosztályok 21 évvel nem férnek össze; 17 év szünet (1988 és 2005 között); a 1960-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 4423,
+"own": [
+4423,
+null
+],
+"mv": [
+[
+"move",
+4423,
+1,
+[
+1998
+]
+]
+],
+"birth": [
+[
+4423,
+"1949-04-02",
+0
+]
+],
+"why": "a 1949-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 1598,
+"own": [
+1598,
+null
+],
+"mv": [
+[
+"move",
+1598,
+1,
+[
+5940
+]
+]
+],
+"birth": [
+[
+1598,
+"1904-04-26",
+0
+]
+],
+"why": "a korosztályok 53 évvel nem férnek össze; 59 éves pálya veterán versenyek nélkül; 55 év szünet (1936 és 1991 között); a 1904-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 38038,
+"own": [
+38038,
+null
+],
+"mv": [
+[
+"move",
+38038,
+1,
+[
+34063
+]
+]
+],
+"birth": [
+[
+38038,
+"1990-03-15",
+0
+]
+],
+"why": "a korosztályok 11 évvel nem férnek össze; a 1990-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 4429,
+"own": [
+4429,
+null
+],
+"mv": [
+[
+"move",
+4429,
+1,
+[
+3134
+]
+]
+],
+"birth": [
+[
+4429,
+"1945-11-17",
+0
+]
+],
+"why": "a 1945-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 5239,
+"own": [
+5239,
+32491
+],
+"mv": [
+[
+"relink",
+32491,
+1
+]
+],
+"birth": [
+[
+5239,
+"1950-06-27",
+0
+]
+],
+"why": "a korosztályok 27 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül; 26 év szünet (1981 és 2007 között); a 1950-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 15964,
+"own": [
+15964,
+24086
+],
+"mv": [
+[
+"relink",
+24086,
+1
+]
+],
+"birth": [],
+"why": "15 év szünet (2000 és 2015 között)"
+},
+{
+"q": 9880,
+"own": [
+9880,
+null
+],
+"mv": [
+[
+"move",
+9880,
+1,
+[
+27340,
+28986
+]
+]
+],
+"birth": [
+[
+9880,
+"1960-07-29",
+0
+]
+],
+"why": "35 éves pálya veterán versenyek nélkül; 29 év szünet (1989 és 2018 között); a 1960-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 2611,
+"own": [
+2611,
+null
+],
+"mv": [
+[
+"move",
+2611,
+1,
+[
+10935,
+11256
+]
+]
+],
+"birth": [
+[
+2611,
+"1935-03-10",
+0
+]
+],
+"why": "a korosztályok 11 évvel nem férnek össze; 47 éves pálya veterán versenyek nélkül; 38 év szünet (1966 és 2004 között); a 1935-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 9049,
+"own": [
+9049,
+53895
+],
+"mv": [
+[
+"move",
+9049,
+1,
+[
+20829,
+20974
+]
+],
+[
+"relink",
+53895,
+1
+]
+],
+"birth": [
+[
+9049,
+"1960-06-24",
+0
+]
+],
+"why": "32 éves pálya veterán versenyek nélkül; 24 év szünet (1990 és 2014 között); a 1960-es születési évhez 4 indulás nem illik"
+},
+{
+"q": 5885,
+"own": [
+5885,
+68120
+],
+"mv": [
+[
+"relink",
+68120,
+1
+]
+],
+"birth": [
+[
+5885,
+"1953-06-09",
+0
+]
+],
+"why": "a korosztályok 43 évvel nem férnek össze; 45 éves pálya veterán versenyek nélkül; 40 év szünet (1981 és 2021 között); a 1953-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 5217,
+"own": [
+5217,
+null
+],
+"mv": [
+[
+"move",
+5217,
+1,
+[
+3506
+]
+]
+],
+"birth": [
+[
+5217,
+"1956",
+0
+]
+],
+"why": "a 1956-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 2316,
+"own": [
+2316,
+null
+],
+"mv": [
+[
+"move",
+2316,
+1,
+[
+2207,
+2420,
+2767,
+2827,
+3008,
+3109
+]
+]
+],
+"birth": [
+[
+2316,
+"1928-02-13",
+0
+]
+],
+"why": "19 év szünet (1958 és 1977 között)"
+},
+{
+"q": 2556,
+"own": [
+2556,
+30390
+],
+"mv": [
+[
+"move",
+2556,
+1,
+[
+13264
+]
+],
+[
+"relink",
+30390,
+1
+]
+],
+"birth": [
+[
+2556,
+"1983-11-25",
+1
+]
+],
+"why": "a korosztályok 16 évvel nem férnek össze; 52 éves pálya veterán versenyek nélkül; 47 év szünet (1958 és 2005 között); a 1983-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 1419,
+"own": [
+1419,
+null
+],
+"mv": [
+[
+"move",
+1419,
+1,
+[
+597,
+621,
+726,
+822,
+870,
+960
+]
+]
+],
+"birth": [],
+"why": "38 éves pálya veterán versenyek nélkül; 27 év szünet (1928 és 1955 között)"
+},
+{
+"q": 9367,
+"own": [
+9367,
+114932
+],
+"mv": [
+[
+"relink",
+114932,
+1
+]
+],
+"birth": [
+[
+9367,
+"1964-11-29",
+0
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze; a 1964-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 31567,
+"own": [
+31567,
+null
+],
+"mv": [
+[
+"move",
+65986,
+1,
+[
+28733
+]
+]
+],
+"birth": [
+[
+31567,
+"1989-11-14",
+0
+]
+],
+"why": "a korosztályok 7 évvel nem férnek össze; a 1989-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 68977,
+"own": [
+68977,
+null
+],
+"mv": [
+[
+"move",
+68977,
+1,
+[
+41411,
+41482
+]
+]
+],
+"birth": [
+[
+68977,
+"2001-03-04",
+0
+]
+],
+"why": "a korosztályok 39 évvel nem férnek össze; a 2001-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 11106,
+"own": [
+11106,
+null
+],
+"mv": [
+[
+"move",
+11106,
+1,
+[
+8760
+]
+]
+],
+"birth": [
+[
+11106,
+"1963-01-21",
+0
+]
+],
+"why": "a korosztályok 9 évvel nem férnek össze; a 1963-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 47491,
+"own": [
+47491,
+null
+],
+"mv": [
+[
+"move",
+47491,
+1,
+[
+18503,
+20063,
+20340,
+21476,
+21661,
+22735,
+22963,
+22995,
+23153,
+24103,
+33010
+]
+]
+],
+"birth": [
+[
+47491,
+"1997-02-10",
+1
+]
+],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 20593,
+"own": [
+20593,
+null
+],
+"mv": [
+[
+"move",
+20593,
+1,
+[
+47621
+]
+]
+],
+"birth": [
+[
+20593,
+"1978-02-04",
+0
+]
+],
+"why": "a korosztályok 25 évvel nem férnek össze"
+},
+{
+"q": 3522,
+"own": [
+3522,
+10501
+],
+"mv": [
+[
+"relink",
+10501,
+1
+]
+],
+"birth": [
+[
+3522,
+"1943-04-24",
+0
+]
+],
+"why": "a korosztályok 10 évvel nem férnek össze; a 1943-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 38405,
+"own": [
+38405,
+null
+],
+"mv": [
+[
+"move",
+38405,
+1,
+[
+38364
+]
+]
+],
+"birth": [
+[
+38405,
+"1993-11-29",
+0
+]
+],
+"why": "a korosztályok 7 évvel nem férnek össze; a 1993-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 19702,
+"own": [
+19702,
+null
+],
+"mv": [
+[
+"move",
+19702,
+1,
+[
+37347
+]
+]
+],
+"birth": [
+[
+19702,
+"1980-04-09",
+0
+]
+],
+"why": "a korosztályok 14 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; a 1980-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 3150,
+"own": [
+3150,
+10720
+],
+"mv": [
+[
+"relink",
+10720,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze; 19 év szünet (1966 és 1985 között)"
+},
+{
+"q": 9130,
+"own": [
+9130,
+null
+],
+"mv": [
+[
+"move",
+9130,
+1,
+[
+41435,
+42237
+]
+]
+],
+"birth": [
+[
+9130,
+"1963-02-04",
+0
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze; a 1963-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 27039,
+"own": [
+27039,
+null
+],
+"mv": [
+[
+"move",
+27039,
+1,
+[
+10592
+]
+]
+],
+"birth": [
+[
+27039,
+"1982-05-28",
+0
+]
+],
+"why": "a 1982-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 50369,
+"own": [
+50369,
+null
+],
+"mv": [
+[
+"move",
+51777,
+1,
+[
+20802
+]
+]
+],
+"birth": [
+[
+50369,
+"1998-04-06",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 14647,
+"own": [
+14647,
+null
+],
+"mv": [
+[
+"move",
+16000,
+1,
+[
+13605
+]
+]
+],
+"birth": [
+[
+14647,
+"1970-11-08",
+0
+]
+],
+"why": "a korosztályok 13 évvel nem férnek össze; a 1970-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 4076,
+"own": [
+4076,
+null
+],
+"mv": [
+[
+"move",
+4076,
+1,
+[
+44673
+]
+]
+],
+"birth": [
+[
+4076,
+"1950-12-08",
+0
+]
+],
+"why": "a korosztályok 35 évvel nem férnek össze; 49 éves pálya veterán versenyek nélkül; 43 év szünet (1975 és 2018 között); a 1950-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 3710,
+"own": [
+3710,
+null
+],
+"mv": [
+[
+"move",
+3710,
+1,
+[
+1997
+]
+]
+],
+"birth": [
+[
+3710,
+"1949-10-06",
+0
+]
+],
+"why": "a 1949-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 2140,
+"own": [
+2140,
+null
+],
+"mv": [
+[
+"move",
+2140,
+1,
+[
+27655,
+28931,
+29140,
+30390,
+30464,
+30600,
+30796,
+33150,
+33240,
+33257,
+33364,
+33953,
+34000,
+34318,
+34881,
+35137,
+35168,
+35924,
+36843,
+37869,
+38218,
+38385,
+39114,
+39761,
+41005
+]
+]
+],
+"birth": [
+[
+2140,
+"1999-04-01",
+1
+]
+],
+"why": "a korosztályok 64 évvel nem férnek össze; 78 éves pálya veterán versenyek nélkül; 71 év szünet (1948 és 2019 között); a 1999-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 27367,
+"own": [
+27367,
+null
+],
+"mv": [
+[
+"move",
+27367,
+1,
+[
+44701,
+44711
+]
+]
+],
+"birth": [
+[
+27367,
+"1984-11-06",
+0
+]
+],
+"why": "a 1984-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 46465,
+"own": [
+46465,
+null
+],
+"mv": [
+[
+"move",
+46465,
+1,
+[
+20059,
+20562
+]
+]
+],
+"birth": [
+[
+46465,
+"1992-04-13",
+0
+]
+],
+"why": "a 1992-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 34441,
+"own": [
+34441,
+null
+],
+"mv": [
+[
+"move",
+34441,
+1,
+[
+14504
+]
+]
+],
+"birth": [
+[
+34441,
+"1985-06-28",
+0
+]
+],
+"why": "a 1985-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 3781,
+"own": [
+3781,
+null
+],
+"mv": [
+[
+"move",
+3781,
+1,
+[
+2214
+]
+]
+],
+"birth": [
+[
+3781,
+"1948-04-14",
+0
+]
+],
+"why": "a 1948-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 3143,
+"own": [
+3143,
+11778
+],
+"mv": [
+[
+"relink",
+11778,
+1
+]
+],
+"birth": [],
+"why": "22 év szünet (1964 és 1986 között)"
+},
+{
+"q": 3537,
+"own": [
+3537,
+null
+],
+"mv": [
+[
+"move",
+4745,
+1,
+[
+1609
+]
+]
+],
+"birth": [
+[
+3537,
+"1947-09-24",
+null
+]
+],
+"why": "a 1947-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 18905,
+"own": [
+18905,
+null
+],
+"mv": [
+[
+"move",
+18905,
+1,
+[
+7287
+]
+]
+],
+"birth": [
+[
+18905,
+"1985-03-21",
+0
+]
+],
+"why": "a 1985-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 19492,
+"own": [
+19492,
+null
+],
+"mv": [
+[
+"move",
+19492,
+1,
+[
+16866
+]
+]
+],
+"birth": [
+[
+19492,
+"1980-07-24",
+0
+]
+],
+"why": "a korosztályok 7 évvel nem férnek össze; a 1980-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 2308,
+"own": [
+2308,
+null
+],
+"mv": [
+[
+"move",
+2308,
+1,
+[
+21223,
+23250
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 28 évvel nem férnek össze; 64 éves pálya veterán versenyek nélkül; 63 év szünet (1952 és 2015 között)"
+},
+{
+"q": 2988,
+"own": [
+2988,
+null
+],
+"mv": [
+[
+"move",
+2988,
+1,
+[
+47967,
+47996,
+48031,
+48100,
+48632,
+48666,
+48691,
+48760,
+48830
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 2096,
+"own": [
+2096,
+72687
+],
+"mv": [
+[
+"relink",
+72687,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 71 évvel nem férnek össze; 75 éves pálya veterán versenyek nélkül; 70 év szünet (1952 és 2022 között)"
+},
+{
+"q": 22226,
+"own": [
+22226,
+null
+],
+"mv": [
+[
+"move",
+22226,
+1,
+[
+8335
+]
+]
+],
+"birth": [
+[
+22226,
+"1996-03-31",
+0
+]
+],
+"why": "női és férfi szám is; a korosztályok 6 évvel nem férnek össze; 15 év szünet (1998 és 2013 között); a 1996-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 6827,
+"own": [
+6827,
+36742
+],
+"mv": [
+[
+"relink",
+36742,
+1
+]
+],
+"birth": [
+[
+6827,
+"1957-02-28",
+0
+]
+],
+"why": "a korosztályok 26 évvel nem férnek össze; 44 éves pálya veterán versenyek nélkül; 21 év szünet (1988 és 2009 között); a 1957-es születési évhez 19 indulás nem illik"
+},
+{
+"q": 3413,
+"own": [
+3413,
+null
+],
+"mv": [
+[
+"move",
+3413,
+1,
+[
+3344
+]
+]
+],
+"birth": [
+[
+3413,
+"1936-05-19",
+0
+]
+],
+"why": "a korosztályok 8 évvel nem férnek össze; a 1936-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 21631,
+"own": [
+21631,
+null
+],
+"mv": [
+[
+"move",
+21631,
+1,
+[
+12615
+]
+]
+],
+"birth": [
+[
+21631,
+"1979-09-04",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 14920,
+"own": [
+14920,
+null
+],
+"mv": [
+[
+"move",
+14920,
+1,
+[
+7492
+]
+]
+],
+"birth": [
+[
+14920,
+"1969-06-01",
+0
+]
+],
+"why": "a 1969-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 12535,
+"own": [
+12535,
+null
+],
+"mv": [
+[
+"move",
+12535,
+1,
+[
+22962
+]
+]
+],
+"birth": [
+[
+12535,
+"1966-01-25",
+0
+]
+],
+"why": "a korosztályok 24 évvel nem férnek össze; 28 év szünet (1988 és 2016 között); a 1966-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 34007,
+"own": [
+34007,
+34123
+],
+"mv": [
+[
+"relink",
+34123,
+1
+]
+],
+"birth": [
+[
+34007,
+"1988-09-28",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 34538,
+"own": [
+34538,
+null
+],
+"mv": [
+[
+"move",
+34538,
+1,
+[
+17356
+]
+]
+],
+"birth": [
+[
+34538,
+"1989-12-23",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 15656,
+"own": [
+15656,
+null
+],
+"mv": [
+[
+"move",
+15656,
+1,
+[
+6186,
+6542
+]
+]
+],
+"birth": [
+[
+15656,
+"1997-09-14",
+0
+]
+],
+"why": "a korosztályok 13 évvel nem férnek össze; 32 éves pálya veterán versenyek nélkül; 19 év szünet (1993 és 2012 között); a 1997-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 9416,
+"own": [
+9416,
+36860
+],
+"mv": [
+[
+"relink",
+36860,
+1
+]
+],
+"birth": [
+[
+9416,
+"1965-03-19",
+0
+]
+],
+"why": "a korosztályok 19 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; a 1965-es születési évhez 7 indulás nem illik"
+},
+{
+"q": 7482,
+"own": [
+7482,
+null
+],
+"mv": [
+[
+"move",
+7482,
+1,
+[
+2734
+]
+]
+],
+"birth": [
+[
+7482,
+"1952-03-20",
+0
+]
+],
+"why": "a 1952-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 10931,
+"own": [
+10931,
+null
+],
+"mv": [
+[
+"move",
+10931,
+1,
+[
+18659
+]
+]
+],
+"birth": [
+[
+10931,
+"1966-06-07",
+0
+]
+],
+"why": "a korosztályok 19 évvel nem férnek össze; 23 év szünet (1990 és 2013 között); a 1966-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 5002,
+"own": [
+5002,
+null
+],
+"mv": [
+[
+"move",
+5002,
+1,
+[
+7566
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 13 évvel nem férnek össze; 21 év szünet (1975 és 1996 között)"
+},
+{
+"q": 5437,
+"own": [
+5437,
+null
+],
+"mv": [
+[
+"move",
+5437,
+1,
+[
+16954
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 33 évvel nem férnek össze; 37 éves pálya veterán versenyek nélkül; 35 év szünet (1977 és 2012 között)"
+},
+{
+"q": 7212,
+"own": [
+7212,
+null
+],
+"mv": [
+[
+"move",
+7212,
+1,
+[
+14852,
+18577
+]
+]
+],
+"birth": [
+[
+7212,
+"1962-07-27",
+0
+]
+],
+"why": "34 éves pálya veterán versenyek nélkül; 20 év szünet (1990 és 2010 között)"
+},
+{
+"q": 6816,
+"own": [
+6816,
+null
+],
+"mv": [
+[
+"move",
+6816,
+1,
+[
+10225
+]
+]
+],
+"birth": [
+[
+6816,
+"1956-02-20",
+0
+]
+],
+"why": "a korosztályok 19 évvel nem férnek össze; 19 év szünet (1984 és 2003 között); a 1956-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 12774,
+"own": [
+12774,
+null
+],
+"mv": [
+[
+"move",
+12774,
+1,
+[
+24527
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 23 évvel nem férnek össze; 26 év szünet (1991 és 2017 között)"
+},
+{
+"q": 12534,
+"own": [
+12534,
+null
+],
+"mv": [
+[
+"move",
+12534,
+1,
+[
+6867
+]
+]
+],
+"birth": [
+[
+12534,
+"1966",
+0
+]
+],
+"why": "a 1966-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 2971,
+"own": [
+2971,
+27941,
+52867,
+8153
+],
+"mv": [
+[
+"move",
+2971,
+1,
+[
+12637,
+13916,
+14917,
+15391,
+15622,
+17441,
+17477,
+17658,
+17814,
+18502,
+18668,
+19373,
+20864
+]
+],
+[
+"move",
+2971,
+2,
+[
+45084,
+45147,
+45158
+]
+],
+[
+"relink",
+8153,
+3
+],
+[
+"relink",
+8281,
+3
+],
+[
+"relink",
+27941,
+1
+],
+[
+"relink",
+31082,
+1
+],
+[
+"relink",
+49404,
+1
+],
+[
+"relink",
+52867,
+2
+]
+],
+"birth": [
+[
+2971,
+"1986-08-24",
+1
+]
+],
+"why": "a korosztályok 55 évvel nem férnek össze; 57 éves pálya veterán versenyek nélkül; 22 év szünet (1981 és 2003 között)"
+},
+{
+"q": 2754,
+"own": [
+2754,
+null
+],
+"mv": [
+[
+"move",
+2754,
+1,
+[
+42742,
+42748,
+43328,
+43914
+]
+]
+],
+"birth": [
+[
+2754,
+"1979-02-25",
+1
+]
+],
+"why": "a korosztályok 32 évvel nem férnek össze; a 1979-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 4421,
+"own": [
+4421,
+null
+],
+"mv": [
+[
+"move",
+4421,
+1,
+[
+41261,
+41397,
+41457,
+41718,
+42260
+]
+]
+],
+"birth": [
+[
+4421,
+"1951-12-08",
+0
+]
+],
+"why": "a korosztályok 9 évvel nem férnek össze; a 1951-es születési évhez 5 indulás nem illik"
+},
+{
+"q": 5421,
+"own": [
+5421,
+null
+],
+"mv": [
+[
+"move",
+5421,
+1,
+[
+1800
+]
+]
+],
+"birth": [
+[
+5421,
+"1971-10-07",
+0
+]
+],
+"why": "15 év szünet (1975 és 1990 között); a 1971-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 19130,
+"own": [
+19130,
+69529
+],
+"mv": [
+[
+"relink",
+69529,
+1
+]
+],
+"birth": [
+[
+19130,
+"1980-05-22",
+0
+]
+],
+"why": "a korosztályok 20 évvel nem férnek össze; a 1980-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 9889,
+"own": [
+9889,
+null
+],
+"mv": [
+[
+"move",
+9889,
+1,
+[
+13219,
+14755,
+15619
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze; 24 év szünet (1984 és 2008 között)"
+},
+{
+"q": 16220,
+"own": [
+16220,
+16391
+],
+"mv": [
+[
+"move",
+16220,
+1,
+[
+6407
+]
+],
+[
+"relink",
+16391,
+1
+]
+],
+"birth": [
+[
+16220,
+"1981-11-15",
+1
+]
+],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 2809,
+"own": [
+2809,
+null
+],
+"mv": [
+[
+"move",
+2809,
+1,
+[
+12111
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze; 46 éves pálya veterán versenyek nélkül; 46 év szünet (1960 és 2006 között)"
+},
+{
+"q": 15369,
+"own": [
+15369,
+null
+],
+"mv": [
+[
+"move",
+15369,
+1,
+[
+7862
+]
+]
+],
+"birth": [
+[
+15369,
+"1972-06-03",
+0
+]
+],
+"why": "a 1972-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 3672,
+"own": [
+3672,
+null
+],
+"mv": [
+[
+"move",
+3672,
+1,
+[
+11219,
+11330
+]
+]
+],
+"birth": [
+[
+3672,
+"1950-03-10",
+0
+]
+],
+"why": "női és férfi szám is; a korosztályok 30 évvel nem férnek össze; 37 éves pálya veterán versenyek nélkül; 27 év szünet (1978 és 2005 között); a 1950-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 14777,
+"own": [
+14777,
+null,
+null
+],
+"mv": [
+[
+"move",
+14777,
+1,
+[
+22065,
+22324
+]
+],
+[
+"move",
+14777,
+2,
+[
+20084
+]
+]
+],
+"birth": [
+[
+14777,
+"1970-10-31",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 26066,
+"own": [
+26066,
+null
+],
+"mv": [
+[
+"move",
+26066,
+1,
+[
+16170
+]
+]
+],
+"birth": [
+[
+26066,
+"1977-11-16",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 11760,
+"own": [
+11760,
+null
+],
+"mv": [
+[
+"move",
+11760,
+1,
+[
+22781,
+24341,
+26956
+]
+]
+],
+"birth": [
+[
+11760,
+"1962-12-10",
+0
+]
+],
+"why": "32 éves pálya veterán versenyek nélkül; 26 év szünet (1990 és 2016 között); a 1962-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 2775,
+"own": [
+2775,
+null
+],
+"mv": [
+[
+"move",
+2775,
+1,
+[
+704
+]
+]
+],
+"birth": [],
+"why": "23 év szünet (1959 és 1982 között)"
+},
+{
+"q": 37455,
+"own": [
+37455,
+57043
+],
+"mv": [
+[
+"move",
+37455,
+1,
+[
+13778,
+19062,
+27185
+]
+],
+[
+"relink",
+57043,
+1
+],
+[
+"relink",
+64761,
+1
+]
+],
+"birth": [
+[
+37455,
+"1997-08-22",
+1
+]
+],
+"why": "a korosztályok 26 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül; 18 év szünet (1991 és 2009 között); a 1997-es születési évhez 5 indulás nem illik"
+},
+{
+"q": 3100,
+"own": [
+3100,
+61709
+],
+"mv": [
+[
+"relink",
+61709,
+1
+],
+[
+"relink",
+64016,
+1
+]
+],
+"birth": [
+[
+3100,
+"1936-03-06",
+0
+]
+],
+"why": "a korosztályok 51 évvel nem férnek össze; 58 éves pálya veterán versenyek nélkül; 49 év szünet (1969 és 2018 között); a 1936-es születési évhez 6 indulás nem illik"
+},
+{
+"q": 4569,
+"own": [
+4569,
+null,
+null,
+null
+],
+"mv": [
+[
+"move",
+4569,
+3,
+[
+47605
+]
+],
+[
+"move",
+4569,
+1,
+[
+1399
+]
+],
+[
+"move",
+4569,
+2,
+[
+4893
+]
+]
+],
+"birth": [
+[
+4569,
+"2000-12-01",
+0
+]
+],
+"why": "a korosztályok 53 évvel nem férnek össze; 55 éves pálya veterán versenyek nélkül; 24 év szünet (1988 és 2012 között); a 2000-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 5840,
+"own": [
+5840,
+null
+],
+"mv": [
+[
+"move",
+5840,
+1,
+[
+48484
+]
+]
+],
+"birth": [
+[
+5840,
+"1951-06-27",
+0
+]
+],
+"why": "a 1951-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 9025,
+"own": [
+9025,
+null
+],
+"mv": [
+[
+"move",
+9025,
+1,
+[
+21014
+]
+]
+],
+"birth": [],
+"why": "31 éves pálya veterán versenyek nélkül; 31 év szünet (1983 és 2014 között)"
+},
+{
+"q": 6773,
+"own": [
+6773,
+null
+],
+"mv": [
+[
+"move",
+6773,
+1,
+[
+2450
+]
+]
+],
+"birth": [],
+"why": "27 év szünet (1979 és 2006 között)"
+},
+{
+"q": 8824,
+"own": [
+8824,
+null
+],
+"mv": [
+[
+"move",
+8824,
+1,
+[
+3272
+]
+]
+],
+"birth": [
+[
+8824,
+"1979-01-14",
+0
+]
+],
+"why": "a korosztályok 10 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 15 év szünet (1982 és 1997 között); a 1979-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 8971,
+"own": [
+8971,
+null
+],
+"mv": [
+[
+"move",
+8971,
+1,
+[
+9457
+]
+]
+],
+"birth": [
+[
+8971,
+"1982-02-10",
+1
+]
+],
+"why": "a korosztályok 12 évvel nem férnek össze; 19 év szünet (1982 és 2001 között)"
+},
+{
+"q": 21449,
+"own": [
+21449,
+null
+],
+"mv": [
+[
+"move",
+21449,
+1,
+[
+13629
+]
+]
+],
+"birth": [
+[
+21449,
+"1975-06-04",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 40883,
+"own": [
+40883,
+null
+],
+"mv": [
+[
+"move",
+40883,
+1,
+[
+22095
+]
+]
+],
+"birth": [
+[
+40883,
+"1994-04-26",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 46728,
+"own": [
+46728,
+null,
+null
+],
+"mv": [
+[
+"move",
+46728,
+1,
+[
+20614,
+21622
+]
+],
+[
+"move",
+46728,
+2,
+[
+24184
+]
+]
+],
+"birth": [
+[
+46728,
+"1989-07-10",
+0
+]
+],
+"why": "női és férfi szám is; a 1989-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 13175,
+"own": [
+13175,
+null
+],
+"mv": [
+[
+"move",
+13175,
+1,
+[
+5141
+]
+]
+],
+"birth": [
+[
+13175,
+"1992-08-03",
+0
+]
+],
+"why": "37 éves pálya veterán versenyek nélkül; 25 év szünet (1988 és 2013 között); a 1992-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 12522,
+"own": [
+12522,
+null
+],
+"mv": [
+[
+"move",
+12522,
+1,
+[
+19113
+]
+]
+],
+"birth": [
+[
+12522,
+"1967-01-15",
+0
+]
+],
+"why": "21 év szünet (1992 és 2013 között)"
+},
+{
+"q": 5577,
+"own": [
+5577,
+null
+],
+"mv": [
+[
+"move",
+5577,
+1,
+[
+11281
+]
+]
+],
+"birth": [
+[
+5577,
+"1962-05-14",
+0
+]
+],
+"why": "a korosztályok 18 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; a 1962-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 2479,
+"own": [
+2479,
+null
+],
+"mv": [
+[
+"move",
+2479,
+1,
+[
+7183,
+8918,
+11123,
+12297,
+12994
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 43 évvel nem férnek össze; 53 éves pálya veterán versenyek nélkül; 40 év szünet (1955 és 1995 között)"
+},
+{
+"q": 4263,
+"own": [
+4263,
+null
+],
+"mv": [
+[
+"move",
+4263,
+1,
+[
+9574
+]
+]
+],
+"birth": [],
+"why": "31 éves pálya veterán versenyek nélkül; 22 év szünet (1979 és 2001 között)"
+},
+{
+"q": 40732,
+"own": [
+40732,
+null
+],
+"mv": [
+[
+"move",
+40732,
+1,
+[
+20799
+]
+]
+],
+"birth": [
+[
+40732,
+"1989-12-31",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 13726,
+"own": [
+13726,
+null
+],
+"mv": [
+[
+"move",
+13726,
+1,
+[
+9459
+]
+]
+],
+"birth": [
+[
+13726,
+"1966-10-08",
+0
+]
+],
+"why": "a korosztályok 8 évvel nem férnek össze; a 1966-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 10182,
+"own": [
+10182,
+null
+],
+"mv": [
+[
+"move",
+10182,
+1,
+[
+26254,
+26265
+]
+]
+],
+"birth": [],
+"why": "34 éves pálya veterán versenyek nélkül; 34 év szünet (1984 és 2018 között)"
+},
+{
+"q": 2589,
+"own": [
+2589,
+null
+],
+"mv": [
+[
+"move",
+2589,
+1,
+[
+22406
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 58 éves pálya veterán versenyek nélkül; 54 év szünet (1961 és 2015 között)"
+},
+{
+"q": 14745,
+"own": [
+14745,
+40246
+],
+"mv": [
+[
+"move",
+14745,
+1,
+[
+30513,
+30523
+]
+],
+[
+"relink",
+40246,
+1
+],
+[
+"relink",
+49368,
+1
+],
+[
+"relink",
+63787,
+1
+]
+],
+"birth": [
+[
+14745,
+"1993-03-14",
+1
+]
+],
+"why": "a korosztályok 15 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 16 év szünet (1994 és 2010 között)"
+},
+{
+"q": 4565,
+"own": [
+4565,
+50872
+],
+"mv": [
+[
+"move",
+4565,
+1,
+[
+18739
+]
+],
+[
+"relink",
+50872,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 39 évvel nem férnek össze; 43 éves pálya veterán versenyek nélkül; 42 év szünet (1971 és 2013 között)"
+},
+{
+"q": 5150,
+"own": [
+5150,
+null
+],
+"mv": [
+[
+"move",
+5150,
+1,
+[
+16448
+]
+]
+],
+"birth": [],
+"why": "37 éves pálya veterán versenyek nélkül; 30 év szünet (1981 és 2011 között)"
+},
+{
+"q": 5236,
+"own": [
+5236,
+null
+],
+"mv": [
+[
+"move",
+5236,
+1,
+[
+6197,
+42240
+]
+]
+],
+"birth": [
+[
+5236,
+"1948-04-23",
+0
+]
+],
+"why": "a korosztályok 16 évvel nem férnek össze; 18 év szünet (1974 és 1992 között); a 1948-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 10133,
+"own": [
+10133,
+null
+],
+"mv": [
+[
+"move",
+10133,
+1,
+[
+19186
+]
+]
+],
+"birth": [
+[
+10133,
+"1954-04-07",
+0
+]
+],
+"why": "a 1954-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 22505,
+"own": [
+22505,
+null
+],
+"mv": [
+[
+"move",
+22505,
+1,
+[
+8471
+]
+]
+],
+"birth": [
+[
+22505,
+"1988-10-10",
+0
+]
+],
+"why": "a 1988-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 29654,
+"own": [
+29654,
+32290
+],
+"mv": [
+[
+"move",
+29654,
+1,
+[
+11019
+]
+],
+[
+"relink",
+32290,
+1
+]
+],
+"birth": [
+[
+29654,
+"1983-08-15",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 25503,
+"own": [
+25503,
+null
+],
+"mv": [
+[
+"move",
+25503,
+1,
+[
+18531
+]
+]
+],
+"birth": [
+[
+25503,
+"1985-07-04",
+0
+]
+],
+"why": "a korosztályok 7 évvel nem férnek össze; a 1985-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 10085,
+"own": [
+10085,
+null
+],
+"mv": [
+[
+"move",
+10085,
+1,
+[
+22899,
+24366
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 24 évvel nem férnek össze; 22 év szünet (1994 és 2016 között)"
+},
+{
+"q": 10099,
+"own": [
+10099,
+null
+],
+"mv": [
+[
+"move",
+10099,
+1,
+[
+5635,
+5916,
+5926,
+6069,
+6422,
+6431,
+6963,
+7089,
+7296,
+7306,
+7833,
+7842,
+8040
+]
+]
+],
+"birth": [
+[
+10099,
+"1961-11-29",
+1
+]
+],
+"why": "a korosztályok 10 évvel nem férnek össze; 36 éves pálya veterán versenyek nélkül"
+},
+{
+"q": 9788,
+"own": [
+9788,
+null
+],
+"mv": [
+[
+"move",
+9788,
+1,
+[
+11738
+]
+]
+],
+"birth": [
+[
+9788,
+"1966-07-08",
+0
+]
+],
+"why": "a korosztályok 16 évvel nem férnek össze; a 1966-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 2400,
+"own": [
+2400,
+null
+],
+"mv": [
+[
+"move",
+2400,
+1,
+[
+2665
+]
+]
+],
+"birth": [],
+"why": "25 év szünet (1954 és 1979 között)"
+},
+{
+"q": 5174,
+"own": [
+5174,
+28456
+],
+"mv": [
+[
+"relink",
+28456,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 25 évvel nem férnek össze; 37 éves pálya veterán versenyek nélkül; 20 év szünet (1984 és 2004 között)"
+},
+{
+"q": 2416,
+"own": [
+2416,
+null
+],
+"mv": [
+[
+"move",
+2416,
+1,
+[
+570
+]
+]
+],
+"birth": [
+[
+2416,
+"1990-08-04",
+0
+]
+],
+"why": "a korosztályok 49 évvel nem férnek össze; 65 éves pálya veterán versenyek nélkül; 51 év szünet (1954 és 2005 között); a 1990-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 29337,
+"own": [
+29337,
+null
+],
+"mv": [
+[
+"move",
+29337,
+1,
+[
+19943,
+19951,
+26394,
+26405,
+26830,
+26846,
+26865
+]
+]
+],
+"birth": [
+[
+29337,
+"1999-05-25",
+1
+]
+],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 6263,
+"own": [
+6263,
+9853
+],
+"mv": [
+[
+"relink",
+9853,
+1
+]
+],
+"birth": [
+[
+6263,
+"1958-02-14",
+0
+]
+],
+"why": "a 1958-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 29410,
+"own": [
+29410,
+32811
+],
+"mv": [
+[
+"relink",
+32811,
+1
+]
+],
+"birth": [
+[
+29410,
+"1977-08-30",
+0
+]
+],
+"why": "a 1977-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 41496,
+"own": [
+41496,
+2975
+],
+"mv": [
+[
+"move",
+41496,
+1,
+[
+787
+]
+],
+[
+"relink",
+2975,
+1
+]
+],
+"birth": [
+[
+41496,
+"2004-05-04",
+0
+]
+],
+"why": "a korosztályok 55 évvel nem férnek össze; 64 éves pálya veterán versenyek nélkül; 49 év szünet (1962 és 2011 között); a 2004-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 27708,
+"own": [
+27708,
+null
+],
+"mv": [
+[
+"move",
+62065,
+1,
+[
+26525
+]
+]
+],
+"birth": [
+[
+27708,
+"1986-08-28",
+0
+]
+],
+"why": "a korosztályok 6 évvel nem férnek össze; a 1986-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 27611,
+"own": [
+27611,
+null
+],
+"mv": [
+[
+"move",
+27611,
+1,
+[
+22362
+]
+]
+],
+"birth": [
+[
+27611,
+"1987-10-22",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 11108,
+"own": [
+11108,
+null
+],
+"mv": [
+[
+"move",
+11108,
+1,
+[
+7484,
+8237,
+13580,
+13699
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze"
+},
+{
+"q": 10366,
+"own": [
+10366,
+50845,
+66763
+],
+"mv": [
+[
+"move",
+10366,
+1,
+[
+22114,
+22407,
+26329
+]
+],
+[
+"relink",
+50845,
+1
+],
+[
+"relink",
+61677,
+1
+],
+[
+"relink",
+66763,
+2
+],
+[
+"move",
+66763,
+1,
+[
+31711
+]
+]
+],
+"birth": [
+[
+10366,
+"1995-12-08",
+1
+]
+],
+"why": "a korosztályok 30 évvel nem férnek össze; 39 éves pálya veterán versenyek nélkül; 29 év szünet (1985 és 2014 között); a 1995-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 78547,
+"own": [
+78547,
+null
+],
+"mv": [
+[
+"move",
+78547,
+1,
+[
+3730
+]
+]
+],
+"birth": [
+[
+78547,
+"2007-12-21",
+0
+]
+],
+"why": "a korosztályok 36 évvel nem férnek össze; 42 éves pálya veterán versenyek nélkül; 40 év szünet (1984 és 2024 között); a 2007-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 4561,
+"own": [
+4561,
+null
+],
+"mv": [
+[
+"move",
+4561,
+1,
+[
+9260
+]
+]
+],
+"birth": [
+[
+4561,
+"1944-09-24",
+0
+]
+],
+"why": "29 év szünet (1971 és 2000 között); a 1944-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 19864,
+"own": [
+19864,
+53038
+],
+"mv": [
+[
+"relink",
+53038,
+1
+],
+[
+"relink",
+54058,
+1
+]
+],
+"birth": [
+[
+19864,
+"1978-03-21",
+0
+]
+],
+"why": "a korosztályok 10 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül"
+},
+{
+"q": 25096,
+"own": [
+25096,
+null
+],
+"mv": [
+[
+"move",
+25096,
+1,
+[
+11331
+]
+]
+],
+"birth": [
+[
+25096,
+"1979-11-14",
+0
+]
+],
+"why": "a 1979-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 11439,
+"own": [
+11439,
+null
+],
+"mv": [
+[
+"move",
+11439,
+1,
+[
+8665
+]
+]
+],
+"birth": [
+[
+11439,
+"1969-09-03",
+0
+]
+],
+"why": "a 1969-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 51150,
+"own": [
+51150,
+null
+],
+"mv": [
+[
+"move",
+51150,
+1,
+[
+39188
+]
+]
+],
+"birth": [
+[
+51150,
+"1998-10-18",
+0
+]
+],
+"why": "a 1998-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 72206,
+"own": [
+72206,
+null
+],
+"mv": [
+[
+"move",
+72206,
+1,
+[
+47608,
+47623
+]
+]
+],
+"birth": [
+[
+72206,
+"1998-03-02",
+0
+]
+],
+"why": "a 1998-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 6266,
+"own": [
+6266,
+null
+],
+"mv": [
+[
+"move",
+6266,
+1,
+[
+15973
+]
+]
+],
+"birth": [
+[
+6266,
+"1958-08-25",
+0
+]
+],
+"why": "a korosztályok 25 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül; 28 év szünet (1983 és 2011 között); a 1958-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 60585,
+"own": [
+60585,
+null
+],
+"mv": [
+[
+"move",
+60585,
+1,
+[
+25640,
+30912
+]
+]
+],
+"birth": [
+[
+60585,
+"1996-08-10",
+0
+]
+],
+"why": "a 1996-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 4934,
+"own": [
+4934,
+60916
+],
+"mv": [
+[
+"relink",
+60916,
+1
+]
+],
+"birth": [
+[
+4934,
+"1954-04-04",
+0
+]
+],
+"why": "a korosztályok 36 évvel nem férnek össze; 53 éves pálya veterán versenyek nélkül; 35 év szünet (1983 és 2018 között); a 1954-es születési évhez 15 indulás nem illik"
+},
+{
+"q": 37255,
+"own": [
+37255,
+null
+],
+"mv": [
+[
+"move",
+37255,
+1,
+[
+20435,
+27263
+]
+]
+],
+"birth": [
+[
+37255,
+"1992-11-06",
+0
+]
+],
+"why": "a 1992-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 28445,
+"own": [
+28445,
+null
+],
+"mv": [
+[
+"move",
+28445,
+1,
+[
+41292,
+41414,
+41925
+]
+]
+],
+"birth": [
+[
+28445,
+"1987-05-06",
+0
+]
+],
+"why": "a korosztályok 26 évvel nem férnek össze; a 1987-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 19962,
+"own": [
+19962,
+null
+],
+"mv": [
+[
+"move",
+21521,
+1,
+[
+11703
+]
+],
+[
+"move",
+33061,
+1,
+[
+12268
+]
+]
+],
+"birth": [
+[
+19962,
+"1983-04-01",
+0
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze; a 1983-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 14038,
+"own": [
+14038,
+null
+],
+"mv": [
+[
+"move",
+14038,
+1,
+[
+16276
+]
+]
+],
+"birth": [
+[
+14038,
+"1967-10-26",
+0
+]
+],
+"why": "21 év szünet (1990 és 2011 között)"
+},
+{
+"q": 6251,
+"own": [
+6251,
+53193
+],
+"mv": [
+[
+"relink",
+53193,
+1
+],
+[
+"relink",
+57759,
+1
+],
+[
+"relink",
+58727,
+1
+],
+[
+"relink",
+61594,
+1
+]
+],
+"birth": [
+[
+6251,
+"2000-07-31",
+1
+]
+],
+"why": "a korosztályok 37 évvel nem férnek össze; 41 éves pálya veterán versenyek nélkül; 34 év szünet (1981 és 2015 között); a 2000-es születési évhez 5 indulás nem illik"
+},
+{
+"q": 1248,
+"own": [
+1248,
+15309
+],
+"mv": [
+[
+"relink",
+15309,
+1
+]
+],
+"birth": [
+[
+1248,
+"1900-09-28",
+0
+]
+],
+"why": "a korosztályok 31 évvel nem férnek össze; 67 éves pálya veterán versenyek nélkül; 56 év szünet (1935 és 1991 között); a 1900-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 32721,
+"own": [
+32721,
+null
+],
+"mv": [
+[
+"move",
+32721,
+1,
+[
+13493
+]
+]
+],
+"birth": [
+[
+32721,
+"1987-05-11",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 21211,
+"own": [
+21211,
+null
+],
+"mv": [
+[
+"move",
+21211,
+1,
+[
+38566,
+38586
+]
+]
+],
+"birth": [
+[
+21211,
+"1981-06-03",
+0
+]
+],
+"why": "a korosztályok 21 évvel nem férnek össze; a 1981-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 16341,
+"own": [
+16341,
+null
+],
+"mv": [
+[
+"move",
+16341,
+1,
+[
+16858
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 12 évvel nem férnek össze"
+},
+{
+"q": 26048,
+"own": [
+26048,
+null
+],
+"mv": [
+[
+"move",
+26048,
+1,
+[
+27210
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 12 évvel nem férnek össze"
+},
+{
+"q": 8567,
+"own": [
+8567,
+null
+],
+"mv": [
+[
+"move",
+8567,
+1,
+[
+3171
+]
+]
+],
+"birth": [
+[
+8567,
+"1982-07-13",
+0
+]
+],
+"why": "a korosztályok 12 évvel nem férnek össze; 33 éves pálya veterán versenyek nélkül; 19 év szünet (1982 és 2001 között); a 1982-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 24706,
+"own": [
+24706,
+null
+],
+"mv": [
+[
+"move",
+24706,
+1,
+[
+40441
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; a korosztályok 18 évvel nem férnek össze; 22 év szünet (2004 és 2026 között)"
+},
+{
+"q": 3221,
+"own": [
+3221,
+null
+],
+"mv": [
+[
+"move",
+3221,
+1,
+[
+25962,
+28831,
+33126,
+33460,
+34295,
+37148,
+37578,
+38202,
+39884,
+40794,
+40962,
+41090,
+41218,
+44974
+]
+]
+],
+"birth": [
+[
+3221,
+"2002-06-15",
+1
+]
+],
+"why": "a korosztályok 50 évvel nem férnek össze; 61 éves pálya veterán versenyek nélkül; 53 év szünet (1965 és 2018 között); a 2002-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 21525,
+"own": [
+21525,
+28837
+],
+"mv": [
+[
+"relink",
+28837,
+1
+]
+],
+"birth": [
+[
+21525,
+"1974-09-03",
+0
+]
+],
+"why": "a 1974-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 2778,
+"own": [
+2778,
+null
+],
+"mv": [
+[
+"move",
+2778,
+1,
+[
+705,
+841
+]
+]
+],
+"birth": [],
+"why": "21 év szünet (1963 és 1984 között)"
+},
+{
+"q": 16909,
+"own": [
+16909,
+null,
+null
+],
+"mv": [
+[
+"move",
+16909,
+1,
+[
+6608
+]
+],
+[
+"move",
+16909,
+2,
+[
+47612
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 31 évvel nem férnek össze; 33 éves pálya veterán versenyek nélkül"
+},
+{
+"q": 10330,
+"own": [
+10330,
+null
+],
+"mv": [
+[
+"move",
+10330,
+1,
+[
+24057
+]
+]
+],
+"birth": [],
+"why": "31 éves pálya veterán versenyek nélkül; 31 év szünet (1985 és 2016 között)"
+},
+{
+"q": 17729,
+"own": [
+17729,
+37504
+],
+"mv": [
+[
+"relink",
+37504,
+1
+],
+[
+"relink",
+45422,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze"
+},
+{
+"q": 10148,
+"own": [
+10148,
+null
+],
+"mv": [
+[
+"move",
+10148,
+1,
+[
+7514
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 36041,
+"own": [
+36041,
+null
+],
+"mv": [
+[
+"move",
+36041,
+1,
+[
+13488,
+14878
+]
+]
+],
+"birth": [
+[
+36041,
+"1990-10-18",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 21419,
+"own": [
+21419,
+null
+],
+"mv": [
+[
+"move",
+21419,
+1,
+[
+38025
+],
+"Burenjargal Batbayar"
+]
+],
+"birth": [
+[
+21419,
+"1976-12-04",
+0
+]
+],
+"why": "a korosztályok 20 évvel nem férnek össze; a 1976-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 63466,
+"own": [
+63466,
+null,
+null
+],
+"mv": [
+[
+"move",
+63466,
+1,
+[
+30208
+]
+],
+[
+"move",
+63466,
+2,
+[
+32887
+]
+]
+],
+"birth": [
+[
+63466,
+"1983-04-12",
+0
+]
+],
+"why": "női és férfi szám is; a 1983-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 20941,
+"own": [
+20941,
+null
+],
+"mv": [
+[
+"move",
+20941,
+1,
+[
+21656
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 18 év szünet (1997 és 2015 között)"
+},
+{
+"q": 20287,
+"own": [
+20287,
+null
+],
+"mv": [
+[
+"move",
+20287,
+1,
+[
+25774,
+27530,
+27944,
+28051,
+28164,
+29579,
+29943,
+30234,
+30945,
+31054,
+31464,
+32133,
+32838,
+33923,
+34556,
+36731,
+36760
+]
+]
+],
+"birth": [
+[
+20287,
+"1996-02-15",
+1
+]
+],
+"why": "20 év szünet (1998 és 2018 között); a 1996-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 3089,
+"own": [
+3089,
+null
+],
+"mv": [
+[
+"move",
+3089,
+1,
+[
+842
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 48 évvel nem férnek össze; 56 éves pálya veterán versenyek nélkül; 55 év szünet (1963 és 2018 között)"
+},
+{
+"q": 12902,
+"own": [
+12902,
+81349
+],
+"mv": [
+[
+"move",
+12902,
+1,
+[
+47393
+]
+],
+[
+"relink",
+81349,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 29 évvel nem férnek össze; 38 éves pálya veterán versenyek nélkül; 31 év szünet (1995 és 2026 között)"
+},
+{
+"q": 46383,
+"own": [
+46383,
+null
+],
+"mv": [
+[
+"move",
+46383,
+1,
+[
+32424,
+37883,
+38369,
+39223,
+40583,
+41119
+]
+]
+],
+"birth": [
+[
+46383,
+"1990-12-20",
+0
+]
+],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 6083,
+"own": [
+6083,
+null
+],
+"mv": [
+[
+"move",
+6083,
+1,
+[
+3342
+]
+]
+],
+"birth": [
+[
+6083,
+"1954-10-21",
+0
+]
+],
+"why": "a 1954-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 15524,
+"own": [
+15524,
+null
+],
+"mv": [
+[
+"move",
+15524,
+1,
+[
+30132
+]
+]
+],
+"birth": [],
+"why": "28 év szünet (1992 és 2020 között)"
+},
+{
+"q": 29171,
+"own": [
+29171,
+null
+],
+"mv": [
+[
+"move",
+29171,
+1,
+[
+10730
+]
+]
+],
+"birth": [
+[
+29171,
+"1984-09-12",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 34182,
+"own": [
+34182,
+null
+],
+"mv": [
+[
+"move",
+34182,
+1,
+[
+16379
+]
+]
+],
+"birth": [
+[
+34182,
+"1989-03-28",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 22540,
+"own": [
+22540,
+87672
+],
+"mv": [
+[
+"move",
+22540,
+1,
+[
+41254,
+41390,
+41446,
+41452
+]
+],
+[
+"relink",
+87672,
+1
+]
+],
+"birth": [
+[
+22540,
+"1972-06-02",
+1
+]
+],
+"why": "a korosztályok 10 évvel nem férnek össze"
+},
+{
+"q": 24607,
+"own": [
+24607,
+null
+],
+"mv": [
+[
+"move",
+24607,
+1,
+[
+18436,
+18785
+]
+]
+],
+"birth": [
+[
+24607,
+"1982-05-02",
+0
+]
+],
+"why": "a 1982-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 3186,
+"own": [
+3186,
+6114
+],
+"mv": [
+[
+"relink",
+6114,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze"
+},
+{
+"q": 27694,
+"own": [
+27694,
+null,
+null
+],
+"mv": [
+[
+"move",
+27694,
+2,
+[
+13096
+]
+],
+[
+"move",
+27694,
+1,
+[
+27057
+]
+]
+],
+"birth": [
+[
+27694,
+"1982-05-28",
+0
+]
+],
+"why": "női és férfi szám is; a 1982-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 23886,
+"own": [
+23886,
+null
+],
+"mv": [
+[
+"move",
+23886,
+1,
+[
+8852
+]
+]
+],
+"birth": [
+[
+23886,
+"1981-06-14",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 7857,
+"own": [
+7857,
+null
+],
+"mv": [
+[
+"move",
+7857,
+1,
+[
+2886,
+7178
+]
+]
+],
+"birth": [
+[
+7857,
+"1993-11-22",
+0
+]
+],
+"why": "40 éves pálya veterán versenyek nélkül; 15 év szünet (1980 és 1995 között); a 1993-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 45819,
+"own": [
+45819,
+null
+],
+"mv": [
+[
+"move",
+57781,
+1,
+[
+41457,
+41717
+]
+]
+],
+"birth": [
+[
+45819,
+"1989-10-09",
+0
+]
+],
+"why": "a 1989-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 6378,
+"own": [
+6378,
+34998
+],
+"mv": [
+[
+"relink",
+34998,
+1
+],
+[
+"relink",
+36250,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 27 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül"
+},
+{
+"q": 8996,
+"own": [
+8996,
+null
+],
+"mv": [
+[
+"move",
+8996,
+1,
+[
+6243
+]
+]
+],
+"birth": [
+[
+8996,
+"1965-12-16",
+0
+]
+],
+"why": "a 1965-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 8992,
+"own": [
+8992,
+null
+],
+"mv": [
+[
+"move",
+8992,
+1,
+[
+47184,
+47190
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 47 éves pálya veterán versenyek nélkül; 37 év szünet (1988 és 2025 között)"
+},
+{
+"q": 10386,
+"own": [
+10386,
+null
+],
+"mv": [
+[
+"move",
+10386,
+1,
+[
+22073,
+25420,
+29781,
+30219,
+32050,
+32973
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 23 évvel nem férnek össze; 37 éves pálya veterán versenyek nélkül; 28 év szünet (1987 és 2015 között)"
+},
+{
+"q": 7030,
+"own": [
+7030,
+null
+],
+"mv": [
+[
+"move",
+7030,
+1,
+[
+12584
+]
+]
+],
+"birth": [
+[
+7030,
+"1958-06-24",
+0
+]
+],
+"why": "16 év szünet (1991 és 2007 között)"
+},
+{
+"q": 14413,
+"own": [
+14413,
+null
+],
+"mv": [
+[
+"move",
+14413,
+1,
+[
+5631,
+6377
+]
+]
+],
+"birth": [
+[
+14413,
+"1998-01-02",
+0
+]
+],
+"why": "a korosztályok 21 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 23 év szünet (1992 és 2015 között); a 1998-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 63318,
+"own": [
+63318,
+null
+],
+"mv": [
+[
+"move",
+63318,
+1,
+[
+39161
+]
+]
+],
+"birth": [
+[
+63318,
+"2003-02-05",
+0
+]
+],
+"why": "a 2003-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 31816,
+"own": [
+31816,
+null
+],
+"mv": [
+[
+"move",
+31816,
+1,
+[
+36094,
+36133,
+37352,
+37654,
+38079,
+38822,
+39542
+]
+]
+],
+"birth": [
+[
+31816,
+"2003-03-15",
+1
+]
+],
+"why": "a korosztályok 10 évvel nem férnek össze; 17 év szünet (2007 és 2024 között); a 2003-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 63779,
+"own": [
+63779,
+null
+],
+"mv": [
+[
+"move",
+63779,
+1,
+[
+47609
+]
+]
+],
+"birth": [
+[
+63779,
+"1993-01-05",
+0
+]
+],
+"why": "a korosztályok 6 évvel nem férnek össze; a 1993-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 2038,
+"own": [
+2038,
+null
+],
+"mv": [
+[
+"move",
+2038,
+1,
+[
+10159
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 57 éves pálya veterán versenyek nélkül; 57 év szünet (1946 és 2003 között)"
+},
+{
+"q": 13306,
+"own": [
+13306,
+null
+],
+"mv": [
+[
+"move",
+13306,
+1,
+[
+5185,
+5916,
+6069
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül"
+},
+{
+"q": 8994,
+"own": [
+8994,
+null
+],
+"mv": [
+[
+"move",
+8994,
+1,
+[
+3384,
+3392
+]
+]
+],
+"birth": [
+[
+8994,
+"1986-01-14",
+0
+]
+],
+"why": "a korosztályok 16 évvel nem férnek össze; 21 év szünet (1983 és 2004 között); a 1986-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 20977,
+"own": [
+20977,
+null
+],
+"mv": [
+[
+"move",
+20977,
+1,
+[
+8841
+]
+]
+],
+"birth": [
+[
+20977,
+"1977-01-14",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 36634,
+"own": [
+36634,
+51091
+],
+"mv": [
+[
+"move",
+36634,
+1,
+[
+20051
+]
+],
+[
+"relink",
+51091,
+1
+]
+],
+"birth": [
+[
+36634,
+"1992-08-12",
+0
+]
+],
+"why": "a 1992-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 4789,
+"own": [
+4789,
+73005
+],
+"mv": [
+[
+"move",
+4789,
+1,
+[
+44748,
+45159
+]
+],
+[
+"relink",
+73005,
+1
+]
+],
+"birth": [
+[
+4789,
+"1954-05-24",
+0
+]
+],
+"why": "a korosztályok 38 évvel nem férnek össze; 49 éves pálya veterán versenyek nélkül; 42 év szünet (1976 és 2018 között); a 1954-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 2862,
+"own": [
+2862,
+null,
+52303
+],
+"mv": [
+[
+"move",
+2862,
+1,
+[
+744,
+784
+]
+],
+[
+"move",
+21641,
+2,
+[
+21450
+]
+],
+[
+"relink",
+52303,
+2
+]
+],
+"birth": [
+[
+2862,
+"1930-02-28",
+1
+]
+],
+"why": "a korosztályok 50 évvel nem férnek össze; 54 éves pálya veterán versenyek nélkül; 35 év szünet (1962 és 1997 között); a 1930-es születési évhez 9 indulás nem illik"
+},
+{
+"q": 24659,
+"own": [
+24659,
+null
+],
+"mv": [
+[
+"move",
+24659,
+1,
+[
+44106
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 13984,
+"own": [
+13984,
+null
+],
+"mv": [
+[
+"move",
+13984,
+1,
+[
+5426
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; 23 év szünet (1989 és 2012 között)"
+},
+{
+"q": 13741,
+"own": [
+13741,
+null
+],
+"mv": [
+[
+"move",
+13741,
+1,
+[
+23133
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 23 évvel nem férnek össze; 27 év szünet (1989 és 2016 között)"
+},
+{
+"q": 17092,
+"own": [
+17092,
+null
+],
+"mv": [
+[
+"move",
+17092,
+1,
+[
+16906,
+18390,
+18519,
+21398,
+22397,
+31527,
+33517
+]
+]
+],
+"birth": [
+[
+17092,
+"1970-02-15",
+0
+]
+],
+"why": "a korosztályok 16 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül"
+},
+{
+"q": 9018,
+"own": [
+9018,
+34622
+],
+"mv": [
+[
+"move",
+9018,
+1,
+[
+9000,
+9039
+]
+],
+[
+"relink",
+34622,
+1
+]
+],
+"birth": [
+[
+9018,
+"1982-02-12",
+null
+]
+],
+"why": "a korosztályok 18 évvel nem férnek össze; 32 éves pálya veterán versenyek nélkül"
+},
+{
+"q": 62288,
+"own": [
+62288,
+null
+],
+"mv": [
+[
+"move",
+62288,
+1,
+[
+40159
+]
+]
+],
+"birth": [
+[
+62288,
+"2002-10-21",
+0
+]
+],
+"why": "a 2002-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 49569,
+"own": [
+49569,
+null
+],
+"mv": [
+[
+"move",
+49569,
+1,
+[
+47159,
+47644
+]
+]
+],
+"birth": [
+[
+49569,
+"1997-05-31",
+0
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze; a 1997-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 12500,
+"own": [
+12500,
+null
+],
+"mv": [
+[
+"move",
+12500,
+1,
+[
+9452,
+10103
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 37000,
+"own": [
+37000,
+null
+],
+"mv": [
+[
+"move",
+37000,
+1,
+[
+119
+]
+]
+],
+"birth": [
+[
+37000,
+"1992-12-02",
+0
+]
+],
+"why": "a korosztályok 93 évvel nem férnek össze; 112 éves pálya veterán versenyek nélkül; 97 év szünet (1912 és 2009 között); a 1992-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 9450,
+"own": [
+9450,
+null,
+null
+],
+"mv": [
+[
+"move",
+9450,
+1,
+[
+4583,
+6187,
+6570,
+7480
+]
+],
+[
+"move",
+9450,
+2,
+[
+10749,
+15699,
+16135,
+16182,
+18412
+]
+]
+],
+"birth": [
+[
+9450,
+"1969-09-15",
+0
+]
+],
+"why": "a korosztályok 24 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül"
+},
+{
+"q": 36101,
+"own": [
+36101,
+null
+],
+"mv": [
+[
+"move",
+36101,
+1,
+[
+24663,
+24765
+]
+]
+],
+"birth": [
+[
+36101,
+"1992-11-25",
+0
+]
+],
+"why": "a 1992-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 13851,
+"own": [
+13851,
+null
+],
+"mv": [
+[
+"move",
+13851,
+1,
+[
+21436,
+24450,
+24742,
+28900,
+29368,
+30089,
+30766,
+32022,
+32975
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 24 évvel nem férnek össze; 33 éves pálya veterán versenyek nélkül; 23 év szünet (1992 és 2015 között)"
+},
+{
+"q": 8105,
+"own": [
+8105,
+null
+],
+"mv": [
+[
+"move",
+8105,
+1,
+[
+5819
+]
+]
+],
+"birth": [
+[
+8105,
+"1964-11-25",
+0
+]
+],
+"why": "a 1964-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 9997,
+"own": [
+9997,
+null
+],
+"mv": [
+[
+"move",
+9997,
+1,
+[
+3761,
+4125
+]
+]
+],
+"birth": [
+[
+9997,
+"1994-09-12",
+0
+]
+],
+"why": "a korosztályok 18 évvel nem férnek össze; 41 éves pálya veterán versenyek nélkül; 28 év szünet (1985 és 2013 között); a 1994-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 9448,
+"own": [
+9448,
+null,
+12481
+],
+"mv": [
+[
+"move",
+9448,
+2,
+[
+3522
+]
+],
+[
+"relink",
+12481,
+2
+],
+[
+"move",
+21172,
+1,
+[
+8003,
+9373,
+9767
+]
+]
+],
+"birth": [
+[
+9448,
+"1999-09-29",
+0
+]
+],
+"why": "a korosztályok 24 évvel nem férnek össze; 43 éves pálya veterán versenyek nélkül; a 1999-es születési évhez 5 indulás nem illik"
+},
+{
+"q": 25212,
+"own": [
+25212,
+null
+],
+"mv": [
+[
+"move",
+25212,
+1,
+[
+9441,
+12129
+]
+]
+],
+"birth": [
+[
+25212,
+"1999-10-30",
+0
+]
+],
+"why": "a korosztályok 6 évvel nem férnek össze; a 1999-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 4866,
+"own": [
+4866,
+13815
+],
+"mv": [
+[
+"relink",
+13815,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 2447,
+"own": [
+2447,
+null
+],
+"mv": [
+[
+"move",
+2447,
+1,
+[
+582
+]
+]
+],
+"birth": [
+[
+2447,
+"1995-09-06",
+0
+]
+],
+"why": "a korosztályok 36 évvel nem férnek össze; 72 éves pálya veterán versenyek nélkül; 61 év szünet (1954 és 2015 között); a 1995-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 7886,
+"own": [
+7886,
+null,
+null,
+null
+],
+"mv": [
+[
+"move",
+7886,
+1,
+[
+2891,
+2904,
+3492,
+3512,
+3907,
+4281,
+4580
+]
+],
+[
+"move",
+23407,
+3,
+[
+8746,
+10729
+]
+],
+[
+"move",
+55030,
+2,
+[
+24151,
+27948,
+29727
+]
+]
+],
+"birth": [
+[
+7886,
+"1965-08-15",
+1
+]
+],
+"why": "a korosztályok 22 évvel nem férnek össze; 39 éves pálya veterán versenyek nélkül; a 1965-es születési évhez 5 indulás nem illik"
+},
+{
+"q": 19300,
+"own": [
+19300,
+null
+],
+"mv": [
+[
+"move",
+19300,
+1,
+[
+33629,
+43873
+]
+]
+],
+"birth": [
+[
+19300,
+"1977-02-11",
+0
+]
+],
+"why": "a korosztályok 23 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 26 év szünet (1997 és 2023 között); a 1977-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 9338,
+"own": [
+9338,
+null
+],
+"mv": [
+[
+"move",
+9338,
+1,
+[
+17441
+]
+]
+],
+"birth": [
+[
+9338,
+"1963-07-01",
+0
+]
+],
+"why": "21 év szünet (1991 és 2012 között)"
+},
+{
+"q": 25938,
+"own": [
+25938,
+null
+],
+"mv": [
+[
+"move",
+25938,
+1,
+[
+9664
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 42381,
+"own": [
+42381,
+null
+],
+"mv": [
+[
+"move",
+42381,
+1,
+[
+43930
+]
+]
+],
+"birth": [
+[
+42381,
+"1990-03-01",
+0
+]
+],
+"why": "a 1990-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 1443,
+"own": [
+1443,
+null
+],
+"mv": [
+[
+"move",
+1443,
+1,
+[
+2866
+]
+]
+],
+"birth": [
+[
+1443,
+"1903-02-01",
+0
+]
+],
+"why": "a korosztályok 16 évvel nem férnek össze; 52 éves pálya veterán versenyek nélkül; 50 év szünet (1930 és 1980 között); a 1903-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 6638,
+"own": [
+6638,
+null
+],
+"mv": [
+[
+"move",
+6638,
+1,
+[
+12110
+]
+]
+],
+"birth": [],
+"why": "27 év szünet (1979 és 2006 között)"
+},
+{
+"q": 55872,
+"own": [
+55872,
+null
+],
+"mv": [
+[
+"move",
+55872,
+1,
+[
+22965,
+23155,
+24461,
+24518,
+25665,
+31865,
+37588,
+38893
+]
+]
+],
+"birth": [
+[
+55872,
+"2000-04-14",
+1
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 3287,
+"own": [
+3287,
+null
+],
+"mv": [
+[
+"move",
+3287,
+1,
+[
+19126
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 47 éves pálya veterán versenyek nélkül; 24 év szünet (1989 és 2013 között)"
+},
+{
+"q": 9761,
+"own": [
+9761,
+null,
+null
+],
+"mv": [
+[
+"move",
+9761,
+1,
+[
+3686,
+5325
+]
+],
+[
+"move",
+34989,
+2,
+[
+12968,
+12977
+]
+]
+],
+"birth": [
+[
+9761,
+"1968-07-19",
+0
+]
+],
+"why": "a korosztályok 15 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 19 év szünet (1989 és 2008 között); a 1968-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 11916,
+"own": [
+11916,
+null
+],
+"mv": [
+[
+"move",
+11916,
+1,
+[
+10750,
+15744,
+18417,
+21352,
+21459,
+21644,
+24152,
+25679
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 17 év szünet (1987 és 2004 között)"
+},
+{
+"q": 9963,
+"own": [
+9963,
+null
+],
+"mv": [
+[
+"move",
+9963,
+1,
+[
+19831
+]
+]
+],
+"birth": [],
+"why": "30 éves pálya veterán versenyek nélkül; 22 év szünet (1992 és 2014 között)"
+},
+{
+"q": 42406,
+"own": [
+42406,
+null
+],
+"mv": [
+[
+"move",
+42406,
+1,
+[
+32447
+]
+]
+],
+"birth": [
+[
+42406,
+"1993-01-28",
+0
+]
+],
+"why": "a 1993-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 16176,
+"own": [
+16176,
+null
+],
+"mv": [
+[
+"move",
+16176,
+1,
+[
+24349,
+24366,
+24661,
+24744,
+26754
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 25 év szünet (1992 és 2017 között)"
+},
+{
+"q": 10777,
+"own": [
+10777,
+null,
+59644
+],
+"mv": [
+[
+"move",
+10777,
+1,
+[
+8747
+]
+],
+[
+"relink",
+59644,
+2
+]
+],
+"birth": [
+[
+10777,
+"1968-02-02",
+0
+]
+],
+"why": "a korosztályok 27 évvel nem férnek össze; 32 éves pálya veterán versenyek nélkül; 18 év szünet (1999 és 2017 között); a 1968-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 13115,
+"own": [
+13115,
+null
+],
+"mv": [
+[
+"move",
+13115,
+1,
+[
+5105,
+5337,
+6383
+]
+]
+],
+"birth": [
+[
+13115,
+"1992-06-01",
+0
+]
+],
+"why": "a korosztályok 17 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 20 év szünet (1992 és 2012 között); a 1992-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 32294,
+"own": [
+32294,
+67701
+],
+"mv": [
+[
+"move",
+32294,
+1,
+[
+28215
+]
+],
+[
+"relink",
+67701,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 5035,
+"own": [
+5035,
+null
+],
+"mv": [
+[
+"move",
+5035,
+1,
+[
+16794,
+19081,
+20102,
+20163,
+22460
+]
+]
+],
+"birth": [
+[
+5035,
+"1990-01-22",
+1
+]
+],
+"why": "a korosztályok 9 évvel nem férnek össze; 45 éves pálya veterán versenyek nélkül; 37 év szünet (1975 és 2012 között); a 1990-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 3060,
+"own": [
+3060,
+null
+],
+"mv": [
+[
+"move",
+3060,
+1,
+[
+3657
+]
+]
+],
+"birth": [],
+"why": "20 év szünet (1963 és 1983 között)"
+},
+{
+"q": 5678,
+"own": [
+5678,
+null
+],
+"mv": [
+[
+"move",
+5678,
+1,
+[
+6629,
+7182
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 12 évvel nem férnek össze"
+},
+{
+"q": 10119,
+"own": [
+10119,
+null
+],
+"mv": [
+[
+"move",
+10119,
+1,
+[
+10334,
+10664,
+11647,
+11669
+]
+]
+],
+"birth": [
+[
+10119,
+"1962",
+0
+]
+],
+"why": "a korosztályok 13 évvel nem férnek össze"
+},
+{
+"q": 8679,
+"own": [
+8679,
+null
+],
+"mv": [
+[
+"move",
+8679,
+1,
+[
+3218
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; 27 év szünet (1982 és 2009 között)"
+},
+{
+"q": 8626,
+"own": [
+8626,
+14688
+],
+"mv": [
+[
+"relink",
+14688,
+1
+],
+[
+"relink",
+24521,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze"
+},
+{
+"q": 11634,
+"own": [
+11634,
+null
+],
+"mv": [
+[
+"move",
+11634,
+1,
+[
+32994
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 32 évvel nem férnek össze; 36 éves pálya veterán versenyek nélkül; 32 év szünet (1990 és 2022 között)"
+},
+{
+"q": 29218,
+"own": [
+29218,
+null
+],
+"mv": [
+[
+"move",
+29218,
+1,
+[
+27924,
+29624,
+32582,
+34396
+]
+]
+],
+"birth": [
+[
+29218,
+"1985-12-17",
+0
+]
+],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 1093,
+"own": [
+1093,
+null
+],
+"mv": [
+[
+"move",
+1093,
+1,
+[
+190
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze; 41 éves pálya veterán versenyek nélkül; 31 év szünet (1922 és 1953 között)"
+},
+{
+"q": 4568,
+"own": [
+4568,
+null
+],
+"mv": [
+[
+"move",
+4568,
+1,
+[
+11307
+]
+]
+],
+"birth": [],
+"why": "34 éves pálya veterán versenyek nélkül; 34 év szünet (1971 és 2005 között)"
+},
+{
+"q": 10350,
+"own": [
+10350,
+87221
+],
+"mv": [
+[
+"relink",
+87221,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 38 évvel nem férnek össze; 42 éves pálya veterán versenyek nélkül; 28 év szünet (1998 és 2026 között)"
+},
+{
+"q": 21375,
+"own": [
+21375,
+null
+],
+"mv": [
+[
+"move",
+27088,
+1,
+[
+33482,
+33528,
+34421
+]
+]
+],
+"birth": [
+[
+21375,
+"1985-03-08",
+0
+]
+],
+"why": "a korosztályok 16 évvel nem férnek össze"
+},
+{
+"q": 15685,
+"own": [
+15685,
+null
+],
+"mv": [
+[
+"move",
+15685,
+1,
+[
+9465
+]
+]
+],
+"birth": [
+[
+15685,
+"1977-03-13",
+0
+]
+],
+"why": "a 1977-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 70957,
+"own": [
+70957,
+null
+],
+"mv": [
+[
+"move",
+70957,
+1,
+[
+4867,
+6225
+]
+]
+],
+"birth": [
+[
+70957,
+"1999-03-15",
+0
+]
+],
+"why": "a korosztályok 24 évvel nem férnek össze; 38 éves pálya veterán versenyek nélkül; 30 év szünet (1992 és 2022 között); a 1999-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 8311,
+"own": [
+8311,
+null
+],
+"mv": [
+[
+"move",
+8311,
+1,
+[
+3038,
+3048
+]
+]
+],
+"birth": [
+[
+8311,
+"1987-06-17",
+0
+]
+],
+"why": "37 éves pálya veterán versenyek nélkül; 29 év szünet (1981 és 2010 között); a 1987-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 60278,
+"own": [
+60278,
+null,
+null
+],
+"mv": [
+[
+"move",
+60278,
+1,
+[
+39912,
+41216
+]
+],
+[
+"move",
+60278,
+2,
+[
+46878
+]
+]
+],
+"birth": [
+[
+60278,
+"1997-09-10",
+0
+]
+],
+"why": "a 1997-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 3940,
+"own": [
+3940,
+null
+],
+"mv": [
+[
+"move",
+3940,
+1,
+[
+9250
+]
+]
+],
+"birth": [],
+"why": "31 éves pálya veterán versenyek nélkül; 31 év szünet (1969 és 2000 között)"
+},
+{
+"q": 2289,
+"own": [
+2289,
+null,
+null
+],
+"mv": [
+[
+"move",
+2289,
+1,
+[
+529
+]
+],
+[
+"move",
+2289,
+2,
+[
+19631
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 27 évvel nem férnek össze; 63 éves pálya veterán versenyek nélkül; 32 év szünet (1982 és 2014 között)"
+},
+{
+"q": 10107,
+"own": [
+10107,
+null
+],
+"mv": [
+[
+"move",
+10107,
+1,
+[
+34118,
+42990
+]
+]
+],
+"birth": [
+[
+10107,
+"1974-08-16",
+0
+]
+],
+"why": "a korosztályok 23 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 18 év szünet (2005 és 2023 között); a 1974-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 29976,
+"own": [
+29976,
+null,
+null
+],
+"mv": [
+[
+"move",
+29976,
+1,
+[
+11154
+]
+],
+[
+"move",
+29976,
+2,
+[
+32221
+]
+]
+],
+"birth": [
+[
+29976,
+"2002-02-10",
+0
+]
+],
+"why": "női és férfi szám is; a korosztályok 8 évvel nem férnek össze; a 2002-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 11723,
+"own": [
+11723,
+null
+],
+"mv": [
+[
+"move",
+11723,
+1,
+[
+14220,
+14281,
+14613
+]
+]
+],
+"birth": [
+[
+11723,
+"1970-06-09",
+0
+]
+],
+"why": "20 év szünet (1990 és 2010 között)"
+},
+{
+"q": 46716,
+"own": [
+46716,
+67017
+],
+"mv": [
+[
+"relink",
+67017,
+1
+]
+],
+"birth": [
+[
+46716,
+"1995-11-08",
+0
+]
+],
+"why": "a 1995-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 45402,
+"own": [
+45402,
+null
+],
+"mv": [
+[
+"move",
+45402,
+1,
+[
+19846,
+20435,
+21389,
+21879,
+28163
+]
+]
+],
+"birth": [
+[
+45402,
+"1997-01-19",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 20975,
+"own": [
+20975,
+null
+],
+"mv": [
+[
+"move",
+20975,
+1,
+[
+26571,
+35236
+]
+]
+],
+"birth": [
+[
+20975,
+"1976-10-01",
+0
+]
+],
+"why": "21 év szünet (1997 és 2018 között)"
+},
+{
+"q": 11513,
+"own": [
+11513,
+null,
+null
+],
+"mv": [
+[
+"move",
+11513,
+1,
+[
+4392,
+4799
+]
+],
+[
+"move",
+21749,
+2,
+[
+12908
+]
+]
+],
+"birth": [
+[
+11513,
+"1982-09-30",
+0
+]
+],
+"why": "a korosztályok 13 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; a 1982-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 28242,
+"own": [
+28242,
+null
+],
+"mv": [
+[
+"move",
+28242,
+1,
+[
+24236,
+24499,
+27434
+]
+]
+],
+"birth": [
+[
+28242,
+"1994-01-04",
+1
+]
+],
+"why": "a 1994-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 28187,
+"own": [
+28187,
+null
+],
+"mv": [
+[
+"move",
+28187,
+1,
+[
+10411
+]
+]
+],
+"birth": [
+[
+28187,
+"1994-06-28",
+0
+]
+],
+"why": "a 1994-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 30597,
+"own": [
+30597,
+null
+],
+"mv": [
+[
+"move",
+30597,
+1,
+[
+11398
+]
+]
+],
+"birth": [
+[
+30597,
+"1997-01-25",
+0
+]
+],
+"why": "női és férfi szám is; 17 év szünet (2005 és 2022 között); a 1997-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 28542,
+"own": [
+28542,
+null
+],
+"mv": [
+[
+"move",
+28542,
+1,
+[
+18525
+]
+]
+],
+"birth": [
+[
+28542,
+"1986-09-01",
+0
+]
+],
+"why": "a 1986-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 7769,
+"own": [
+7769,
+null
+],
+"mv": [
+[
+"move",
+7769,
+1,
+[
+2860
+]
+]
+],
+"birth": [],
+"why": "23 év szünet (1980 és 2003 között)"
+},
+{
+"q": 3104,
+"own": [
+3104,
+null
+],
+"mv": [
+[
+"move",
+3104,
+1,
+[
+849
+]
+]
+],
+"birth": [
+[
+3104,
+"1980-11-01",
+0
+]
+],
+"why": "női és férfi szám is; 37 éves pálya veterán versenyek nélkül; 37 év szünet (1963 és 2000 között); a 1980-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 8127,
+"own": [
+8127,
+null
+],
+"mv": [
+[
+"move",
+8127,
+1,
+[
+21341
+]
+]
+],
+"birth": [],
+"why": "34 éves pálya veterán versenyek nélkül; 32 év szünet (1983 és 2015 között)"
+},
+{
+"q": 4267,
+"own": [
+4267,
+33013,
+null
+],
+"mv": [
+[
+"move",
+4267,
+2,
+[
+4286,
+4388,
+4969
+]
+],
+[
+"relink",
+33013,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 33 évvel nem férnek össze; 45 éves pálya veterán versenyek nélkül; 19 év szünet (1988 és 2007 között)"
+},
+{
+"q": 5111,
+"own": [
+5111,
+null
+],
+"mv": [
+[
+"move",
+5111,
+1,
+[
+7179
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 13 évvel nem férnek össze; 20 év szünet (1975 és 1995 között)"
+},
+{
+"q": 76180,
+"own": [
+76180,
+null
+],
+"mv": [
+[
+"move",
+76180,
+1,
+[
+34577
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 25819,
+"own": [
+25819,
+null
+],
+"mv": [
+[
+"move",
+25819,
+1,
+[
+47564,
+47570
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; a korosztályok 21 évvel nem férnek össze; 25 év szünet (2001 és 2026 között)"
+},
+{
+"q": 9120,
+"own": [
+9120,
+58430
+],
+"mv": [
+[
+"move",
+9120,
+1,
+[
+22974,
+44671
+]
+],
+[
+"relink",
+58430,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 26 évvel nem férnek össze; 35 éves pálya veterán versenyek nélkül; 29 év szünet (1987 és 2016 között)"
+},
+{
+"q": 7968,
+"own": [
+7968,
+7905
+],
+"mv": [
+[
+"move",
+7968,
+1,
+[
+2907
+]
+],
+[
+"relink",
+7905,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze; 17 év szünet (1980 és 1997 között)"
+},
+{
+"q": 14267,
+"own": [
+14267,
+18693
+],
+"mv": [
+[
+"move",
+14267,
+1,
+[
+5576,
+6263,
+7345,
+8791,
+9447
+]
+],
+[
+"relink",
+18693,
+1
+]
+],
+"birth": [
+[
+14267,
+"1973-12-30",
+null
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze"
+},
+{
+"q": 13669,
+"own": [
+13669,
+null
+],
+"mv": [
+[
+"move",
+13669,
+1,
+[
+39234,
+40594,
+47482
+]
+]
+],
+"birth": [
+[
+13669,
+"1971",
+0
+]
+],
+"why": "a korosztályok 31 évvel nem férnek össze; 37 éves pálya veterán versenyek nélkül; 31 év szünet (1995 és 2026 között); a 1971-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 51648,
+"own": [
+51648,
+null,
+null
+],
+"mv": [
+[
+"move",
+51648,
+2,
+[
+33928
+]
+],
+[
+"move",
+51648,
+1,
+[
+26313
+]
+]
+],
+"birth": [
+[
+51648,
+"1988-03-22",
+0
+]
+],
+"why": "női és férfi szám is; a 1988-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 16359,
+"own": [
+16359,
+null
+],
+"mv": [
+[
+"move",
+16359,
+1,
+[
+13710
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 12 évvel nem férnek össze; 16 év szünet (1993 és 2009 között)"
+},
+{
+"q": 23892,
+"own": [
+23892,
+null
+],
+"mv": [
+[
+"move",
+23892,
+1,
+[
+16091
+]
+]
+],
+"birth": [
+[
+23892,
+"1980-07-02",
+0
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze; a 1980-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 15874,
+"own": [
+15874,
+null,
+null
+],
+"mv": [
+[
+"move",
+18971,
+1,
+[
+27729,
+27754
+]
+],
+[
+"move",
+18971,
+2,
+[
+47619
+]
+]
+],
+"birth": [
+[
+15874,
+"1975-05-07",
+0
+]
+],
+"why": "a korosztályok 30 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül; 24 év szünet (1995 és 2019 között); a 1975-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 9035,
+"own": [
+9035,
+null
+],
+"mv": [
+[
+"move",
+9035,
+1,
+[
+8808
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 9 évvel nem férnek össze; 16 év szünet (1983 és 1999 között)"
+},
+{
+"q": 20461,
+"own": [
+20461,
+null
+],
+"mv": [
+[
+"move",
+20461,
+1,
+[
+7777
+]
+]
+],
+"birth": [
+[
+20461,
+"1989-02-27",
+0
+]
+],
+"why": "15 év szünet (1997 és 2012 között); a 1989-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 9346,
+"own": [
+9346,
+null
+],
+"mv": [
+[
+"move",
+9346,
+1,
+[
+9502
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze"
+},
+{
+"q": 12213,
+"own": [
+12213,
+null
+],
+"mv": [
+[
+"move",
+12213,
+1,
+[
+4651
+]
+]
+],
+"birth": [],
+"why": "24 év szünet (1987 és 2011 között)"
+},
+{
+"q": 39569,
+"own": [
+39569,
+null
+],
+"mv": [
+[
+"move",
+39569,
+1,
+[
+32532
+]
+]
+],
+"birth": [
+[
+39569,
+"2005-08-19",
+1
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze; a 2005-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 15876,
+"own": [
+15876,
+null
+],
+"mv": [
+[
+"move",
+15876,
+1,
+[
+10286
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 34016,
+"own": [
+34016,
+null
+],
+"mv": [
+[
+"move",
+34016,
+1,
+[
+12544
+]
+]
+],
+"birth": [
+[
+34016,
+"1997-06-23",
+0
+]
+],
+"why": "a 1997-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 1589,
+"own": [
+1589,
+null
+],
+"mv": [
+[
+"move",
+1589,
+1,
+[
+303
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 41 évvel nem férnek össze; 55 éves pálya veterán versenyek nélkül; 49 év szünet (1931 és 1980 között)"
+},
+{
+"q": 5660,
+"own": [
+5660,
+null,
+null
+],
+"mv": [
+[
+"move",
+5660,
+1,
+[
+41930,
+42113,
+42280,
+42781,
+42787
+]
+],
+[
+"move",
+5660,
+2,
+[
+43318,
+43324
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 20 évvel nem férnek össze"
+},
+{
+"q": 30524,
+"own": [
+30524,
+null
+],
+"mv": [
+[
+"move",
+30524,
+1,
+[
+11336
+]
+],
+[
+"move",
+32755,
+1,
+[
+12219,
+13871,
+14800
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 18811,
+"own": [
+18811,
+50980
+],
+"mv": [
+[
+"relink",
+50980,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 15 évvel nem férnek össze; 19 év szünet (1995 és 2014 között)"
+},
+{
+"q": 54373,
+"own": [
+54373,
+null
+],
+"mv": [
+[
+"move",
+54373,
+1,
+[
+36603
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 32408,
+"own": [
+32408,
+null
+],
+"mv": [
+[
+"move",
+32408,
+1,
+[
+36191,
+36211,
+40910,
+40920,
+43260,
+43270,
+43777,
+43786
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze"
+},
+{
+"q": 49016,
+"own": [
+49016,
+null
+],
+"mv": [
+[
+"move",
+49016,
+1,
+[
+22240
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 21286,
+"own": [
+21286,
+27476
+],
+"mv": [
+[
+"relink",
+27476,
+1
+]
+],
+"birth": [
+[
+21286,
+"1972-10-06",
+0
+]
+],
+"why": "a 1972-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 44573,
+"own": [
+44573,
+null
+],
+"mv": [
+[
+"move",
+44573,
+1,
+[
+34160
+]
+]
+],
+"birth": [
+[
+44573,
+"1997-06-18",
+0
+]
+],
+"why": "a 1997-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 45997,
+"own": [
+45997,
+null
+],
+"mv": [
+[
+"move",
+45997,
+1,
+[
+17609
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 40746,
+"own": [
+40746,
+null
+],
+"mv": [
+[
+"move",
+40746,
+1,
+[
+34012
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 26 évvel nem férnek össze"
+},
+{
+"q": 31547,
+"own": [
+31547,
+null
+],
+"mv": [
+[
+"move",
+31547,
+1,
+[
+24507
+]
+]
+],
+"birth": [
+[
+31547,
+"1990-04-05",
+0
+]
+],
+"why": "a 1990-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 16089,
+"own": [
+16089,
+67823
+],
+"mv": [
+[
+"move",
+16089,
+1,
+[
+17805,
+25753,
+30875,
+31270,
+44674,
+45210,
+45568
+]
+],
+[
+"relink",
+67823,
+1
+]
+],
+"birth": [
+[
+16089,
+"2000-01-05",
+1
+]
+],
+"why": "a korosztályok 21 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül; 20 év szünet (1992 és 2012 között)"
+},
+{
+"q": 81110,
+"own": [
+81110,
+null
+],
+"mv": [
+[
+"move",
+81110,
+1,
+[
+39192
+]
+]
+],
+"birth": [
+[
+81110,
+"2002-11-12",
+0
+]
+],
+"why": "a 2002-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 10163,
+"own": [
+10163,
+null
+],
+"mv": [
+[
+"move",
+10163,
+1,
+[
+8311
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 26052,
+"own": [
+26052,
+null
+],
+"mv": [
+[
+"move",
+26052,
+1,
+[
+32376,
+34059,
+34405,
+36040
+]
+]
+],
+"birth": [
+[
+26052,
+"1984-02-01",
+0
+]
+],
+"why": "a korosztályok 19 évvel nem férnek össze; a 1984-es születési évhez 4 indulás nem illik"
+},
+{
+"q": 11124,
+"own": [
+11124,
+15773
+],
+"mv": [
+[
+"relink",
+15773,
+1
+]
+],
+"birth": [
+[
+11124,
+"1967-12-23",
+null
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze"
+},
+{
+"q": 29195,
+"own": [
+29195,
+null
+],
+"mv": [
+[
+"move",
+29195,
+1,
+[
+32409
+]
+]
+],
+"birth": [
+[
+29195,
+"1985-07-26",
+0
+]
+],
+"why": "a korosztályok 9 évvel nem férnek össze; 15 év szünet (2007 és 2022 között); a 1985-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 17498,
+"own": [
+17498,
+null,
+null
+],
+"mv": [
+[
+"move",
+17498,
+1,
+[
+32655,
+37685,
+38164,
+46875
+]
+],
+[
+"move",
+17498,
+2,
+[
+39835
+]
+]
+],
+"birth": [
+[
+17498,
+"1977-05-17",
+0
+]
+],
+"why": "a korosztályok 20 évvel nem férnek össze; 32 éves pálya veterán versenyek nélkül; 22 év szünet (2000 és 2022 között); a 1977-es születési évhez 4 indulás nem illik"
+},
+{
+"q": 43621,
+"own": [
+43621,
+null
+],
+"mv": [
+[
+"move",
+43621,
+1,
+[
+26363
+]
+]
+],
+"birth": [
+[
+43621,
+"1992-04-02",
+0
+]
+],
+"why": "a 1992-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 14137,
+"own": [
+14137,
+28771
+],
+"mv": [
+[
+"relink",
+28771,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 30513,
+"own": [
+30513,
+null
+],
+"mv": [
+[
+"move",
+30513,
+1,
+[
+11336,
+34836,
+46533
+]
+]
+],
+"birth": [],
+"why": "16 év szünet (2007 és 2023 között)"
+},
+{
+"q": 25445,
+"own": [
+25445,
+82349
+],
+"mv": [
+[
+"move",
+25445,
+1,
+[
+47563,
+47569
+]
+],
+[
+"relink",
+82349,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze; 19 év szünet (2006 és 2025 között)"
+},
+{
+"q": 20956,
+"own": [
+20956,
+null
+],
+"mv": [
+[
+"move",
+20956,
+1,
+[
+43878
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 29 év szünet (1997 és 2026 között)"
+},
+{
+"q": 29206,
+"own": [
+29206,
+null,
+null
+],
+"mv": [
+[
+"move",
+29206,
+1,
+[
+38617
+]
+],
+[
+"move",
+29206,
+2,
+[
+47047
+]
+]
+],
+"birth": [
+[
+29206,
+"2004-10-25",
+null
+]
+],
+"why": "női és férfi szám is; 20 év szünet (2005 és 2025 között); a 2004-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 47157,
+"own": [
+47157,
+85012
+],
+"mv": [
+[
+"move",
+47157,
+1,
+[
+47404
+]
+],
+[
+"relink",
+85012,
+1
+]
+],
+"birth": [
+[
+47157,
+"1996-01-06",
+0
+]
+],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 15163,
+"own": [
+15163,
+null
+],
+"mv": [
+[
+"move",
+15163,
+1,
+[
+5983
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; a korosztályok 5 évvel nem férnek össze; 17 év szünet (1991 és 2008 között)"
+},
+{
+"q": 5418,
+"own": [
+5418,
+null
+],
+"mv": [
+[
+"move",
+5418,
+1,
+[
+1800
+]
+]
+],
+"birth": [],
+"why": "29 év szünet (1975 és 2004 között)"
+},
+{
+"q": 11668,
+"own": [
+11668,
+null
+],
+"mv": [
+[
+"move",
+11668,
+1,
+[
+14875,
+16263
+]
+]
+],
+"birth": [],
+"why": "17 év szünet (1993 és 2010 között)"
+},
+{
+"q": 13111,
+"own": [
+13111,
+null
+],
+"mv": [
+[
+"move",
+13111,
+1,
+[
+19564
+]
+]
+],
+"birth": [],
+"why": "23 év szünet (1991 és 2014 között)"
+},
+{
+"q": 17058,
+"own": [
+17058,
+null
+],
+"mv": [
+[
+"move",
+17058,
+1,
+[
+40470,
+47565,
+47571
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 29 évvel nem férnek össze; 33 éves pálya veterán versenyek nélkül; 26 év szünet (2000 és 2026 között)"
+},
+{
+"q": 6092,
+"own": [
+6092,
+null
+],
+"mv": [
+[
+"move",
+6092,
+1,
+[
+9012
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze; 23 év szünet (1977 és 2000 között)"
+},
+{
+"q": 9160,
+"own": [
+9160,
+null
+],
+"mv": [
+[
+"move",
+9160,
+1,
+[
+28746
+]
+],
+[
+"move",
+12532,
+1,
+[
+14465,
+15654,
+17377,
+18436,
+19686,
+19869,
+20003,
+20199,
+21131,
+21415,
+21629,
+22009,
+22255,
+23513,
+23537,
+23615,
+23881,
+24235,
+25222,
+25525,
+25909,
+26582,
+27093,
+27373,
+28062,
+29659,
+30573
+]
+],
+[
+"move",
+14861,
+1,
+[
+15687,
+16877,
+22447,
+25767,
+29385
+]
+]
+],
+"birth": [
+[
+9160,
+"1994-11-10",
+1
+]
+],
+"why": "a korosztályok 19 évvel nem férnek össze; 38 éves pálya veterán versenyek nélkül; 19 év szünet (1991 és 2010 között); a 1994-es születési évhez 7 indulás nem illik"
+},
+{
+"q": 14958,
+"own": [
+14958,
+null
+],
+"mv": [
+[
+"move",
+14958,
+1,
+[
+27897
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 26 évvel nem férnek össze; 16 év szünet (2003 és 2019 között)"
+},
+{
+"q": 30139,
+"own": [
+30139,
+null,
+76352,
+null
+],
+"mv": [
+[
+"move",
+30139,
+1,
+[
+11199,
+11734
+]
+],
+[
+"move",
+12024,
+3,
+[
+4623
+]
+],
+[
+"relink",
+76352,
+2
+],
+[
+"relink",
+77840,
+2
+]
+],
+"birth": [
+[
+30139,
+"1989-11-11",
+1
+]
+],
+"why": "a korosztályok 30 évvel nem férnek össze; 39 éves pálya veterán versenyek nélkül; 18 év szünet (1987 és 2005 között)"
+},
+{
+"q": 7559,
+"own": [
+7559,
+null
+],
+"mv": [
+[
+"move",
+7559,
+1,
+[
+2751,
+3595
+]
+]
+],
+"birth": [
+[
+7559,
+"1962-04-05",
+1
+]
+],
+"why": "a korosztályok 14 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 16 év szünet (1983 és 1999 között)"
+},
+{
+"q": 9136,
+"own": [
+9136,
+28866,
+null
+],
+"mv": [
+[
+"relink",
+28866,
+1
+],
+[
+"move",
+28866,
+2,
+[
+10634
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 26 évvel nem férnek össze; 36 éves pálya veterán versenyek nélkül; 18 év szünet (1986 és 2004 között)"
+},
+{
+"q": 14099,
+"own": [
+14099,
+null
+],
+"mv": [
+[
+"move",
+14099,
+1,
+[
+18770
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 18 évvel nem férnek össze; 22 év szünet (1991 és 2013 között)"
+},
+{
+"q": 6090,
+"own": [
+6090,
+null
+],
+"mv": [
+[
+"move",
+6090,
+1,
+[
+9038,
+10217
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze; 21 év szünet (1979 és 2000 között)"
+},
+{
+"q": 20605,
+"own": [
+20605,
+null
+],
+"mv": [
+[
+"move",
+20605,
+1,
+[
+14496,
+15749
+]
+]
+],
+"birth": [
+[
+20605,
+"1971-06-28",
+0
+]
+],
+"why": "a korosztályok 10 évvel nem férnek össze; a 1971-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 13764,
+"own": [
+13764,
+56421
+],
+"mv": [
+[
+"move",
+13764,
+1,
+[
+44672
+]
+],
+[
+"relink",
+56421,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 20 évvel nem férnek össze; 33 éves pálya veterán versenyek nélkül; 17 év szünet (1999 és 2016 között)"
+},
+{
+"q": 17218,
+"own": [
+17218,
+null
+],
+"mv": [
+[
+"move",
+17218,
+1,
+[
+16942,
+18732,
+19867,
+21705,
+22522,
+23002,
+23198,
+24232,
+24495,
+24733,
+25048,
+25219,
+25689,
+25764,
+26135,
+26677,
+27144,
+27390,
+27550,
+27918,
+28058,
+28305,
+28591,
+29383,
+29657,
+29738,
+29951,
+30225,
+30750,
+31309,
+31364,
+32152,
+33064,
+33241
+]
+]
+],
+"birth": [
+[
+17218,
+"1967-01-17",
+0
+]
+],
+"why": "a korosztályok 16 évvel nem férnek össze; 15 év szünet (1997 és 2012 között)"
+},
+{
+"q": 9611,
+"own": [
+9611,
+null
+],
+"mv": [
+[
+"move",
+9611,
+1,
+[
+627
+]
+]
+],
+"birth": [],
+"why": "33 éves pálya veterán versenyek nélkül; 27 év szünet (1956 és 1983 között)"
+},
+{
+"q": 12520,
+"own": [
+12520,
+null
+],
+"mv": [
+[
+"move",
+12520,
+1,
+[
+876
+]
+]
+],
+"birth": [],
+"why": "24 év szünet (1964 és 1988 között)"
+},
+{
+"q": 14206,
+"own": [
+14206,
+102670
+],
+"mv": [
+[
+"move",
+14206,
+1,
+[
+16443,
+16663,
+16796,
+16977,
+17799,
+19267,
+19407,
+19442,
+20880,
+22232,
+23314,
+23443,
+23930,
+24966,
+25215,
+25288,
+34303
+]
+],
+[
+"relink",
+102670,
+1
+]
+],
+"birth": [
+[
+14206,
+"1989-03-10",
+1
+]
+],
+"why": "33 éves pálya veterán versenyek nélkül; 20 év szünet (1991 és 2011 között); a 1989-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 18169,
+"own": [
+18169,
+33544
+],
+"mv": [
+[
+"move",
+18169,
+1,
+[
+18445,
+20084,
+21105,
+21735,
+22259,
+24010
+]
+],
+[
+"relink",
+33544,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze"
+},
+{
+"q": 5591,
+"own": [
+5591,
+null
+],
+"mv": [
+[
+"move",
+5591,
+1,
+[
+1848
+]
+]
+],
+"birth": [],
+"why": "29 év szünet (1975 és 2004 között)"
+},
+{
+"q": 8014,
+"own": [
+8014,
+null
+],
+"mv": [
+[
+"move",
+8014,
+1,
+[
+2925
+]
+]
+],
+"birth": [
+[
+8014,
+"1986-08-07",
+0
+]
+],
+"why": "a korosztályok 17 évvel nem férnek össze; 17 év szünet (1980 és 1997 között); a 1986-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 4104,
+"own": [
+4104,
+null
+],
+"mv": [
+[
+"move",
+4104,
+1,
+[
+1215
+]
+]
+],
+"birth": [
+[
+4104,
+"1974-12-20",
+0
+]
+],
+"why": "a korosztályok 19 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 19 év szünet (1970 és 1989 között); a 1974-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 33015,
+"own": [
+33015,
+null
+],
+"mv": [
+[
+"move",
+33015,
+1,
+[
+46553
+]
+]
+],
+"birth": [
+[
+33015,
+"1992-04-10",
+0
+]
+],
+"why": "a korosztályok 10 évvel nem férnek össze; a 1992-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 25912,
+"own": [
+25912,
+null
+],
+"mv": [
+[
+"move",
+25912,
+1,
+[
+9629
+]
+]
+],
+"birth": [
+[
+25912,
+"1994-05-25",
+0
+]
+],
+"why": "a korosztályok 6 évvel nem férnek össze; a 1994-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 22389,
+"own": [
+22389,
+null
+],
+"mv": [
+[
+"move",
+22389,
+1,
+[
+24550
+]
+]
+],
+"birth": [
+[
+22389,
+"1976-10-17",
+0
+]
+],
+"why": "a korosztályok 15 évvel nem férnek össze; 18 év szünet (1999 és 2017 között); a 1976-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 7549,
+"own": [
+7549,
+33377
+],
+"mv": [
+[
+"move",
+7549,
+1,
+[
+17640,
+20164
+]
+],
+[
+"relink",
+33377,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 35 éves pálya veterán versenyek nélkül; 22 év szünet (1985 és 2007 között)"
+},
+{
+"q": 29925,
+"own": [
+29925,
+50236
+],
+"mv": [
+[
+"move",
+29925,
+1,
+[
+11147,
+12205,
+18021,
+22947
+]
+],
+[
+"relink",
+50236,
+1
+]
+],
+"birth": [
+[
+29925,
+"2004-02-02",
+0
+]
+],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 22356,
+"own": [
+22356,
+null
+],
+"mv": [
+[
+"move",
+22356,
+1,
+[
+8380
+]
+]
+],
+"birth": [
+[
+22356,
+"1991-12-23",
+0
+]
+],
+"why": "25 év szünet (1998 és 2023 között)"
+},
+{
+"q": 14208,
+"own": [
+14208,
+null
+],
+"mv": [
+[
+"move",
+14208,
+1,
+[
+10614,
+15103,
+16329,
+16521
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze"
+},
+{
+"q": 20972,
+"own": [
+20972,
+null
+],
+"mv": [
+[
+"move",
+20972,
+1,
+[
+8055
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 58810,
+"own": [
+58810,
+null
+],
+"mv": [
+[
+"move",
+58810,
+1,
+[
+33531,
+36601
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 15734,
+"own": [
+15734,
+29198
+],
+"mv": [
+[
+"relink",
+29198,
+1
+],
+[
+"relink",
+41302,
+1
+]
+],
+"birth": [
+[
+15734,
+"1984-05-28",
+null
+]
+],
+"why": "a korosztályok 12 évvel nem férnek össze"
+},
+{
+"q": 30598,
+"own": [
+30598,
+null
+],
+"mv": [
+[
+"move",
+30598,
+1,
+[
+24458
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 23923,
+"own": [
+23923,
+null
+],
+"mv": [
+[
+"move",
+23923,
+1,
+[
+24405
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; 18 év szünet (1999 és 2017 között)"
+},
+{
+"q": 11193,
+"own": [
+11193,
+null
+],
+"mv": [
+[
+"move",
+11193,
+1,
+[
+4320
+]
+]
+],
+"birth": [],
+"why": "23 év szünet (1986 és 2009 között)"
+},
+{
+"q": 47500,
+"own": [
+47500,
+55863,
+null
+],
+"mv": [
+[
+"move",
+47500,
+1,
+[
+18505
+]
+],
+[
+"move",
+52771,
+1,
+[
+21427,
+21796
+]
+],
+[
+"move",
+52771,
+2,
+[
+24815
+]
+],
+[
+"relink",
+55863,
+1
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 34964,
+"own": [
+34964,
+null
+],
+"mv": [
+[
+"move",
+34964,
+1,
+[
+12963
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 8278,
+"own": [
+8278,
+null
+],
+"mv": [
+[
+"move",
+8278,
+1,
+[
+3028,
+3486
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; 30 éves pálya veterán versenyek nélkül; 28 év szünet (1983 és 2011 között)"
+},
+{
+"q": 9077,
+"own": [
+9077,
+null
+],
+"mv": [
+[
+"move",
+9077,
+1,
+[
+26628
+]
+]
+],
+"birth": [],
+"why": "35 éves pálya veterán versenyek nélkül; 35 év szünet (1983 és 2018 között)"
+},
+{
+"q": 18469,
+"own": [
+18469,
+null
+],
+"mv": [
+[
+"move",
+18469,
+1,
+[
+1975,
+2767
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 14 évvel nem férnek össze; 15 év szünet (1980 és 1995 között)"
+},
+{
+"q": 17461,
+"own": [
+17461,
+null
+],
+"mv": [
+[
+"move",
+17461,
+1,
+[
+24452
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze; 23 év szünet (1994 és 2017 között)"
+},
+{
+"q": 10712,
+"own": [
+10712,
+null
+],
+"mv": [
+[
+"move",
+10712,
+1,
+[
+4056,
+4066,
+4316,
+6354
+]
+]
+],
+"birth": [
+[
+10712,
+"1991-01-13",
+0
+]
+],
+"why": "a korosztályok 14 évvel nem férnek össze; 15 év szünet (1992 és 2007 között)"
+},
+{
+"q": 40459,
+"own": [
+40459,
+null
+],
+"mv": [
+[
+"move",
+40459,
+1,
+[
+28362,
+28831,
+32088,
+32463,
+34228,
+44975,
+45165
+]
+]
+],
+"birth": [
+[
+40459,
+"1988-12-24",
+0
+]
+],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 8194,
+"own": [
+8194,
+null
+],
+"mv": [
+[
+"move",
+8194,
+1,
+[
+2975
+]
+]
+],
+"birth": [
+[
+8194,
+"1977-12-17",
+0
+]
+],
+"why": "15 év szünet (1981 és 1996 között); a 1977-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 4165,
+"own": [
+4165,
+null
+],
+"mv": [
+[
+"move",
+4165,
+1,
+[
+1233,
+1503
+]
+]
+],
+"birth": [
+[
+4165,
+"1992-04-29",
+0
+]
+],
+"why": "a korosztályok 30 évvel nem férnek össze; 49 éves pálya veterán versenyek nélkül; 36 év szünet (1972 és 2008 között); a 1992-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 47510,
+"own": [
+47510,
+null
+],
+"mv": [
+[
+"move",
+47510,
+1,
+[
+18508
+]
+]
+],
+"birth": [
+[
+47510,
+"1989-06-04",
+0
+]
+],
+"why": "női és férfi szám is; a 1989-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 17470,
+"own": [
+17470,
+null
+],
+"mv": [
+[
+"move",
+17470,
+1,
+[
+1459
+]
+]
+],
+"birth": [],
+"why": "22 év szünet (1972 és 1994 között)"
+},
+{
+"q": 5897,
+"own": [
+5897,
+null,
+null,
+null
+],
+"mv": [
+[
+"move",
+5897,
+2,
+[
+2048
+]
+],
+[
+"move",
+5897,
+1,
+[
+4385,
+4626
+]
+],
+[
+"move",
+25239,
+3,
+[
+30663
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 41 évvel nem férnek össze; 45 éves pálya veterán versenyek nélkül; 16 év szünet (2005 és 2021 között)"
+},
+{
+"q": 42058,
+"own": [
+42058,
+null
+],
+"mv": [
+[
+"move",
+42058,
+1,
+[
+17304
+]
+]
+],
+"birth": [
+[
+42058,
+"1988-09-06",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 16857,
+"own": [
+16857,
+59988
+],
+"mv": [
+[
+"move",
+16857,
+1,
+[
+24950,
+45387
+]
+],
+[
+"relink",
+59988,
+1
+]
+],
+"birth": [
+[
+16857,
+"1977-08-01",
+0
+]
+],
+"why": "a korosztályok 19 évvel nem férnek össze; 33 éves pálya veterán versenyek nélkül"
+},
+{
+"q": 4048,
+"own": [
+4048,
+null
+],
+"mv": [
+[
+"move",
+4048,
+1,
+[
+1199
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze; 35 éves pálya veterán versenyek nélkül; 24 év szünet (1969 és 1993 között)"
+},
+{
+"q": 12861,
+"own": [
+12861,
+null
+],
+"mv": [
+[
+"move",
+12861,
+1,
+[
+4971
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 15 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 27 év szünet (1988 és 2015 között)"
+},
+{
+"q": 24110,
+"own": [
+24110,
+null
+],
+"mv": [
+[
+"move",
+24110,
+1,
+[
+8995
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 20385,
+"own": [
+20385,
+null
+],
+"mv": [
+[
+"move",
+20385,
+1,
+[
+23034,
+44484
+]
+]
+],
+"birth": [
+[
+20385,
+"1973-08-28",
+0
+]
+],
+"why": "a korosztályok 15 évvel nem férnek össze; 18 év szünet (1998 és 2016 között); a 1973-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 24637,
+"own": [
+24637,
+null
+],
+"mv": [
+[
+"move",
+24637,
+1,
+[
+9067
+]
+]
+],
+"birth": [
+[
+24637,
+"1999-04-15",
+0
+]
+],
+"why": "a korosztályok 7 évvel nem férnek össze; 15 év szünet (2000 és 2015 között); a 1999-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 18559,
+"own": [
+18559,
+null
+],
+"mv": [
+[
+"move",
+18559,
+1,
+[
+7172,
+9803
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 13 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 15 év szünet (2002 és 2017 között)"
+},
+{
+"q": 7743,
+"own": [
+7743,
+null
+],
+"mv": [
+[
+"move",
+7743,
+1,
+[
+10581
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 20 évvel nem férnek össze; 21 év szünet (1983 és 2004 között)"
+},
+{
+"q": 6753,
+"own": [
+6753,
+null
+],
+"mv": [
+[
+"move",
+6753,
+1,
+[
+13062
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 25 évvel nem férnek össze; 22 év szünet (1986 és 2008 között)"
+},
+{
+"q": 18029,
+"own": [
+18029,
+null
+],
+"mv": [
+[
+"move",
+18029,
+1,
+[
+7052
+]
+]
+],
+"birth": [],
+"why": "20 év szünet (1994 és 2014 között)"
+},
+{
+"q": 21418,
+"own": [
+21418,
+null
+],
+"mv": [
+[
+"move",
+21418,
+1,
+[
+21805
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 13 évvel nem férnek össze; 16 év szünet (1999 és 2015 között)"
+},
+{
+"q": 29249,
+"own": [
+29249,
+null
+],
+"mv": [
+[
+"move",
+29249,
+1,
+[
+17269
+]
+]
+],
+"birth": [
+[
+29249,
+"1985-07-03",
+0
+]
+],
+"why": "a 1985-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 24256,
+"own": [
+24256,
+null
+],
+"mv": [
+[
+"move",
+24256,
+1,
+[
+41252,
+41339,
+41346,
+44174
+]
+]
+],
+"birth": [
+[
+24256,
+"1984-08-11",
+0
+]
+],
+"why": "a korosztályok 12 évvel nem férnek össze; a 1984-es születési évhez 4 indulás nem illik"
+},
+{
+"q": 1920,
+"own": [
+1920,
+null
+],
+"mv": [
+[
+"move",
+1920,
+1,
+[
+400
+]
+]
+],
+"birth": [
+[
+1920,
+"1981-12-03",
+0
+]
+],
+"why": "női és férfi szám is; a korosztályok 57 évvel nem férnek össze; 67 éves pálya veterán versenyek nélkül; 62 év szünet (1937 és 1999 között); a 1981-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 69186,
+"own": [
+69186,
+null
+],
+"mv": [
+[
+"move",
+69186,
+1,
+[
+47248
+]
+]
+],
+"birth": [
+[
+69186,
+"2005-03-23",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 26404,
+"own": [
+26404,
+null
+],
+"mv": [
+[
+"move",
+26404,
+1,
+[
+34152,
+38230,
+38891,
+40642
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze"
+},
+{
+"q": 10106,
+"own": [
+10106,
+null
+],
+"mv": [
+[
+"move",
+10106,
+1,
+[
+17221,
+18151
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 18 év szünet (1994 és 2012 között)"
+},
+{
+"q": 35716,
+"own": [
+35716,
+null
+],
+"mv": [
+[
+"move",
+35716,
+1,
+[
+40477
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 14 évvel nem férnek össze; 18 év szünet (2008 és 2026 között)"
+},
+{
+"q": 4252,
+"own": [
+4252,
+null
+],
+"mv": [
+[
+"move",
+4252,
+1,
+[
+1250
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 23 év szünet (1970 és 1993 között)"
+},
+{
+"q": 16078,
+"own": [
+16078,
+null
+],
+"mv": [
+[
+"move",
+16078,
+1,
+[
+9773,
+10284
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 7925,
+"own": [
+7925,
+null
+],
+"mv": [
+[
+"move",
+7925,
+1,
+[
+2898
+]
+]
+],
+"birth": [],
+"why": "31 éves pálya veterán versenyek nélkül; 31 év szünet (1980 és 2011 között)"
+},
+{
+"q": 30864,
+"own": [
+30864,
+null
+],
+"mv": [
+[
+"move",
+30864,
+1,
+[
+26188,
+28651,
+31994
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze"
+},
+{
+"q": 36787,
+"own": [
+36787,
+null
+],
+"mv": [
+[
+"move",
+36787,
+1,
+[
+13655
+]
+]
+],
+"birth": [
+[
+36787,
+"1978-11-29",
+0
+]
+],
+"why": "a korosztályok 12 évvel nem férnek össze; a 1978-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 30596,
+"own": [
+30596,
+null
+],
+"mv": [
+[
+"move",
+30596,
+1,
+[
+38307
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze; 20 év szünet (2005 és 2025 között)"
+},
+{
+"q": 8644,
+"own": [
+8644,
+null
+],
+"mv": [
+[
+"move",
+8644,
+1,
+[
+14742
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 28 év szünet (1982 és 2010 között)"
+},
+{
+"q": 800,
+"own": [
+800,
+null
+],
+"mv": [
+[
+"move",
+800,
+1,
+[
+120
+]
+]
+],
+"birth": [
+[
+800,
+"1984-12-05",
+0
+]
+],
+"why": "női és férfi szám is; a korosztályok 85 évvel nem férnek össze; 101 éves pálya veterán versenyek nélkül; 90 év szünet (1912 és 2002 között); a 1984-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 17591,
+"own": [
+17591,
+null
+],
+"mv": [
+[
+"move",
+17591,
+1,
+[
+6872,
+8805
+]
+]
+],
+"birth": [
+[
+17591,
+"1994-06-10",
+0
+]
+],
+"why": "a 1994-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 25559,
+"own": [
+25559,
+null
+],
+"mv": [
+[
+"move",
+25559,
+1,
+[
+26726
+]
+]
+],
+"birth": [
+[
+25559,
+"1986-03-05",
+0
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze; a 1986-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 5484,
+"own": [
+5484,
+null
+],
+"mv": [
+[
+"move",
+5484,
+1,
+[
+1830,
+1873,
+2105
+]
+]
+],
+"birth": [
+[
+5484,
+"1979-03-23",
+0
+]
+],
+"why": "a korosztályok 17 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 19 év szünet (1977 és 1996 között); a 1979-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 29842,
+"own": [
+29842,
+null
+],
+"mv": [
+[
+"move",
+29842,
+1,
+[
+11125,
+11238,
+12995,
+13926,
+14024,
+19404
+]
+]
+],
+"birth": [
+[
+29842,
+"2005-12-19",
+0
+]
+],
+"why": "a korosztályok 10 évvel nem férnek össze"
+},
+{
+"q": 13837,
+"own": [
+13837,
+null
+],
+"mv": [
+[
+"move",
+13837,
+1,
+[
+5320,
+6102,
+6202
+]
+]
+],
+"birth": [
+[
+13837,
+"1996-02-19",
+0
+]
+],
+"why": "a korosztályok 15 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül; 24 év szünet (1992 és 2016 között); a 1996-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 28762,
+"own": [
+28762,
+null,
+null
+],
+"mv": [
+[
+"move",
+28762,
+1,
+[
+10629,
+13061
+]
+],
+[
+"move",
+28762,
+2,
+[
+14764,
+16084
+]
+]
+],
+"birth": [
+[
+28762,
+"1967-04-21",
+0
+]
+],
+"why": "a 1967-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 3907,
+"own": [
+3907,
+null
+],
+"mv": [
+[
+"move",
+3907,
+1,
+[
+1140
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze"
+},
+{
+"q": 50759,
+"own": [
+50759,
+null
+],
+"mv": [
+[
+"move",
+50759,
+1,
+[
+21471,
+24809
+]
+]
+],
+"birth": [
+[
+50759,
+"1993-08-05",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 4964,
+"own": [
+4964,
+null
+],
+"mv": [
+[
+"move",
+4964,
+1,
+[
+1635
+]
+]
+],
+"birth": [],
+"why": "21 év szünet (1974 és 1995 között)"
+},
+{
+"q": 4741,
+"own": [
+4741,
+null
+],
+"mv": [
+[
+"move",
+4741,
+1,
+[
+1493,
+1990,
+2213
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 39 éves pálya veterán versenyek nélkül; 28 év szünet (1977 és 2005 között)"
+},
+{
+"q": 11004,
+"own": [
+11004,
+null
+],
+"mv": [
+[
+"move",
+11004,
+1,
+[
+13436
+]
+]
+],
+"birth": [],
+"why": "21 év szünet (1988 és 2009 között)"
+},
+{
+"q": 13656,
+"own": [
+13656,
+null
+],
+"mv": [
+[
+"move",
+13656,
+1,
+[
+5280
+]
+]
+],
+"birth": [
+[
+13656,
+"1959-05-07",
+0
+]
+],
+"why": "a 1959-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 8862,
+"own": [
+8862,
+null
+],
+"mv": [
+[
+"move",
+8862,
+1,
+[
+3284,
+5407
+]
+]
+],
+"birth": [],
+"why": "21 év szünet (1989 és 2010 között)"
+},
+{
+"q": 23516,
+"own": [
+23516,
+null
+],
+"mv": [
+[
+"move",
+23516,
+1,
+[
+8758
+]
+]
+],
+"birth": [],
+"why": "27 év szünet (1999 és 2026 között)"
+},
+{
+"q": 30029,
+"own": [
+30029,
+null
+],
+"mv": [
+[
+"move",
+30029,
+1,
+[
+24401
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 21884,
+"own": [
+21884,
+null
+],
+"mv": [
+[
+"move",
+21884,
+1,
+[
+8288,
+8760,
+8827,
+9122
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze; 16 év szünet (2000 és 2016 között)"
+},
+{
+"q": 22264,
+"own": [
+22264,
+null
+],
+"mv": [
+[
+"move",
+22264,
+1,
+[
+28448
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze; 19 év szünet (2000 és 2019 között)"
+},
+{
+"q": 10721,
+"own": [
+10721,
+null
+],
+"mv": [
+[
+"move",
+10721,
+1,
+[
+4057
+]
+]
+],
+"birth": [
+[
+10721,
+"1993-04-27",
+0
+]
+],
+"why": "a korosztályok 16 évvel nem férnek össze; 32 éves pálya veterán versenyek nélkül; 24 év szünet (1985 és 2009 között); a 1993-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 55726,
+"own": [
+55726,
+null
+],
+"mv": [
+[
+"move",
+55726,
+1,
+[
+38233,
+39947
+]
+]
+],
+"birth": [
+[
+55726,
+"2001-04-23",
+0
+]
+],
+"why": "a 2001-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 18212,
+"own": [
+18212,
+86809
+],
+"mv": [
+[
+"relink",
+86809,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 29 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 31 év szünet (1995 és 2026 között)"
+},
+{
+"q": 3622,
+"own": [
+3622,
+null
+],
+"mv": [
+[
+"move",
+3622,
+1,
+[
+1048
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 15 évvel nem férnek össze; 21 év szünet (1967 és 1988 között)"
+},
+{
+"q": 11262,
+"own": [
+11262,
+null
+],
+"mv": [
+[
+"move",
+11262,
+1,
+[
+4332,
+4345
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze; 21 év szünet (1986 és 2007 között)"
+},
+{
+"q": 14857,
+"own": [
+14857,
+27766
+],
+"mv": [
+[
+"move",
+14857,
+1,
+[
+9499,
+9775
+]
+],
+[
+"relink",
+27766,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 15969,
+"own": [
+15969,
+null
+],
+"mv": [
+[
+"move",
+15969,
+1,
+[
+37883,
+39955,
+40623,
+47327
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 28 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül; 29 év szünet (1996 és 2025 között)"
+},
+{
+"q": 18089,
+"own": [
+18089,
+69288
+],
+"mv": [
+[
+"relink",
+69288,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 24 évvel nem férnek össze; 26 év szünet (1995 és 2021 között)"
+},
+{
+"q": 14195,
+"own": [
+14195,
+null
+],
+"mv": [
+[
+"move",
+14195,
+1,
+[
+47060
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; 35 éves pálya veterán versenyek nélkül; 34 év szünet (1991 és 2025 között)"
+},
+{
+"q": 27198,
+"own": [
+27198,
+null
+],
+"mv": [
+[
+"move",
+27198,
+1,
+[
+10164
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 15425,
+"own": [
+15425,
+null
+],
+"mv": [
+[
+"move",
+15425,
+1,
+[
+26292
+]
+]
+],
+"birth": [],
+"why": "19 év szünet (1999 és 2018 között)"
+},
+{
+"q": 7940,
+"own": [
+7940,
+null
+],
+"mv": [
+[
+"move",
+7940,
+1,
+[
+2901
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 15 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 26 év szünet (1980 és 2006 között)"
+},
+{
+"q": 51132,
+"own": [
+51132,
+null
+],
+"mv": [
+[
+"move",
+51132,
+1,
+[
+20477,
+22729,
+23006,
+23404
+]
+]
+],
+"birth": [
+[
+51132,
+"2002-11-10",
+1
+]
+],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 22854,
+"own": [
+22854,
+null
+],
+"mv": [
+[
+"move",
+22854,
+1,
+[
+28367,
+32092
+]
+]
+],
+"birth": [
+[
+22854,
+"1981-02-03",
+0
+]
+],
+"why": "a korosztályok 16 évvel nem férnek össze; 19 év szünet (2000 és 2019 között); a 1981-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 60704,
+"own": [
+60704,
+null
+],
+"mv": [
+[
+"move",
+60704,
+1,
+[
+35776,
+37309,
+37895
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 12685,
+"own": [
+12685,
+null
+],
+"mv": [
+[
+"move",
+12685,
+1,
+[
+4911,
+5574
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze; 17 év szünet (1990 és 2007 között)"
+},
+{
+"q": 74981,
+"own": [
+74981,
+null
+],
+"mv": [
+[
+"move",
+74981,
+1,
+[
+34018
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 32818,
+"own": [
+32818,
+75653
+],
+"mv": [
+[
+"relink",
+75653,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 14 évvel nem férnek össze"
+},
+{
+"q": 17376,
+"own": [
+17376,
+null
+],
+"mv": [
+[
+"move",
+17376,
+1,
+[
+35361
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; a korosztályok 20 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 23 év szünet (2001 és 2024 között)"
+},
+{
+"q": 14787,
+"own": [
+14787,
+null,
+null
+],
+"mv": [
+[
+"move",
+14787,
+1,
+[
+24552,
+47572
+]
+],
+[
+"move",
+14787,
+2,
+[
+24531
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; a korosztályok 31 évvel nem férnek össze; 35 éves pálya veterán versenyek nélkül; 26 év szünet (1991 és 2017 között)"
+},
+{
+"q": 19609,
+"own": [
+19609,
+null
+],
+"mv": [
+[
+"move",
+19609,
+1,
+[
+47371
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 26 év szünet (2000 és 2026 között)"
+},
+{
+"q": 109994,
+"own": [
+109994,
+null
+],
+"mv": [
+[
+"move",
+109994,
+1,
+[
+47164
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 41 évvel nem férnek össze; 45 éves pálya veterán versenyek nélkül; 45 év szünet (1980 és 2025 között)"
+},
+{
+"q": 24525,
+"own": [
+24525,
+null
+],
+"mv": [
+[
+"move",
+24525,
+1,
+[
+40636,
+47286
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze; 17 év szünet (2009 és 2026 között)"
+},
+{
+"q": 11993,
+"own": [
+11993,
+null
+],
+"mv": [
+[
+"move",
+11993,
+1,
+[
+15717
+]
+]
+],
+"birth": [],
+"why": "21 év szünet (1990 és 2011 között)"
+},
+{
+"q": 8950,
+"own": [
+8950,
+null
+],
+"mv": [
+[
+"move",
+8950,
+1,
+[
+3350
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze; 15 év szünet (1982 és 1997 között)"
+},
+{
+"q": 85679,
+"own": [
+85679,
+null
+],
+"mv": [
+[
+"move",
+85679,
+1,
+[
+42744,
+42750
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 25 évvel nem férnek össze"
+},
+{
+"q": 11803,
+"own": [
+11803,
+null
+],
+"mv": [
+[
+"move",
+11803,
+1,
+[
+11352
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 18 év szünet (1987 és 2005 között)"
+},
+{
+"q": 15438,
+"own": [
+15438,
+null
+],
+"mv": [
+[
+"move",
+15438,
+1,
+[
+19149
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 14 évvel nem férnek össze; 21 év szünet (1992 és 2013 között)"
+},
+{
+"q": 14868,
+"own": [
+14868,
+null
+],
+"mv": [
+[
+"move",
+14868,
+1,
+[
+14563
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 12 évvel nem férnek össze; 19 év szünet (1991 és 2010 között)"
+},
+{
+"q": 61742,
+"own": [
+61742,
+null
+],
+"mv": [
+[
+"move",
+61742,
+1,
+[
+47161,
+47640
+]
+]
+],
+"birth": [
+[
+61742,
+"2001-08-27",
+0
+]
+],
+"why": "a 2001-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 30759,
+"own": [
+30759,
+null
+],
+"mv": [
+[
+"move",
+30759,
+1,
+[
+16902,
+41080
+]
+]
+],
+"birth": [
+[
+30759,
+"1979",
+0
+]
+],
+"why": "a korosztályok 11 évvel nem férnek össze; a 1979-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 3097,
+"own": [
+3097,
+null
+],
+"mv": [
+[
+"move",
+3097,
+1,
+[
+4631
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze; 24 év szünet (1963 és 1987 között)"
+},
+{
+"q": 47224,
+"own": [
+47224,
+null
+],
+"mv": [
+[
+"move",
+47224,
+1,
+[
+43904
+]
+]
+],
+"birth": [
+[
+47224,
+"1993-09-12",
+0
+]
+],
+"why": "a korosztályok 6 évvel nem férnek össze; a 1993-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 8711,
+"own": [
+8711,
+null
+],
+"mv": [
+[
+"move",
+8711,
+1,
+[
+13743
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 15 évvel nem férnek össze; 27 év szünet (1982 és 2009 között)"
+},
+{
+"q": 88660,
+"own": [
+88660,
+null
+],
+"mv": [
+[
+"move",
+88660,
+1,
+[
+45177
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 24 évvel nem férnek össze"
+},
+{
+"q": 29889,
+"own": [
+29889,
+null
+],
+"mv": [
+[
+"move",
+29889,
+1,
+[
+33166,
+34137
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 15 évvel nem férnek össze; 16 év szünet (2006 és 2022 között)"
+},
+{
+"q": 3350,
+"own": [
+3350,
+null
+],
+"mv": [
+[
+"move",
+3487,
+1,
+[
+17415
+]
+]
+],
+"birth": [
+[
+3350,
+"1939-07-15",
+0
+]
+],
+"why": "a korosztályok 39 évvel nem férnek össze; 46 éves pálya veterán versenyek nélkül; 40 év szünet (1972 és 2012 között); a 1939-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 75242,
+"own": [
+75242,
+null
+],
+"mv": [
+[
+"move",
+75242,
+1,
+[
+36119
+]
+]
+],
+"birth": [
+[
+75242,
+"2004-10-21",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 24380,
+"own": [
+24380,
+null
+],
+"mv": [
+[
+"move",
+24380,
+1,
+[
+10827
+]
+]
+],
+"birth": [
+[
+24380,
+"1983-09-02",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 47018,
+"own": [
+47018,
+null
+],
+"mv": [
+[
+"move",
+47018,
+1,
+[
+39762
+]
+]
+],
+"birth": [
+[
+47018,
+"1996-05-18",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 4381,
+"own": [
+4381,
+null
+],
+"mv": [
+[
+"move",
+4381,
+1,
+[
+1317
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 16 év szünet (1970 és 1986 között)"
+},
+{
+"q": 61268,
+"own": [
+61268,
+null
+],
+"mv": [
+[
+"move",
+61268,
+1,
+[
+44175
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 51 évvel nem férnek össze"
+},
+{
+"q": 4114,
+"own": [
+4114,
+null
+],
+"mv": [
+[
+"move",
+4114,
+1,
+[
+31036
+]
+]
+],
+"birth": [
+[
+4114,
+"1946-03-23",
+0
+]
+],
+"why": "a korosztályok 15 évvel nem férnek össze; 51 éves pálya veterán versenyek nélkül; 48 év szünet (1973 és 2021 között); a 1946-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 37016,
+"own": [
+37016,
+null
+],
+"mv": [
+[
+"move",
+37016,
+1,
+[
+45876
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze"
+},
+{
+"q": 5050,
+"own": [
+5050,
+null
+],
+"mv": [
+[
+"move",
+5050,
+1,
+[
+1665
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 23 évvel nem férnek össze; 36 éves pálya veterán versenyek nélkül; 30 év szünet (1974 és 2004 között)"
+},
+{
+"q": 91960,
+"own": [
+91960,
+null
+],
+"mv": [
+[
+"move",
+91960,
+1,
+[
+34062
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 14 évvel nem férnek össze; 16 év szünet (2007 és 2023 között)"
+},
+{
+"q": 7683,
+"own": [
+7683,
+null
+],
+"mv": [
+[
+"move",
+7683,
+1,
+[
+8336
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 9 évvel nem férnek össze; 18 év szünet (1980 és 1998 között)"
+},
+{
+"q": 33347,
+"own": [
+33347,
+null
+],
+"mv": [
+[
+"move",
+33347,
+1,
+[
+35968
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 19460,
+"own": [
+19460,
+null
+],
+"mv": [
+[
+"move",
+19460,
+1,
+[
+7488,
+7504,
+8806
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze; 23 év szünet (1999 és 2022 között)"
+},
+{
+"q": 21047,
+"own": [
+21047,
+null
+],
+"mv": [
+[
+"move",
+21047,
+1,
+[
+44199
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze"
+},
+{
+"q": 10244,
+"own": [
+10244,
+null
+],
+"mv": [
+[
+"move",
+10244,
+1,
+[
+3867
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 33 évvel nem férnek össze; 35 éves pálya veterán versenyek nélkül; 35 év szünet (1984 és 2019 között)"
+},
+{
+"q": 27132,
+"own": [
+27132,
+null
+],
+"mv": [
+[
+"move",
+27132,
+1,
+[
+26979
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze; 15 év szünet (2003 és 2018 között)"
+},
+{
+"q": 44359,
+"own": [
+44359,
+null
+],
+"mv": [
+[
+"move",
+44359,
+1,
+[
+21425,
+21795
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 28509,
+"own": [
+28509,
+58857
+],
+"mv": [
+[
+"relink",
+58857,
+1
+]
+],
+"birth": [
+[
+28509,
+"1989-10-14",
+0
+]
+],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 28577,
+"own": [
+28577,
+null
+],
+"mv": [
+[
+"move",
+28577,
+1,
+[
+10605,
+11158
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 15 évvel nem férnek össze"
+},
+{
+"q": 22962,
+"own": [
+22962,
+null
+],
+"mv": [
+[
+"move",
+22962,
+1,
+[
+8660,
+8802,
+9112
+]
+]
+],
+"birth": [],
+"why": "23 év szünet (2000 és 2023 között)"
+},
+{
+"q": 19608,
+"own": [
+19608,
+null
+],
+"mv": [
+[
+"move",
+19608,
+1,
+[
+21486
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze; 19 év szünet (1996 és 2015 között)"
+},
+{
+"q": 23732,
+"own": [
+23732,
+null
+],
+"mv": [
+[
+"move",
+23732,
+1,
+[
+33031
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 23 év szünet (1999 és 2022 között)"
+},
+{
+"q": 21880,
+"own": [
+21880,
+null
+],
+"mv": [
+[
+"move",
+21880,
+1,
+[
+22983
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 51110,
+"own": [
+51110,
+null
+],
+"mv": [
+[
+"move",
+51110,
+1,
+[
+20475,
+23004,
+24514,
+26927,
+30349
+]
+]
+],
+"birth": [
+[
+51110,
+"1997-02-17",
+1
+]
+],
+"why": "a korosztályok 34 évvel nem férnek össze; 44 éves pálya veterán versenyek nélkül; 33 év szünet (1981 és 2014 között); a 1997-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 6907,
+"own": [
+6907,
+null
+],
+"mv": [
+[
+"move",
+6907,
+1,
+[
+10291
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 20 évvel nem férnek össze; 24 év szünet (1979 és 2003 között)"
+},
+{
+"q": 47922,
+"own": [
+47922,
+null
+],
+"mv": [
+[
+"move",
+47922,
+1,
+[
+45175
+]
+]
+],
+"birth": [
+[
+47922,
+"1996-11-10",
+0
+]
+],
+"why": "a 1996-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 55809,
+"own": [
+55809,
+null
+],
+"mv": [
+[
+"move",
+55809,
+1,
+[
+40089
+]
+]
+],
+"birth": [
+[
+55809,
+"1999-12-01",
+0
+]
+],
+"why": "a 1999-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 7856,
+"own": [
+7856,
+null
+],
+"mv": [
+[
+"move",
+7856,
+1,
+[
+18467
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 24 évvel nem férnek össze; 33 éves pálya veterán versenyek nélkül; 33 év szünet (1980 és 2013 között)"
+},
+{
+"q": 30286,
+"own": [
+30286,
+null
+],
+"mv": [
+[
+"move",
+30286,
+1,
+[
+32210
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze; 17 év szünet (2005 és 2022 között)"
+},
+{
+"q": 49991,
+"own": [
+49991,
+null
+],
+"mv": [
+[
+"move",
+49991,
+1,
+[
+42250
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze"
+},
+{
+"q": 1733,
+"own": [
+1733,
+null
+],
+"mv": [
+[
+"move",
+1733,
+1,
+[
+2417
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze; 44 éves pálya veterán versenyek nélkül; 42 év szünet (1937 és 1979 között)"
+},
+{
+"q": 114984,
+"own": [
+114984,
+null
+],
+"mv": [
+[
+"move",
+114984,
+1,
+[
+48517
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze"
+},
+{
+"q": 6024,
+"own": [
+6024,
+null
+],
+"mv": [
+[
+"move",
+6024,
+1,
+[
+2107
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 15 év szünet (1977 és 1992 között)"
+},
+{
+"q": 48170,
+"own": [
+48170,
+null
+],
+"mv": [
+[
+"move",
+48170,
+1,
+[
+46558
+]
+]
+],
+"birth": [
+[
+48170,
+"1995-02-17",
+0
+]
+],
+"why": "a 1995-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 30971,
+"own": [
+30971,
+null
+],
+"mv": [
+[
+"move",
+30971,
+1,
+[
+40598
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze; 18 év szünet (2008 és 2026 között)"
+},
+{
+"q": 21428,
+"own": [
+21428,
+null
+],
+"mv": [
+[
+"move",
+21428,
+1,
+[
+10293
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 4490,
+"own": [
+4490,
+null
+],
+"mv": [
+[
+"move",
+4490,
+1,
+[
+1373
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 25 évvel nem férnek össze; 44 éves pálya veterán versenyek nélkül; 37 év szünet (1971 és 2008 között)"
+},
+{
+"q": 11077,
+"own": [
+11077,
+null
+],
+"mv": [
+[
+"move",
+11077,
+1,
+[
+4253
+]
+]
+],
+"birth": [],
+"why": "38 éves pálya veterán versenyek nélkül; 38 év szünet (1948 és 1986 között)"
+},
+{
+"q": 6341,
+"own": [
+6341,
+null
+],
+"mv": [
+[
+"move",
+6341,
+1,
+[
+44334
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 28 évvel nem férnek össze; 37 éves pálya veterán versenyek nélkül; 37 év szünet (1978 és 2015 között)"
+},
+{
+"q": 51775,
+"own": [
+51775,
+null
+],
+"mv": [
+[
+"move",
+51775,
+1,
+[
+27777
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 51288,
+"own": [
+51288,
+null
+],
+"mv": [
+[
+"move",
+51288,
+1,
+[
+47412
+]
+]
+],
+"birth": [
+[
+51288,
+"1998-03-11",
+0
+]
+],
+"why": "a korosztályok 6 évvel nem férnek össze; a 1998-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 61442,
+"own": [
+61442,
+null
+],
+"mv": [
+[
+"move",
+61442,
+1,
+[
+26143,
+30601,
+31672,
+31956,
+35027,
+39468,
+39761,
+41115
+]
+]
+],
+"birth": [
+[
+61442,
+"1999-04-08",
+1
+]
+],
+"why": "a korosztályok 41 évvel nem férnek össze; 55 éves pálya veterán versenyek nélkül; 46 év szünet (1972 és 2018 között); a 1999-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 6245,
+"own": [
+6245,
+null
+],
+"mv": [
+[
+"move",
+6245,
+1,
+[
+10285
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 25 év szünet (1978 és 2003 között)"
+},
+{
+"q": 16714,
+"own": [
+16714,
+null
+],
+"mv": [
+[
+"move",
+16714,
+1,
+[
+12896
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 34709,
+"own": [
+34709,
+null
+],
+"mv": [
+[
+"move",
+34709,
+1,
+[
+15738
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 18044,
+"own": [
+18044,
+null
+],
+"mv": [
+[
+"move",
+18044,
+1,
+[
+20894
+]
+]
+],
+"birth": [],
+"why": "20 év szünet (1994 és 2014 között)"
+},
+{
+"q": 32423,
+"own": [
+32423,
+null
+],
+"mv": [
+[
+"move",
+32423,
+1,
+[
+12105
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze"
+},
+{
+"q": 12243,
+"own": [
+12243,
+null
+],
+"mv": [
+[
+"move",
+12243,
+1,
+[
+4670,
+7623
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 23 évvel nem férnek össze; 17 év szünet (1996 és 2013 között)"
+},
+{
+"q": 2197,
+"own": [
+2197,
+null
+],
+"mv": [
+[
+"move",
+2197,
+1,
+[
+22421
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 29 évvel nem férnek össze; 65 éves pálya veterán versenyek nélkül; 65 év szünet (1950 és 2015 között)"
+},
+{
+"q": 3610,
+"own": [
+3610,
+null
+],
+"mv": [
+[
+"move",
+3610,
+1,
+[
+6585
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 26 év szünet (1967 és 1993 között)"
+},
+{
+"q": 4122,
+"own": [
+4122,
+null
+],
+"mv": [
+[
+"move",
+4122,
+1,
+[
+9004,
+9044,
+10932
+]
+]
+],
+"birth": [
+[
+4122,
+"1980-12-05",
+1
+]
+],
+"why": "a korosztályok 23 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül; 28 év szünet (1972 és 2000 között); a 1980-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 47507,
+"own": [
+47507,
+null
+],
+"mv": [
+[
+"move",
+47507,
+1,
+[
+34009
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 6750,
+"own": [
+6750,
+null,
+null
+],
+"mv": [
+[
+"move",
+6750,
+1,
+[
+2445
+]
+],
+[
+"move",
+6750,
+2,
+[
+5499
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 26 évvel nem férnek össze; 35 éves pálya veterán versenyek nélkül; 19 év szünet (1990 és 2009 között)"
+},
+{
+"q": 6069,
+"own": [
+6069,
+null
+],
+"mv": [
+[
+"move",
+6069,
+1,
+[
+8831
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 15 évvel nem férnek össze; 22 év szünet (1977 és 1999 között)"
+},
+{
+"q": 5697,
+"own": [
+5697,
+null
+],
+"mv": [
+[
+"move",
+5697,
+1,
+[
+39843
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; a korosztályok 15 évvel nem férnek össze; 51 éves pálya veterán versenyek nélkül; 51 év szünet (1975 és 2026 között)"
+},
+{
+"q": 22084,
+"own": [
+22084,
+null
+],
+"mv": [
+[
+"move",
+22084,
+1,
+[
+9792
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 47787,
+"own": [
+47787,
+null
+],
+"mv": [
+[
+"move",
+47787,
+1,
+[
+18630,
+18660
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 28 évvel nem férnek össze"
+},
+{
+"q": 53850,
+"own": [
+53850,
+null
+],
+"mv": [
+[
+"move",
+53850,
+1,
+[
+24976
+]
+]
+],
+"birth": [
+[
+53850,
+"1996-12-10",
+0
+]
+],
+"why": "a 1996-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 40017,
+"own": [
+40017,
+null
+],
+"mv": [
+[
+"move",
+40017,
+1,
+[
+28720
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 18939,
+"own": [
+18939,
+null
+],
+"mv": [
+[
+"move",
+18939,
+1,
+[
+7306
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 74972,
+"own": [
+74972,
+null
+],
+"mv": [
+[
+"move",
+74972,
+1,
+[
+34016,
+38043
+]
+]
+],
+"birth": [
+[
+74972,
+"2003-02-06",
+0
+]
+],
+"why": "a 2003-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 28711,
+"own": [
+28711,
+61178
+],
+"mv": [
+[
+"move",
+28711,
+1,
+[
+46347
+]
+],
+[
+"relink",
+61178,
+1
+],
+[
+"relink",
+68089,
+1
+],
+[
+"relink",
+76400,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 12 évvel nem férnek össze"
+},
+{
+"q": 9213,
+"own": [
+9213,
+26256
+],
+"mv": [
+[
+"move",
+9213,
+1,
+[
+10292
+]
+],
+[
+"relink",
+26256,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 16 év szünet (1986 és 2002 között)"
+},
+{
+"q": 111546,
+"own": [
+111546,
+null
+],
+"mv": [
+[
+"move",
+111546,
+1,
+[
+8629
+]
+]
+],
+"birth": [],
+"why": "39 éves pálya veterán versenyek nélkül; 39 év szünet (1960 és 1999 között)"
+},
+{
+"q": 66303,
+"own": [
+66303,
+null
+],
+"mv": [
+[
+"move",
+66303,
+1,
+[
+42780
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 33 évvel nem férnek össze"
+},
+{
+"q": 15996,
+"own": [
+15996,
+null
+],
+"mv": [
+[
+"move",
+15996,
+1,
+[
+21231
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze; 23 év szünet (1992 és 2015 között)"
+},
+{
+"q": 5009,
+"own": [
+5009,
+null
+],
+"mv": [
+[
+"move",
+5009,
+1,
+[
+9293
+]
+]
+],
+"birth": [],
+"why": "26 év szünet (1974 és 2000 között)"
+},
+{
+"q": 9354,
+"own": [
+9354,
+null
+],
+"mv": [
+[
+"move",
+9354,
+1,
+[
+9870
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze; 19 év szünet (1983 és 2002 között)"
+},
+{
+"q": 15659,
+"own": [
+15659,
+null
+],
+"mv": [
+[
+"move",
+15659,
+1,
+[
+6187
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 12 évvel nem férnek össze; 20 év szünet (1992 és 2012 között)"
+},
+{
+"q": 9121,
+"own": [
+9121,
+null
+],
+"mv": [
+[
+"move",
+9121,
+1,
+[
+3446,
+3506
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze; 18 év szünet (1983 és 2001 között)"
+},
+{
+"q": 1464,
+"own": [
+1464,
+null
+],
+"mv": [
+[
+"move",
+1464,
+1,
+[
+1949
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 47 éves pálya veterán versenyek nélkül; 45 év szünet (1930 és 1975 között)"
+},
+{
+"q": 50720,
+"own": [
+50720,
+null
+],
+"mv": [
+[
+"move",
+50720,
+1,
+[
+24547
+]
+]
+],
+"birth": [
+[
+50720,
+"1994-05-10",
+0
+]
+],
+"why": "a 1994-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 4602,
+"own": [
+4602,
+null
+],
+"mv": [
+[
+"move",
+4602,
+1,
+[
+11283
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 27 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül; 31 év szünet (1974 és 2005 között)"
+},
+{
+"q": 28641,
+"own": [
+28641,
+null
+],
+"mv": [
+[
+"move",
+28641,
+1,
+[
+39641
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 15 évvel nem férnek össze; 22 év szünet (2004 és 2026 között)"
+},
+{
+"q": 44343,
+"own": [
+44343,
+null
+],
+"mv": [
+[
+"move",
+44343,
+1,
+[
+16882
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 13 évvel nem férnek össze"
+},
+{
+"q": 64126,
+"own": [
+64126,
+null
+],
+"mv": [
+[
+"move",
+64126,
+1,
+[
+47564,
+47570
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 84711,
+"own": [
+84711,
+null
+],
+"mv": [
+[
+"move",
+84711,
+1,
+[
+39439
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 4487,
+"own": [
+4487,
+null
+],
+"mv": [
+[
+"move",
+4487,
+1,
+[
+8330
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 18 évvel nem férnek össze; 21 év szünet (1977 és 1998 között)"
+},
+{
+"q": 23446,
+"own": [
+23446,
+null
+],
+"mv": [
+[
+"move",
+23446,
+1,
+[
+9566
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 8518,
+"own": [
+8518,
+null
+],
+"mv": [
+[
+"move",
+8518,
+1,
+[
+10269
+]
+]
+],
+"birth": [],
+"why": "21 év szünet (1982 és 2003 között)"
+},
+{
+"q": 1928,
+"own": [
+1928,
+null
+],
+"mv": [
+[
+"move",
+1928,
+1,
+[
+1131
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 24 évvel nem férnek össze; 32 éves pálya veterán versenyek nélkül; 32 év szünet (1937 és 1969 között)"
+},
+{
+"q": 18721,
+"own": [
+18721,
+null
+],
+"mv": [
+[
+"move",
+18721,
+1,
+[
+22226
+]
+]
+],
+"birth": [],
+"why": "20 év szünet (1995 és 2015 között)"
+},
+{
+"q": 8432,
+"own": [
+8432,
+null
+],
+"mv": [
+[
+"move",
+8432,
+1,
+[
+3114
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 25 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 29 év szünet (1981 és 2010 között)"
+},
+{
+"q": 13950,
+"own": [
+13950,
+null
+],
+"mv": [
+[
+"move",
+13950,
+1,
+[
+8336
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze"
+},
+{
+"q": 26730,
+"own": [
+26730,
+null
+],
+"mv": [
+[
+"move",
+26730,
+1,
+[
+9883
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze; 20 év szünet (2002 és 2022 között)"
+},
+{
+"q": 9203,
+"own": [
+9203,
+null
+],
+"mv": [
+[
+"move",
+9203,
+1,
+[
+37780
+]
+]
+],
+"birth": [],
+"why": "42 éves pálya veterán versenyek nélkül; 41 év szünet (1984 és 2025 között)"
+},
+{
+"q": 111052,
+"own": [
+111052,
+null
+],
+"mv": [
+[
+"move",
+111052,
+1,
+[
+47611
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 60 évvel nem férnek össze; 62 éves pálya veterán versenyek nélkül; 62 év szünet (1964 és 2026 között)"
+},
+{
+"q": 488,
+"own": [
+488,
+null
+],
+"mv": [
+[
+"move",
+488,
+1,
+[
+76
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 62 évvel nem férnek össze; 71 éves pálya veterán versenyek nélkül; 68 év szünet (1910 és 1978 között)"
+},
+{
+"q": 39026,
+"own": [
+39026,
+null
+],
+"mv": [
+[
+"move",
+39026,
+1,
+[
+44745
+]
+]
+],
+"birth": [
+[
+39026,
+"1987-10-26",
+0
+]
+],
+"why": "a 1987-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 42325,
+"own": [
+42325,
+null
+],
+"mv": [
+[
+"move",
+42325,
+1,
+[
+23159
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 13284,
+"own": [
+13284,
+null
+],
+"mv": [
+[
+"move",
+13284,
+1,
+[
+14098
+]
+]
+],
+"birth": [],
+"why": "20 év szünet (1989 és 2009 között)"
+},
+{
+"q": 15801,
+"own": [
+15801,
+null
+],
+"mv": [
+[
+"move",
+15801,
+1,
+[
+6202
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 33 éves pálya veterán versenyek nélkül; 27 év szünet (1992 és 2019 között)"
+},
+{
+"q": 19752,
+"own": [
+19752,
+null
+],
+"mv": [
+[
+"move",
+19752,
+1,
+[
+32703
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze; 22 év szünet (2000 és 2022 között)"
+},
+{
+"q": 14135,
+"own": [
+14135,
+null
+],
+"mv": [
+[
+"move",
+14135,
+1,
+[
+21449
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze; 25 év szünet (1990 és 2015 között)"
+},
+{
+"q": 5203,
+"own": [
+5203,
+null
+],
+"mv": [
+[
+"move",
+5203,
+1,
+[
+1710
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül; 34 év szünet (1974 és 2008 között)"
+},
+{
+"q": 4988,
+"own": [
+4988,
+null
+],
+"mv": [
+[
+"move",
+4988,
+1,
+[
+9447
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 15 évvel nem férnek össze; 27 év szünet (1974 és 2001 között)"
+},
+{
+"q": 4262,
+"own": [
+4262,
+null
+],
+"mv": [
+[
+"move",
+4262,
+1,
+[
+45084
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 42 évvel nem férnek össze; 49 éves pálya veterán versenyek nélkül; 45 év szünet (1974 és 2019 között)"
+},
+{
+"q": 11350,
+"own": [
+11350,
+null
+],
+"mv": [
+[
+"move",
+11350,
+1,
+[
+4353
+]
+]
+],
+"birth": [
+[
+11350,
+"1998-11-01",
+0
+]
+],
+"why": "a korosztályok 20 évvel nem férnek össze; 32 éves pálya veterán versenyek nélkül; 27 év szünet (1986 és 2013 között); a 1998-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 58118,
+"own": [
+58118,
+null
+],
+"mv": [
+[
+"move",
+58118,
+1,
+[
+41296
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 43 évvel nem férnek össze"
+},
+{
+"q": 43246,
+"own": [
+43246,
+null
+],
+"mv": [
+[
+"move",
+43246,
+1,
+[
+36516
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 31653,
+"own": [
+31653,
+null
+],
+"mv": [
+[
+"move",
+31653,
+1,
+[
+36339
+]
+]
+],
+"birth": [],
+"why": "16 év szünet (2008 és 2024 között)"
+},
+{
+"q": 52686,
+"own": [
+52686,
+null
+],
+"mv": [
+[
+"move",
+52686,
+1,
+[
+21390
+]
+]
+],
+"birth": [
+[
+52686,
+"1997-07-28",
+1
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 85559,
+"own": [
+85559,
+null
+],
+"mv": [
+[
+"move",
+85559,
+1,
+[
+39891
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 30 évvel nem férnek össze; 66 éves pálya veterán versenyek nélkül; 66 év szünet (1960 és 2026 között)"
+},
+{
+"q": 9739,
+"own": [
+9739,
+null
+],
+"mv": [
+[
+"move",
+9739,
+1,
+[
+7519
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 9 évvel nem férnek össze"
+},
+{
+"q": 19885,
+"own": [
+19885,
+null
+],
+"mv": [
+[
+"move",
+19885,
+1,
+[
+7521,
+8805
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 9586,
+"own": [
+9586,
+null
+],
+"mv": [
+[
+"move",
+9586,
+1,
+[
+38699,
+40853
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 34 évvel nem férnek össze; 43 éves pálya veterán versenyek nélkül; 41 év szünet (1984 és 2025 között)"
+},
+{
+"q": 7971,
+"own": [
+7971,
+null
+],
+"mv": [
+[
+"move",
+7971,
+1,
+[
+27103
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 29 évvel nem férnek össze; 38 éves pálya veterán versenyek nélkül; 38 év szünet (1980 és 2018 között)"
+},
+{
+"q": 33453,
+"own": [
+33453,
+null
+],
+"mv": [
+[
+"move",
+33453,
+1,
+[
+38239
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 13 évvel nem férnek össze; 15 év szünet (2010 és 2025 között)"
+},
+{
+"q": 31409,
+"own": [
+31409,
+null
+],
+"mv": [
+[
+"move",
+31409,
+1,
+[
+11734
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze; 18 év szünet (2006 és 2024 között)"
+},
+{
+"q": 39001,
+"own": [
+39001,
+null
+],
+"mv": [
+[
+"move",
+39001,
+1,
+[
+32868
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 39962,
+"own": [
+39962,
+null
+],
+"mv": [
+[
+"move",
+39962,
+1,
+[
+40476
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze; 16 év szünet (2010 és 2026 között)"
+},
+{
+"q": 63959,
+"own": [
+63959,
+null
+],
+"mv": [
+[
+"move",
+63959,
+1,
+[
+46550
+]
+]
+],
+"birth": [
+[
+63959,
+"1997-01-28",
+0
+]
+],
+"why": "a 1997-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 8004,
+"own": [
+8004,
+null
+],
+"mv": [
+[
+"move",
+8004,
+1,
+[
+2923
+]
+]
+],
+"birth": [],
+"why": "35 éves pálya veterán versenyek nélkül; 35 év szünet (1980 és 2015 között)"
+},
+{
+"q": 22219,
+"own": [
+22219,
+86941
+],
+"mv": [
+[
+"relink",
+86941,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 28 év szünet (1998 és 2026 között)"
+},
+{
+"q": 19883,
+"own": [
+19883,
+null
+],
+"mv": [
+[
+"move",
+19883,
+1,
+[
+7521
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 26 év szünet (1996 és 2022 között)"
+},
+{
+"q": 5486,
+"own": [
+5486,
+null
+],
+"mv": [
+[
+"move",
+5486,
+1,
+[
+1830,
+2105
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 29 évvel nem férnek össze; 36 éves pálya veterán versenyek nélkül; 33 év szünet (1977 és 2010 között)"
+},
+{
+"q": 3612,
+"own": [
+3612,
+null
+],
+"mv": [
+[
+"move",
+3612,
+1,
+[
+1037
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 18 évvel nem férnek össze; 22 év szünet (1967 és 1989 között)"
+},
+{
+"q": 40994,
+"own": [
+40994,
+null
+],
+"mv": [
+[
+"move",
+40994,
+1,
+[
+32895
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 74385,
+"own": [
+74385,
+null
+],
+"mv": [
+[
+"move",
+74385,
+1,
+[
+47367
+]
+]
+],
+"birth": [
+[
+74385,
+"2003-08-01",
+0
+]
+],
+"why": "a 2003-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 7197,
+"own": [
+7197,
+null
+],
+"mv": [
+[
+"move",
+7197,
+1,
+[
+12206
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 28 év szünet (1979 és 2007 között)"
+},
+{
+"q": 2852,
+"own": [
+2852,
+null
+],
+"mv": [
+[
+"move",
+2852,
+1,
+[
+738
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze; 22 év szünet (1961 és 1983 között)"
+},
+{
+"q": 8481,
+"own": [
+8481,
+null
+],
+"mv": [
+[
+"move",
+8481,
+1,
+[
+32377
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 34 évvel nem férnek össze; 41 éves pálya veterán versenyek nélkül; 41 év szünet (1981 és 2022 között)"
+},
+{
+"q": 24418,
+"own": [
+24418,
+null
+],
+"mv": [
+[
+"move",
+24418,
+1,
+[
+19538
+]
+]
+],
+"birth": [
+[
+24418,
+"1984-03-27",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 2029,
+"own": [
+2029,
+null
+],
+"mv": [
+[
+"move",
+2029,
+1,
+[
+8764
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 49 évvel nem férnek össze; 53 éves pálya veterán versenyek nélkül; 53 év szünet (1946 és 1999 között)"
+},
+{
+"q": 24787,
+"own": [
+24787,
+null
+],
+"mv": [
+[
+"move",
+24787,
+1,
+[
+9117
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze; 17 év szünet (2000 és 2017 között)"
+},
+{
+"q": 3689,
+"own": [
+3689,
+null,
+null
+],
+"mv": [
+[
+"move",
+3689,
+2,
+[
+5730
+]
+],
+[
+"move",
+3689,
+1,
+[
+1083
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 49 évvel nem férnek össze; 51 éves pálya veterán versenyek nélkül; 27 év szünet (1990 és 2017 között)"
+},
+{
+"q": 5922,
+"own": [
+5922,
+null
+],
+"mv": [
+[
+"move",
+5922,
+1,
+[
+2056
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze; 22 év szünet (1976 és 1998 között)"
+},
+{
+"q": 12873,
+"own": [
+12873,
+null
+],
+"mv": [
+[
+"move",
+12873,
+1,
+[
+11348
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze; 17 év szünet (1988 és 2005 között)"
+},
+{
+"q": 23557,
+"own": [
+23557,
+null
+],
+"mv": [
+[
+"move",
+23557,
+1,
+[
+8760
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 19 év szünet (1999 és 2018 között)"
+},
+{
+"q": 30771,
+"own": [
+30771,
+null
+],
+"mv": [
+[
+"move",
+30771,
+1,
+[
+11535
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 18 évvel nem férnek össze; 20 év szünet (2005 és 2025 között)"
+},
+{
+"q": 13337,
+"own": [
+13337,
+null
+],
+"mv": [
+[
+"move",
+13337,
+1,
+[
+10213
+]
+]
+],
+"birth": [
+[
+13337,
+"1983-10-25",
+1
+]
+],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 35073,
+"own": [
+35073,
+47761,
+null
+],
+"mv": [
+[
+"relink",
+47761,
+1
+],
+[
+"move",
+48948,
+2,
+[
+34386
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 16249,
+"own": [
+16249,
+null
+],
+"mv": [
+[
+"move",
+16249,
+1,
+[
+42253
+]
+]
+],
+"birth": [
+[
+16249,
+"1982-04-10",
+null
+]
+],
+"why": "a 1982-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 11401,
+"own": [
+11401,
+null
+],
+"mv": [
+[
+"move",
+11401,
+1,
+[
+25520
+]
+]
+],
+"birth": [],
+"why": "31 éves pálya veterán versenyek nélkül; 29 év szünet (1988 és 2017 között)"
+},
+{
+"q": 955,
+"own": [
+955,
+null
+],
+"mv": [
+[
+"move",
+955,
+1,
+[
+21634
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 59 évvel nem férnek össze; 95 éves pálya veterán versenyek nélkül; 95 év szünet (1920 és 2015 között)"
+},
+{
+"q": 5774,
+"own": [
+5774,
+null
+],
+"mv": [
+[
+"move",
+5774,
+1,
+[
+12460
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 30 év szünet (1977 és 2007 között)"
+},
+{
+"q": 46770,
+"own": [
+46770,
+null
+],
+"mv": [
+[
+"move",
+46770,
+1,
+[
+18384,
+18513
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 65423,
+"own": [
+65423,
+null
+],
+"mv": [
+[
+"move",
+65423,
+1,
+[
+28664
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 18626,
+"own": [
+18626,
+null
+],
+"mv": [
+[
+"move",
+18626,
+1,
+[
+10623
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 1955,
+"own": [
+1955,
+null
+],
+"mv": [
+[
+"move",
+1955,
+1,
+[
+413,
+435
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 58 éves pálya veterán versenyek nélkül; 44 év szünet (1946 és 1990 között)"
+},
+{
+"q": 11074,
+"own": [
+11074,
+null
+],
+"mv": [
+[
+"move",
+11074,
+1,
+[
+9711
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 75028,
+"own": [
+75028,
+null
+],
+"mv": [
+[
+"move",
+75028,
+1,
+[
+35232
+]
+]
+],
+"birth": [
+[
+75028,
+"2004-06-03",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 36663,
+"own": [
+36663,
+null
+],
+"mv": [
+[
+"move",
+36663,
+1,
+[
+13636
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 3440,
+"own": [
+3440,
+null
+],
+"mv": [
+[
+"move",
+3440,
+1,
+[
+4985
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze; 22 év szünet (1966 és 1988 között)"
+},
+{
+"q": 7854,
+"own": [
+7854,
+null
+],
+"mv": [
+[
+"move",
+7854,
+1,
+[
+16193
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 24 év szünet (1987 és 2011 között)"
+},
+{
+"q": 7116,
+"own": [
+7116,
+null
+],
+"mv": [
+[
+"move",
+7154,
+1,
+[
+22423
+]
+]
+],
+"birth": [],
+"why": "36 éves pálya veterán versenyek nélkül; 33 év szünet (1982 és 2015 között)"
+},
+{
+"q": 11652,
+"own": [
+11652,
+null
+],
+"mv": [
+[
+"move",
+11652,
+1,
+[
+11767
+]
+]
+],
+"birth": [],
+"why": "20 év szünet (1986 és 2006 között)"
+},
+{
+"q": 7909,
+"own": [
+7909,
+null
+],
+"mv": [
+[
+"move",
+7909,
+1,
+[
+7864
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze; 17 év szünet (1980 és 1997 között)"
+},
+{
+"q": 14639,
+"own": [
+14639,
+null
+],
+"mv": [
+[
+"move",
+14639,
+1,
+[
+5803
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze; 25 év szünet (1990 és 2015 között)"
+},
+{
+"q": 16617,
+"own": [
+16617,
+59946
+],
+"mv": [
+[
+"relink",
+59946,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze; 22 év szünet (1995 és 2017 között)"
+},
+{
+"q": 42270,
+"own": [
+42270,
+null
+],
+"mv": [
+[
+"move",
+42270,
+1,
+[
+40442
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze; 15 év szünet (2011 és 2026 között)"
+},
+{
+"q": 3080,
+"own": [
+3080,
+null
+],
+"mv": [
+[
+"move",
+3080,
+1,
+[
+4803
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 20 évvel nem férnek össze; 24 év szünet (1963 és 1987 között)"
+},
+{
+"q": 30222,
+"own": [
+30222,
+null
+],
+"mv": [
+[
+"move",
+30222,
+1,
+[
+11221
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 3865,
+"own": [
+3865,
+null
+],
+"mv": [
+[
+"move",
+3865,
+1,
+[
+4631,
+4972,
+5122
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze; 18 év szünet (1969 és 1987 között)"
+},
+{
+"q": 68685,
+"own": [
+68685,
+null
+],
+"mv": [
+[
+"move",
+68685,
+1,
+[
+42086
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 29 évvel nem férnek össze"
+},
+{
+"q": 88279,
+"own": [
+88279,
+null
+],
+"mv": [
+[
+"move",
+88279,
+1,
+[
+41339
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 27465,
+"own": [
+27465,
+null,
+null
+],
+"mv": [
+[
+"move",
+27465,
+1,
+[
+37165,
+37171,
+42734
+]
+],
+[
+"move",
+27465,
+2,
+[
+28213
+]
+]
+],
+"birth": [
+[
+27465,
+"1984-01-22",
+0
+]
+],
+"why": "a korosztályok 9 évvel nem férnek össze; a 1984-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 7284,
+"own": [
+7284,
+null
+],
+"mv": [
+[
+"move",
+7284,
+1,
+[
+24541
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 34 évvel nem férnek össze; 38 éves pálya veterán versenyek nélkül; 38 év szünet (1979 és 2017 között)"
+},
+{
+"q": 48988,
+"own": [
+48988,
+null
+],
+"mv": [
+[
+"move",
+48988,
+1,
+[
+19378
+]
+]
+],
+"birth": [
+[
+48988,
+"1989-12-15",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 32096,
+"own": [
+32096,
+null
+],
+"mv": [
+[
+"move",
+32096,
+1,
+[
+11875,
+12223
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 5571,
+"own": [
+5571,
+null
+],
+"mv": [
+[
+"move",
+5571,
+1,
+[
+12987
+]
+]
+],
+"birth": [],
+"why": "33 éves pálya veterán versenyek nélkül; 33 év szünet (1975 és 2008 között)"
+},
+{
+"q": 6529,
+"own": [
+6529,
+null
+],
+"mv": [
+[
+"move",
+6529,
+1,
+[
+2362
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 28 évvel nem férnek össze; 40 éves pálya veterán versenyek nélkül; 35 év szünet (1978 és 2013 között)"
+},
+{
+"q": 42875,
+"own": [
+42875,
+null
+],
+"mv": [
+[
+"move",
+42875,
+1,
+[
+39941
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 12866,
+"own": [
+12866,
+null
+],
+"mv": [
+[
+"move",
+12866,
+1,
+[
+4973,
+7351
+]
+]
+],
+"birth": [
+[
+12866,
+"1986-09-09",
+0
+]
+],
+"why": "a korosztályok 6 évvel nem férnek össze; a 1986-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 11426,
+"own": [
+11426,
+null
+],
+"mv": [
+[
+"move",
+11426,
+1,
+[
+16904
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze; 26 év szünet (1986 és 2012 között)"
+},
+{
+"q": 74629,
+"own": [
+74629,
+null
+],
+"mv": [
+[
+"move",
+74629,
+1,
+[
+33901
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 10505,
+"own": [
+10505,
+null
+],
+"mv": [
+[
+"move",
+10505,
+1,
+[
+3993
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze; 25 év szünet (1985 és 2010 között)"
+},
+{
+"q": 96179,
+"own": [
+96179,
+null
+],
+"mv": [
+[
+"move",
+96179,
+1,
+[
+44164
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 71895,
+"own": [
+71895,
+null
+],
+"mv": [
+[
+"move",
+71895,
+1,
+[
+32335,
+36102
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 6952,
+"own": [
+6952,
+null
+],
+"mv": [
+[
+"move",
+6952,
+1,
+[
+2509
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze; 21 év szünet (1979 és 2000 között)"
+},
+{
+"q": 7665,
+"own": [
+7665,
+null
+],
+"mv": [
+[
+"move",
+7665,
+1,
+[
+26085
+]
+]
+],
+"birth": [],
+"why": "38 éves pálya veterán versenyek nélkül; 35 év szünet (1983 és 2018 között)"
+},
+{
+"q": 91106,
+"own": [
+91106,
+null
+],
+"mv": [
+[
+"move",
+91106,
+1,
+[
+43312
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 13 évvel nem férnek össze"
+},
+{
+"q": 863,
+"own": [
+863,
+null
+],
+"mv": [
+[
+"move",
+863,
+1,
+[
+1713
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 46 évvel nem férnek össze; 54 éves pálya veterán versenyek nélkül; 54 év szünet (1920 és 1974 között)"
+},
+{
+"q": 83795,
+"own": [
+83795,
+null
+],
+"mv": [
+[
+"move",
+83795,
+1,
+[
+38871
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 36495,
+"own": [
+36495,
+null
+],
+"mv": [
+[
+"move",
+36495,
+1,
+[
+16789
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 36574,
+"own": [
+36574,
+37178
+],
+"mv": [
+[
+"relink",
+37178,
+1
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 48063,
+"own": [
+48063,
+null
+],
+"mv": [
+[
+"move",
+48063,
+1,
+[
+18769
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 7999,
+"own": [
+7999,
+null
+],
+"mv": [
+[
+"move",
+7999,
+1,
+[
+2922
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 18 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 30 év szünet (1980 és 2010 között)"
+},
+{
+"q": 6929,
+"own": [
+6929,
+null
+],
+"mv": [
+[
+"move",
+6929,
+1,
+[
+19374
+]
+]
+],
+"birth": [],
+"why": "34 éves pálya veterán versenyek nélkül; 34 év szünet (1979 és 2013 között)"
+},
+{
+"q": 5094,
+"own": [
+5094,
+null
+],
+"mv": [
+[
+"move",
+5094,
+1,
+[
+15122
+]
+]
+],
+"birth": [],
+"why": "36 éves pálya veterán versenyek nélkül; 36 év szünet (1974 és 2010 között)"
+},
+{
+"q": 47792,
+"own": [
+47792,
+null
+],
+"mv": [
+[
+"move",
+47792,
+1,
+[
+25668
+]
+]
+],
+"birth": [
+[
+47792,
+"1987",
+0
+]
+],
+"why": "a 1987-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 51308,
+"own": [
+51308,
+null
+],
+"mv": [
+[
+"move",
+51308,
+1,
+[
+20510
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 47 évvel nem férnek össze"
+},
+{
+"q": 34434,
+"own": [
+34434,
+40617,
+69465
+],
+"mv": [
+[
+"move",
+34434,
+1,
+[
+12826,
+13953
+]
+],
+[
+"move",
+15604,
+1,
+[
+6177,
+6438,
+7066,
+7431,
+7742,
+8179,
+8567,
+43918
+]
+],
+[
+"move",
+15604,
+2,
+[
+43853,
+47415
+]
+],
+[
+"relink",
+40617,
+1
+],
+[
+"relink",
+68999,
+1
+],
+[
+"relink",
+69465,
+2
+]
+],
+"birth": [],
+"why": "a korosztályok 26 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül"
+},
+{
+"q": 43180,
+"own": [
+43180,
+null
+],
+"mv": [
+[
+"move",
+43180,
+1,
+[
+16161
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 15 év szünet (2011 és 2026 között)"
+},
+{
+"q": 81627,
+"own": [
+81627,
+null
+],
+"mv": [
+[
+"move",
+81627,
+1,
+[
+42069
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 23 évvel nem férnek össze"
+},
+{
+"q": 4553,
+"own": [
+4553,
+null
+],
+"mv": [
+[
+"move",
+4553,
+1,
+[
+17147
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze; 41 éves pálya veterán versenyek nélkül; 41 év szünet (1971 és 2012 között)"
+},
+{
+"q": 71480,
+"own": [
+71480,
+null
+],
+"mv": [
+[
+"move",
+71480,
+1,
+[
+32227,
+37362,
+39532
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; a korosztályok 46 évvel nem férnek össze; 54 éves pálya veterán versenyek nélkül; 50 év szünet (1972 és 2022 között)"
+},
+{
+"q": 26159,
+"own": [
+26159,
+null
+],
+"mv": [
+[
+"move",
+26159,
+1,
+[
+31824,
+32207,
+32659,
+34247,
+45328
+]
+]
+],
+"birth": [
+[
+26159,
+"1985-02-10",
+0
+]
+],
+"why": "a korosztályok 11 évvel nem férnek össze; a 1985-es születési évhez 5 indulás nem illik"
+},
+{
+"q": 5401,
+"own": [
+5401,
+null
+],
+"mv": [
+[
+"move",
+5401,
+1,
+[
+10242
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; a korosztályok 24 évvel nem férnek össze; 28 év szünet (1975 és 2003 között)"
+},
+{
+"q": 50988,
+"own": [
+50988,
+null
+],
+"mv": [
+[
+"move",
+50988,
+1,
+[
+35229,
+35867,
+40479
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 18585,
+"own": [
+18585,
+null
+],
+"mv": [
+[
+"move",
+18585,
+1,
+[
+18911
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; 16 év szünet (1997 és 2013 között)"
+},
+{
+"q": 75239,
+"own": [
+75239,
+null
+],
+"mv": [
+[
+"move",
+75239,
+1,
+[
+40825
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 23804,
+"own": [
+23804,
+null
+],
+"mv": [
+[
+"move",
+23804,
+1,
+[
+12915
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 18490,
+"own": [
+18490,
+null
+],
+"mv": [
+[
+"move",
+18490,
+1,
+[
+7167
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 15 évvel nem férnek össze"
+},
+{
+"q": 6571,
+"own": [
+6571,
+null
+],
+"mv": [
+[
+"move",
+6571,
+1,
+[
+2379
+]
+]
+],
+"birth": [
+[
+6571,
+"1980-04-29",
+0
+]
+],
+"why": "a korosztályok 15 évvel nem férnek össze; 18 év szünet (1978 és 1996 között); a 1980-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 5680,
+"own": [
+5680,
+null
+],
+"mv": [
+[
+"move",
+5680,
+1,
+[
+1915
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 12 évvel nem férnek össze; 48 éves pálya veterán versenyek nélkül; 41 év szünet (1975 és 2016 között)"
+},
+{
+"q": 33165,
+"own": [
+33165,
+null
+],
+"mv": [
+[
+"move",
+33165,
+1,
+[
+22799
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 9743,
+"own": [
+9743,
+null
+],
+"mv": [
+[
+"move",
+9743,
+1,
+[
+3659
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze; 16 év szünet (1983 és 1999 között)"
+},
+{
+"q": 16950,
+"own": [
+16950,
+null
+],
+"mv": [
+[
+"move",
+16950,
+1,
+[
+17396,
+18961,
+20947
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 17 év szünet (1995 és 2012 között)"
+},
+{
+"q": 12096,
+"own": [
+12096,
+null
+],
+"mv": [
+[
+"move",
+12096,
+1,
+[
+4630,
+4972
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 14 évvel nem férnek össze; 21 év szünet (1988 és 2009 között)"
+},
+{
+"q": 37374,
+"own": [
+37374,
+null
+],
+"mv": [
+[
+"move",
+37374,
+1,
+[
+13746
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze; 17 év szünet (2009 és 2026 között)"
+},
+{
+"q": 20473,
+"own": [
+20473,
+null
+],
+"mv": [
+[
+"move",
+20473,
+1,
+[
+11715
+]
+]
+],
+"birth": [
+[
+20473,
+"1977-07-27",
+0
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze; a 1977-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 20425,
+"own": [
+20425,
+null,
+null
+],
+"mv": [
+[
+"move",
+20425,
+1,
+[
+10599
+]
+],
+[
+"move",
+20425,
+2,
+[
+45402
+]
+]
+],
+"birth": [
+[
+20425,
+"1979-09-22",
+0
+]
+],
+"why": "a korosztályok 17 évvel nem férnek össze; 17 év szünet (2004 és 2021 között); a 1979-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 5903,
+"own": [
+5903,
+null
+],
+"mv": [
+[
+"move",
+5903,
+1,
+[
+44591
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 37 évvel nem férnek össze; 41 éves pálya veterán versenyek nélkül; 41 év szünet (1976 és 2017 között)"
+},
+{
+"q": 33921,
+"own": [
+33921,
+null
+],
+"mv": [
+[
+"move",
+33921,
+1,
+[
+43927
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze"
+},
+{
+"q": 7845,
+"own": [
+7845,
+null
+],
+"mv": [
+[
+"move",
+7845,
+1,
+[
+17216,
+22414
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 20 évvel nem férnek össze; 35 éves pálya veterán versenyek nélkül; 32 év szünet (1980 és 2012 között)"
+},
+{
+"q": 7157,
+"own": [
+7157,
+null
+],
+"mv": [
+[
+"move",
+7157,
+1,
+[
+27171
+]
+]
+],
+"birth": [],
+"why": "39 éves pálya veterán versenyek nélkül; 39 év szünet (1979 és 2018 között)"
+},
+{
+"q": 31940,
+"own": [
+31940,
+null
+],
+"mv": [
+[
+"move",
+31940,
+1,
+[
+39141
+]
+]
+],
+"birth": [],
+"why": "20 év szünet (2006 és 2026 között)"
+},
+{
+"q": 72708,
+"own": [
+72708,
+null
+],
+"mv": [
+[
+"move",
+72708,
+1,
+[
+46551
+]
+]
+],
+"birth": [
+[
+72708,
+"1999-05-06",
+0
+]
+],
+"why": "a 1999-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 16245,
+"own": [
+16245,
+null
+],
+"mv": [
+[
+"move",
+16245,
+1,
+[
+22398
+]
+]
+],
+"birth": [],
+"why": "22 év szünet (1993 és 2015 között)"
+},
+{
+"q": 44000,
+"own": [
+44000,
+50846,
+87194
+],
+"mv": [
+[
+"move",
+44000,
+1,
+[
+16757,
+44248
+]
+],
+[
+"move",
+44000,
+2,
+[
+47629
+]
+],
+[
+"move",
+1706,
+1,
+[
+44248
+]
+],
+[
+"move",
+1706,
+2,
+[
+47621,
+47629
+]
+],
+[
+"relink",
+50846,
+1
+],
+[
+"relink",
+87194,
+2
+]
+],
+"birth": [
+[
+44000,
+"1999-02-01",
+1
+]
+],
+"why": "a korosztályok 88 évvel nem férnek össze; 92 éves pálya veterán versenyek nélkül; 78 év szünet (1934 és 2012 között); a 1999-es születési évhez 4 indulás nem illik"
+},
+{
+"q": 26046,
+"own": [
+26046,
+50857
+],
+"mv": [
+[
+"relink",
+50857,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 33182,
+"own": [
+33182,
+null
+],
+"mv": [
+[
+"move",
+33182,
+1,
+[
+45788,
+45798
+],
+"Karim Ibrahim Elsayed"
+]
+],
+"birth": [
+[
+33182,
+"1986-02-03",
+0
+]
+],
+"why": "a korosztályok 12 évvel nem férnek össze; a 1986-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 61696,
+"own": [
+61696,
+null
+],
+"mv": [
+[
+"move",
+61696,
+1,
+[
+26267
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 18 évvel nem férnek össze"
+},
+{
+"q": 16956,
+"own": [
+16956,
+64045
+],
+"mv": [
+[
+"relink",
+64045,
+1
+]
+],
+"birth": [],
+"why": "26 év szünet (1993 és 2019 között)"
+},
+{
+"q": 2939,
+"own": [
+2939,
+null,
+null
+],
+"mv": [
+[
+"move",
+2939,
+1,
+[
+5164
+]
+],
+[
+"move",
+2939,
+2,
+[
+5169
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 19 év szünet (1970 és 1989 között)"
+},
+{
+"q": 89243,
+"own": [
+89243,
+null
+],
+"mv": [
+[
+"move",
+89243,
+1,
+[
+41535,
+41545
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 29 évvel nem férnek össze"
+},
+{
+"q": 15454,
+"own": [
+15454,
+null
+],
+"mv": [
+[
+"move",
+15454,
+1,
+[
+47628
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 30 évvel nem férnek össze; 34 éves pálya veterán versenyek nélkül; 34 év szünet (1992 és 2026 között)"
+},
+{
+"q": 61499,
+"own": [
+61499,
+null
+],
+"mv": [
+[
+"move",
+61499,
+1,
+[
+42751
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze"
+},
+{
+"q": 54830,
+"own": [
+54830,
+null
+],
+"mv": [
+[
+"move",
+54830,
+1,
+[
+22407
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 15393,
+"own": [
+15393,
+null
+],
+"mv": [
+[
+"move",
+15393,
+1,
+[
+6112
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 32 éves pálya veterán versenyek nélkül; 31 év szünet (1991 és 2022 között)"
+},
+{
+"q": 66810,
+"own": [
+66810,
+null
+],
+"mv": [
+[
+"move",
+66810,
+1,
+[
+30458,
+42062
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 18 évvel nem férnek össze"
+},
+{
+"q": 98909,
+"own": [
+98909,
+null
+],
+"mv": [
+[
+"move",
+98909,
+1,
+[
+24390
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze; 53 éves pálya veterán versenyek nélkül; 53 év szünet (1964 és 2017 között)"
+},
+{
+"q": 6768,
+"own": [
+6768,
+null
+],
+"mv": [
+[
+"move",
+6768,
+1,
+[
+30532
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze; 42 éves pálya veterán versenyek nélkül; 42 év szünet (1979 és 2021 között)"
+},
+{
+"q": 8409,
+"own": [
+8409,
+null
+],
+"mv": [
+[
+"move",
+8409,
+1,
+[
+47164
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 40 évvel nem férnek össze; 44 éves pálya veterán versenyek nélkül; 44 év szünet (1981 és 2025 között)"
+},
+{
+"q": 13256,
+"own": [
+13256,
+null
+],
+"mv": [
+[
+"move",
+13256,
+1,
+[
+5169,
+5829
+]
+]
+],
+"birth": [],
+"why": "15 év szünet (1990 és 2005 között)"
+},
+{
+"q": 74905,
+"own": [
+74905,
+null
+],
+"mv": [
+[
+"move",
+74905,
+1,
+[
+43917
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 26 évvel nem férnek össze"
+},
+{
+"q": 4089,
+"own": [
+4089,
+null
+],
+"mv": [
+[
+"move",
+4089,
+1,
+[
+1212
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 25 évvel nem férnek össze"
+},
+{
+"q": 71063,
+"own": [
+71063,
+null
+],
+"mv": [
+[
+"move",
+71063,
+1,
+[
+46605
+]
+]
+],
+"birth": [
+[
+71063,
+"2003-03-12",
+0
+]
+],
+"why": "a korosztályok 14 évvel nem férnek össze; a 2003-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 58791,
+"own": [
+58791,
+null
+],
+"mv": [
+[
+"move",
+58791,
+1,
+[
+32203,
+35908
+]
+]
+],
+"birth": [
+[
+58791,
+"1999-12-20",
+0
+]
+],
+"why": "a 1999-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 55694,
+"own": [
+55694,
+null
+],
+"mv": [
+[
+"move",
+55694,
+1,
+[
+38002
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze"
+},
+{
+"q": 4102,
+"own": [
+4102,
+null
+],
+"mv": [
+[
+"move",
+4102,
+1,
+[
+9059
+]
+]
+],
+"birth": [
+[
+4102,
+"1980-07-16",
+1
+]
+],
+"why": "a korosztályok 23 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 30 év szünet (1970 és 2000 között); a 1980-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 89973,
+"own": [
+89973,
+null
+],
+"mv": [
+[
+"move",
+89973,
+1,
+[
+46573
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze"
+},
+{
+"q": 2705,
+"own": [
+2705,
+null
+],
+"mv": [
+[
+"move",
+2705,
+1,
+[
+670
+]
+]
+],
+"birth": [
+[
+2705,
+"1984-06-20",
+0
+]
+],
+"why": "a korosztályok 16 évvel nem férnek össze; 52 éves pálya veterán versenyek nélkül; 44 év szünet (1958 és 2002 között); a 1984-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 85531,
+"own": [
+85531,
+null
+],
+"mv": [
+[
+"move",
+85531,
+1,
+[
+39855
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 5093,
+"own": [
+5093,
+null
+],
+"mv": [
+[
+"move",
+5093,
+1,
+[
+25013
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze; 43 éves pálya veterán versenyek nélkül; 43 év szünet (1974 és 2017 között)"
+},
+{
+"q": 88601,
+"own": [
+88601,
+null
+],
+"mv": [
+[
+"move",
+88601,
+1,
+[
+47367
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 25 évvel nem férnek össze"
+},
+{
+"q": 11271,
+"own": [
+11271,
+null
+],
+"mv": [
+[
+"move",
+11271,
+1,
+[
+25966
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 23 évvel nem férnek össze; 32 éves pálya veterán versenyek nélkül; 27 év szünet (1991 és 2018 között)"
+},
+{
+"q": 3086,
+"own": [
+3086,
+null
+],
+"mv": [
+[
+"move",
+3086,
+1,
+[
+840
+]
+]
+],
+"birth": [
+[
+3086,
+"1985-11-20",
+0
+]
+],
+"why": "a korosztályok 35 évvel nem férnek össze; 54 éves pálya veterán versenyek nélkül; 40 év szünet (1963 és 2003 között); a 1985-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 10060,
+"own": [
+10060,
+null,
+null
+],
+"mv": [
+[
+"move",
+10060,
+1,
+[
+3792
+]
+],
+[
+"move",
+10060,
+2,
+[
+10284
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 27 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 19 év szünet (1984 és 2003 között)"
+},
+{
+"q": 11260,
+"own": [
+11260,
+null
+],
+"mv": [
+[
+"move",
+11260,
+1,
+[
+4332
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 12 évvel nem férnek össze; 21 év szünet (1986 és 2007 között)"
+},
+{
+"q": 47522,
+"own": [
+47522,
+null
+],
+"mv": [
+[
+"move",
+47522,
+1,
+[
+23393
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 57347,
+"own": [
+57347,
+null
+],
+"mv": [
+[
+"move",
+57347,
+1,
+[
+23412
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 56429,
+"own": [
+56429,
+null
+],
+"mv": [
+[
+"move",
+56429,
+1,
+[
+38224,
+40598
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze"
+},
+{
+"q": 27385,
+"own": [
+27385,
+null
+],
+"mv": [
+[
+"move",
+27385,
+1,
+[
+30600
+]
+]
+],
+"birth": [],
+"why": "18 év szünet (2003 és 2021 között)"
+},
+{
+"q": 44489,
+"own": [
+44489,
+null
+],
+"mv": [
+[
+"move",
+44489,
+1,
+[
+16896
+]
+]
+],
+"birth": [
+[
+44489,
+"2002-11-21",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 4115,
+"own": [
+4115,
+null
+],
+"mv": [
+[
+"move",
+4115,
+1,
+[
+4800
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 13 évvel nem férnek össze"
+},
+{
+"q": 13563,
+"own": [
+13563,
+null
+],
+"mv": [
+[
+"move",
+13563,
+1,
+[
+5259
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 29 év szünet (1989 és 2018 között)"
+},
+{
+"q": 14086,
+"own": [
+14086,
+null
+],
+"mv": [
+[
+"move",
+14086,
+1,
+[
+24307
+]
+]
+],
+"birth": [],
+"why": "27 év szünet (1990 és 2017 között)"
+},
+{
+"q": 7230,
+"own": [
+7230,
+null
+],
+"mv": [
+[
+"move",
+7230,
+1,
+[
+9116
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 14 évvel nem férnek össze"
+},
+{
+"q": 42422,
+"own": [
+42422,
+null
+],
+"mv": [
+[
+"move",
+42422,
+1,
+[
+33908,
+35969,
+46387
+]
+]
+],
+"birth": [
+[
+42422,
+"2008-06-30",
+1
+]
+],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 6237,
+"own": [
+6237,
+null
+],
+"mv": [
+[
+"move",
+6237,
+1,
+[
+6896
+]
+]
+],
+"birth": [],
+"why": "17 év szünet (1977 és 1994 között)"
+},
+{
+"q": 9929,
+"own": [
+9929,
+null
+],
+"mv": [
+[
+"move",
+9929,
+1,
+[
+26073
+]
+]
+],
+"birth": [],
+"why": "34 éves pálya veterán versenyek nélkül; 33 év szünet (1985 és 2018 között)"
+},
+{
+"q": 86904,
+"own": [
+86904,
+null
+],
+"mv": [
+[
+"move",
+86904,
+1,
+[
+40598
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 32 évvel nem férnek össze"
+},
+{
+"q": 51920,
+"own": [
+51920,
+85045
+],
+"mv": [
+[
+"relink",
+85045,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze"
+},
+{
+"q": 1324,
+"own": [
+1324,
+null
+],
+"mv": [
+[
+"move",
+1324,
+1,
+[
+9305
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 39 évvel nem férnek össze; 75 éves pálya veterán versenyek nélkül; 75 év szünet (1925 és 2000 között)"
+},
+{
+"q": 11321,
+"own": [
+11321,
+null
+],
+"mv": [
+[
+"move",
+11321,
+1,
+[
+44982
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 24 évvel nem férnek össze; 33 éves pálya veterán versenyek nélkül; 33 év szünet (1986 és 2019 között)"
+},
+{
+"q": 8563,
+"own": [
+8563,
+null
+],
+"mv": [
+[
+"move",
+8563,
+1,
+[
+8765
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 13 évvel nem férnek össze; 17 év szünet (1982 és 1999 között)"
+},
+{
+"q": 37464,
+"own": [
+37464,
+null
+],
+"mv": [
+[
+"move",
+37464,
+1,
+[
+47647
+]
+]
+],
+"birth": [
+[
+37464,
+"1997-05-27",
+0
+]
+],
+"why": "a korosztályok 5 évvel nem férnek össze; a 1997-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 26434,
+"own": [
+26434,
+null
+],
+"mv": [
+[
+"move",
+26434,
+1,
+[
+45886,
+47428
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 12 évvel nem férnek össze; 19 év szünet (2004 és 2023 között)"
+},
+{
+"q": 6770,
+"own": [
+6770,
+null
+],
+"mv": [
+[
+"move",
+6770,
+1,
+[
+12862
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 29 év szünet (1979 és 2008 között)"
+},
+{
+"q": 20200,
+"own": [
+20200,
+null
+],
+"mv": [
+[
+"move",
+20200,
+1,
+[
+7583
+]
+]
+],
+"birth": [
+[
+20200,
+"1993-01-10",
+0
+]
+],
+"why": "a korosztályok 9 évvel nem férnek össze"
+},
+{
+"q": 2206,
+"own": [
+2206,
+null
+],
+"mv": [
+[
+"move",
+2206,
+1,
+[
+492,
+579
+]
+]
+],
+"birth": [
+[
+2206,
+"1950",
+0
+]
+],
+"why": "17 év szünet (1954 és 1971 között); a 1950-es születési évhez 2 indulás nem illik"
+},
+{
+"q": 14136,
+"own": [
+14136,
+null
+],
+"mv": [
+[
+"move",
+14136,
+1,
+[
+5508
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 23 évvel nem férnek össze; 35 éves pálya veterán versenyek nélkül; 31 év szünet (1990 és 2021 között)"
+},
+{
+"q": 32001,
+"own": [
+32001,
+null
+],
+"mv": [
+[
+"move",
+32001,
+1,
+[
+11831,
+14156
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 47227,
+"own": [
+47227,
+null
+],
+"mv": [
+[
+"move",
+47227,
+1,
+[
+39235
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 9 évvel nem férnek össze"
+},
+{
+"q": 24733,
+"own": [
+24733,
+null
+],
+"mv": [
+[
+"move",
+24733,
+1,
+[
+9084,
+9456,
+10217,
+42239
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze"
+},
+{
+"q": 46909,
+"own": [
+46909,
+75953
+],
+"mv": [
+[
+"move",
+46909,
+1,
+[
+33889,
+40184,
+43873
+]
+],
+[
+"relink",
+75953,
+1
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 31267,
+"own": [
+31267,
+null
+],
+"mv": [
+[
+"move",
+31267,
+1,
+[
+11705,
+11712
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze; 15 év szünet (2006 és 2021 között)"
+},
+{
+"q": 67872,
+"own": [
+67872,
+null
+],
+"mv": [
+[
+"move",
+67872,
+1,
+[
+41248,
+42756
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 30 évvel nem férnek össze"
+},
+{
+"q": 39155,
+"own": [
+39155,
+null
+],
+"mv": [
+[
+"move",
+39155,
+1,
+[
+21651
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 4083,
+"own": [
+4083,
+null
+],
+"mv": [
+[
+"move",
+4083,
+1,
+[
+9125
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 20 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 27 év szünet (1973 és 2000 között)"
+},
+{
+"q": 12061,
+"own": [
+12061,
+31978
+],
+"mv": [
+[
+"move",
+12061,
+1,
+[
+10641
+]
+],
+[
+"relink",
+31978,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze; 15 év szünet (1989 és 2004 között)"
+},
+{
+"q": 5769,
+"own": [
+5769,
+null
+],
+"mv": [
+[
+"move",
+5769,
+1,
+[
+1967
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 9 évvel nem férnek össze; 21 év szünet (1976 és 1997 között)"
+},
+{
+"q": 49941,
+"own": [
+49941,
+null
+],
+"mv": [
+[
+"move",
+49941,
+1,
+[
+41450
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze"
+},
+{
+"q": 45122,
+"own": [
+45122,
+null
+],
+"mv": [
+[
+"move",
+45122,
+1,
+[
+24563
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 9373,
+"own": [
+9373,
+null
+],
+"mv": [
+[
+"move",
+9373,
+1,
+[
+3508,
+3903
+]
+]
+],
+"birth": [],
+"why": "42 éves pálya veterán versenyek nélkül; 37 év szünet (1984 és 2021 között)"
+},
+{
+"q": 13249,
+"own": [
+13249,
+null,
+null,
+null
+],
+"mv": [
+[
+"move",
+13249,
+1,
+[
+5167
+]
+],
+[
+"move",
+13249,
+2,
+[
+18804
+]
+],
+[
+"move",
+13249,
+3,
+[
+18806
+]
+]
+],
+"birth": [
+[
+13249,
+"1988-08-16",
+0
+]
+],
+"why": "a korosztályok 12 évvel nem férnek össze; 30 éves pálya veterán versenyek nélkül; 21 év szünet (1989 és 2010 között); a 1988-es születési évhez 3 indulás nem illik"
+},
+{
+"q": 31282,
+"own": [
+31282,
+null
+],
+"mv": [
+[
+"move",
+31282,
+1,
+[
+15374
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 10319,
+"own": [
+10319,
+null
+],
+"mv": [
+[
+"move",
+10319,
+1,
+[
+30547
+]
+]
+],
+"birth": [],
+"why": "36 éves pálya veterán versenyek nélkül; 36 év szünet (1985 és 2021 között)"
+},
+{
+"q": 5910,
+"own": [
+5910,
+null
+],
+"mv": [
+[
+"move",
+5910,
+1,
+[
+2053
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze; 22 év szünet (1976 és 1998 között)"
+},
+{
+"q": 44682,
+"own": [
+44682,
+null
+],
+"mv": [
+[
+"move",
+44682,
+1,
+[
+31959
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 9253,
+"own": [
+9253,
+28551
+],
+"mv": [
+[
+"relink",
+28551,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 33 éves pálya veterán versenyek nélkül; 15 év szünet (1989 és 2004 között)"
+},
+{
+"q": 5529,
+"own": [
+5529,
+null
+],
+"mv": [
+[
+"move",
+5529,
+1,
+[
+1838
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 32 évvel nem férnek össze; 44 éves pálya veterán versenyek nélkül; 44 év szünet (1975 és 2019 között)"
+},
+{
+"q": 1623,
+"own": [
+1623,
+null
+],
+"mv": [
+[
+"move",
+1623,
+1,
+[
+997,
+1054
+]
+]
+],
+"birth": [],
+"why": "35 éves pálya veterán versenyek nélkül; 35 év szünet (1932 és 1967 között)"
+},
+{
+"q": 14305,
+"own": [
+14305,
+null
+],
+"mv": [
+[
+"move",
+14305,
+1,
+[
+29858
+]
+]
+],
+"birth": [],
+"why": "29 év szünet (1990 és 2019 között)"
+},
+{
+"q": 92724,
+"own": [
+92724,
+null
+],
+"mv": [
+[
+"move",
+92724,
+1,
+[
+46570,
+46893
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze"
+},
+{
+"q": 2268,
+"own": [
+2268,
+null
+],
+"mv": [
+[
+"move",
+2268,
+1,
+[
+5987
+]
+]
+],
+"birth": [
+[
+2268,
+"1929-03-10",
+0
+]
+],
+"why": "a korosztályok 36 évvel nem férnek össze; 40 éves pálya veterán versenyek nélkül; 39 év szünet (1952 és 1991 között); a 1929-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 66136,
+"own": [
+66136,
+null
+],
+"mv": [
+[
+"move",
+66136,
+1,
+[
+28791,
+31069
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 31 évvel nem férnek össze"
+},
+{
+"q": 28040,
+"own": [
+28040,
+null
+],
+"mv": [
+[
+"move",
+28040,
+1,
+[
+32517
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze; 19 év szünet (2003 és 2022 között)"
+},
+{
+"q": 6998,
+"own": [
+6998,
+null
+],
+"mv": [
+[
+"move",
+6998,
+1,
+[
+16560
+]
+]
+],
+"birth": [],
+"why": "33 éves pálya veterán versenyek nélkül; 33 év szünet (1979 és 2012 között)"
+},
+{
+"q": 18369,
+"own": [
+18369,
+null
+],
+"mv": [
+[
+"move",
+18369,
+1,
+[
+45255
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 19 évvel nem férnek össze; 26 év szünet (1995 és 2021 között)"
+},
+{
+"q": 56186,
+"own": [
+56186,
+null
+],
+"mv": [
+[
+"move",
+56186,
+1,
+[
+43889
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 21693,
+"own": [
+21693,
+null
+],
+"mv": [
+[
+"move",
+21693,
+1,
+[
+16888
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze"
+},
+{
+"q": 5937,
+"own": [
+5937,
+25416
+],
+"mv": [
+[
+"relink",
+25416,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 25 év szünet (1976 és 2001 között)"
+},
+{
+"q": 9540,
+"own": [
+9540,
+null
+],
+"mv": [
+[
+"move",
+9540,
+1,
+[
+15255
+]
+]
+],
+"birth": [],
+"why": "28 év szünet (1983 és 2011 között)"
+},
+{
+"q": 100341,
+"own": [
+100341,
+null
+],
+"mv": [
+[
+"move",
+100341,
+1,
+[
+26095
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 14 évvel nem férnek össze; 50 éves pálya veterán versenyek nélkül; 50 év szünet (1968 és 2018 között)"
+},
+{
+"q": 15437,
+"own": [
+15437,
+null
+],
+"mv": [
+[
+"move",
+15437,
+1,
+[
+30362
+]
+]
+],
+"birth": [],
+"why": "28 év szünet (1992 és 2020 között)"
+},
+{
+"q": 34666,
+"own": [
+34666,
+null
+],
+"mv": [
+[
+"move",
+34666,
+1,
+[
+12885
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze"
+},
+{
+"q": 6580,
+"own": [
+6580,
+null
+],
+"mv": [
+[
+"move",
+6580,
+1,
+[
+6908
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 12 évvel nem férnek össze; 16 év szünet (1978 és 1994 között)"
+},
+{
+"q": 37266,
+"own": [
+37266,
+null
+],
+"mv": [
+[
+"move",
+37266,
+1,
+[
+39160,
+40733
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze"
+},
+{
+"q": 6661,
+"own": [
+6661,
+null
+],
+"mv": [
+[
+"move",
+6661,
+1,
+[
+2419
+]
+]
+],
+"birth": [],
+"why": "32 éves pálya veterán versenyek nélkül; 26 év szünet (1979 és 2005 között)"
+},
+{
+"q": 22982,
+"own": [
+22982,
+null
+],
+"mv": [
+[
+"move",
+22982,
+1,
+[
+46206
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze; 25 év szünet (1999 és 2024 között)"
+},
+{
+"q": 4031,
+"own": [
+4031,
+null
+],
+"mv": [
+[
+"move",
+4031,
+1,
+[
+16774
+]
+]
+],
+"birth": [],
+"why": "43 éves pálya veterán versenyek nélkül; 43 év szünet (1969 és 2012 között)"
+},
+{
+"q": 11067,
+"own": [
+11067,
+null
+],
+"mv": [
+[
+"move",
+11067,
+1,
+[
+4251
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 25 évvel nem férnek össze; 32 éves pálya veterán versenyek nélkül; 32 év szünet (1986 és 2018 között)"
+},
+{
+"q": 22783,
+"own": [
+22783,
+null
+],
+"mv": [
+[
+"move",
+22783,
+1,
+[
+8577
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze; 17 év szünet (1999 és 2016 között)"
+},
+{
+"q": 5918,
+"own": [
+5918,
+null
+],
+"mv": [
+[
+"move",
+5918,
+1,
+[
+13651
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 29 évvel nem férnek össze; 33 éves pálya veterán versenyek nélkül; 33 év szünet (1976 és 2009 között)"
+},
+{
+"q": 27458,
+"own": [
+27458,
+null
+],
+"mv": [
+[
+"move",
+27458,
+1,
+[
+19004
+]
+]
+],
+"birth": [
+[
+27458,
+"1984-08-09",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 68627,
+"own": [
+68627,
+null
+],
+"mv": [
+[
+"move",
+68627,
+1,
+[
+39167
+]
+]
+],
+"birth": [
+[
+68627,
+"2003-12-17",
+0
+]
+],
+"why": "a 2003-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 56880,
+"own": [
+56880,
+null
+],
+"mv": [
+[
+"move",
+56880,
+1,
+[
+38047
+]
+]
+],
+"birth": [
+[
+56880,
+"2001-08-06",
+0
+]
+],
+"why": "a 2001-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 18366,
+"own": [
+18366,
+null
+],
+"mv": [
+[
+"move",
+18366,
+1,
+[
+7157
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 21 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 27 év szünet (1995 és 2022 között)"
+},
+{
+"q": 5891,
+"own": [
+5891,
+null
+],
+"mv": [
+[
+"move",
+5891,
+1,
+[
+10220
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 20 évvel nem férnek össze; 27 év szünet (1976 és 2003 között)"
+},
+{
+"q": 11428,
+"own": [
+11428,
+28755
+],
+"mv": [
+[
+"relink",
+28755,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 9 évvel nem férnek össze; 15 év szünet (1989 és 2004 között)"
+},
+{
+"q": 69317,
+"own": [
+69317,
+null
+],
+"mv": [
+[
+"move",
+7490,
+1,
+[
+2736
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 37 évvel nem férnek össze; 46 éves pálya veterán versenyek nélkül; 41 év szünet (1980 és 2021 között)"
+},
+{
+"q": 38032,
+"own": [
+38032,
+null
+],
+"mv": [
+[
+"move",
+38032,
+1,
+[
+38559,
+38579,
+39970,
+39990
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 14 évvel nem férnek össze"
+},
+{
+"q": 13578,
+"own": [
+13578,
+null
+],
+"mv": [
+[
+"move",
+13578,
+1,
+[
+15197
+]
+]
+],
+"birth": [],
+"why": "21 év szünet (1989 és 2010 között)"
+},
+{
+"q": 10512,
+"own": [
+10512,
+null
+],
+"mv": [
+[
+"move",
+10512,
+1,
+[
+3995
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 7 évvel nem férnek össze; 19 év szünet (1985 és 2004 között)"
+},
+{
+"q": 12707,
+"own": [
+12707,
+33508
+],
+"mv": [
+[
+"relink",
+33508,
+1
+]
+],
+"birth": [],
+"why": "a korosztályok 10 évvel nem férnek össze; 18 év szünet (1989 és 2007 között)"
+},
+{
+"q": 7503,
+"own": [
+7503,
+null
+],
+"mv": [
+[
+"move",
+7503,
+1,
+[
+16781
+]
+]
+],
+"birth": [],
+"why": "32 éves pálya veterán versenyek nélkül; 32 év szünet (1980 és 2012 között)"
+},
+{
+"q": 17847,
+"own": [
+17847,
+null
+],
+"mv": [
+[
+"move",
+17847,
+1,
+[
+6930
+]
+]
+],
+"birth": [
+[
+17847,
+"2004-04-04",
+0
+]
+],
+"why": "a korosztályok 23 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 29 év szünet (1994 és 2023 között); a 2004-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 6936,
+"own": [
+6936,
+null
+],
+"mv": [
+[
+"move",
+6936,
+1,
+[
+7162
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze; 16 év szünet (1979 és 1995 között)"
+},
+{
+"q": 9678,
+"own": [
+9678,
+null
+],
+"mv": [
+[
+"move",
+9678,
+1,
+[
+3593
+]
+]
+],
+"birth": [
+[
+9678,
+"1983-03-26",
+0
+]
+],
+"why": "a korosztályok 13 évvel nem férnek össze; 17 év szünet (1983 és 2000 között); a 1983-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 30220,
+"own": [
+30220,
+null
+],
+"mv": [
+[
+"move",
+30220,
+1,
+[
+40441
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 12 évvel nem férnek össze; 21 év szünet (2005 és 2026 között)"
+},
+{
+"q": 31556,
+"own": [
+31556,
+null
+],
+"mv": [
+[
+"move",
+31556,
+1,
+[
+11743
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze; 17 év szünet (2006 és 2023 között)"
+},
+{
+"q": 15154,
+"own": [
+15154,
+null
+],
+"mv": [
+[
+"move",
+15154,
+1,
+[
+5981
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 20 évvel nem férnek össze; 35 éves pálya veterán versenyek nélkül; 32 év szünet (1991 és 2023 között)"
+},
+{
+"q": 7760,
+"own": [
+7760,
+null
+],
+"mv": [
+[
+"move",
+7760,
+1,
+[
+21515
+]
+]
+],
+"birth": [],
+"why": "35 éves pálya veterán versenyek nélkül; 35 év szünet (1980 és 2015 között)"
+},
+{
+"q": 30762,
+"own": [
+30762,
+null
+],
+"mv": [
+[
+"move",
+30762,
+1,
+[
+11932
+]
+]
+],
+"birth": [
+[
+30762,
+"1990-04-01",
+0
+]
+],
+"why": "női és férfi szám is"
+},
+{
+"q": 8385,
+"own": [
+8385,
+null
+],
+"mv": [
+[
+"move",
+8385,
+1,
+[
+10135
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 18 évvel nem férnek össze; 22 év szünet (1981 és 2003 között)"
+},
+{
+"q": 3359,
+"own": [
+3359,
+null
+],
+"mv": [
+[
+"move",
+3359,
+1,
+[
+24996
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 56 évvel nem férnek össze; 51 éves pálya veterán versenyek nélkül; 51 év szünet (1966 és 2017 között)"
+},
+{
+"q": 77224,
+"own": [
+77224,
+null
+],
+"mv": [
+[
+"move",
+77224,
+1,
+[
+35357
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 11348,
+"own": [
+11348,
+null
+],
+"mv": [
+[
+"move",
+11348,
+1,
+[
+20941
+]
+]
+],
+"birth": [],
+"why": "24 év szünet (1990 és 2014 között)"
+},
+{
+"q": 39394,
+"own": [
+39394,
+null
+],
+"mv": [
+[
+"move",
+39394,
+1,
+[
+31082
+]
+]
+],
+"birth": [
+[
+39394,
+"1991-09-10",
+0
+]
+],
+"why": "a korosztályok 6 évvel nem férnek össze; a 1991-es születési évhez 1 indulás nem illik"
+},
+{
+"q": 15906,
+"own": [
+15906,
+null
+],
+"mv": [
+[
+"move",
+15906,
+1,
+[
+24857
+]
+]
+],
+"birth": [],
+"why": "24 év szünet (1993 és 2017 között)"
+},
+{
+"q": 6309,
+"own": [
+6309,
+null
+],
+"mv": [
+[
+"move",
+6309,
+1,
+[
+2240
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 47 éves pálya veterán versenyek nélkül; 44 év szünet (1978 és 2022 között)"
+},
+{
+"q": 14712,
+"own": [
+14712,
+null
+],
+"mv": [
+[
+"move",
+14712,
+1,
+[
+31082
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 22 évvel nem férnek össze; 31 éves pálya veterán versenyek nélkül; 27 év szünet (1994 és 2021 között)"
+},
+{
+"q": 20386,
+"own": [
+20386,
+null
+],
+"mv": [
+[
+"move",
+20386,
+1,
+[
+12317
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 13633,
+"own": [
+13633,
+null
+],
+"mv": [
+[
+"move",
+13633,
+1,
+[
+15683
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 13 évvel nem férnek össze; 22 év szünet (1989 és 2011 között)"
+},
+{
+"q": 48829,
+"own": [
+48829,
+null
+],
+"mv": [
+[
+"move",
+48829,
+1,
+[
+21539
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 27351,
+"own": [
+27351,
+null
+],
+"mv": [
+[
+"move",
+27351,
+1,
+[
+31085
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 9 évvel nem férnek össze; 18 év szünet (2003 és 2021 között)"
+},
+{
+"q": 973,
+"own": [
+973,
+null
+],
+"mv": [
+[
+"move",
+973,
+1,
+[
+1487
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 16 évvel nem férnek össze; 52 éves pálya veterán versenyek nélkül; 52 év szünet (1920 és 1972 között)"
+},
+{
+"q": 27084,
+"own": [
+27084,
+null
+],
+"mv": [
+[
+"move",
+27084,
+1,
+[
+38004
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 15 évvel nem férnek össze; 17 év szünet (2008 és 2025 között)"
+},
+{
+"q": 89944,
+"own": [
+89944,
+null
+],
+"mv": [
+[
+"move",
+89944,
+1,
+[
+26044
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 86217,
+"own": [
+86217,
+null
+],
+"mv": [
+[
+"move",
+86217,
+1,
+[
+40445
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 82229,
+"own": [
+82229,
+null
+],
+"mv": [
+[
+"move",
+82229,
+1,
+[
+39523
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 34160,
+"own": [
+34160,
+null
+],
+"mv": [
+[
+"move",
+34160,
+1,
+[
+27912
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 21670,
+"own": [
+21670,
+null
+],
+"mv": [
+[
+"move",
+21670,
+1,
+[
+12862
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 51122,
+"own": [
+51122,
+null
+],
+"mv": [
+[
+"move",
+51122,
+1,
+[
+25889
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 27185,
+"own": [
+27185,
+null
+],
+"mv": [
+[
+"move",
+27185,
+1,
+[
+47575
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 14 évvel nem férnek össze; 23 év szünet (2003 és 2026 között)"
+},
+{
+"q": 31164,
+"own": [
+31164,
+null
+],
+"mv": [
+[
+"move",
+31164,
+1,
+[
+11692
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 1352,
+"own": [
+1352,
+null
+],
+"mv": [
+[
+"move",
+1352,
+1,
+[
+4390,
+4972
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 55 évvel nem férnek össze; 61 éves pálya veterán versenyek nélkül; 59 év szünet (1927 és 1986 között)"
+},
+{
+"q": 3115,
+"own": [
+3115,
+null
+],
+"mv": [
+[
+"move",
+3115,
+1,
+[
+3334
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 15 év szünet (1967 és 1982 között)"
+},
+{
+"q": 35111,
+"own": [
+35111,
+null
+],
+"mv": [
+[
+"move",
+35111,
+1,
+[
+13024
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; a korosztályok 6 évvel nem férnek össze"
+},
+{
+"q": 27095,
+"own": [
+27095,
+null
+],
+"mv": [
+[
+"move",
+27095,
+1,
+[
+47592
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 11 évvel nem férnek össze; 23 év szünet (2003 és 2026 között)"
+},
+{
+"q": 59201,
+"own": [
+59201,
+null
+],
+"mv": [
+[
+"move",
+59201,
+1,
+[
+35260
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is"
+},
+{
+"q": 15248,
+"own": [
+15248,
+null
+],
+"mv": [
+[
+"move",
+15248,
+1,
+[
+47595
+]
+]
+],
+"birth": [],
+"why": "női és férfi szám is; a korosztályok 23 évvel nem férnek össze; 35 éves pálya veterán versenyek nélkül; 35 év szünet (1991 és 2026 között)"
+},
+{
+"q": 42168,
+"own": [
+42168,
+null
+],
+"mv": [
+[
+"move",
+42168,
+1,
+[
+40128
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 8 évvel nem férnek össze; 15 év szünet (2011 és 2026 között)"
+},
+{
+"q": 6052,
+"own": [
+6052,
+null
+],
+"mv": [
+[
+"move",
+6052,
+1,
+[
+4917
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 5 évvel nem férnek össze"
+},
+{
+"q": 15785,
+"own": [
+15785,
+null
+],
+"mv": [
+[
+"move",
+15785,
+1,
+[
+45355
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 17 évvel nem férnek össze; 29 év szünet (1992 és 2021 között)"
+},
+{
+"q": 7627,
+"own": [
+7627,
+null
+],
+"mv": [
+[
+"move",
+7627,
+1,
+[
+31194
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 39 évvel nem férnek össze; 41 éves pálya veterán versenyek nélkül; 40 év szünet (1981 és 2021 között)"
+},
+{
+"q": 6903,
+"own": [
+6903,
+null
+],
+"mv": [
+[
+"move",
+6903,
+1,
+[
+10751
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 18 évvel nem férnek össze; 25 év szünet (1979 és 2004 között)"
+},
+{
+"q": 13593,
+"own": [
+13593,
+null
+],
+"mv": [
+[
+"move",
+13593,
+1,
+[
+5265
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 26 évvel nem férnek össze; 35 éves pálya veterán versenyek nélkül; 35 év szünet (1989 és 2024 között)"
+},
+{
+"q": 13098,
+"own": [
+13098,
+null
+],
+"mv": [
+[
+"move",
+13098,
+1,
+[
+5093,
+6441
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 9 évvel nem férnek össze"
+},
+{
+"q": 88665,
+"own": [
+88665,
+null
+],
+"mv": [
+[
+"move",
+88665,
+1,
+[
+45314,
+45849
+]
+]
+],
+"birth": [],
+"why": "a korosztályok 26 évvel nem férnek össze"
+}
+],
+"names": [
+[
+7026,
+"John Yeats",
+"Douglas Yeats"
+],
+[
+13929,
+"Dong-Hwan Kim",
+"Dong-Bum Kim"
+],
+[
+15872,
+"Stefan Hristov Grigorov",
+"Stanislav Grigorov"
+],
+[
+21096,
+"Zuzanna Horbik",
+"Radoslaw Horbik"
+],
+[
+21419,
+"Burenjargal Batbayar",
+"Buyandelger Batbayar"
+],
+[
+28782,
+"David Bickei",
+"Denis Bickei"
+],
+[
+35015,
+"William Yonell Cotto Santiago",
+"Wilfredo Yonell Cotto Santiago"
+],
+[
+36868,
+"Andrie Tsaryuk",
+"Ilya Tsaryuk"
+],
+[
+37005,
+"Nuri Gurielashvili",
+"Naor Gurielashvili"
+],
+[
+47082,
+"Kaly Sulaimanov",
+"Akyl Sulaimanov"
+],
+[
+47375,
+"Yohan Delgadillo",
+"Sebastian Delgadillo Roca"
+],
+[
+49334,
+"Yair Rocha Barron",
+"Jose Jair Barron"
+],
+[
+49522,
+"Ioan Nechita",
+"Alex Anechite"
+],
+[
+50071,
+"Julio Yusniel Bastida",
+"Julio Bastida Mendoza"
+],
+[
+51088,
+"Abdwlkarim Mohammad Alhasan",
+"Abdul Karim Al Hasan"
+],
+[
+52221,
+"Daniel Denis-Kingston",
+"Daniel Dennis-Kengott"
+],
+[
+53059,
+"Arslan Abdurakhmanov",
+"Maksim Abdurakhmanov"
+],
+[
+56506,
+"Mahmoud Frm",
+"Fawzy Rashad Mohammed Mahmoud"
+],
+[
+57348,
+"Pascal Eisele",
+"Patrick Eisele"
+],
+[
+58344,
+"Botond Bomorefdene",
+"Batorshih Bolorerdene"
+],
+[
+60318,
+"Mike Depalma",
+"Michael DePalma"
+],
+[
+61348,
+"Vitalii Neustroev",
+"Aleksander Nevstroev"
+],
+[
+61441,
+"Manuel de Jesus Herrera de La Cruz",
+"Juan Ignacio Herrera De La Cruz"
+],
+[
+61999,
+"Nika Sabanashvili",
+"Nikoloz Sabanashvili"
+],
+[
+62717,
+"Britt Lodder",
+"Geny Barbara Jacoba Lodder"
+],
+[
+63661,
+"Hayder Mohanad Abbas Al Saedi",
+"Hayder Talib Mallak Al Saeidi"
+],
+[
+63870,
+"Jonghwa Choe",
+"Yeon-Ava Choe"
+],
+[
+64519,
+"Kirill Pavlov",
+"Aleksander Avelov"
+],
+[
+64520,
+"Aleksandr Ivanov",
+"Uigulaan Ivanov"
+],
+[
+65043,
+"Parviz Nasibov",
+"Nasrullakh Nasibov"
+],
+[
+65197,
+"Porawan Thongart",
+"Chantha Thongart"
+],
+[
+65500,
+"Pool Edinson Ambrocio Greifo",
+"Jose Napoleon Ambrocio Greifo"
+],
+[
+66280,
+"Harutyun Hovhannisyan",
+"Luka Hovhannisyan"
+],
+[
+66831,
+"Maksim Egorov",
+"Sergey Egorov"
+],
+[
+67714,
+"abdelkader Hassan Mohamed",
+"Mousfafa Ali Mohamed"
+],
+[
+68546,
+"Roberto Buttigieg",
+"D'Ugo Nathaniel Buttigieg"
+],
+[
+76774,
+"Merey Bazarbayev",
+"Nurlybek Bazarbayev"
+],
+[
+79292,
+"Hanna Idi Adam",
+"Hanna Idi Aman"
+],
+[
+80312,
+"Richmond Mishimawu",
+"Sylvio Siyewoutima Mishimawu"
+],
+[
+83800,
+"Juliana Grazielly Pires De Almeida E Silva",
+"Iasmin Jardin da Silva"
+],
+[
+2096,
+"Mohamed Abdelrahman Mousa Mousa",
+"Mohamed Hassan Moussa"
+]
+]
+}
